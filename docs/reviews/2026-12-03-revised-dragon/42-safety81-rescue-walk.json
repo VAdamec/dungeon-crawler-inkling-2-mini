@@ -1,0 +1,264 @@
+{
+  "source": "42-safety81-dragon-defeated.json.gz",
+  "receiverSeed": 2042,
+  "inputMs": 100,
+  "actions": [
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowDown"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowDown"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowDown"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowDown"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowDown"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowDown"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowDown"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowDown"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowDown"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowDown"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowDown"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowDown"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowDown"
+    },
+    {
+      "kind": "key",
+      "key": " "
+    }
+  ],
+  "final": {
+    "depth": 100,
+    "hp": 320,
+    "mp": 20,
+    "potions": 409,
+    "scrolls": 31,
+    "gameOver": true,
+    "ending": true,
+    "known": {
+      "x": 82,
+      "y": 60
+    },
+    "goal": "known princess",
+    "messages": [
+      "Dragon is now available at the companion board.",
+      "Dragon agrees to join you as a tiny, reluctant companion.",
+      "Dragon: “Congratulations. I now yearn for a smaller office.”",
+      "Dragon defeated! +6438 XP +5150 gold. Rescue the princess at depth 100 to win!",
+      "You shoot Dragon with your Bow.",
+      "Hidden spikes pierce your boots!",
+      "You reach the princess. Your journey earns +1040 gold.",
+      "At last, you reach the princess."
+    ]
+  },
+  "nativeGR09": "unverified"
+}

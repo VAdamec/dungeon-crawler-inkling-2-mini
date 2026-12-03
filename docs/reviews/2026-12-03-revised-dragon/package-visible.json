@@ -1,0 +1,26 @@
+{
+  "extractedPath": "/var/folders/lp/737kz569419gglsqmvs0x0200000gn/T/dungeon-revised-dragon-browser-iVZWg9",
+  "files": [
+    {
+      "file": "index.html",
+      "sha256": "5174248226ee68de12f87349bcbb0fa6cf63359b27a0897738ffdd1f7d963b1d"
+    },
+    {
+      "file": "style.css",
+      "sha256": "cbf783c746123000e580ddfe23b613120322e8cdd5607b8243cd84e3c8e552e6"
+    },
+    {
+      "file": "js/art-runtime.js",
+      "sha256": "7b22dc5901378ced18c29474301647275e083359b336c3ef384627aaa75e28ef"
+    },
+    {
+      "file": "js/sprites.js",
+      "sha256": "023f543e4bdd8a849d25b7e0a83f3f34b87479be3566c6e67f7254f8114eac86"
+    },
+    {
+      "file": "js/game.js",
+      "sha256": "7cae6742ba953d8dfb2081bd8dc623b6d7f9ce952f356a1d4f5accbb71aca048"
+    }
+  ],
+  "nativeGR09": "unverified"
+}

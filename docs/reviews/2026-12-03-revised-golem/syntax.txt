@@ -1,0 +1,8 @@
+js/art-runtime.js: PASS
+js/sprites.js: PASS
+js/game.js: PASS
+docs/reviews/2026-12-03-revised-golem/continue80.cjs: PASS
+docs/reviews/2026-12-03-revised-golem/check-death.cjs: PASS
+docs/reviews/2026-12-03-revised-golem/check-browser-spacing.cjs: PASS
+docs/reviews/2026-12-03-revised-golem/check-browser.cjs: PASS
+docs/reviews/2026-12-03-revised-golem/run-earned.cjs: PASS

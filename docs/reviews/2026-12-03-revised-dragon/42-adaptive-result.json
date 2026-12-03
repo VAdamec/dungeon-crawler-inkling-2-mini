@@ -1,0 +1,1521 @@
+{
+  "seed": 42,
+  "tactic": "adaptive",
+  "receiverSeed": 8142,
+  "tag": "42-adaptive",
+  "policy": "explore-all",
+  "source": {
+    "file": "docs/reviews/2026-12-03-revised-golem/42-through80.json.gz",
+    "sha256": "2387f76d841c1ebb6eb2a31d934253d36d7b6830d71f632a8fb8a9ad78a98617",
+    "startDepth": 81,
+    "campaignId": "milestones-20-v2",
+    "startBossDefeated": false
+  },
+  "outcome": "death",
+  "inputMs": 200,
+  "actions": 3886,
+  "final": {
+    "depth": 82,
+    "area": "dungeon",
+    "hp": 0,
+    "maxHp": 310,
+    "mp": 6,
+    "maxMp": 112,
+    "level": 24,
+    "xp": 391148,
+    "atk": 95,
+    "def": 39,
+    "gold": 272453,
+    "potions": 0,
+    "scrolls": 28,
+    "kills": 2959,
+    "turn": 124498,
+    "activeTime": 25531.0200000271,
+    "position": [
+      78,
+      45
+    ],
+    "equipment": {
+      "weapon": {
+        "x": 76,
+        "y": 55,
+        "name": "Bow",
+        "sprite": "bow",
+        "gold": 50,
+        "kind": "weapon",
+        "atk": 8,
+        "str": 1,
+        "range": 3,
+        "id": 0
+      },
+      "armor": {
+        "x": 86,
+        "y": 3,
+        "name": "Armor",
+        "sprite": "armor",
+        "gold": 45,
+        "kind": "armor",
+        "def": 4,
+        "str": 1,
+        "id": 2
+      },
+      "ring": {
+        "x": 44,
+        "y": 50,
+        "name": "Ring",
+        "sprite": "ring",
+        "gold": 80,
+        "kind": "ring",
+        "maxHp": 20,
+        "atk": 3,
+        "def": 2,
+        "str": 1,
+        "dex": 2,
+        "id": 2
+      }
+    },
+    "spells": {
+      "fireball": true,
+      "heal": true,
+      "greaterHeal": true,
+      "frostbolt": true,
+      "magicBarrier": true
+    },
+    "retreatRemaining": 0,
+    "boss": null,
+    "bossDefeated": false,
+    "messages": [
+      "You shoot Orc with your Bow.",
+      "You shoot Orc with your Bow.",
+      "You shoot Orc with your Bow.",
+      "Orc hits you for 171!",
+      "You shoot Orc with your Bow."
+    ],
+    "goal": "explore known frontier",
+    "stopped": null
+  },
+  "checkpoints": [
+    {
+      "label": "arrival-81",
+      "file": "42-adaptive-arrival-81.json.gz",
+      "step": 0,
+      "depth": 81,
+      "area": "dungeon",
+      "hp": 310,
+      "maxHp": 310,
+      "mp": 112,
+      "maxMp": 112,
+      "level": 24,
+      "xp": 341050,
+      "atk": 95,
+      "def": 39,
+      "gold": 262167,
+      "potions": 418,
+      "scrolls": 27,
+      "kills": 2896,
+      "turn": 121141,
+      "activeTime": 24755.160000022996,
+      "position": [
+        6,
+        5
+      ],
+      "equipment": {
+        "weapon": {
+          "x": 76,
+          "y": 55,
+          "name": "Bow",
+          "sprite": "bow",
+          "gold": 50,
+          "kind": "weapon",
+          "atk": 8,
+          "str": 1,
+          "range": 3,
+          "id": 0
+        },
+        "armor": {
+          "x": 86,
+          "y": 3,
+          "name": "Armor",
+          "sprite": "armor",
+          "gold": 45,
+          "kind": "armor",
+          "def": 4,
+          "str": 1,
+          "id": 2
+        },
+        "ring": {
+          "x": 44,
+          "y": 50,
+          "name": "Ring",
+          "sprite": "ring",
+          "gold": 80,
+          "kind": "ring",
+          "maxHp": 20,
+          "atk": 3,
+          "def": 2,
+          "str": 1,
+          "dex": 2,
+          "id": 2
+        }
+      },
+      "spells": {
+        "fireball": true,
+        "heal": true,
+        "greaterHeal": true,
+        "frostbolt": true,
+        "magicBarrier": true
+      },
+      "retreatRemaining": 0,
+      "boss": null,
+      "bossDefeated": false,
+      "messages": [
+        "Golem slain! +4773 XP +3631 gold. Golem is defeated! The stairs are unlocked!",
+        "You shoot Golem with your Bow.",
+        "Potion stored! Press H to drink.",
+        "Potion stored! Press H to drink.",
+        "You descend to depth 81. +3 gold"
+      ],
+      "goal": "",
+      "stopped": null
+    }
+  ],
+  "events": [
+    {
+      "kind": "transition",
+      "step": 0,
+      "depth": 81,
+      "area": "dungeon",
+      "hp": 310,
+      "maxHp": 310,
+      "mp": 112,
+      "maxMp": 112,
+      "level": 24,
+      "xp": 341050,
+      "atk": 95,
+      "def": 39,
+      "gold": 262167,
+      "potions": 418,
+      "scrolls": 27,
+      "kills": 2896,
+      "turn": 121141,
+      "activeTime": 24755.160000022996,
+      "position": [
+        6,
+        5
+      ],
+      "equipment": {
+        "weapon": {
+          "x": 76,
+          "y": 55,
+          "name": "Bow",
+          "sprite": "bow",
+          "gold": 50,
+          "kind": "weapon",
+          "atk": 8,
+          "str": 1,
+          "range": 3,
+          "id": 0
+        },
+        "armor": {
+          "x": 86,
+          "y": 3,
+          "name": "Armor",
+          "sprite": "armor",
+          "gold": 45,
+          "kind": "armor",
+          "def": 4,
+          "str": 1,
+          "id": 2
+        },
+        "ring": {
+          "x": 44,
+          "y": 50,
+          "name": "Ring",
+          "sprite": "ring",
+          "gold": 80,
+          "kind": "ring",
+          "maxHp": 20,
+          "atk": 3,
+          "def": 2,
+          "str": 1,
+          "dex": 2,
+          "id": 2
+        }
+      },
+      "spells": {
+        "fireball": true,
+        "heal": true,
+        "greaterHeal": true,
+        "frostbolt": true,
+        "magicBarrier": true
+      },
+      "retreatRemaining": 0,
+      "boss": null,
+      "bossDefeated": false,
+      "messages": [
+        "Golem slain! +4773 XP +3631 gold. Golem is defeated! The stairs are unlocked!",
+        "You shoot Golem with your Bow.",
+        "Potion stored! Press H to drink.",
+        "Potion stored! Press H to drink.",
+        "You descend to depth 81. +3 gold"
+      ],
+      "goal": "",
+      "stopped": null
+    },
+    {
+      "kind": "kills",
+      "step": 0,
+      "depth": 81,
+      "hp": 310,
+      "mp": 112,
+      "kills": 2896,
+      "potions": 418,
+      "gold": 262167,
+      "messages": [
+        "Golem slain! +4773 XP +3631 gold. Golem is defeated! The stairs are unlocked!",
+        "You shoot Golem with your Bow.",
+        "Potion stored! Press H to drink.",
+        "Potion stored! Press H to drink.",
+        "You descend to depth 81. +3 gold"
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 22,
+      "depth": 81,
+      "hp": 310,
+      "mp": 112,
+      "kills": 2897,
+      "potions": 419,
+      "gold": 262312,
+      "messages": [
+        "You shoot Wasp with your Bow.",
+        "You dodge Wasp's stinger!",
+        "You shoot Wasp with your Bow.",
+        "Wasp slain! +580 XP +145 gold",
+        "You shoot Wasp with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 35,
+      "depth": 81,
+      "hp": 310,
+      "mp": 112,
+      "kills": 2898,
+      "potions": 417,
+      "gold": 262457,
+      "messages": [
+        "You shoot Skeleton with your Bow.",
+        "You shoot Skeleton with your Bow.",
+        "You shoot Skeleton with your Bow.",
+        "Skeleton slain! +928 XP +145 gold",
+        "You shoot Skeleton with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 50,
+      "depth": 81,
+      "hp": 310,
+      "mp": 112,
+      "kills": 2899,
+      "potions": 416,
+      "gold": 262602,
+      "messages": [
+        "Orc hits you for 169!",
+        "You shoot Orc with your Bow.",
+        "You drink a potion. +169 HP",
+        "Orc slain! +1450 XP +145 gold",
+        "You shoot Orc with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 91,
+      "depth": 81,
+      "hp": 262,
+      "mp": 112,
+      "kills": 2900,
+      "potions": 412,
+      "gold": 262807,
+      "messages": [
+        "You shoot Orc with your Bow.",
+        "You shoot Orc with your Bow.",
+        "You shoot Orc with your Bow.",
+        "Orc slain! +1450 XP +145 gold",
+        "You shoot Orc with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 96,
+      "depth": 81,
+      "hp": 262,
+      "mp": 112,
+      "kills": 2901,
+      "potions": 412,
+      "gold": 262952,
+      "messages": [
+        "You shoot Bat with your Bow.",
+        "You dodge the Bat's strike!",
+        "You shoot Bat with your Bow.",
+        "Bat slain! +406 XP +145 gold",
+        "You shoot Bat with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 132,
+      "depth": 81,
+      "hp": 184,
+      "mp": 112,
+      "kills": 2902,
+      "potions": 413,
+      "gold": 263097,
+      "messages": [
+        "You shoot Goblin with your Bow.",
+        "You shoot Goblin with your Bow.",
+        "You shoot Goblin with your Bow.",
+        "Goblin slain! +638 XP +145 gold",
+        "You shoot Goblin with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 143,
+      "depth": 81,
+      "hp": 200,
+      "mp": 112,
+      "kills": 2903,
+      "potions": 412,
+      "gold": 263242,
+      "messages": [
+        "You shoot Mage with your Bow.",
+        "You dodge Mage's spell!",
+        "You shoot Mage with your Bow.",
+        "Mage slain! +812 XP +145 gold",
+        "You shoot Mage with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 149,
+      "depth": 81,
+      "hp": 174,
+      "mp": 112,
+      "kills": 2904,
+      "potions": 412,
+      "gold": 263387,
+      "messages": [
+        "You shoot Slime with your Bow.",
+        "Slime hits you for 26!",
+        "You shoot Slime with your Bow.",
+        "Slime slain! +290 XP +145 gold",
+        "You shoot Slime with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 178,
+      "depth": 81,
+      "hp": 187,
+      "mp": 112,
+      "kills": 2905,
+      "potions": 411,
+      "gold": 263532,
+      "messages": [
+        "You dodge the Goblin's strike!",
+        "You shoot Goblin with your Bow.",
+        "You shoot Goblin with your Bow.",
+        "Goblin slain! +638 XP +145 gold",
+        "You shoot Goblin with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 238,
+      "depth": 81,
+      "hp": 180,
+      "mp": 112,
+      "kills": 2906,
+      "potions": 412,
+      "gold": 263677,
+      "messages": [
+        "You shoot Wasp with your Bow.",
+        "Wasp shoots you with a stinger for 72!",
+        "You shoot Wasp with your Bow.",
+        "Wasp slain! +580 XP +145 gold",
+        "You shoot Wasp with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 257,
+      "depth": 81,
+      "hp": 271,
+      "mp": 112,
+      "kills": 2907,
+      "potions": 413,
+      "gold": 263822,
+      "messages": [
+        "You shoot Skeleton with your Bow.",
+        "Mage casts a spell and hits you for 90!",
+        "You drink a potion. +181 HP",
+        "Skeleton slain! +928 XP +145 gold",
+        "You shoot Skeleton with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 266,
+      "depth": 81,
+      "hp": 181,
+      "mp": 112,
+      "kills": 2908,
+      "potions": 413,
+      "gold": 263967,
+      "messages": [
+        "Mage casts a spell and hits you for 90!",
+        "You shoot Mage with your Bow.",
+        "You shoot Mage with your Bow.",
+        "Mage slain! +812 XP +145 gold",
+        "You shoot Mage with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 281,
+      "depth": 81,
+      "hp": 229,
+      "mp": 112,
+      "kills": 2909,
+      "potions": 411,
+      "gold": 264112,
+      "messages": [
+        "You shoot Mage with your Bow.",
+        "You dodge Mage's spell!",
+        "You shoot Mage with your Bow.",
+        "Mage slain! +812 XP +145 gold",
+        "You shoot Mage with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 297,
+      "depth": 81,
+      "hp": 229,
+      "mp": 102,
+      "kills": 2910,
+      "potions": 412,
+      "gold": 264257,
+      "messages": [
+        "Healer casts a healing spell on themselves for 77 HP!",
+        "You shoot Healer with your Bow.",
+        "You shoot Healer with your Bow.",
+        "Healer slain! +1015 XP +145 gold",
+        "You shoot Healer with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 305,
+      "depth": 81,
+      "hp": 248,
+      "mp": 102,
+      "kills": 2911,
+      "potions": 411,
+      "gold": 264402,
+      "messages": [
+        "You dodge Mage's spell!",
+        "You shoot Wasp with your Bow.",
+        "You shoot Wasp with your Bow.",
+        "Wasp slain! +580 XP +145 gold",
+        "You shoot Wasp with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 429,
+      "depth": 81,
+      "hp": 263,
+      "mp": 110,
+      "kills": 2912,
+      "potions": 415,
+      "gold": 264547,
+      "messages": [
+        "You shoot Goblin with your Bow.",
+        "You shoot Goblin with your Bow.",
+        "You shoot Goblin with your Bow.",
+        "Goblin slain! +638 XP +145 gold",
+        "You shoot Goblin with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 441,
+      "depth": 81,
+      "hp": 255,
+      "mp": 110,
+      "kills": 2913,
+      "potions": 414,
+      "gold": 264692,
+      "messages": [
+        "Skeleton hits you for 117!",
+        "You shoot Skeleton with your Bow.",
+        "You drink a potion. +109 HP",
+        "Skeleton slain! +928 XP +145 gold",
+        "You shoot Skeleton with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 483,
+      "depth": 81,
+      "hp": 310,
+      "mp": 111,
+      "kills": 2914,
+      "potions": 413,
+      "gold": 264837,
+      "messages": [
+        "You shoot Mage with your Bow.",
+        "Mage casts a spell and hits you for 90!",
+        "You drink a potion. +145 HP",
+        "Mage slain! +812 XP +145 gold",
+        "You shoot Mage with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 513,
+      "depth": 81,
+      "hp": 229,
+      "mp": 111,
+      "kills": 2915,
+      "potions": 412,
+      "gold": 264982,
+      "messages": [
+        "You shoot Mage with your Bow.",
+        "Mage casts a spell and hits you for 90!",
+        "You drink a potion. +99 HP",
+        "Mage slain! +812 XP +145 gold",
+        "You shoot Mage with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 524,
+      "depth": 81,
+      "hp": 256,
+      "mp": 111,
+      "kills": 2916,
+      "potions": 411,
+      "gold": 265127,
+      "messages": [
+        "You shoot Mage with your Bow.",
+        "You shoot Mage with your Bow.",
+        "You dodge Mage's spell!",
+        "Mage slain! +812 XP +145 gold",
+        "You shoot Mage with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 533,
+      "depth": 81,
+      "hp": 178,
+      "mp": 111,
+      "kills": 2917,
+      "potions": 411,
+      "gold": 265272,
+      "messages": [
+        "You shoot Goblin with your Bow.",
+        "You shoot Goblin with your Bow.",
+        "You shoot Goblin with your Bow.",
+        "Goblin slain! +638 XP +145 gold",
+        "You shoot Goblin with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 547,
+      "depth": 81,
+      "hp": 178,
+      "mp": 111,
+      "kills": 2918,
+      "potions": 411,
+      "gold": 265417,
+      "messages": [
+        "You shoot Skeleton with your Bow.",
+        "You shoot Skeleton with your Bow.",
+        "You shoot Skeleton with your Bow.",
+        "Skeleton slain! +928 XP +145 gold",
+        "You shoot Skeleton with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 579,
+      "depth": 81,
+      "hp": 218,
+      "mp": 111,
+      "kills": 2919,
+      "potions": 409,
+      "gold": 265562,
+      "messages": [
+        "You shoot Mage with your Bow.",
+        "You dodge Mage's spell!",
+        "You shoot Mage with your Bow.",
+        "Mage slain! +812 XP +145 gold",
+        "You shoot Mage with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 598,
+      "depth": 81,
+      "hp": 218,
+      "mp": 111,
+      "kills": 2920,
+      "potions": 409,
+      "gold": 265707,
+      "messages": [
+        "You shoot Mage with your Bow.",
+        "You shoot Mage with your Bow.",
+        "You shoot Mage with your Bow.",
+        "Mage slain! +812 XP +145 gold",
+        "You shoot Mage with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 635,
+      "depth": 81,
+      "hp": 218,
+      "mp": 112,
+      "kills": 2921,
+      "potions": 409,
+      "gold": 265852,
+      "messages": [
+        "You shoot Mage with your Bow.",
+        "You shoot Mage with your Bow.",
+        "You shoot Mage with your Bow.",
+        "Mage slain! +812 XP +145 gold",
+        "You shoot Mage with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 716,
+      "depth": 81,
+      "hp": 242,
+      "mp": 112,
+      "kills": 2922,
+      "potions": 409,
+      "gold": 265997,
+      "messages": [
+        "You shoot Skeleton with your Bow.",
+        "You shoot Skeleton with your Bow.",
+        "You shoot Skeleton with your Bow.",
+        "Skeleton slain! +928 XP +145 gold",
+        "You shoot Skeleton with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 759,
+      "depth": 81,
+      "hp": 310,
+      "mp": 112,
+      "kills": 2923,
+      "potions": 407,
+      "gold": 266142,
+      "messages": [
+        "You shoot Mage with your Bow.",
+        "You dodge Mage's spell!",
+        "You shoot Mage with your Bow.",
+        "Mage slain! +812 XP +145 gold",
+        "You shoot Mage with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 831,
+      "depth": 81,
+      "hp": 310,
+      "mp": 112,
+      "kills": 2924,
+      "potions": 410,
+      "gold": 266287,
+      "messages": [
+        "You shoot Skeleton with your Bow.",
+        "You shoot Skeleton with your Bow.",
+        "You shoot Skeleton with your Bow.",
+        "Skeleton slain! +928 XP +145 gold",
+        "You shoot Skeleton with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 862,
+      "depth": 81,
+      "hp": 310,
+      "mp": 112,
+      "kills": 2925,
+      "potions": 410,
+      "gold": 266432,
+      "messages": [
+        "You shoot Wasp with your Bow.",
+        "You shoot Wasp with your Bow.",
+        "You dodge Wasp's stinger!",
+        "Wasp slain! +580 XP +145 gold",
+        "You shoot Wasp with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 929,
+      "depth": 81,
+      "hp": 310,
+      "mp": 112,
+      "kills": 2926,
+      "potions": 411,
+      "gold": 266577,
+      "messages": [
+        "You shoot Wasp with your Bow.",
+        "You shoot Wasp with your Bow.",
+        "You dodge Wasp's stinger!",
+        "Wasp slain! +580 XP +145 gold",
+        "You shoot Wasp with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 955,
+      "depth": 81,
+      "hp": 310,
+      "mp": 112,
+      "kills": 2927,
+      "potions": 411,
+      "gold": 266722,
+      "messages": [
+        "You shoot Wasp with your Bow.",
+        "You dodge Wasp's stinger!",
+        "You shoot Wasp with your Bow.",
+        "Wasp slain! +580 XP +145 gold",
+        "You shoot Wasp with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 1043,
+      "depth": 81,
+      "hp": 277,
+      "mp": 112,
+      "kills": 2928,
+      "potions": 412,
+      "gold": 266867,
+      "messages": [
+        "Skeleton hits you for 117!",
+        "You drink a potion. +149 HP",
+        "You shoot Skeleton with your Bow.",
+        "Skeleton slain! +928 XP +145 gold",
+        "You shoot Skeleton with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 1157,
+      "depth": 81,
+      "hp": 224,
+      "mp": 112,
+      "kills": 2929,
+      "potions": 414,
+      "gold": 267012,
+      "messages": [
+        "You drink a potion. +94 HP",
+        "You shoot Slime with your Bow.",
+        "You shoot Slime with your Bow.",
+        "Slime slain! +290 XP +145 gold",
+        "You shoot Slime with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 1171,
+      "depth": 81,
+      "hp": 224,
+      "mp": 102,
+      "kills": 2930,
+      "potions": 414,
+      "gold": 267157,
+      "messages": [
+        "Healer casts a healing spell on themselves for 77 HP!",
+        "You shoot Healer with your Bow.",
+        "You shoot Healer with your Bow.",
+        "Healer slain! +1015 XP +145 gold",
+        "You shoot Healer with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 1178,
+      "depth": 81,
+      "hp": 291,
+      "mp": 102,
+      "kills": 2931,
+      "potions": 413,
+      "gold": 267302,
+      "messages": [
+        "You shoot Mage with your Bow.",
+        "You shoot Mage with your Bow.",
+        "Mage slain! +812 XP +145 gold",
+        "A golden floor key drops! Stand on it and press Space.",
+        "You shoot Mage with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 1183,
+      "depth": 81,
+      "hp": 291,
+      "mp": 102,
+      "kills": 2932,
+      "potions": 413,
+      "gold": 267447,
+      "messages": [
+        "You shoot Bat with your Bow.",
+        "You shoot Bat with your Bow.",
+        "Bat slain! +406 XP +145 gold",
+        "Golem: “That one owes me nine mice and an apology.”",
+        "You shoot Bat with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 1326,
+      "depth": 81,
+      "hp": 210,
+      "mp": 110,
+      "kills": 2933,
+      "potions": 417,
+      "gold": 267652,
+      "messages": [
+        "Mage casts a spell and hits you for 90!",
+        "Skeleton hits you for 117!",
+        "You drink a potion. +148 HP",
+        "Skeleton slain! +928 XP +145 gold",
+        "You shoot Skeleton with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 1339,
+      "depth": 81,
+      "hp": 300,
+      "mp": 110,
+      "kills": 2934,
+      "potions": 414,
+      "gold": 267797,
+      "messages": [
+        "You shoot Mage with your Bow.",
+        "Mage casts a spell and hits you for 90!",
+        "You drink a potion. +131 HP",
+        "Mage slain! +812 XP +145 gold",
+        "You shoot Mage with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 1453,
+      "depth": 81,
+      "hp": 244,
+      "mp": 112,
+      "kills": 2935,
+      "potions": 413,
+      "gold": 267942,
+      "messages": [
+        "You shoot Slime with your Bow.",
+        "You drink a potion. +79 HP",
+        "You shoot Slime with your Bow.",
+        "Slime slain! +290 XP +145 gold",
+        "You shoot Slime with your Bow."
+      ]
+    },
+    {
+      "kind": "transition",
+      "step": 1809,
+      "depth": 82,
+      "area": "dungeon",
+      "hp": 225,
+      "maxHp": 310,
+      "mp": 112,
+      "maxMp": 112,
+      "level": 24,
+      "xp": 370862,
+      "atk": 95,
+      "def": 39,
+      "gold": 268375,
+      "potions": 412,
+      "scrolls": 28,
+      "kills": 2935,
+      "turn": 122873,
+      "activeTime": 25116.84000002491,
+      "position": [
+        6,
+        5
+      ],
+      "equipment": {
+        "weapon": {
+          "x": 76,
+          "y": 55,
+          "name": "Bow",
+          "sprite": "bow",
+          "gold": 50,
+          "kind": "weapon",
+          "atk": 8,
+          "str": 1,
+          "range": 3,
+          "id": 0
+        },
+        "armor": {
+          "x": 86,
+          "y": 3,
+          "name": "Armor",
+          "sprite": "armor",
+          "gold": 45,
+          "kind": "armor",
+          "def": 4,
+          "str": 1,
+          "id": 2
+        },
+        "ring": {
+          "x": 44,
+          "y": 50,
+          "name": "Ring",
+          "sprite": "ring",
+          "gold": 80,
+          "kind": "ring",
+          "maxHp": 20,
+          "atk": 3,
+          "def": 2,
+          "str": 1,
+          "dex": 2,
+          "id": 2
+        }
+      },
+      "spells": {
+        "fireball": true,
+        "heal": true,
+        "greaterHeal": true,
+        "frostbolt": true,
+        "magicBarrier": true
+      },
+      "retreatRemaining": 0,
+      "boss": null,
+      "bossDefeated": false,
+      "messages": [
+        "Potion stored! Press H to drink.",
+        "Dust and falling stones! Move off the cracked tile!",
+        "The flames burn you!",
+        "Golem: “The floor warned you. I admired your commitment.”",
+        "You descend to depth 82. +433 gold"
+      ],
+      "goal": "explore known frontier",
+      "stopped": null
+    },
+    {
+      "kind": "kills",
+      "step": 1822,
+      "depth": 82,
+      "hp": 219,
+      "mp": 112,
+      "kills": 2936,
+      "potions": 410,
+      "gold": 268522,
+      "messages": [
+        "You shoot Mage with your Bow.",
+        "Mage casts a spell and hits you for 91!",
+        "You shoot Mage with your Bow.",
+        "Mage slain! +822 XP +147 gold",
+        "You shoot Mage with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 1832,
+      "depth": 82,
+      "hp": 310,
+      "mp": 112,
+      "kills": 2937,
+      "potions": 408,
+      "gold": 268669,
+      "messages": [
+        "Goblin hits you for 79!",
+        "You drink a potion. +143 HP",
+        "You shoot Goblin with your Bow.",
+        "Goblin slain! +646 XP +147 gold",
+        "You shoot Goblin with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 1866,
+      "depth": 82,
+      "hp": 283,
+      "mp": 112,
+      "kills": 2938,
+      "potions": 410,
+      "gold": 268816,
+      "messages": [
+        "You shoot Slime with your Bow.",
+        "Slime hits you for 27!",
+        "You shoot Slime with your Bow.",
+        "Slime slain! +294 XP +147 gold",
+        "You shoot Slime with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 1873,
+      "depth": 82,
+      "hp": 265,
+      "mp": 112,
+      "kills": 2939,
+      "potions": 409,
+      "gold": 268963,
+      "messages": [
+        "You shoot Wasp with your Bow.",
+        "Wasp shoots you with a stinger for 73!",
+        "You drink a potion. +128 HP",
+        "Wasp slain! +587 XP +147 gold",
+        "You shoot Wasp with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 1887,
+      "depth": 82,
+      "hp": 265,
+      "mp": 112,
+      "kills": 2940,
+      "potions": 409,
+      "gold": 269110,
+      "messages": [
+        "You dodge the Orc's strike!",
+        "You shoot Orc with your Bow.",
+        "You shoot Orc with your Bow.",
+        "Orc slain! +1468 XP +147 gold",
+        "You shoot Orc with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 1940,
+      "depth": 82,
+      "hp": 265,
+      "mp": 112,
+      "kills": 2941,
+      "potions": 410,
+      "gold": 269257,
+      "messages": [
+        "You shoot Orc with your Bow.",
+        "You dodge the Goblin's strike!",
+        "You shoot Goblin with your Bow.",
+        "Goblin slain! +646 XP +147 gold",
+        "You shoot Goblin with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 1943,
+      "depth": 82,
+      "hp": 265,
+      "mp": 112,
+      "kills": 2942,
+      "potions": 410,
+      "gold": 269404,
+      "messages": [
+        "You shoot Goblin with your Bow.",
+        "You shoot Orc with your Bow.",
+        "You shoot Orc with your Bow.",
+        "Orc slain! +1468 XP +147 gold",
+        "You shoot Orc with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 1972,
+      "depth": 82,
+      "hp": 230,
+      "mp": 112,
+      "kills": 2943,
+      "potions": 409,
+      "gold": 269551,
+      "messages": [
+        "You shoot Orc with your Bow.",
+        "You dodge the Orc's strike!",
+        "You shoot Orc with your Bow.",
+        "Orc slain! +1468 XP +147 gold",
+        "You shoot Orc with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 2023,
+      "depth": 82,
+      "hp": 310,
+      "mp": 112,
+      "kills": 2944,
+      "potions": 410,
+      "gold": 270128,
+      "messages": [
+        "You shoot Slime with your Bow.",
+        "You shoot Slime with your Bow.",
+        "You shoot Slime with your Bow.",
+        "Slime slain! +294 XP +147 gold",
+        "You shoot Slime with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 2039,
+      "depth": 82,
+      "hp": 204,
+      "mp": 112,
+      "kills": 2945,
+      "potions": 408,
+      "gold": 270275,
+      "messages": [
+        "You shoot Orc with your Bow.",
+        "You shoot Orc with your Bow.",
+        "You shoot Orc with your Bow.",
+        "Orc slain! +1468 XP +147 gold",
+        "You shoot Orc with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 2068,
+      "depth": 82,
+      "hp": 248,
+      "mp": 112,
+      "kills": 2946,
+      "potions": 407,
+      "gold": 270422,
+      "messages": [
+        "You shoot Goblin with your Bow.",
+        "You drink a potion. +93 HP",
+        "You shoot Goblin with your Bow.",
+        "Goblin slain! +646 XP +147 gold",
+        "You shoot Goblin with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 2089,
+      "depth": 82,
+      "hp": 248,
+      "mp": 112,
+      "kills": 2947,
+      "potions": 407,
+      "gold": 270569,
+      "messages": [
+        "You shoot Wasp with your Bow.",
+        "You dodge Wasp's stinger!",
+        "You shoot Wasp with your Bow.",
+        "Wasp slain! +587 XP +147 gold",
+        "You shoot Wasp with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 2150,
+      "depth": 82,
+      "hp": 269,
+      "mp": 102,
+      "kills": 2948,
+      "potions": 408,
+      "gold": 270716,
+      "messages": [
+        "Healer casts a healing spell on themselves for 77 HP!",
+        "You shoot Healer with your Bow.",
+        "You shoot Healer with your Bow.",
+        "Healer slain! +1027 XP +147 gold",
+        "You shoot Healer with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 2191,
+      "depth": 82,
+      "hp": 181,
+      "mp": 103,
+      "kills": 2949,
+      "potions": 409,
+      "gold": 270863,
+      "messages": [
+        "You shoot Orc with your Bow.",
+        "You shoot Orc with your Bow.",
+        "You shoot Orc with your Bow.",
+        "Orc slain! +1468 XP +147 gold",
+        "You shoot Orc with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 2228,
+      "depth": 82,
+      "hp": 192,
+      "mp": 104,
+      "kills": 2950,
+      "potions": 408,
+      "gold": 271010,
+      "messages": [
+        "You shoot Bat with your Bow.",
+        "You shoot Bat with your Bow.",
+        "You shoot Bat with your Bow.",
+        "Bat slain! +411 XP +147 gold",
+        "You shoot Bat with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 2234,
+      "depth": 82,
+      "hp": 307,
+      "mp": 104,
+      "kills": 2951,
+      "potions": 407,
+      "gold": 271157,
+      "messages": [
+        "You shoot Slime with your Bow.",
+        "You dodge the Slime's strike!",
+        "You shoot Slime with your Bow.",
+        "Slime slain! +294 XP +147 gold",
+        "You shoot Slime with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 2246,
+      "depth": 82,
+      "hp": 295,
+      "mp": 104,
+      "kills": 2952,
+      "potions": 406,
+      "gold": 271304,
+      "messages": [
+        "Wasp shoots you with a stinger for 73!",
+        "You drink a potion. +134 HP",
+        "You shoot Wasp with your Bow.",
+        "Wasp slain! +587 XP +147 gold",
+        "You shoot Wasp with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 2349,
+      "depth": 82,
+      "hp": 257,
+      "mp": 111,
+      "kills": 2953,
+      "potions": 414,
+      "gold": 271571,
+      "messages": [
+        "You shoot Bat with your Bow.",
+        "You shoot Bat with your Bow.",
+        "Bat slain! +411 XP +147 gold",
+        "Golem: “A bat. Finally, payroll with wings.”",
+        "You shoot Bat with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 2409,
+      "depth": 82,
+      "hp": 178,
+      "mp": 112,
+      "kills": 2954,
+      "potions": 414,
+      "gold": 271718,
+      "messages": [
+        "You shoot Mage with your Bow.",
+        "You shoot Mage with your Bow.",
+        "You dodge Mage's spell!",
+        "Mage slain! +822 XP +147 gold",
+        "You shoot Mage with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 2422,
+      "depth": 82,
+      "hp": 178,
+      "mp": 102,
+      "kills": 2955,
+      "potions": 414,
+      "gold": 271865,
+      "messages": [
+        "You shoot Healer with your Bow.",
+        "You shoot Healer with your Bow.",
+        "You shoot Healer with your Bow.",
+        "Healer slain! +1027 XP +147 gold",
+        "You shoot Healer with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 2427,
+      "depth": 82,
+      "hp": 178,
+      "mp": 102,
+      "kills": 2956,
+      "potions": 414,
+      "gold": 272012,
+      "messages": [
+        "You dodge the Bat's strike!",
+        "You shoot Bat with your Bow.",
+        "Bat slain! +411 XP +147 gold",
+        "Golem: “I hate bats. They start rumors in the rafters.”",
+        "You shoot Bat with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 2440,
+      "depth": 82,
+      "hp": 178,
+      "mp": 92,
+      "kills": 2957,
+      "potions": 414,
+      "gold": 272159,
+      "messages": [
+        "Healer casts a healing spell on themselves for 77 HP!",
+        "You shoot Healer with your Bow.",
+        "You shoot Healer with your Bow.",
+        "Healer slain! +1027 XP +147 gold",
+        "You shoot Healer with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 2454,
+      "depth": 82,
+      "hp": 310,
+      "mp": 92,
+      "kills": 2958,
+      "potions": 412,
+      "gold": 272306,
+      "messages": [
+        "You shoot Skeleton with your Bow.",
+        "You dodge the Skeleton's strike!",
+        "You shoot Skeleton with your Bow.",
+        "Skeleton slain! +939 XP +147 gold",
+        "You shoot Skeleton with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 2480,
+      "depth": 82,
+      "hp": 222,
+      "mp": 92,
+      "kills": 2959,
+      "potions": 412,
+      "gold": 272453,
+      "messages": [
+        "You shoot Orc with your Bow.",
+        "You shoot Orc with your Bow.",
+        "You shoot Orc with your Bow.",
+        "Orc slain! +1468 XP +147 gold",
+        "You shoot Orc with your Bow."
+      ]
+    },
+    {
+      "kind": "death",
+      "step": 3886,
+      "depth": 82,
+      "area": "dungeon",
+      "hp": 0,
+      "maxHp": 310,
+      "mp": 6,
+      "maxMp": 112,
+      "level": 24,
+      "xp": 391148,
+      "atk": 95,
+      "def": 39,
+      "gold": 272453,
+      "potions": 0,
+      "scrolls": 28,
+      "kills": 2959,
+      "turn": 124498,
+      "activeTime": 25531.0200000271,
+      "position": [
+        78,
+        45
+      ],
+      "equipment": {
+        "weapon": {
+          "x": 76,
+          "y": 55,
+          "name": "Bow",
+          "sprite": "bow",
+          "gold": 50,
+          "kind": "weapon",
+          "atk": 8,
+          "str": 1,
+          "range": 3,
+          "id": 0
+        },
+        "armor": {
+          "x": 86,
+          "y": 3,
+          "name": "Armor",
+          "sprite": "armor",
+          "gold": 45,
+          "kind": "armor",
+          "def": 4,
+          "str": 1,
+          "id": 2
+        },
+        "ring": {
+          "x": 44,
+          "y": 50,
+          "name": "Ring",
+          "sprite": "ring",
+          "gold": 80,
+          "kind": "ring",
+          "maxHp": 20,
+          "atk": 3,
+          "def": 2,
+          "str": 1,
+          "dex": 2,
+          "id": 2
+        }
+      },
+      "spells": {
+        "fireball": true,
+        "heal": true,
+        "greaterHeal": true,
+        "frostbolt": true,
+        "magicBarrier": true
+      },
+      "retreatRemaining": 0,
+      "boss": null,
+      "bossDefeated": false,
+      "messages": [
+        "You shoot Orc with your Bow.",
+        "You shoot Orc with your Bow.",
+        "You shoot Orc with your Bow.",
+        "Orc hits you for 171!",
+        "You shoot Orc with your Bow."
+      ],
+      "goal": "explore known frontier",
+      "stopped": null
+    }
+  ],
+  "nativeGR09": "unverified",
+  "controllerSha256": "85db5121e76c1162e9f32b9581fe67f1a454cdc65078dc60a6d533287c96123e",
+  "scope": "Continuation from genuinely earned public revised checkpoint (depth recorded in source), no progression conversion or supplied resources. RNG resumes from a fresh receiver stream (portable saves do not persist RNG). Controller walks known terrain, targets visible enemies, picks actual loot, spends real gold with confirmed market UI, uses normal spells/potions/retreat/travel. Seeded combat/generation RNG, input interval recorded as inputMs and every220ms AI/hazard/recovery tick, accelerated virtual clock; only render/audio are stubbed. No player/world field assignment, debug travel, scripted kill, hidden carrier or unrevealed-spike lookup. Automated policy is not human feel/full natural campaign acceptance."
+}

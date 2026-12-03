@@ -1,0 +1,17 @@
+from pathlib import Path
+import collections,gzip,hashlib,json
+p=Path(__file__).resolve().parent;sha=lambda b:hashlib.sha256(b).hexdigest();runs=[];checkpoints=[];encounters=[]
+for f in sorted(p.glob('*-result.json')):
+ d=json.loads(f.read_text());tag=d['tag'];actions=json.loads(gzip.decompress((p/(tag+'-actions.json.gz')).read_bytes()));assert len(actions)==d['actions'];controller=d.get('controller','controller.js');assert sha((p/controller).read_bytes())==d['controllerSha256']
+ cohort=('visible-warning100 follow-up from'+str(d['source']['startDepth']))if controller=='controller-visible.js'else'baseline81'if tag in ['42','713-key-first-informed','42-spacing']else'adaptive200 retry'if d['inputMs']==200 else'safety95 continuation'if d['source']['startDepth']==95 else'safety81 retry'if tag=='42-safety81'else'warning100 retry'if'warning'in tag else'rapid100 retry'
+ runs.append({'tag':tag,'cohort':cohort,'policy':d['policy'],'tactic':d['tactic'],'inputMs':d['inputMs'],'receiverSeed':d['receiverSeed'],'source':d['source'],'controller':controller,'controllerSha256':d['controllerSha256'],'outcome':d['outcome'],'actions':d['actions'],'final':{k:d['final'][k]for k in ['depth','hp','maxHp','mp','maxMp','potions','scrolls','gold','kills','level']},'continuationActiveMinutes':round((d['final']['activeTime']-d['checkpoints'][0]['activeTime'])/60,2),'result':f.name,'resultSha256':sha(f.read_bytes()),'actionsGzipSha256':sha((p/(tag+'-actions.json.gz')).read_bytes())})
+ for cp in d['checkpoints']:
+  b=gzip.decompress((p/cp['file']).read_bytes());dto=json.loads(b);assert dto['run']['campaignId']=='milestones-20-v2';checkpoints.append({'tag':tag,'label':cp['label'],'file':cp['file'],'depth':cp['depth'],'sha256':sha(b)})
+ sight=next((x for x in d['checkpoints']if x['label']=='dragon-first-sight'),None);win=next((x for x in d['checkpoints']if x['label']=='dragon-defeated'),None)
+ if sight:
+  keys=collections.Counter(a['key'].lower()for a in actions[sight['step']:win['step']if win else len(actions)]if a['kind']=='key');encounters.append({'tag':tag,'firstSight':sight['file'],'victory':win['file']if win else None,'start':{k:sight[k]for k in ['hp','maxHp','mp','maxMp','level','atk','def','potions','scrolls']},'end':{k:win[k]for k in ['hp','mp','potions','scrolls']}if win else d['final'],'keysAfterSight':dict(keys),'segmentActiveSeconds':round(win['activeTime']-sight['activeTime'],2)if win else None})
+assert len(runs)==15;assert len({x['file']for x in checkpoints})==len(checkpoints)
+cohort={'initialBaselineRuns':3,'initialBaselineDeaths':3,'additionalAdaptive200Deaths':2,'additional100msRuns':10,'additional100msVictories':4,'additional100msDeaths':6,'visibleWarningOnlyFollowups':2,'visibleWarningOnlyVictories':2,'totalRuns':len(runs),'scope':'Different controller policies, routes and fresh receiver RNG; no controlled causality/human win-rate claim. All deaths retained.','nativeGR09':'unverified'}
+(p/'cohort.json').write_text(json.dumps(cohort,indent=2)+'\n');(p/'summary.json').write_text(json.dumps({'runs':runs,'encounters':encounters,'checkpoints':checkpoints,'scope':'Every file is genuinely earned revised profile. Continuations restart receiver RNG; source hashes and start depths retained. Input interval is explicit. Combat segments may include exploration/ordinary fights, not isolated TTK.','nativeGR09':'unverified'},indent=2)+'\n')
+for r in runs:print(r['tag'],r['cohort'],r['outcome'],r['final']['depth'],r['final']['potions'])
+print('REVISED_DRAGON_SUMMARY',len(runs),'runs,',len(checkpoints),'checkpoints')

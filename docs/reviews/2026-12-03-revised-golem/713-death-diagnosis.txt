@@ -1,0 +1,1 @@
+REVISED_GOLEM_DEATH_DIAGNOSED {"hpBefore":259,"distance":1,"bossVisible":true,"potions":323,"messages":["Healer casts a healing spell on Golem for 283 HP!","You shoot Golem with your Bow.","Bat hits you for 51!","You shoot Bat with your Bow.","Golem hits you for 302!"]}

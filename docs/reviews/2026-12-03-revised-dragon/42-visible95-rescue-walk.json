@@ -1,0 +1,133 @@
+{
+  "source": "42-visible95-dragon-defeated.json.gz",
+  "receiverSeed": 2042,
+  "controller": "controller-visible.js",
+  "inputMs": 100,
+  "actions": [
+    {
+      "kind": "key",
+      "key": "ArrowDown"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowDown"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowDown"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowDown"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowDown"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowDown"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowDown"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowDown"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowDown"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowDown"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowDown"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowDown"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowDown"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowDown"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowLeft"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowLeft"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowLeft"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowLeft"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowLeft"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowDown"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowDown"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowLeft"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowLeft"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowLeft"
+    },
+    {
+      "kind": "key",
+      "key": " "
+    }
+  ],
+  "final": {
+    "depth": 100,
+    "hp": 320,
+    "mp": 72,
+    "potions": 366,
+    "scrolls": 27,
+    "gameOver": true,
+    "ending": true,
+    "known": {
+      "x": 82,
+      "y": 60
+    },
+    "goal": "known princess",
+    "messages": [
+      "Dragon defeated! +6438 XP +5150 gold",
+      "Dragon is now available at the companion board.",
+      "Dragon agrees to join you as a tiny, reluctant companion.",
+      "Dragon: “I was much taller before our little arrangement.”",
+      "Dragon defeated! +6438 XP +5150 gold. Rescue the princess at depth 100 to win!",
+      "You shoot Dragon with your Bow.",
+      "You reach the princess. Your journey earns +1040 gold.",
+      "At last, you reach the princess."
+    ]
+  },
+  "nativeGR09": "unverified"
+}

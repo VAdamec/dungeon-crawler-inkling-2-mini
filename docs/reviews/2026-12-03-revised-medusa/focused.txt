@@ -1,0 +1,11 @@
+✔ Earned revised40 saves preserve thirty-nine keys revised earlier bosses and exact public state (9915.060958ms)
+✔ Earned revised Boar and Medusa real-key AI fights preserve physical resistance and paid magic (4828.145667ms)
+✔ Earned revised Medusa costs and permanent Boar Medusa defeats preserve missing keys through travel and reload (5902.929542ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 20777.695416

@@ -1,0 +1,1157 @@
+{
+  "runs": [
+    {
+      "tag": "42-adaptive",
+      "cohort": "adaptive200 retry",
+      "policy": "explore-all",
+      "tactic": "adaptive",
+      "inputMs": 200,
+      "receiverSeed": 8142,
+      "source": {
+        "file": "docs/reviews/2026-12-03-revised-golem/42-through80.json.gz",
+        "sha256": "2387f76d841c1ebb6eb2a31d934253d36d7b6830d71f632a8fb8a9ad78a98617",
+        "startDepth": 81,
+        "campaignId": "milestones-20-v2",
+        "startBossDefeated": false
+      },
+      "controller": "controller.js",
+      "controllerSha256": "85db5121e76c1162e9f32b9581fe67f1a454cdc65078dc60a6d533287c96123e",
+      "outcome": "death",
+      "actions": 3886,
+      "final": {
+        "depth": 82,
+        "hp": 0,
+        "maxHp": 310,
+        "mp": 6,
+        "maxMp": 112,
+        "potions": 0,
+        "scrolls": 28,
+        "gold": 272453,
+        "kills": 2959,
+        "level": 24
+      },
+      "continuationActiveMinutes": 12.93,
+      "result": "42-adaptive-result.json",
+      "resultSha256": "938e6f4c7260320801700a2255777d9ab727036dd6f6fbf50216f837d183564b",
+      "actionsGzipSha256": "75f553bbc1a6a080372e9436da685f3facdfbf90c3143fbcb671cf16c7dd3ce5"
+    },
+    {
+      "tag": "42-rapid",
+      "cohort": "rapid100 retry",
+      "policy": "explore-all",
+      "tactic": "rapid",
+      "inputMs": 100,
+      "receiverSeed": 8142,
+      "source": {
+        "file": "docs/reviews/2026-12-03-revised-golem/42-through80.json.gz",
+        "sha256": "2387f76d841c1ebb6eb2a31d934253d36d7b6830d71f632a8fb8a9ad78a98617",
+        "startDepth": 81,
+        "campaignId": "milestones-20-v2",
+        "startBossDefeated": false
+      },
+      "controller": "controller.js",
+      "controllerSha256": "85db5121e76c1162e9f32b9581fe67f1a454cdc65078dc60a6d533287c96123e",
+      "outcome": "death",
+      "actions": 14934,
+      "final": {
+        "depth": 88,
+        "hp": 0,
+        "maxHp": 320,
+        "mp": 20,
+        "maxMp": 116,
+        "potions": 459,
+        "scrolls": 32,
+        "gold": 312638,
+        "kills": 3201,
+        "level": 25
+      },
+      "continuationActiveMinutes": 24.81,
+      "result": "42-rapid-result.json",
+      "resultSha256": "2e0c044c464e695b47714b4b066f7c03d1242efec3abd551ba2c3b6f755293e5",
+      "actionsGzipSha256": "16a282d8a118c47367c0f01785ce7f954583cde58f895e4a4de44ddb434dd162"
+    },
+    {
+      "tag": "42",
+      "cohort": "baseline81",
+      "policy": "explore-all",
+      "tactic": "risk-aware",
+      "inputMs": 200,
+      "receiverSeed": 8142,
+      "source": {
+        "file": "docs/reviews/2026-12-03-revised-golem/42-through80.json.gz",
+        "sha256": "2387f76d841c1ebb6eb2a31d934253d36d7b6830d71f632a8fb8a9ad78a98617",
+        "startDepth": 81,
+        "campaignId": "milestones-20-v2",
+        "startBossDefeated": false
+      },
+      "controller": "controller.js",
+      "controllerSha256": "85db5121e76c1162e9f32b9581fe67f1a454cdc65078dc60a6d533287c96123e",
+      "outcome": "death",
+      "actions": 16599,
+      "final": {
+        "depth": 89,
+        "hp": 0,
+        "maxHp": 320,
+        "mp": 116,
+        "maxMp": 116,
+        "potions": 193,
+        "scrolls": 30,
+        "gold": 318266,
+        "kills": 3228,
+        "level": 25
+      },
+      "continuationActiveMinutes": 54.88,
+      "result": "42-result.json",
+      "resultSha256": "3f3c601831cedd9be30698f05b5c332378a57f656672fd938a3e87f0d70b9e34",
+      "actionsGzipSha256": "ad9f778349fce1c4091ffe9572f186874558047910c72cd72fdf368bd2080398"
+    },
+    {
+      "tag": "42-safety81",
+      "cohort": "safety81 retry",
+      "policy": "key-first",
+      "tactic": "rapid",
+      "inputMs": 100,
+      "receiverSeed": 8142,
+      "source": {
+        "file": "docs/reviews/2026-12-03-revised-golem/42-through80.json.gz",
+        "sha256": "2387f76d841c1ebb6eb2a31d934253d36d7b6830d71f632a8fb8a9ad78a98617",
+        "startDepth": 81,
+        "campaignId": "milestones-20-v2",
+        "startBossDefeated": false
+      },
+      "controller": "controller-safety.js",
+      "controllerSha256": "91c6dd9295faf263380ed081167fef5c4a14f59251bd5694a2b233b6a9254800",
+      "outcome": "dragon-defeated",
+      "actions": 24512,
+      "final": {
+        "depth": 100,
+        "hp": 320,
+        "maxHp": 320,
+        "mp": 20,
+        "maxMp": 116,
+        "potions": 409,
+        "scrolls": 31,
+        "gold": 380660,
+        "kills": 3565,
+        "level": 25
+      },
+      "continuationActiveMinutes": 40.24,
+      "result": "42-safety81-result.json",
+      "resultSha256": "da9667efea66ee40f6cdaba62941a8485e6fcc3607188bad0939fe200a309c57",
+      "actionsGzipSha256": "bc546095acc6cd88fb84fae33bced6d80e65c51a341db9afbc0e43e1ce1e3c19"
+    },
+    {
+      "tag": "42-safety95",
+      "cohort": "safety95 continuation",
+      "policy": "key-first",
+      "tactic": "rapid",
+      "inputMs": 100,
+      "receiverSeed": 8142,
+      "source": {
+        "file": "docs/reviews/2026-12-03-revised-dragon/42-warning-rapid-arrival-95.json.gz",
+        "sha256": "cc0a15bdb88f8cca4abe9dc134b19c60f495aadd7927baff899504687468f1ce",
+        "startDepth": 95,
+        "campaignId": "milestones-20-v2",
+        "startBossDefeated": false
+      },
+      "controller": "controller-safety.js",
+      "controllerSha256": "91c6dd9295faf263380ed081167fef5c4a14f59251bd5694a2b233b6a9254800",
+      "outcome": "dragon-defeated",
+      "actions": 8009,
+      "final": {
+        "depth": 100,
+        "hp": 320,
+        "maxHp": 320,
+        "mp": 17,
+        "maxMp": 116,
+        "potions": 369,
+        "scrolls": 32,
+        "gold": 403692,
+        "kills": 3681,
+        "level": 25
+      },
+      "continuationActiveMinutes": 13.2,
+      "result": "42-safety95-result.json",
+      "resultSha256": "1d5f45e8484dc46a3612f5143d8ec6a33d8bb7bfec5c68607ec163bc1e92ea5a",
+      "actionsGzipSha256": "a8c583f849ef8cc151ca1fdae84e4d6a9d951c0b97644e154bfa7730465e3db2"
+    },
+    {
+      "tag": "42-spacing",
+      "cohort": "baseline81",
+      "policy": "key-first",
+      "tactic": "risk-aware",
+      "inputMs": 200,
+      "receiverSeed": 8142,
+      "source": {
+        "file": "docs/reviews/2026-12-03-revised-golem/42-spacing-through80.json.gz",
+        "sha256": "d58363ca51804ea95502d406697e98e2013c1ec134e1dc1ee3c0793de9d07034",
+        "startDepth": 81,
+        "campaignId": "milestones-20-v2",
+        "startBossDefeated": false
+      },
+      "controller": "controller.js",
+      "controllerSha256": "85db5121e76c1162e9f32b9581fe67f1a454cdc65078dc60a6d533287c96123e",
+      "outcome": "death",
+      "actions": 21359,
+      "final": {
+        "depth": 97,
+        "hp": 0,
+        "maxHp": 320,
+        "mp": 86,
+        "maxMp": 116,
+        "potions": 0,
+        "scrolls": 34,
+        "gold": 356076,
+        "kills": 3451,
+        "level": 25
+      },
+      "continuationActiveMinutes": 70.51,
+      "result": "42-spacing-result.json",
+      "resultSha256": "a7cfa2241e67bb5b58d49e956429c1a7fdff000294d37175b734c2071e9e6099",
+      "actionsGzipSha256": "852c60db6bf8f4f57a64716383747e93b09a005846ed3007117ee5a4919652bc"
+    },
+    {
+      "tag": "42-spacing-safety95",
+      "cohort": "safety95 continuation",
+      "policy": "key-first",
+      "tactic": "rapid",
+      "inputMs": 100,
+      "receiverSeed": 8142,
+      "source": {
+        "file": "docs/reviews/2026-12-03-revised-dragon/42-spacing-warning-rapid-arrival-95.json.gz",
+        "sha256": "e5d84ab8cc29f0b58caf13f07d555e8c6680f1f7bdd31c4d9d88cea259e09346",
+        "startDepth": 95,
+        "campaignId": "milestones-20-v2",
+        "startBossDefeated": false
+      },
+      "controller": "controller-safety.js",
+      "controllerSha256": "91c6dd9295faf263380ed081167fef5c4a14f59251bd5694a2b233b6a9254800",
+      "outcome": "death",
+      "actions": 4601,
+      "final": {
+        "depth": 97,
+        "hp": 0,
+        "maxHp": 320,
+        "mp": 78,
+        "maxMp": 116,
+        "potions": 423,
+        "scrolls": 25,
+        "gold": 368222,
+        "kills": 3521,
+        "level": 25
+      },
+      "continuationActiveMinutes": 7.59,
+      "result": "42-spacing-safety95-result.json",
+      "resultSha256": "1b6568b2eb27a0068bb68f500dfba988f6f604684aba77265f99d9854be60699",
+      "actionsGzipSha256": "37e50c3251f75bdcdbb9ce3721821f9db865140864df85e674c8451c03fe5f6a"
+    },
+    {
+      "tag": "42-spacing-warning-rapid",
+      "cohort": "warning100 retry",
+      "policy": "key-first",
+      "tactic": "rapid",
+      "inputMs": 100,
+      "receiverSeed": 8142,
+      "source": {
+        "file": "docs/reviews/2026-12-03-revised-golem/42-spacing-through80.json.gz",
+        "sha256": "d58363ca51804ea95502d406697e98e2013c1ec134e1dc1ee3c0793de9d07034",
+        "startDepth": 81,
+        "campaignId": "milestones-20-v2",
+        "startBossDefeated": false
+      },
+      "controller": "controller-warning.js",
+      "controllerSha256": "20794892862e03b100a4a50ede0a9057685e7291dd355249508ff231bb796a2c",
+      "outcome": "death",
+      "actions": 25413,
+      "final": {
+        "depth": 96,
+        "hp": 0,
+        "maxHp": 320,
+        "mp": 28,
+        "maxMp": 116,
+        "potions": 400,
+        "scrolls": 25,
+        "gold": 366175,
+        "kills": 3511,
+        "level": 25
+      },
+      "continuationActiveMinutes": 41.77,
+      "result": "42-spacing-warning-rapid-result.json",
+      "resultSha256": "143f9cf6d703d505f7809f2da7828ba9eb229e2aca22a21e6155ea9ee10615ff",
+      "actionsGzipSha256": "92dcdd8cc11655f632fd19043658c89b42765ac791e69d7f0a9b61f79e0a5a26"
+    },
+    {
+      "tag": "42-visible81",
+      "cohort": "visible-warning100 follow-up from81",
+      "policy": "key-first",
+      "tactic": "rapid",
+      "inputMs": 100,
+      "receiverSeed": 8142,
+      "source": {
+        "file": "docs/reviews/2026-12-03-revised-golem/42-through80.json.gz",
+        "sha256": "2387f76d841c1ebb6eb2a31d934253d36d7b6830d71f632a8fb8a9ad78a98617",
+        "startDepth": 81,
+        "campaignId": "milestones-20-v2",
+        "startBossDefeated": false
+      },
+      "controller": "controller-visible.js",
+      "controllerSha256": "4b5934040332057cf7f4f4e0ae3d781dd49cb950183f7bda9160e7bc9849b0b9",
+      "outcome": "dragon-defeated",
+      "actions": 23924,
+      "final": {
+        "depth": 100,
+        "hp": 320,
+        "maxHp": 320,
+        "mp": 31,
+        "maxMp": 116,
+        "potions": 463,
+        "scrolls": 28,
+        "gold": 371266,
+        "kills": 3511,
+        "level": 25
+      },
+      "continuationActiveMinutes": 39.51,
+      "result": "42-visible81-result.json",
+      "resultSha256": "a839b59e28f7c180af62a7367e079d3fd6bb75f347db259c2e8225e1c42b2bfa",
+      "actionsGzipSha256": "08cd46b09f6455033100087a47fa31e63472081bdf8678b50e9e90793ee53b80"
+    },
+    {
+      "tag": "42-visible95",
+      "cohort": "visible-warning100 follow-up from95",
+      "policy": "key-first",
+      "tactic": "rapid",
+      "inputMs": 100,
+      "receiverSeed": 8142,
+      "source": {
+        "file": "docs/reviews/2026-12-03-revised-dragon/42-warning-rapid-arrival-95.json.gz",
+        "sha256": "cc0a15bdb88f8cca4abe9dc134b19c60f495aadd7927baff899504687468f1ce",
+        "startDepth": 95,
+        "campaignId": "milestones-20-v2",
+        "startBossDefeated": false
+      },
+      "controller": "controller-visible.js",
+      "controllerSha256": "4b5934040332057cf7f4f4e0ae3d781dd49cb950183f7bda9160e7bc9849b0b9",
+      "outcome": "dragon-defeated",
+      "actions": 5143,
+      "final": {
+        "depth": 100,
+        "hp": 320,
+        "maxHp": 320,
+        "mp": 72,
+        "maxMp": 116,
+        "potions": 366,
+        "scrolls": 27,
+        "gold": 395621,
+        "kills": 3638,
+        "level": 25
+      },
+      "continuationActiveMinutes": 8.4,
+      "result": "42-visible95-result.json",
+      "resultSha256": "5d1b855a41f0361039a9f723764e1d25972cb4a01bb93164450895d5deaf4c1c",
+      "actionsGzipSha256": "7053fcd82f64f3fddfa652fe9c0f38b422d82635cc3c45fe002589455591f0bb"
+    },
+    {
+      "tag": "42-warning-rapid",
+      "cohort": "warning100 retry",
+      "policy": "explore-all",
+      "tactic": "rapid",
+      "inputMs": 100,
+      "receiverSeed": 8142,
+      "source": {
+        "file": "docs/reviews/2026-12-03-revised-golem/42-through80.json.gz",
+        "sha256": "2387f76d841c1ebb6eb2a31d934253d36d7b6830d71f632a8fb8a9ad78a98617",
+        "startDepth": 81,
+        "campaignId": "milestones-20-v2",
+        "startBossDefeated": false
+      },
+      "controller": "controller-warning.js",
+      "controllerSha256": "20794892862e03b100a4a50ede0a9057685e7291dd355249508ff231bb796a2c",
+      "outcome": "death",
+      "actions": 32193,
+      "final": {
+        "depth": 96,
+        "hp": 0,
+        "maxHp": 320,
+        "mp": 36,
+        "maxMp": 116,
+        "potions": 359,
+        "scrolls": 30,
+        "gold": 379777,
+        "kills": 3579,
+        "level": 25
+      },
+      "continuationActiveMinutes": 53.11,
+      "result": "42-warning-rapid-result.json",
+      "resultSha256": "f7ce1801266b9b8a50ce04e99a57c6a9d64e927638efdd6f9aad4750746aeb8a",
+      "actionsGzipSha256": "b5be5afcbf7b9922912c67228fdc2785f6d8df6090a0bacc52410eb96925223f"
+    },
+    {
+      "tag": "713-informed-adaptive",
+      "cohort": "adaptive200 retry",
+      "policy": "key-first",
+      "tactic": "adaptive",
+      "inputMs": 200,
+      "receiverSeed": 8813,
+      "source": {
+        "file": "docs/reviews/2026-12-03-revised-golem/713-key-first-informed-through80.json.gz",
+        "sha256": "09621dcc2103f0cad3794c5e64277798e3ae43ab40d2f28cefc44c1609407e0e",
+        "startDepth": 81,
+        "campaignId": "milestones-20-v2",
+        "startBossDefeated": false
+      },
+      "controller": "controller.js",
+      "controllerSha256": "85db5121e76c1162e9f32b9581fe67f1a454cdc65078dc60a6d533287c96123e",
+      "outcome": "death",
+      "actions": 12691,
+      "final": {
+        "depth": 89,
+        "hp": 0,
+        "maxHp": 320,
+        "mp": 3,
+        "maxMp": 116,
+        "potions": 0,
+        "scrolls": 0,
+        "gold": 282329,
+        "kills": 2822,
+        "level": 25
+      },
+      "continuationActiveMinutes": 39.51,
+      "result": "713-informed-adaptive-result.json",
+      "resultSha256": "2abbaf1723911feb7312ebf278612d769f105670c22aa3c4e6b5914758f021df",
+      "actionsGzipSha256": "72b507f650a1f326138274388dd889f6b7fbce887b809b8fcaa9f8003ac6696b"
+    },
+    {
+      "tag": "713-informed-rapid",
+      "cohort": "rapid100 retry",
+      "policy": "key-first",
+      "tactic": "rapid",
+      "inputMs": 100,
+      "receiverSeed": 8813,
+      "source": {
+        "file": "docs/reviews/2026-12-03-revised-golem/713-key-first-informed-through80.json.gz",
+        "sha256": "09621dcc2103f0cad3794c5e64277798e3ae43ab40d2f28cefc44c1609407e0e",
+        "startDepth": 81,
+        "campaignId": "milestones-20-v2",
+        "startBossDefeated": false
+      },
+      "controller": "controller.js",
+      "controllerSha256": "85db5121e76c1162e9f32b9581fe67f1a454cdc65078dc60a6d533287c96123e",
+      "outcome": "death",
+      "actions": 25855,
+      "final": {
+        "depth": 98,
+        "hp": 0,
+        "maxHp": 320,
+        "mp": 6,
+        "maxMp": 116,
+        "potions": 178,
+        "scrolls": 21,
+        "gold": 329039,
+        "kills": 3078,
+        "level": 25
+      },
+      "continuationActiveMinutes": 42.92,
+      "result": "713-informed-rapid-result.json",
+      "resultSha256": "54f39bec230fe89a3fd2123d463903386a64d2b248ad69d51e118013e85f4df9",
+      "actionsGzipSha256": "e69a847c3d8fb87dc419a83c49bb3c235481d2edf16fb559ff6ebd1fa330494f"
+    },
+    {
+      "tag": "713-informed-warning-rapid",
+      "cohort": "warning100 retry",
+      "policy": "key-first",
+      "tactic": "rapid",
+      "inputMs": 100,
+      "receiverSeed": 8813,
+      "source": {
+        "file": "docs/reviews/2026-12-03-revised-golem/713-key-first-informed-through80.json.gz",
+        "sha256": "09621dcc2103f0cad3794c5e64277798e3ae43ab40d2f28cefc44c1609407e0e",
+        "startDepth": 81,
+        "campaignId": "milestones-20-v2",
+        "startBossDefeated": false
+      },
+      "controller": "controller-warning.js",
+      "controllerSha256": "20794892862e03b100a4a50ede0a9057685e7291dd355249508ff231bb796a2c",
+      "outcome": "death",
+      "actions": 11480,
+      "final": {
+        "depth": 89,
+        "hp": 0,
+        "maxHp": 320,
+        "mp": 106,
+        "maxMp": 116,
+        "potions": 234,
+        "scrolls": 16,
+        "gold": 274057,
+        "kills": 2776,
+        "level": 25
+      },
+      "continuationActiveMinutes": 18.93,
+      "result": "713-informed-warning-rapid-result.json",
+      "resultSha256": "22b7f7ad0b508f120301f884ad82b841c8efbea6e3aa45dc69085a73eaa1a5d7",
+      "actionsGzipSha256": "2e9a664963c7fad9427317828ed291540aa86bf101abfb1039553b76c14a756e"
+    },
+    {
+      "tag": "713-key-first-informed",
+      "cohort": "baseline81",
+      "policy": "key-first",
+      "tactic": "risk-aware",
+      "inputMs": 200,
+      "receiverSeed": 8813,
+      "source": {
+        "file": "docs/reviews/2026-12-03-revised-golem/713-key-first-informed-through80.json.gz",
+        "sha256": "09621dcc2103f0cad3794c5e64277798e3ae43ab40d2f28cefc44c1609407e0e",
+        "startDepth": 81,
+        "campaignId": "milestones-20-v2",
+        "startBossDefeated": false
+      },
+      "controller": "controller.js",
+      "controllerSha256": "85db5121e76c1162e9f32b9581fe67f1a454cdc65078dc60a6d533287c96123e",
+      "outcome": "death",
+      "actions": 19913,
+      "final": {
+        "depth": 94,
+        "hp": 0,
+        "maxHp": 320,
+        "mp": 104,
+        "maxMp": 116,
+        "potions": 0,
+        "scrolls": 1,
+        "gold": 306226,
+        "kills": 2952,
+        "level": 25
+      },
+      "continuationActiveMinutes": 63.3,
+      "result": "713-key-first-informed-result.json",
+      "resultSha256": "8b5bfd72431aad5d08fef18b35ae55ecbdc1a0a556bef08d536b8d5fcd33024b",
+      "actionsGzipSha256": "1156a3672713326c66515462e6f1908a39956eb79c1f8c286e0e3a869a6bfd10"
+    }
+  ],
+  "encounters": [
+    {
+      "tag": "42-safety81",
+      "firstSight": "42-safety81-dragon-first-sight.json.gz",
+      "victory": "42-safety81-dragon-defeated.json.gz",
+      "start": {
+        "hp": 256,
+        "maxHp": 320,
+        "mp": 25,
+        "maxMp": 116,
+        "level": 25,
+        "atk": 98,
+        "def": 40,
+        "potions": 416,
+        "scrolls": 32
+      },
+      "end": {
+        "hp": 320,
+        "mp": 20,
+        "potions": 409,
+        "scrolls": 31
+      },
+      "keysAfterSight": {
+        "h": 33,
+        "v": 8,
+        "e": 493,
+        "arrowright": 284,
+        "arrowup": 157,
+        "z": 4,
+        "arrowleft": 303,
+        "j": 1,
+        " ": 32,
+        "arrowdown": 161,
+        "escape": 2
+      },
+      "segmentActiveSeconds": 143.66
+    },
+    {
+      "tag": "42-safety95",
+      "firstSight": "42-safety95-dragon-first-sight.json.gz",
+      "victory": "42-safety95-dragon-defeated.json.gz",
+      "start": {
+        "hp": 320,
+        "maxHp": 320,
+        "mp": 51,
+        "maxMp": 116,
+        "level": 25,
+        "atk": 98,
+        "def": 40,
+        "potions": 369,
+        "scrolls": 32
+      },
+      "end": {
+        "hp": 320,
+        "mp": 17,
+        "potions": 369,
+        "scrolls": 32
+      },
+      "keysAfterSight": {
+        "v": 2,
+        "e": 24,
+        "z": 1,
+        "arrowdown": 1,
+        "arrowup": 3,
+        "escape": 1
+      },
+      "segmentActiveSeconds": 3.08
+    },
+    {
+      "tag": "42-visible81",
+      "firstSight": "42-visible81-dragon-first-sight.json.gz",
+      "victory": "42-visible81-dragon-defeated.json.gz",
+      "start": {
+        "hp": 297,
+        "maxHp": 320,
+        "mp": 16,
+        "maxMp": 116,
+        "level": 25,
+        "atk": 98,
+        "def": 40,
+        "potions": 469,
+        "scrolls": 28
+      },
+      "end": {
+        "hp": 320,
+        "mp": 31,
+        "potions": 463,
+        "scrolls": 28
+      },
+      "keysAfterSight": {
+        "h": 31,
+        "arrowup": 130,
+        "escape": 4,
+        "e": 650,
+        "z": 6,
+        "arrowright": 279,
+        "j": 2,
+        "arrowleft": 242,
+        " ": 33,
+        "arrowdown": 129,
+        "v": 13
+      },
+      "segmentActiveSeconds": 143.66
+    },
+    {
+      "tag": "42-visible95",
+      "firstSight": "42-visible95-dragon-first-sight.json.gz",
+      "victory": "42-visible95-dragon-defeated.json.gz",
+      "start": {
+        "hp": 252,
+        "maxHp": 320,
+        "mp": 18,
+        "maxMp": 116,
+        "level": 25,
+        "atk": 98,
+        "def": 40,
+        "potions": 366,
+        "scrolls": 28
+      },
+      "end": {
+        "hp": 320,
+        "mp": 72,
+        "potions": 366,
+        "scrolls": 27
+      },
+      "keysAfterSight": {
+        "h": 2,
+        "e": 61,
+        "z": 2,
+        "arrowdown": 24,
+        "arrowright": 42,
+        "j": 1,
+        "arrowleft": 17,
+        " ": 4,
+        "v": 3,
+        "arrowup": 2,
+        "escape": 2
+      },
+      "segmentActiveSeconds": 11.88
+    }
+  ],
+  "checkpoints": [
+    {
+      "tag": "42-adaptive",
+      "label": "arrival-81",
+      "file": "42-adaptive-arrival-81.json.gz",
+      "depth": 81,
+      "sha256": "01f20a58feeb7eb82622252a3f751206a83ae0910c8eaae4025019812b197b00"
+    },
+    {
+      "tag": "42-rapid",
+      "label": "arrival-81",
+      "file": "42-rapid-arrival-81.json.gz",
+      "depth": 81,
+      "sha256": "01f20a58feeb7eb82622252a3f751206a83ae0910c8eaae4025019812b197b00"
+    },
+    {
+      "tag": "42-rapid",
+      "label": "arrival-85",
+      "file": "42-rapid-arrival-85.json.gz",
+      "depth": 85,
+      "sha256": "48e47c13c326e37203d3f64d1074edc6dcd1d498beaec2e8921cac002c265598"
+    },
+    {
+      "tag": "42",
+      "label": "arrival-81",
+      "file": "42-arrival-81.json.gz",
+      "depth": 81,
+      "sha256": "01f20a58feeb7eb82622252a3f751206a83ae0910c8eaae4025019812b197b00"
+    },
+    {
+      "tag": "42",
+      "label": "arrival-85",
+      "file": "42-arrival-85.json.gz",
+      "depth": 85,
+      "sha256": "6aa0c39437e6b38d442b9bf3efcd33e21bb5abae347cf1c5f0ba7ad273951de2"
+    },
+    {
+      "tag": "42-safety81",
+      "label": "arrival-81",
+      "file": "42-safety81-arrival-81.json.gz",
+      "depth": 81,
+      "sha256": "01f20a58feeb7eb82622252a3f751206a83ae0910c8eaae4025019812b197b00"
+    },
+    {
+      "tag": "42-safety81",
+      "label": "arrival-85",
+      "file": "42-safety81-arrival-85.json.gz",
+      "depth": 85,
+      "sha256": "31a4289ab5379d56a108514fd085e04e3ace0747f90ce1712cb321a8dad84641"
+    },
+    {
+      "tag": "42-safety81",
+      "label": "arrival-90",
+      "file": "42-safety81-arrival-90.json.gz",
+      "depth": 90,
+      "sha256": "985f917dc4a88a26c904c1fe0672fa19c0bb4c01aeeb562bfb4e073fbeff5dd7"
+    },
+    {
+      "tag": "42-safety81",
+      "label": "arrival-90",
+      "file": "42-safety81-arrival-90-visit2.json.gz",
+      "depth": 90,
+      "sha256": "5c885205cb6b2f3b2968d65370c04f58174cdf36d9bf8751bd25b5fc27620364"
+    },
+    {
+      "tag": "42-safety81",
+      "label": "arrival-95",
+      "file": "42-safety81-arrival-95.json.gz",
+      "depth": 95,
+      "sha256": "0303510c5e5dc6bb2840f8abba7195a30fdbc1c5fc4aff6cdc50616d403fc841"
+    },
+    {
+      "tag": "42-safety81",
+      "label": "arrival-99",
+      "file": "42-safety81-arrival-99.json.gz",
+      "depth": 99,
+      "sha256": "a94e72a2aa502f57c31d4d8c90ac13f1f90405929ef7f2d3212937700e1ca045"
+    },
+    {
+      "tag": "42-safety81",
+      "label": "before-depth100",
+      "file": "42-safety81-before-depth100.json.gz",
+      "depth": 99,
+      "sha256": "d4bab9f1b552f7ae844c1af2518c273c17011723745b7c897be06c4e091359df"
+    },
+    {
+      "tag": "42-safety81",
+      "label": "arrival-100",
+      "file": "42-safety81-arrival-100.json.gz",
+      "depth": 100,
+      "sha256": "da79fcf11c475eefb0bc6f6934ce375e1f10a885512e3f3bd3f6cc73b963cf4b"
+    },
+    {
+      "tag": "42-safety81",
+      "label": "dragon-first-sight",
+      "file": "42-safety81-dragon-first-sight.json.gz",
+      "depth": 100,
+      "sha256": "c7af2d6bb994d708eed1c9e7d1c84abd86042f30c4b45d4ee6ef73be7527d823"
+    },
+    {
+      "tag": "42-safety81",
+      "label": "arrival-100",
+      "file": "42-safety81-arrival-100-visit2.json.gz",
+      "depth": 100,
+      "sha256": "2adacd6cb170010f0f41db137ea686c4ae767ca05b8a4ed0b1241a93763f3b11"
+    },
+    {
+      "tag": "42-safety81",
+      "label": "dragon-defeated",
+      "file": "42-safety81-dragon-defeated.json.gz",
+      "depth": 100,
+      "sha256": "d49dfd5f87fd1dcd30abcae9e982697a68353295a71d99a80faa4ca9a321a22a"
+    },
+    {
+      "tag": "42-safety95",
+      "label": "arrival-95",
+      "file": "42-safety95-arrival-95.json.gz",
+      "depth": 95,
+      "sha256": "1b4ebbaac043e81f1b2fc48c7b7eeb03fda3dec691b0440f15d3ce8628bcfd29"
+    },
+    {
+      "tag": "42-safety95",
+      "label": "arrival-99",
+      "file": "42-safety95-arrival-99.json.gz",
+      "depth": 99,
+      "sha256": "84fc7cca6d8a8c8300a4b912783ecc7016ac20db06e1d7451240ad5a164cf0d5"
+    },
+    {
+      "tag": "42-safety95",
+      "label": "arrival-99",
+      "file": "42-safety95-arrival-99-visit2.json.gz",
+      "depth": 99,
+      "sha256": "c68e01b51cadcbf9ae8ff5ba83f8789fc32099a617f690e2b17029d2a280de87"
+    },
+    {
+      "tag": "42-safety95",
+      "label": "before-depth100",
+      "file": "42-safety95-before-depth100.json.gz",
+      "depth": 99,
+      "sha256": "f1786e4b914846b200b2141f12b9ccd74a508425038004dabe4222da88d5a56b"
+    },
+    {
+      "tag": "42-safety95",
+      "label": "arrival-100",
+      "file": "42-safety95-arrival-100.json.gz",
+      "depth": 100,
+      "sha256": "6b2727a2356a705bd6ad8a7c17b6dff2c8946e150f63edb2a354310c1a1007da"
+    },
+    {
+      "tag": "42-safety95",
+      "label": "dragon-first-sight",
+      "file": "42-safety95-dragon-first-sight.json.gz",
+      "depth": 100,
+      "sha256": "ef12fc81b7ffe6f90379f1e58282955869ca4fcbd47a73ed94583d8e31de51d7"
+    },
+    {
+      "tag": "42-safety95",
+      "label": "dragon-defeated",
+      "file": "42-safety95-dragon-defeated.json.gz",
+      "depth": 100,
+      "sha256": "1bfbd830897354e7198cc00e0ef9a03f75f015f633eeeb8bacdc8be6d460d4d6"
+    },
+    {
+      "tag": "42-spacing",
+      "label": "arrival-81",
+      "file": "42-spacing-arrival-81.json.gz",
+      "depth": 81,
+      "sha256": "d69bb2c73fe7e3ea1d7b7bc040f8dd6fa2f55b15a23e4ecdc235f17bf3fc16fe"
+    },
+    {
+      "tag": "42-spacing",
+      "label": "arrival-85",
+      "file": "42-spacing-arrival-85.json.gz",
+      "depth": 85,
+      "sha256": "3b024d88ee729e1a306476e92149037c10e586b3529aa910dd63d56a7a8f770b"
+    },
+    {
+      "tag": "42-spacing",
+      "label": "arrival-90",
+      "file": "42-spacing-arrival-90.json.gz",
+      "depth": 90,
+      "sha256": "67afa8453a18b3c43a5d1e50e4e9581ed6cea1d7810d7615de88eaf3d177f31f"
+    },
+    {
+      "tag": "42-spacing",
+      "label": "arrival-95",
+      "file": "42-spacing-arrival-95.json.gz",
+      "depth": 95,
+      "sha256": "6dfb524eea82b9d5c8cb328641e9142249f470c5af659f306b3e3051b3e6f950"
+    },
+    {
+      "tag": "42-spacing-safety95",
+      "label": "arrival-95",
+      "file": "42-spacing-safety95-arrival-95.json.gz",
+      "depth": 95,
+      "sha256": "c3088bfc9a84314afd1cd7fcac602287292ccfa1200dfd0b4e8dc08dd9d67b81"
+    },
+    {
+      "tag": "42-spacing-warning-rapid",
+      "label": "arrival-81",
+      "file": "42-spacing-warning-rapid-arrival-81.json.gz",
+      "depth": 81,
+      "sha256": "d69bb2c73fe7e3ea1d7b7bc040f8dd6fa2f55b15a23e4ecdc235f17bf3fc16fe"
+    },
+    {
+      "tag": "42-spacing-warning-rapid",
+      "label": "arrival-81",
+      "file": "42-spacing-warning-rapid-arrival-81-visit2.json.gz",
+      "depth": 81,
+      "sha256": "42b239ed20a2ced8e97297c8dce0af8f7e3348853d273d6b01b12c3b83853646"
+    },
+    {
+      "tag": "42-spacing-warning-rapid",
+      "label": "arrival-85",
+      "file": "42-spacing-warning-rapid-arrival-85.json.gz",
+      "depth": 85,
+      "sha256": "93a0459c508d2a30d3dc628766386fc2ccd8d4495942867781622e598565f7b6"
+    },
+    {
+      "tag": "42-spacing-warning-rapid",
+      "label": "arrival-85",
+      "file": "42-spacing-warning-rapid-arrival-85-visit2.json.gz",
+      "depth": 85,
+      "sha256": "29ba79b60778bba0689acdfb42ae705584d9d86e026eb1eb178b6b70138bcbac"
+    },
+    {
+      "tag": "42-spacing-warning-rapid",
+      "label": "arrival-90",
+      "file": "42-spacing-warning-rapid-arrival-90.json.gz",
+      "depth": 90,
+      "sha256": "fb83e8ad539b1d30d2b4f18f202792f9cc9208a3c4c5adc7915022f6ecdd83a7"
+    },
+    {
+      "tag": "42-spacing-warning-rapid",
+      "label": "arrival-95",
+      "file": "42-spacing-warning-rapid-arrival-95.json.gz",
+      "depth": 95,
+      "sha256": "c3088bfc9a84314afd1cd7fcac602287292ccfa1200dfd0b4e8dc08dd9d67b81"
+    },
+    {
+      "tag": "42-spacing-warning-rapid",
+      "label": "arrival-95",
+      "file": "42-spacing-warning-rapid-arrival-95-visit2.json.gz",
+      "depth": 95,
+      "sha256": "b8c370ee867d4fab7ddc6690216f505775dc63b9beca0376d2df49e9fe8a60fd"
+    },
+    {
+      "tag": "42-visible81",
+      "label": "arrival-81",
+      "file": "42-visible81-arrival-81.json.gz",
+      "depth": 81,
+      "sha256": "01f20a58feeb7eb82622252a3f751206a83ae0910c8eaae4025019812b197b00"
+    },
+    {
+      "tag": "42-visible81",
+      "label": "arrival-85",
+      "file": "42-visible81-arrival-85.json.gz",
+      "depth": 85,
+      "sha256": "ddf410e6d9b2b0070d5dcc89729e4440575ec53ff1d2ed62e220094badf3e077"
+    },
+    {
+      "tag": "42-visible81",
+      "label": "arrival-90",
+      "file": "42-visible81-arrival-90.json.gz",
+      "depth": 90,
+      "sha256": "0da014dbffa09f743b5bf3608035b64f09195a882be2259f64aa9b2b762916fe"
+    },
+    {
+      "tag": "42-visible81",
+      "label": "arrival-95",
+      "file": "42-visible81-arrival-95.json.gz",
+      "depth": 95,
+      "sha256": "518362d3a8b16429e731641557b450c9d2c79c16c0e7d25f5fe91cb765382cb8"
+    },
+    {
+      "tag": "42-visible81",
+      "label": "arrival-99",
+      "file": "42-visible81-arrival-99.json.gz",
+      "depth": 99,
+      "sha256": "dac7adc934b37f0c13d514caddd6a8c999649ff89e6cb00d8f2836ee5177081e"
+    },
+    {
+      "tag": "42-visible81",
+      "label": "before-depth100",
+      "file": "42-visible81-before-depth100.json.gz",
+      "depth": 99,
+      "sha256": "938e42b36f7ef1ae3a081143bd488f1ea949bb84858b76164ce18fa331461efb"
+    },
+    {
+      "tag": "42-visible81",
+      "label": "arrival-100",
+      "file": "42-visible81-arrival-100.json.gz",
+      "depth": 100,
+      "sha256": "1555693852d34cd91b8bb16e2a127b6522caa3a74b9947ed4cf8cf229fe849c5"
+    },
+    {
+      "tag": "42-visible81",
+      "label": "dragon-first-sight",
+      "file": "42-visible81-dragon-first-sight.json.gz",
+      "depth": 100,
+      "sha256": "5fd9e56fd951c0d340e661527a8b52eb0ad1a7e136acd6dab45c36d7f5076dd1"
+    },
+    {
+      "tag": "42-visible81",
+      "label": "arrival-100",
+      "file": "42-visible81-arrival-100-visit2.json.gz",
+      "depth": 100,
+      "sha256": "0a820ccefdba5ac9b679beda08d8203a8e8d6b64671a410a399d631b043f69bb"
+    },
+    {
+      "tag": "42-visible81",
+      "label": "arrival-100",
+      "file": "42-visible81-arrival-100-visit3.json.gz",
+      "depth": 100,
+      "sha256": "ee142efca0f43e040b727528a5ef8862e7f8b5953024e18c61c921bb6f314a36"
+    },
+    {
+      "tag": "42-visible81",
+      "label": "dragon-defeated",
+      "file": "42-visible81-dragon-defeated.json.gz",
+      "depth": 100,
+      "sha256": "c88e5ff512a2b7ebb64eb96811cc27246ae74250613d39fd21b64483370fa607"
+    },
+    {
+      "tag": "42-visible95",
+      "label": "arrival-95",
+      "file": "42-visible95-arrival-95.json.gz",
+      "depth": 95,
+      "sha256": "1b4ebbaac043e81f1b2fc48c7b7eeb03fda3dec691b0440f15d3ce8628bcfd29"
+    },
+    {
+      "tag": "42-visible95",
+      "label": "arrival-99",
+      "file": "42-visible95-arrival-99.json.gz",
+      "depth": 99,
+      "sha256": "31910df782186bbf6204a77165b03dcaa8256bffb2ab702ade9e9d73c26e140c"
+    },
+    {
+      "tag": "42-visible95",
+      "label": "before-depth100",
+      "file": "42-visible95-before-depth100.json.gz",
+      "depth": 99,
+      "sha256": "a0078bd7c672e5c9d56d67bdefe177604f9410439469cc871c2c8d8aaab88e61"
+    },
+    {
+      "tag": "42-visible95",
+      "label": "arrival-100",
+      "file": "42-visible95-arrival-100.json.gz",
+      "depth": 100,
+      "sha256": "4bceb61b8afb542b636f455b9bd7ff887ac601a0901a548f30db65fed23b70f0"
+    },
+    {
+      "tag": "42-visible95",
+      "label": "dragon-first-sight",
+      "file": "42-visible95-dragon-first-sight.json.gz",
+      "depth": 100,
+      "sha256": "c1dd431d497d314ddcf64bb7592c95d56c009744cc53ab1f9e105a6be9c91434"
+    },
+    {
+      "tag": "42-visible95",
+      "label": "arrival-100",
+      "file": "42-visible95-arrival-100-visit2.json.gz",
+      "depth": 100,
+      "sha256": "f0b207943e4bc2544d3d69d29bf8ef4ca444b7048a03194dfe7f8f4f2a596870"
+    },
+    {
+      "tag": "42-visible95",
+      "label": "dragon-defeated",
+      "file": "42-visible95-dragon-defeated.json.gz",
+      "depth": 100,
+      "sha256": "a5996ec08b6e495740c45688aaecba23ad92a950f29b31eac34e9213403d26f8"
+    },
+    {
+      "tag": "42-warning-rapid",
+      "label": "arrival-81",
+      "file": "42-warning-rapid-arrival-81.json.gz",
+      "depth": 81,
+      "sha256": "01f20a58feeb7eb82622252a3f751206a83ae0910c8eaae4025019812b197b00"
+    },
+    {
+      "tag": "42-warning-rapid",
+      "label": "arrival-85",
+      "file": "42-warning-rapid-arrival-85.json.gz",
+      "depth": 85,
+      "sha256": "dce7723b3e2200e5c3d6ab9bd3dfb4fcc972f6df8060cf4964631d7aa9c1c84d"
+    },
+    {
+      "tag": "42-warning-rapid",
+      "label": "arrival-90",
+      "file": "42-warning-rapid-arrival-90.json.gz",
+      "depth": 90,
+      "sha256": "5551d3987cc1cabce15897cb33feccca617622fb0a612bfab345a4636af6f1d1"
+    },
+    {
+      "tag": "42-warning-rapid",
+      "label": "arrival-90",
+      "file": "42-warning-rapid-arrival-90-visit2.json.gz",
+      "depth": 90,
+      "sha256": "938688b115d64c7cf183f4b5f4393139d019d3c7e46cae04a174fc0bb10c912c"
+    },
+    {
+      "tag": "42-warning-rapid",
+      "label": "arrival-95",
+      "file": "42-warning-rapid-arrival-95.json.gz",
+      "depth": 95,
+      "sha256": "1b4ebbaac043e81f1b2fc48c7b7eeb03fda3dec691b0440f15d3ce8628bcfd29"
+    },
+    {
+      "tag": "713-informed-adaptive",
+      "label": "arrival-81",
+      "file": "713-informed-adaptive-arrival-81.json.gz",
+      "depth": 81,
+      "sha256": "677a912b7b7e5a987bb432722b73c92df53c6e5eb0b8a4e3cd38ad5c99f02016"
+    },
+    {
+      "tag": "713-informed-adaptive",
+      "label": "arrival-85",
+      "file": "713-informed-adaptive-arrival-85.json.gz",
+      "depth": 85,
+      "sha256": "df19cb1d10e7742b62c7bb9d95fea49e8c54e1fea030010eb4bc1f31cbe43240"
+    },
+    {
+      "tag": "713-informed-rapid",
+      "label": "arrival-81",
+      "file": "713-informed-rapid-arrival-81.json.gz",
+      "depth": 81,
+      "sha256": "677a912b7b7e5a987bb432722b73c92df53c6e5eb0b8a4e3cd38ad5c99f02016"
+    },
+    {
+      "tag": "713-informed-rapid",
+      "label": "arrival-85",
+      "file": "713-informed-rapid-arrival-85.json.gz",
+      "depth": 85,
+      "sha256": "ab86a67174d65ca98cd7da5b2a70ccb7e7408958df2c835b200d386e90bca298"
+    },
+    {
+      "tag": "713-informed-rapid",
+      "label": "arrival-90",
+      "file": "713-informed-rapid-arrival-90.json.gz",
+      "depth": 90,
+      "sha256": "a82cca8d8240a20903d2fddf42650b13390c3e9e85dc0ec4edd75777c80d81ce"
+    },
+    {
+      "tag": "713-informed-rapid",
+      "label": "arrival-95",
+      "file": "713-informed-rapid-arrival-95.json.gz",
+      "depth": 95,
+      "sha256": "9ea73c51834648b78cc4f96fd1592ce2fc10cf45514d97a52d780800ad306a6a"
+    },
+    {
+      "tag": "713-informed-warning-rapid",
+      "label": "arrival-81",
+      "file": "713-informed-warning-rapid-arrival-81.json.gz",
+      "depth": 81,
+      "sha256": "677a912b7b7e5a987bb432722b73c92df53c6e5eb0b8a4e3cd38ad5c99f02016"
+    },
+    {
+      "tag": "713-informed-warning-rapid",
+      "label": "arrival-85",
+      "file": "713-informed-warning-rapid-arrival-85.json.gz",
+      "depth": 85,
+      "sha256": "38a91f16e4afa9f19c992494d40d454923b300ba93177d64a1619926823d4174"
+    },
+    {
+      "tag": "713-key-first-informed",
+      "label": "arrival-81",
+      "file": "713-key-first-informed-arrival-81.json.gz",
+      "depth": 81,
+      "sha256": "677a912b7b7e5a987bb432722b73c92df53c6e5eb0b8a4e3cd38ad5c99f02016"
+    },
+    {
+      "tag": "713-key-first-informed",
+      "label": "arrival-85",
+      "file": "713-key-first-informed-arrival-85.json.gz",
+      "depth": 85,
+      "sha256": "328d045edebe7752ed995d0ab64d0f0cdb3d39ea817231e85a0539f6227445b0"
+    },
+    {
+      "tag": "713-key-first-informed",
+      "label": "arrival-90",
+      "file": "713-key-first-informed-arrival-90.json.gz",
+      "depth": 90,
+      "sha256": "d18f545b3721908545a415a7bd032c62b68493bad6945af1a04165d3bddf5bb5"
+    }
+  ],
+  "scope": "Every file is genuinely earned revised profile. Continuations restart receiver RNG; source hashes and start depths retained. Input interval is explicit. Combat segments may include exploration/ordinary fights, not isolated TTK.",
+  "nativeGR09": "unverified"
+}

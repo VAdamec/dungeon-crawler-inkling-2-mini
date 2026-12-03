@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-03",
+  "buildId": "human-alpha-revised-late-2026-12-03-26fde3c9d007",
+  "archiveSha256": "1b317ce7b9f225070dd46c641d6a41922aee79c838ada7e323d9fbe2f5fae04b",
+  "archiveBytes": 21219958,
+  "saveCount": 16,
+  "scenarioCards": 10,
+  "archiveCrcExtractionSourceIdentity": true,
+  "deterministicRebuild": true,
+  "all16StrictPublicLoadsAndExactRoundTrips": true,
+  "all16BrowserPreviewCancel": true,
+  "browserConfirmedIds": [
+    "M40A",
+    "D79R",
+    "G80W",
+    "END",
+    "D81R"
+  ],
+  "browserEndingHelpSkipRestart": true,
+  "browserDownloadRestartReloadPreserves80Keys9Defeats": true,
+  "browserErrors": [],
+  "externalRequests": [],
+  "runtimeAndTestsUnchanged": {
+    "index.html": "5174248226ee68de12f87349bcbb0fa6cf63359b27a0897738ffdd1f7d963b1d",
+    "style.css": "cbf783c746123000e580ddfe23b613120322e8cdd5607b8243cd84e3c8e552e6",
+    "js/art-runtime.js": "7b22dc5901378ced18c29474301647275e083359b336c3ef384627aaa75e28ef",
+    "js/sprites.js": "023f543e4bdd8a849d25b7e0a83f3f34b87479be3566c6e67f7254f8114eac86",
+    "js/game.js": "7cae6742ba953d8dfb2081bd8dc623b6d7f9ce952f356a1d4f5accbb71aca048",
+    "tests/game.test.cjs": "5fb266d6ba65f9a93c1538993d9947fb9c44bd6d6d35ca36259faf9f462534ba"
+  },
+  "bothPriorPackTreesAndZipsUnchanged": true,
+  "preservedPriorPackFiles": 43,
+  "gameTests": {
+    "passed": 399,
+    "rerunForPackaging": false,
+    "evidence": "docs/reviews/2026-12-03-revised-dragon/verification.json"
+  },
+  "artTests": {
+    "passed": 33,
+    "rerunForPackaging": false,
+    "evidence": "docs/reviews/2026-12-03-revised-dragon/verification.json"
+  },
+  "scope": "Preparation only: exact extracted runtime/save bytes, public VM loader and selected real-browser file UI on restricted loopback/offline after bootstrap/storage disabled; original timers/rAF. No new earned campaign replay, human scenarios, native file URL/OS chooser/physical input/listening/second-engine/final-art or native background observation.",
+  "git": {
+    "headUnchanged": true,
+    "stagingUnchanged": true,
+    "agentIndexOrCommitWrites": false
+  },
+  "nativeGR09": "unverified",
+  "agentRuntimeChangesCommitsOrPublishing": false,
+  "remaining": [
+    "Execute selected human cards at comfortable pace; preserve deaths/retries/hints/load disadvantage",
+    "Normal-rate/combined-threat/dragon one-hit/scarce-supply/healer/melee/economy and ending/art/audio human feedback",
+    "Native file/OS chooser/corrected Firefox/physical device/GR-09 direct observation; update only actually observed rows"
+  ]
+}

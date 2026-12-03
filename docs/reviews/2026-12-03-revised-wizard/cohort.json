@@ -1,0 +1,8 @@
+{
+  "initialRuns": 5,
+  "initialVictories": 4,
+  "initialDeaths": 1,
+  "separateInformedReplays": 1,
+  "initialReportingFailure": "713-key-first-initial-harness.txt; same-seed baseline recapture with living-save guard only, not another independent run",
+  "nativeGR09": "unverified"
+}

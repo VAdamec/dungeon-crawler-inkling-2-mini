@@ -1,0 +1,928 @@
+{
+  "source": "42-warning-rapid",
+  "actions": 32193,
+  "lastDamage": [
+    {
+      "clock": 3136540,
+      "before": {
+        "depth": 96,
+        "hp": 262,
+        "maxHp": 320,
+        "potions": 362,
+        "activeTime": 27858.960000039413,
+        "position": [
+          18,
+          48
+        ],
+        "gameOver": false,
+        "pause": null,
+        "boss": null,
+        "bossDistance": null,
+        "bossVisible": false,
+        "nearby": [
+          {
+            "name": "Goblin",
+            "hp": 391,
+            "atk": 137,
+            "x": 20,
+            "y": 47,
+            "nextAttackAt": 27816.060000039186,
+            "distance": 2,
+            "los": true
+          },
+          {
+            "name": "Orc",
+            "hp": 800,
+            "atk": 244,
+            "x": 23,
+            "y": 45,
+            "nextAttackAt": 27816.060000039186,
+            "distance": 5,
+            "los": false
+          },
+          {
+            "name": "Healer",
+            "hp": 600,
+            "atk": 63,
+            "x": 21,
+            "y": 48,
+            "nextAttackAt": 27816.060000039186,
+            "distance": 3,
+            "los": true
+          },
+          {
+            "name": "Mage",
+            "hp": 500,
+            "atk": 105,
+            "x": 22,
+            "y": 47,
+            "nextAttackAt": 27816.060000039186,
+            "distance": 4,
+            "los": true
+          }
+        ],
+        "hazards": [],
+        "messages": [
+          "Potion stored! Press H to drink.",
+          "Potion stored! Press H to drink.",
+          "Potion stored! Press H to drink.",
+          "Elixir! +60 gold",
+          "You shoot Goblin with your Bow."
+        ]
+      },
+      "after": {
+        "depth": 96,
+        "hp": 157,
+        "maxHp": 320,
+        "potions": 362,
+        "activeTime": 27859.180000039414,
+        "position": [
+          18,
+          48
+        ],
+        "gameOver": false,
+        "pause": null,
+        "boss": null,
+        "bossDistance": null,
+        "bossVisible": false,
+        "nearby": [
+          {
+            "name": "Goblin",
+            "hp": 440,
+            "atk": 137,
+            "x": 20,
+            "y": 47,
+            "nextAttackAt": 27816.060000039186,
+            "distance": 2,
+            "los": true
+          },
+          {
+            "name": "Orc",
+            "hp": 800,
+            "atk": 244,
+            "x": 22,
+            "y": 45,
+            "nextAttackAt": 27816.060000039186,
+            "distance": 4,
+            "los": false
+          },
+          {
+            "name": "Healer",
+            "hp": 600,
+            "atk": 63,
+            "x": 21,
+            "y": 48,
+            "nextAttackAt": 27859.980000039413,
+            "distance": 3,
+            "los": true
+          },
+          {
+            "name": "Mage",
+            "hp": 500,
+            "atk": 105,
+            "x": 22,
+            "y": 47,
+            "nextAttackAt": 27859.980000039413,
+            "distance": 4,
+            "los": true
+          }
+        ],
+        "hazards": [],
+        "messages": [
+          "Potion stored! Press H to drink.",
+          "Elixir! +60 gold",
+          "You shoot Goblin with your Bow.",
+          "Healer casts a healing spell on Goblin for 66 HP!",
+          "Mage casts a spell and hits you for 105!"
+        ]
+      }
+    },
+    {
+      "clock": 3140060,
+      "before": {
+        "depth": 96,
+        "hp": 320,
+        "maxHp": 320,
+        "potions": 361,
+        "activeTime": 27862.48000003943,
+        "position": [
+          18,
+          48
+        ],
+        "gameOver": false,
+        "pause": null,
+        "boss": null,
+        "bossDistance": null,
+        "bossVisible": false,
+        "nearby": [
+          {
+            "name": "Orc",
+            "hp": 27,
+            "atk": 244,
+            "x": 20,
+            "y": 48,
+            "nextAttackAt": 27816.060000039186,
+            "distance": 2,
+            "los": true
+          },
+          {
+            "name": "Healer",
+            "hp": 468,
+            "atk": 63,
+            "x": 21,
+            "y": 48,
+            "nextAttackAt": 27862.620000039427,
+            "distance": 3,
+            "los": true
+          },
+          {
+            "name": "Mage",
+            "hp": 500,
+            "atk": 105,
+            "x": 22,
+            "y": 47,
+            "nextAttackAt": 27862.620000039427,
+            "distance": 4,
+            "los": true
+          }
+        ],
+        "hazards": [],
+        "messages": [
+          "You shoot Orc with your Bow.",
+          "You shoot Orc with your Bow.",
+          "You shoot Orc with your Bow.",
+          "You shoot Orc with your Bow.",
+          "You shoot Orc with your Bow."
+        ]
+      },
+      "after": {
+        "depth": 96,
+        "hp": 215,
+        "maxHp": 320,
+        "potions": 361,
+        "activeTime": 27862.700000039433,
+        "position": [
+          18,
+          48
+        ],
+        "gameOver": false,
+        "pause": null,
+        "boss": null,
+        "bossDistance": null,
+        "bossVisible": false,
+        "nearby": [
+          {
+            "name": "Orc",
+            "hp": 147,
+            "atk": 244,
+            "x": 19,
+            "y": 48,
+            "nextAttackAt": 27816.060000039186,
+            "distance": 1,
+            "los": true
+          },
+          {
+            "name": "Healer",
+            "hp": 468,
+            "atk": 63,
+            "x": 21,
+            "y": 48,
+            "nextAttackAt": 27863.500000039432,
+            "distance": 3,
+            "los": true
+          },
+          {
+            "name": "Mage",
+            "hp": 500,
+            "atk": 105,
+            "x": 22,
+            "y": 47,
+            "nextAttackAt": 27863.500000039432,
+            "distance": 4,
+            "los": true
+          }
+        ],
+        "hazards": [],
+        "messages": [
+          "You shoot Orc with your Bow.",
+          "You shoot Orc with your Bow.",
+          "You shoot Orc with your Bow.",
+          "Healer casts a healing spell on Orc for 120 HP!",
+          "Mage casts a spell and hits you for 105!"
+        ]
+      }
+    },
+    {
+      "clock": 3142700,
+      "before": {
+        "depth": 96,
+        "hp": 320,
+        "maxHp": 320,
+        "potions": 360,
+        "activeTime": 27865.120000039446,
+        "position": [
+          19,
+          48
+        ],
+        "gameOver": false,
+        "pause": null,
+        "boss": null,
+        "bossDistance": null,
+        "bossVisible": false,
+        "nearby": [
+          {
+            "name": "Mage",
+            "hp": 10,
+            "atk": 105,
+            "x": 22,
+            "y": 47,
+            "nextAttackAt": 27865.26000003944,
+            "distance": 3,
+            "los": true
+          }
+        ],
+        "hazards": [],
+        "messages": [
+          "You shoot Mage with your Bow.",
+          "You shoot Mage with your Bow.",
+          "You shoot Mage with your Bow.",
+          "You shoot Mage with your Bow.",
+          "You shoot Mage with your Bow."
+        ]
+      },
+      "after": {
+        "depth": 96,
+        "hp": 215,
+        "maxHp": 320,
+        "potions": 360,
+        "activeTime": 27865.340000039447,
+        "position": [
+          19,
+          48
+        ],
+        "gameOver": false,
+        "pause": null,
+        "boss": null,
+        "bossDistance": null,
+        "bossVisible": false,
+        "nearby": [
+          {
+            "name": "Mage",
+            "hp": 10,
+            "atk": 105,
+            "x": 22,
+            "y": 47,
+            "nextAttackAt": 27866.140000039446,
+            "distance": 3,
+            "los": true
+          }
+        ],
+        "hazards": [],
+        "messages": [
+          "You shoot Mage with your Bow.",
+          "You shoot Mage with your Bow.",
+          "You shoot Mage with your Bow.",
+          "You shoot Mage with your Bow.",
+          "Mage casts a spell and hits you for 105!"
+        ]
+      }
+    },
+    {
+      "clock": 3155020,
+      "before": {
+        "depth": 96,
+        "hp": 281,
+        "maxHp": 320,
+        "potions": 360,
+        "activeTime": 27877.44000003951,
+        "position": [
+          43,
+          34
+        ],
+        "gameOver": false,
+        "pause": null,
+        "boss": null,
+        "bossDistance": null,
+        "bossVisible": false,
+        "nearby": [
+          {
+            "name": "Mage",
+            "hp": 500,
+            "atk": 105,
+            "x": 44,
+            "y": 35,
+            "nextAttackAt": 27816.060000039186,
+            "distance": 1,
+            "los": true
+          },
+          {
+            "name": "Healer",
+            "hp": 600,
+            "atk": 63,
+            "x": 40,
+            "y": 40,
+            "nextAttackAt": 27816.060000039186,
+            "distance": 6,
+            "los": false
+          }
+        ],
+        "hazards": [],
+        "messages": [
+          "You shoot Orc with your Bow.",
+          "You shoot Orc with your Bow.",
+          "You shoot Orc with your Bow.",
+          "Orc slain! +1713 XP +171 gold",
+          "You shoot Orc with your Bow."
+        ]
+      },
+      "after": {
+        "depth": 96,
+        "hp": 176,
+        "maxHp": 320,
+        "potions": 360,
+        "activeTime": 27877.660000039512,
+        "position": [
+          43,
+          34
+        ],
+        "gameOver": false,
+        "pause": null,
+        "boss": null,
+        "bossDistance": null,
+        "bossVisible": false,
+        "nearby": [
+          {
+            "name": "Mage",
+            "hp": 500,
+            "atk": 105,
+            "x": 44,
+            "y": 35,
+            "nextAttackAt": 27878.46000003951,
+            "distance": 1,
+            "los": true
+          },
+          {
+            "name": "Healer",
+            "hp": 600,
+            "atk": 63,
+            "x": 41,
+            "y": 40,
+            "nextAttackAt": 27816.060000039186,
+            "distance": 6,
+            "los": false
+          }
+        ],
+        "hazards": [],
+        "messages": [
+          "You shoot Orc with your Bow.",
+          "You shoot Orc with your Bow.",
+          "Orc slain! +1713 XP +171 gold",
+          "You shoot Orc with your Bow.",
+          "Mage casts a spell and hits you for 105!"
+        ]
+      }
+    },
+    {
+      "clock": 3155900,
+      "before": {
+        "depth": 96,
+        "hp": 176,
+        "maxHp": 320,
+        "potions": 360,
+        "activeTime": 27878.320000039515,
+        "position": [
+          43,
+          34
+        ],
+        "gameOver": false,
+        "pause": null,
+        "boss": null,
+        "bossDistance": null,
+        "bossVisible": false,
+        "nearby": [
+          {
+            "name": "Mage",
+            "hp": 108,
+            "atk": 105,
+            "x": 44,
+            "y": 35,
+            "nextAttackAt": 27878.46000003951,
+            "distance": 1,
+            "los": true
+          },
+          {
+            "name": "Healer",
+            "hp": 600,
+            "atk": 63,
+            "x": 43,
+            "y": 40,
+            "nextAttackAt": 27816.060000039186,
+            "distance": 6,
+            "los": false
+          }
+        ],
+        "hazards": [],
+        "messages": [
+          "You shoot Mage with your Bow.",
+          "You shoot Mage with your Bow.",
+          "You shoot Mage with your Bow.",
+          "You shoot Mage with your Bow.",
+          "You shoot Mage with your Bow."
+        ]
+      },
+      "after": {
+        "depth": 96,
+        "hp": 71,
+        "maxHp": 320,
+        "potions": 360,
+        "activeTime": 27878.540000039517,
+        "position": [
+          43,
+          34
+        ],
+        "gameOver": false,
+        "pause": null,
+        "boss": null,
+        "bossDistance": null,
+        "bossVisible": false,
+        "nearby": [
+          {
+            "name": "Mage",
+            "hp": 108,
+            "atk": 105,
+            "x": 44,
+            "y": 35,
+            "nextAttackAt": 27879.340000039516,
+            "distance": 1,
+            "los": true
+          },
+          {
+            "name": "Healer",
+            "hp": 600,
+            "atk": 63,
+            "x": 43,
+            "y": 40,
+            "nextAttackAt": 27816.060000039186,
+            "distance": 6,
+            "los": false
+          }
+        ],
+        "hazards": [],
+        "messages": [
+          "You shoot Mage with your Bow.",
+          "You shoot Mage with your Bow.",
+          "You shoot Mage with your Bow.",
+          "You shoot Mage with your Bow.",
+          "Mage casts a spell and hits you for 105!"
+        ]
+      }
+    },
+    {
+      "clock": 3165140,
+      "before": {
+        "depth": 96,
+        "hp": 259,
+        "maxHp": 320,
+        "potions": 361,
+        "activeTime": 27887.560000039564,
+        "position": [
+          39,
+          54
+        ],
+        "gameOver": false,
+        "pause": null,
+        "boss": null,
+        "bossDistance": null,
+        "bossVisible": false,
+        "nearby": [
+          {
+            "name": "Wasp",
+            "hp": 310,
+            "atk": 84,
+            "x": 42,
+            "y": 51,
+            "nextAttackAt": 27887.70000003956,
+            "distance": 3,
+            "los": true
+          }
+        ],
+        "hazards": [],
+        "messages": [
+          "You shoot Goblin with your Bow.",
+          "You shoot Goblin with your Bow.",
+          "Goblin slain! +754 XP +171 gold",
+          "You shoot Goblin with your Bow.",
+          "You shoot Wasp with your Bow."
+        ]
+      },
+      "after": {
+        "depth": 96,
+        "hp": 175,
+        "maxHp": 320,
+        "potions": 361,
+        "activeTime": 27887.780000039565,
+        "position": [
+          39,
+          54
+        ],
+        "gameOver": false,
+        "pause": null,
+        "boss": null,
+        "bossDistance": null,
+        "bossVisible": false,
+        "nearby": [
+          {
+            "name": "Wasp",
+            "hp": 310,
+            "atk": 84,
+            "x": 42,
+            "y": 51,
+            "nextAttackAt": 27888.580000039565,
+            "distance": 3,
+            "los": true
+          }
+        ],
+        "hazards": [],
+        "messages": [
+          "You shoot Goblin with your Bow.",
+          "Goblin slain! +754 XP +171 gold",
+          "You shoot Goblin with your Bow.",
+          "You shoot Wasp with your Bow.",
+          "Wasp shoots you with a stinger for 84!"
+        ]
+      }
+    },
+    {
+      "clock": 3197920,
+      "before": {
+        "depth": 96,
+        "hp": 279,
+        "maxHp": 320,
+        "potions": 363,
+        "activeTime": 27920.240000039736,
+        "position": [
+          65,
+          17
+        ],
+        "gameOver": false,
+        "pause": null,
+        "boss": null,
+        "bossDistance": null,
+        "bossVisible": false,
+        "nearby": [
+          {
+            "name": "Bat",
+            "hp": 200,
+            "atk": 107,
+            "x": 66,
+            "y": 23,
+            "nextAttackAt": 27816.060000039186,
+            "distance": 6,
+            "los": true
+          },
+          {
+            "name": "Wasp",
+            "hp": 110,
+            "atk": 84,
+            "x": 67,
+            "y": 20,
+            "nextAttackAt": 27920.38000003973,
+            "distance": 3,
+            "los": true
+          },
+          {
+            "name": "Bat",
+            "hp": 200,
+            "atk": 107,
+            "x": 69,
+            "y": 24,
+            "nextAttackAt": 27816.060000039186,
+            "distance": 7,
+            "los": true
+          }
+        ],
+        "hazards": [
+          {
+            "x": 65,
+            "y": 17,
+            "type": "spikes",
+            "revealed": true,
+            "triggered": true,
+            "stage": "idle",
+            "offset": 1.2647215411998332,
+            "nextDamageAt": 0,
+            "impactAt": null
+          }
+        ],
+        "messages": [
+          "Skeleton slain! +1096 XP +171 gold",
+          "You shoot Skeleton with your Bow.",
+          "You shoot Wasp with your Bow.",
+          "You shoot Wasp with your Bow.",
+          "You shoot Wasp with your Bow."
+        ]
+      },
+      "after": {
+        "depth": 96,
+        "hp": 195,
+        "maxHp": 320,
+        "potions": 363,
+        "activeTime": 27920.460000039737,
+        "position": [
+          65,
+          17
+        ],
+        "gameOver": false,
+        "pause": null,
+        "boss": null,
+        "bossDistance": null,
+        "bossVisible": false,
+        "nearby": [
+          {
+            "name": "Bat",
+            "hp": 200,
+            "atk": 107,
+            "x": 66,
+            "y": 22,
+            "nextAttackAt": 27816.060000039186,
+            "distance": 5,
+            "los": true
+          },
+          {
+            "name": "Wasp",
+            "hp": 110,
+            "atk": 84,
+            "x": 67,
+            "y": 20,
+            "nextAttackAt": 27921.260000039736,
+            "distance": 3,
+            "los": true
+          },
+          {
+            "name": "Bat",
+            "hp": 200,
+            "atk": 107,
+            "x": 69,
+            "y": 24,
+            "nextAttackAt": 27816.060000039186,
+            "distance": 7,
+            "los": true
+          }
+        ],
+        "hazards": [
+          {
+            "x": 65,
+            "y": 17,
+            "type": "spikes",
+            "revealed": true,
+            "triggered": true,
+            "stage": "idle",
+            "offset": 1.2647215411998332,
+            "nextDamageAt": 0,
+            "impactAt": null
+          }
+        ],
+        "messages": [
+          "You shoot Skeleton with your Bow.",
+          "You shoot Wasp with your Bow.",
+          "You shoot Wasp with your Bow.",
+          "You shoot Wasp with your Bow.",
+          "Wasp shoots you with a stinger for 84!"
+        ]
+      }
+    },
+    {
+      "clock": 3219260,
+      "before": {
+        "depth": 96,
+        "hp": 189,
+        "maxHp": 320,
+        "potions": 359,
+        "activeTime": 27941.58000003985,
+        "position": [
+          89,
+          11
+        ],
+        "gameOver": false,
+        "pause": null,
+        "boss": null,
+        "bossDistance": null,
+        "bossVisible": false,
+        "nearby": [],
+        "hazards": [
+          {
+            "x": 89,
+            "y": 11,
+            "type": "rocks",
+            "revealed": true,
+            "triggered": true,
+            "stage": "warning",
+            "offset": 5.020338218193501,
+            "nextDamageAt": 0,
+            "impactAt": 171.15999999999923
+          }
+        ],
+        "messages": [
+          "The flames burn you!",
+          "Golem: “The floor warned you. I admired your commitment.”",
+          "You drink a potion. +116 HP",
+          "The flames burn you!",
+          "Dust and falling stones! Move off the cracked tile!"
+        ]
+      },
+      "after": {
+        "depth": 96,
+        "hp": 0,
+        "maxHp": 320,
+        "potions": 359,
+        "activeTime": 27941.80000003985,
+        "position": [
+          89,
+          11
+        ],
+        "gameOver": true,
+        "pause": null,
+        "boss": null,
+        "bossDistance": null,
+        "bossVisible": false,
+        "nearby": [],
+        "hazards": [
+          {
+            "x": 89,
+            "y": 11,
+            "type": "rocks",
+            "revealed": true,
+            "triggered": true,
+            "stage": "spent",
+            "offset": 5.020338218193501,
+            "nextDamageAt": 0,
+            "impactAt": 171.15999999999923
+          }
+        ],
+        "messages": [
+          "Golem: “The floor warned you. I admired your commitment.”",
+          "You drink a potion. +116 HP",
+          "The flames burn you!",
+          "Dust and falling stones! Move off the cracked tile!",
+          "Falling rocks strike you!"
+        ]
+      }
+    }
+  ],
+  "fatal": {
+    "clock": 3219260,
+    "before": {
+      "depth": 96,
+      "hp": 189,
+      "maxHp": 320,
+      "potions": 359,
+      "activeTime": 27941.58000003985,
+      "position": [
+        89,
+        11
+      ],
+      "gameOver": false,
+      "pause": null,
+      "boss": null,
+      "bossDistance": null,
+      "bossVisible": false,
+      "nearby": [],
+      "hazards": [
+        {
+          "x": 89,
+          "y": 11,
+          "type": "rocks",
+          "revealed": true,
+          "triggered": true,
+          "stage": "warning",
+          "offset": 5.020338218193501,
+          "nextDamageAt": 0,
+          "impactAt": 171.15999999999923
+        }
+      ],
+      "messages": [
+        "The flames burn you!",
+        "Golem: “The floor warned you. I admired your commitment.”",
+        "You drink a potion. +116 HP",
+        "The flames burn you!",
+        "Dust and falling stones! Move off the cracked tile!"
+      ]
+    },
+    "after": {
+      "depth": 96,
+      "hp": 0,
+      "maxHp": 320,
+      "potions": 359,
+      "activeTime": 27941.80000003985,
+      "position": [
+        89,
+        11
+      ],
+      "gameOver": true,
+      "pause": null,
+      "boss": null,
+      "bossDistance": null,
+      "bossVisible": false,
+      "nearby": [],
+      "hazards": [
+        {
+          "x": 89,
+          "y": 11,
+          "type": "rocks",
+          "revealed": true,
+          "triggered": true,
+          "stage": "spent",
+          "offset": 5.020338218193501,
+          "nextDamageAt": 0,
+          "impactAt": 171.15999999999923
+        }
+      ],
+      "messages": [
+        "Golem: “The floor warned you. I admired your commitment.”",
+        "You drink a potion. +116 HP",
+        "The flames burn you!",
+        "Dust and falling stones! Move off the cracked tile!",
+        "Falling rocks strike you!"
+      ]
+    }
+  },
+  "final": {
+    "depth": 96,
+    "hp": 0,
+    "maxHp": 320,
+    "potions": 359,
+    "activeTime": 27941.80000003985,
+    "position": [
+      89,
+      11
+    ],
+    "gameOver": true,
+    "pause": null,
+    "boss": null,
+    "bossDistance": null,
+    "bossVisible": false,
+    "nearby": [],
+    "hazards": [
+      {
+        "x": 89,
+        "y": 11,
+        "type": "rocks",
+        "revealed": true,
+        "triggered": true,
+        "stage": "spent",
+        "offset": 5.020338218193501,
+        "nextDamageAt": 0,
+        "impactAt": 171.15999999999923
+      }
+    ],
+    "messages": [
+      "Golem: “The floor warned you. I admired your commitment.”",
+      "You drink a potion. +116 HP",
+      "The flames burn you!",
+      "Dust and falling stones! Move off the cracked tile!",
+      "Falling rocks strike you!"
+    ]
+  },
+  "scope": "Same source/receiver seed and recorded input interval/ordinary trace with full220ms ticks; observers only read positions/visibility after decisions. Observer captures the fatal tick HP/logs/visibility; diagnose burst against existing eligibility/formulas, without a fairness claim. No runtime rule change or human fairness claim.",
+  "nativeGR09": "unverified"
+}

@@ -1,0 +1,35 @@
+✔ Earned revised60 saves preserve fifty-nine keys throne history eight defeats and exact public state (14443.086583ms)
+✔ Earned revised King guard rows round trip and real-key throne victory collapses guards once (4035.010125ms)
+✖ Earned revised Wizard resists paid spells and Barrier control while real Bow keys defeat him (912.138958ms)
+✔ Earned revised King Wizard permanent victories keep missing keys costs and unique rewards on portal return (5001.7815ms)
+ℹ tests 4
+ℹ suites 0
+ℹ pass 3
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 24512.186291
+
+✖ failing tests:
+
+test at tests/game.test.cjs:6504:1
+✖ Earned revised Wizard resists paid spells and Barrier control while real Bow keys defeat him (912.138958ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  false !== true
+  
+      at TestContext.<anonymous> (/Users/vadamec/workspace/ai_tmp/opencode_testing/tests/game.test.cjs:6505:129)
+      at Test.runInAsyncScope (node:async_hooks:226:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }

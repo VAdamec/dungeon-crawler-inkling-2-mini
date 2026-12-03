@@ -1,0 +1,58 @@
+{
+  "date": "2026-12-03",
+  "buildId": "human-alpha-revised-2026-12-03-26fde3c9d007",
+  "archiveSha256": "c989ad00553a2ca86c57eb812daed9bd37991bb9e6a3aa05fad093f8298f96d5",
+  "archiveBytes": 9525313,
+  "saves": 13,
+  "scenarios": 8,
+  "originalPack": {
+    "allFilesUnchanged": true,
+    "fileCount": 21,
+    "scopeSnapshot": "scope-before.json"
+  },
+  "runtimeAndTestsUnchanged": {
+    "index.html": "5174248226ee68de12f87349bcbb0fa6cf63359b27a0897738ffdd1f7d963b1d",
+    "style.css": "cbf783c746123000e580ddfe23b613120322e8cdd5607b8243cd84e3c8e552e6",
+    "js/art-runtime.js": "7b22dc5901378ced18c29474301647275e083359b336c3ef384627aaa75e28ef",
+    "js/sprites.js": "023f543e4bdd8a849d25b7e0a83f3f34b87479be3566c6e67f7254f8114eac86",
+    "js/game.js": "7cae6742ba953d8dfb2081bd8dc623b6d7f9ce952f356a1d4f5accbb71aca048",
+    "tests/game.test.cjs": "1da5e0a12021cec27dca568d3ca97fa6a1c671d86c3def9e024ccf2f82f93313"
+  },
+  "gitObservation": {
+    "baselineStagedPatchBytes": 302680279,
+    "currentStagedPatchBytes": 0,
+    "baselineSha256": "6bc21eafd813788bee777761e7b1b3c77345c409837bc8b474660997fa8b8d4f",
+    "currentSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "indexUnchanged": false,
+    "agentIndexOrCommitWrites": false,
+    "note": "Pre-existing staging was cleared outside this task tool actions. No staging/commit commands run; current state left intact.",
+    "observedHead": "3841547 2026-12-03T07:35:09+01:00 New bosses and bug fixing"
+  },
+  "packageCheck": "package-check.json",
+  "determinism": "determinism-check.json",
+  "publicSaves": "save-check.json",
+  "browser": "browser-check.json",
+  "preparationSyntax": "Python AST/node --check pass",
+  "historicalGameSuite": {
+    "passed": 385,
+    "rerunForPackaging": false,
+    "matchingSourceHashes": true,
+    "report": "docs/reviews/2026-12-03-earned-early/game-tests.txt"
+  },
+  "historicalArtTests": {
+    "passed": 33,
+    "rerunForPackaging": false
+  },
+  "humanAcceptance": "not executed; preparation only",
+  "remaining": [
+    "Human scenario forms/fairness/onboarding/early economy",
+    "Native file:// and OS chooser",
+    "Current second engine and physical devices",
+    "Listening/final subjective visuals",
+    "Later/full revised earned and human100-floor campaign",
+    "Native GR-09 background/minimize: UNVERIFIED"
+  ],
+  "nativeGR09": "unverified",
+  "runtimeChanges": false,
+  "agentCommitsOrPublishing": false
+}

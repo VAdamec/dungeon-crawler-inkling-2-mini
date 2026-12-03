@@ -1,0 +1,59 @@
+{
+  "observerFixes": [
+    "town area guard before dereferencing dungeon stairs",
+    "unique repeat-visit checkpoint filenames"
+  ],
+  "noControllerOrRuntimeChange": true,
+  "rows": [
+    {
+      "original": "20261203-arrival-61.json.gz",
+      "originalGzipSha256": "1643321e520d1b6996262a8ff806836820078cb46193178d452e2a0b1c3c786b",
+      "byteIdenticalRecapture": [
+        "20261203-baseline-arrival-61.json.gz"
+      ]
+    },
+    {
+      "original": "20261203-arrival-70.json.gz",
+      "originalGzipSha256": "94d8026398959dcad0c76b90bfc19817b06dd7cb84d4b549beef0a48a6b160c0",
+      "byteIdenticalRecapture": [
+        "20261203-baseline-arrival-70.json.gz"
+      ]
+    },
+    {
+      "original": "20261203-arrival-74.json.gz",
+      "originalGzipSha256": "e92cf6e3df4b9bea90e80990697f09e5111a253a972f87bb0693390c77dbf477",
+      "byteIdenticalRecapture": [
+        "20261203-baseline-arrival-74.json.gz"
+      ]
+    },
+    {
+      "original": "20261203-arrival-75.json.gz",
+      "originalGzipSha256": "0cbd623963ecc3d3dd16f8127e96cceb09a98044187d6c5f9fa8289d71232676",
+      "byteIdenticalRecapture": [
+        "20261203-baseline-arrival-75.json.gz"
+      ]
+    },
+    {
+      "original": "20261203-arrival-78.json.gz",
+      "originalGzipSha256": "642bd8d4281a624be2bd69173df9122d19ec248de17bcc1ada0074ba836704ac",
+      "byteIdenticalRecapture": [
+        "20261203-baseline-arrival-78-visit3.json.gz"
+      ]
+    },
+    {
+      "original": "20261203-arrival-79.json.gz",
+      "originalGzipSha256": "0f7656d43bbf508a6f11908a7ca9a5aad17c7837524c17ab6cce1324ad2e0395",
+      "byteIdenticalRecapture": [
+        "20261203-baseline-arrival-79.json.gz"
+      ]
+    },
+    {
+      "original": "20261203-start.json.gz",
+      "originalGzipSha256": "1643321e520d1b6996262a8ff806836820078cb46193178d452e2a0b1c3c786b",
+      "byteIdenticalRecapture": [
+        "20261203-baseline-start.json.gz"
+      ]
+    }
+  ],
+  "nativeGR09": "unverified"
+}

@@ -1,0 +1,102 @@
+{
+  "rows": [
+    {
+      "tag": "42-spacing",
+      "kind": "golem",
+      "depth": 80,
+      "mobile": false,
+      "source": "42-spacing-golem-first-sight.json.gz",
+      "start": {
+        "profile": "milestones-20-v2",
+        "hp": 178,
+        "maxHp": 310,
+        "mp": 112,
+        "potions": 425,
+        "scrolls": 27,
+        "level": 24,
+        "depth": 80,
+        "area": "dungeon",
+        "gold": 258533,
+        "kills": 2895,
+        "activeTime": 24741.783000022922,
+        "bossHp": 1886,
+        "bossDefeated": false,
+        "gameOver": false,
+        "position": [
+          73,
+          49
+        ],
+        "pause": null,
+        "messages": [
+          "Dark Wizard: “I died to one of those once. You are doing fine.”",
+          "You drink a potion. +129 HP",
+          "Hidden spikes pierce your boots!",
+          "Potion stored! Press H to drink.",
+          "Potion stored! Press H to drink."
+        ]
+      },
+      "final": {
+        "profile": "milestones-20-v2",
+        "hp": 310,
+        "maxHp": 310,
+        "mp": 5,
+        "potions": 420,
+        "scrolls": 27,
+        "level": 24,
+        "depth": 80,
+        "area": "dungeon",
+        "gold": 262307,
+        "kills": 2897,
+        "activeTime": 24814.04600002328,
+        "bossHp": -39,
+        "bossDefeated": true,
+        "gameOver": false,
+        "position": [
+          75,
+          44
+        ],
+        "pause": null,
+        "messages": [
+          "Golem is now available at the companion board.",
+          "Golem agrees to join you as a tiny, reluctant companion.",
+          "Golem: “I was much taller before our little arrangement.”",
+          "Golem slain! +4773 XP +3631 gold. Golem is defeated! The stairs are unlocked!",
+          "You shoot Golem with your Bow."
+        ]
+      },
+      "actions": 356,
+      "outcome": "win",
+      "wallSeconds": 73.213,
+      "actualInterval220ms": true,
+      "clockRngOrRafOverrides": false,
+      "download": "42-spacing-golem-browser-after.json.gz"
+    }
+  ],
+  "errors": [],
+  "external": [],
+  "browser": "158.0.8127.91",
+  "runtime": [
+    {
+      "file": "index.html",
+      "sha256": "5174248226ee68de12f87349bcbb0fa6cf63359b27a0897738ffdd1f7d963b1d"
+    },
+    {
+      "file": "style.css",
+      "sha256": "cbf783c746123000e580ddfe23b613120322e8cdd5607b8243cd84e3c8e552e6"
+    },
+    {
+      "file": "js/art-runtime.js",
+      "sha256": "7b22dc5901378ced18c29474301647275e083359b336c3ef384627aaa75e28ef"
+    },
+    {
+      "file": "js/sprites.js",
+      "sha256": "023f543e4bdd8a849d25b7e0a83f3f34b87479be3566c6e67f7254f8114eac86"
+    },
+    {
+      "file": "js/game.js",
+      "sha256": "7cae6742ba953d8dfb2081bd8dc623b6d7f9ce952f356a1d4f5accbb71aca048"
+    }
+  ],
+  "nativeGR09": "unverified",
+  "scope": "Real-time keyboard/health dialogs and native220ms timers/rAF, earned public FileReader imports and save downloads, original positions/stats/resources. Informed controller uses visible combined threats/logged damage and pursues only last visible boss. Exact relocated five-file loopback/offline after bootstrap/storage disabled; desktop/touch-emulated viewports, keyboard input. Not browser replay of61–80, native file URL/OS chooser/physical input/listening or human fairness."
+}

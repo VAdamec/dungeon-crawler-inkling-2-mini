@@ -6428,3 +6428,171 @@ test('Earned revised paid spell cooldown Scroll recovery and permanent defeats s
     assert.equal(s2Load(g,revisedEarnedSave(label+'-defeated')),true);const earned=g.json('[state.gold,state.kills,state.player.xp,state.player.lvl,state.unlockedCompanions]');g.run(`enterFloor(1,false);enterFloor(${depth},false);clearBossIntro()`);assert.equal(g.run('state.boss'),null);assert.deepEqual(g.json('[state.gold,state.kills,state.player.xp,state.player.lvl,state.unlockedCompanions]'),earned);assert.equal(g.run('state.monsters.some(m=>m.isBoss)'),false);
   }
 });
+
+function revisedMedusaSave(label,tag='42') {
+  return JSON.parse(require('node:zlib').gunzipSync(fs.readFileSync(path.join(__dirname,`../docs/reviews/2026-12-03-revised-medusa/${tag}-${label}.json.gz`))));
+}
+
+test('Earned revised40 saves preserve thirty-nine keys revised earlier bosses and exact public state',()=>{
+  const g=activationGame(42,true,'town',true);
+  for(const tag of ['42','713','20261203','713-key-first','42-key-first-cart-aware']){
+    const dto=revisedMedusaSave('medusa-defeated',tag),original=structuredClone(dto);assert.equal(s2Load(g,dto),true);assert.deepEqual(saveFixture(g).run,dto.run);assert.deepEqual(dto,original);
+    assert.equal(g.run('state.campaignId'),'milestones-20-v2');assert.equal(g.run('state.depth'),40);assert.equal(g.run('state.bossDefeated'),true);assert.equal(g.run('state.godMode'),false);
+    for(let depth=1;depth<40;depth++){assert.equal(g.run(`state.floors[${depth}].floorKey.collected`),true);assert.equal(g.run(`state.floors[${depth}].descentRewarded`),true);}
+    for(const depth of [10,15,20,25,30,40])assert.equal(g.run(`state.floors[${depth}].bossDefeated`),true);
+    for(let depth=1;depth<10;depth++)assert.equal(g.run(`state.floors[${depth}].monsterSpawns.some(m=>m.isBoss)||state.floors[${depth}].rooms.some(r=>r.isArena)`),false);
+    for(const id of ['hydra','cook','mimic','bartender','boar','medusa'])assert.equal(g.run(`state.unlockedCompanions.filter(x=>x==='${id}').length`),1);
+    g.run('openHelp();closeHelp()');assert.deepEqual(saveFixture(g).run,dto.run);
+  }
+});
+
+test('Earned revised Boar and Medusa real-key AI fights preserve physical resistance and paid magic',()=>{
+  const controller=fs.readFileSync(path.join(__dirname,'../docs/reviews/2026-12-03-revised-medusa/controller.js'),'utf8');
+  for(const [kind,depth]of [['boar',30],['medusa',40]]){
+    const g=revisedEarnedReceiver(revisedMedusaSave(kind+'-first-sight'),42);g.run('canvas.focus()');assert.equal(g.run('nearestVisibleTarget(3)===state.boss'),true);const hp=g.run('state.boss.hp'),mp=g.run('state.player.mp');g.key('e');
+    if(kind==='medusa'){assert.equal(g.run('state.boss.hp'),hp,'earned Medusa resists a real arrow');g.key('v');assert.equal(g.run('state.player.mp'),mp-10);assert.ok(g.run('state.boss.hp')<hp);const hit=g.run('state.boss.hp');g.key('v');assert.equal(g.run('state.player.mp'),mp-10);assert.equal(g.run('state.boss.hp'),hit,'paid cooldown prevents a second hit');}
+    else{assert.ok(g.run('state.boss.hp')<hp,'earned Boar accepts arrows');assert.equal(g.run('state.player.mp'),mp);}
+    g.run(controller);g.run('natural.focusBoss=true;var revised40Date=Date;var revised40Clock=0;Date=class extends revised40Date{static now(){return revised40Clock}};state.lastTick=0');let nextTick=220;
+    for(let step=0;step<600&&!g.run('state.bossDefeated||state.gameOver');step++){
+      const clock=step*200;while(nextTick<=clock){g.run('revised40Clock='+nextTick+';enemyTick()');nextTick+=220;}g.run('revised40Clock='+clock);if(g.run('state.bossDefeated||state.gameOver'))break;
+      const a=g.json('natural.decide()');assert.ok(a);if(a.kind==='key'){if(!g.run('state.pause||state.trade||state.helpOpen'))g.run('canvas.focus()');g.key(a.key);}else assert.equal(a.kind,'wait');
+    }
+    assert.equal(g.run('state.gameOver'),false,kind);assert.equal(g.run('state.bossDefeated'),true,kind);assert.equal(g.run('state.depth'),depth);if(g.run('!!state.bossDefeat'))g.key('Escape');const won=saveFixture(g);assert.equal(s2Load(g,won),true);assert.deepEqual(saveFixture(g),won);
+  }
+});
+
+test('Earned revised Medusa costs and permanent Boar Medusa defeats preserve missing keys through travel and reload',()=>{
+  const g=revisedEarnedReceiver(revisedMedusaSave('medusa-first-sight'));g.run('canvas.focus()');const mp=g.run('state.player.mp'),scrolls=g.run('state.townScrolls');g.key('v');assert.equal(g.run('state.player.mp'),mp-10);const before=g.json('[state.gold,state.kills,state.inventory,state.equipment,state.activeTime,state.spellReadyAt]');g.key('j');assert.equal(g.run('state.area'),'town');assert.equal(g.run('state.player.mp'),mp-10);g.key('j');g.key('Escape');assert.equal(g.run('state.depth'),40);assert.equal(g.run('state.boss.hp===state.boss.maxHp'),true);assert.equal(g.run('state.bossDefeated'),false);assert.equal(g.run('state.townScrolls'),scrolls-1);assert.deepEqual(g.json('[state.gold,state.kills,state.inventory,state.equipment,state.activeTime,state.spellReadyAt]'),before);assert.equal(g.run('state.player.mp'),mp-10);const returned=saveFixture(g);assert.equal(s2Load(g,returned),true);assert.deepEqual(saveFixture(g),returned);
+  for(const [kind,depth,tag]of [['boar',30,'42'],['medusa',40,'713-key-first']]){
+    const dto=revisedMedusaSave(kind+'-defeated',tag);assert.equal(s2Load(g,dto),true);if(kind==='medusa')assert.equal(g.run('state.floorKey.collected'),false,'natural Medusa victory does not invent the uncollected40 key');
+    const once=g.json('[state.gold,state.kills,state.player.xp,state.inventory,state.equipment,state.floorKey,state.unlockedCompanions]'),scrolls=g.run('state.townScrolls');g.run('canvas.focus()');g.key('j');assert.equal(g.run('state.area'),'town');g.key('j');assert.equal(g.run('state.depth'),depth);assert.equal(g.run('state.boss'),null);assert.equal(g.run('state.bossDefeated'),true);assert.equal(g.run('state.townScrolls'),scrolls-1);assert.deepEqual(g.json('[state.gold,state.kills,state.player.xp,state.inventory,state.equipment,state.floorKey,state.unlockedCompanions]'),once);assert.equal(s2Load(g,saveFixture(g)),true);assert.deepEqual(g.json('[state.gold,state.kills,state.player.xp,state.inventory,state.equipment,state.floorKey,state.unlockedCompanions]'),once);
+  }
+});
+
+function revisedWizardSave(label,tag='42') {
+  return JSON.parse(require('node:zlib').gunzipSync(fs.readFileSync(path.join(__dirname,`../docs/reviews/2026-12-03-revised-wizard/${tag}-${label}.json.gz`))));
+}
+function earnedFullHealth(g){
+  g.run('canvas.focus()');for(let i=0;i<8&&g.run('state.player.hp<state.player.maxHp');i++)g.key('h');if(g.run('!!state.pause'))g.key('c');assert.equal(g.run('state.gameOver'),false);assert.equal(g.run('state.player.hp'),g.run('state.player.maxHp'));
+}
+function revisedWizardFight(g){
+  g.run(fs.readFileSync(path.join(__dirname,'../docs/reviews/2026-12-03-revised-wizard/controller-informed.js'),'utf8'));g.run('natural.focusBoss=true;natural.physicalOnly=true;var revised60Date=Date;var revised60Clock=0;Date=class extends revised60Date{static now(){return revised60Clock}};state.lastTick=0');let nextTick=220;const keys=[];
+  for(let step=0;step<900&&!g.run('state.bossDefeated||state.gameOver');step++){
+    const clock=step*200;while(nextTick<=clock){g.run('revised60Clock='+nextTick+';enemyTick()');nextTick+=220;}g.run('revised60Clock='+clock);if(g.run('state.bossDefeated||state.gameOver'))break;
+    const a=g.json('natural.decide()');assert.ok(a);if(a.kind==='key'){if(!g.run('state.pause||state.trade||state.helpOpen'))g.run('canvas.focus()');g.key(a.key);keys.push(a.key.toLowerCase());}else assert.equal(a.kind,'wait');
+  }
+  assert.equal(g.run('state.gameOver'),false);assert.equal(g.run('state.bossDefeated'),true);return keys;
+}
+
+test('Earned revised60 saves preserve fifty-nine keys throne history eight defeats and exact public state',()=>{
+  const g=activationGame(42,true,'town',true);
+  for(const tag of ['42','713','20261203','42-key-first-cart-aware','713-key-first-informed']){
+    const dto=revisedWizardSave('wizard-defeated',tag),original=structuredClone(dto);assert.equal(s2Load(g,dto),true);assert.deepEqual(saveFixture(g).run,dto.run);assert.deepEqual(dto,original);
+    assert.equal(g.run('state.campaignId'),'milestones-20-v2');assert.equal(g.run('state.depth'),60);assert.equal(g.run('state.bossDefeated'),true);assert.equal(g.run('state.godMode'),false);
+    for(let d=1;d<60;d++){assert.equal(g.run(`state.floors[${d}].floorKey.collected`),true);assert.equal(g.run(`state.floors[${d}].descentRewarded`),true);}
+    for(const d of [10,15,20,25,30,40,50,60])assert.equal(g.run(`state.floors[${d}].bossDefeated`),true);
+    assert.equal(g.run('state.floors[50].rooms.some(r=>r.isThroneRoom&&r.w===24&&r.h===18)'),true);assert.equal(g.run('state.floors[50].props.some(p=>p.sprite==="throne")'),true);assert.equal(g.run('state.unlockedCompanions.filter(x=>x==="skeletonKing").length'),1);assert.equal(g.run('state.unlockedCompanions.filter(x=>x==="wizard").length'),1);
+    g.run('openHelp();closeHelp()');assert.deepEqual(saveFixture(g).run,dto.run);
+  }
+});
+
+test('Earned revised King guard rows round trip and real-key throne victory collapses guards once',()=>{
+  const dto=revisedWizardSave('king-first-sight'),g=revisedEarnedReceiver(dto,42);assert.equal(g.run('state.monsters.some(m=>m.isGuard&&m.hp>0)'),true);assert.equal(g.run('state.monsterSpawns.some(m=>m.isGuard)'),false,'audited current guard rows remain separate from revisit templates');assert.deepEqual(saveFixture(g).run,dto.run);
+  const before=g.json('[state.gold,state.kills]');revisedWizardFight(g);assert.equal(g.run('state.depth'),50);assert.equal(g.run('state.bossDefeat.kind'),'skeletonKing');assert.equal(g.run('state.monsters.some(m=>m.isGuard&&m.hp>0)'),false);assert.equal(g.run('state.unlockedCompanions.filter(x=>x==="skeletonKing").length'),1);assert.ok(g.run('state.gold')>before[0]);assert.ok(g.run('state.kills')>before[1]);g.key('Escape');const won=saveFixture(g);assert.equal(s2Load(g,won),true);assert.deepEqual(saveFixture(g),won);
+});
+
+test('Earned revised Wizard resists paid spells and Barrier control while real Bow keys defeat him',()=>{
+  const g=revisedEarnedReceiver(revisedWizardSave('wizard-first-sight','713-key-first-informed'),42);earnedFullHealth(g);
+  // First sight can be outside spell range or behind another eligible target.
+  // Approach through ordinary inputs rather than moving the saved actor directly.
+  g.run(fs.readFileSync(path.join(__dirname,'../docs/reviews/2026-12-03-revised-wizard/controller-informed.js'),'utf8'));g.run('window.knownWizard={x:state.boss.x,y:state.boss.y}');
+  for(let i=0;i<40&&!g.run('nearestVisibleTarget(3)===state.boss');i++){
+    if(g.run('natural.distance(state.player,window.knownWizard)<=3&&hasLineOfSight(state.player.x,state.player.y,window.knownWizard.x,window.knownWizard.y)'))g.key('e');
+    else{const a=g.json('natural.navigate(t=>natural.distance(t,window.knownWizard)<=3&&hasLineOfSight(t.x,t.y,window.knownWizard.x,window.knownWizard.y),"observed Wizard approach")');assert.ok(a);g.key(a.key);}
+    earnedFullHealth(g);
+  }
+  assert.equal(g.run('nearestVisibleTarget(3)===state.boss'),true);const hp=g.run('state.boss.hp'),mp=g.run('state.player.mp');g.key('f');assert.equal(g.run('state.boss.hp'),hp);assert.equal(g.run('state.player.mp'),mp-8);earnedFullHealth(g);
+  const pose=g.json('[state.boss.x,state.boss.y,state.boss.hp]');g.key('z');assert.deepEqual(g.json('[state.boss.x,state.boss.y,state.boss.hp]'),pose);assert.equal(g.run('state.player.mp'),mp-22);g.key('z');assert.equal(g.run('state.player.mp'),mp-22,'Barrier cooldown cannot charge twice');g.key('v');assert.equal(g.run('state.boss.hp'),hp);assert.equal(g.run('state.player.mp'),mp-32);earnedFullHealth(g);
+  const arrowHp=g.run('state.boss.hp');g.key('e');assert.ok(g.run('state.boss.hp')<arrowHp);const keys=revisedWizardFight(g);assert.equal(keys.some(k=>['f','v','z'].includes(k)),false,'physical route does not use offensive magic');assert.equal(g.run('state.depth'),60);g.key('Escape');const won=saveFixture(g);assert.equal(s2Load(g,won),true);assert.deepEqual(saveFixture(g),won);
+});
+
+test('Earned revised King Wizard permanent victories keep missing keys costs and unique rewards on portal return',()=>{
+  const g=activationGame(42,true,'town',true);g.run('render=(preserve=false)=>{if(!preserve&&!state.loadSession){freezePlayerStats();checkHealth();}renderPause();};playSound=()=>{}');
+  for(const [kind,depth,tag]of [['king',50,'42'],['wizard',60,'713-key-first-informed']]){
+    const dto=revisedWizardSave(kind+'-defeated',tag);assert.equal(s2Load(g,dto),true);if(kind==='wizard')assert.equal(g.run('state.floorKey.collected'),false,'natural Wizard victory preceded its key');const before=g.json('[state.gold,state.kills,state.player.xp,state.inventory,state.equipment,state.floorKey,state.unlockedCompanions]'),scrolls=g.run('state.townScrolls');g.run('canvas.focus()');g.key('j');assert.equal(g.run('state.area'),'town');g.key('j');assert.equal(g.run('state.depth'),depth);assert.equal(g.run('state.boss'),null);assert.equal(g.run('state.monsters.some(m=>(m.isBoss||m.isGuard)&&m.hp>0)'),false);assert.equal(g.run('state.townScrolls'),scrolls-1);assert.deepEqual(g.json('[state.gold,state.kills,state.player.xp,state.inventory,state.equipment,state.floorKey,state.unlockedCompanions]'),before);assert.equal(s2Load(g,saveFixture(g)),true);assert.deepEqual(g.json('[state.gold,state.kills,state.player.xp,state.inventory,state.equipment,state.floorKey,state.unlockedCompanions]'),before);
+  }
+});
+
+function revisedGolemSave(label,tag='42') {
+  return JSON.parse(require('node:zlib').gunzipSync(fs.readFileSync(path.join(__dirname,`../docs/reviews/2026-12-03-revised-golem/${tag}-${label}.json.gz`))));
+}
+
+test('Earned revised80 saves preserve seventy-nine keys all revised bosses arena and exact public state',()=>{
+  const g=activationGame(42,true,'town',true);
+  for(const tag of ['42','713-key-first-informed','42-spacing']){
+    const dto=revisedGolemSave('golem-defeated',tag),original=structuredClone(dto);assert.equal(s2Load(g,dto),true);assert.deepEqual(saveFixture(g).run,dto.run);assert.deepEqual(dto,original);
+    assert.equal(g.run('state.campaignId'),'milestones-20-v2');assert.equal(g.run('state.depth'),80);assert.equal(g.run('state.bossDefeated'),true);assert.equal(g.run('state.godMode'),false);
+    for(let d=1;d<80;d++){assert.equal(g.run(`state.floors[${d}].floorKey.collected`),true);assert.equal(g.run(`state.floors[${d}].descentRewarded`),true);}
+    for(const d of [10,15,20,25,30,40,50,60,80])assert.equal(g.run(`state.floors[${d}].bossDefeated`),true);
+    for(let d=1;d<10;d++)assert.equal(g.run(`state.floors[${d}].monsterSpawns.some(m=>m.isBoss)||state.floors[${d}].rooms.some(r=>r.isArena)`),false);
+    assert.equal(g.run('state.rooms.some(r=>r.isArena&&r.w===22&&r.h===18)'),true);assert.equal(g.run('state.unlockedCompanions.filter(x=>x==="golem").length'),1);assert.equal(g.run('state.companion.id'),'golem');
+    g.run('openHelp();closeHelp()');assert.deepEqual(saveFixture(g).run,dto.run);
+  }
+});
+
+test('Earned revised Golem Bow and paid Barrier preserve range cooldown living reset and full ticking victory',()=>{
+  const g=revisedEarnedReceiver(revisedGolemSave('golem-first-sight'),42);g.run('canvas.focus()');assert.equal(g.run('nearestVisibleTarget(3)===state.boss'),true);const hp=g.run('state.player.hp'),mp=g.run('state.player.mp'),bossHp=g.run('state.boss.hp'),nextAttack=g.run('state.boss.nextAttackAt');g.key('e');assert.ok(g.run('state.boss.hp')<bossHp);assert.equal(g.run('state.player.hp'),hp);assert.equal(g.run('state.boss.nextAttackAt'),nextAttack,'distance-two Golem cannot retaliate with remote melee');
+  const shotHp=g.run('state.boss.hp');g.key('z');assert.equal(g.run('Math.max(Math.abs(state.boss.x-state.player.x),Math.abs(state.boss.y-state.player.y))'),5);assert.equal(g.run('state.boss.hp'),shotHp,'clear three-tile push causes no impact damage');assert.equal(g.run('state.player.hp'),hp);assert.equal(g.run('state.player.mp'),mp-14);const pushed=g.json('[state.boss.x,state.boss.y,state.spellReadyAt.magicBarrier]');g.key('z');assert.deepEqual(g.json('[state.boss.x,state.boss.y,state.spellReadyAt.magicBarrier]'),pushed);assert.equal(g.run('state.player.mp'),mp-14);const saved=saveFixture(g);assert.equal(s2Load(g,saved),true);assert.deepEqual(saveFixture(g),saved);
+  const scrolls=g.run('state.townScrolls');g.run('canvas.focus()');g.key('j');assert.equal(g.run('state.area'),'town');g.key('j');if(g.run('bossCinematicActive()'))g.key('Escape');assert.equal(g.run('state.depth'),80);assert.equal(g.run('state.boss.hp===state.boss.maxHp'),true);assert.equal(g.run('state.townScrolls'),scrolls-1);assert.equal(g.run('state.player.mp'),mp-14);assert.equal(g.run('state.spellReadyAt.magicBarrier'),pushed[2]);
+  // Separate public reload of the genuine first sight, normal keys and every AI tick.
+  assert.equal(s2Load(g,revisedGolemSave('golem-first-sight')),true);g.run(fs.readFileSync(path.join(__dirname,'../docs/reviews/2026-12-03-revised-golem/controller-spacing.js'),'utf8'));g.run('natural.focusBoss=true;var revised80Date=Date;var revised80Clock=0;Date=class extends revised80Date{static now(){return revised80Clock}};state.lastTick=0');let nextTick=220;const keys=[];
+  for(let step=0;step<1500&&!g.run('state.bossDefeated||state.gameOver');step++){
+    const clock=step*200;while(nextTick<=clock){g.run('revised80Clock='+nextTick+';enemyTick()');nextTick+=220;}g.run('revised80Clock='+clock);if(g.run('state.bossDefeated||state.gameOver'))break;
+    const a=g.json('natural.decide()');assert.ok(a);if(a.kind==='key'){if(!g.run('state.pause||state.trade||state.helpOpen'))g.run('canvas.focus()');g.key(a.key);keys.push(a.key.toLowerCase());}else assert.equal(a.kind,'wait');
+  }
+  assert.equal(g.run('state.gameOver'),false);assert.equal(g.run('state.bossDefeated'),true);assert.ok(keys.includes('z'));assert.ok(keys.includes('e'));assert.ok(g.run('state.player.mp')<mp);g.key('Escape');const won=saveFixture(g);assert.equal(s2Load(g,won),true);assert.deepEqual(saveFixture(g),won);
+});
+
+test('Earned revised Golem permanent defeat preserves missing key unique companion rewards and portal costs',()=>{
+  const g=revisedEarnedReceiver(revisedGolemSave('golem-defeated','713-key-first-informed'));assert.equal(g.run('state.floorKey.collected'),false,'earned victory does not invent key80');const before=g.json('[state.gold,state.kills,state.player.xp,state.inventory,state.equipment,state.floorKey,state.unlockedCompanions]'),scrolls=g.run('state.townScrolls');g.run('canvas.focus()');g.key('j');assert.equal(g.run('state.area'),'town');g.key('j');assert.equal(g.run('state.depth'),80);assert.equal(g.run('state.boss'),null);assert.equal(g.run('state.monsters.some(m=>m.isBoss&&m.hp>0)'),false);assert.equal(g.run('state.bossDefeated'),true);assert.equal(g.run('state.townScrolls'),scrolls-1);assert.deepEqual(g.json('[state.gold,state.kills,state.player.xp,state.inventory,state.equipment,state.floorKey,state.unlockedCompanions]'),before);const returned=saveFixture(g);assert.equal(s2Load(g,returned),true);assert.deepEqual(saveFixture(g),returned);assert.equal(g.run('state.unlockedCompanions.filter(x=>x==="golem").length'),1);
+});
+
+function revisedDragonSave(label,tag='42-safety95') {
+  return JSON.parse(require('node:zlib').gunzipSync(fs.readFileSync(path.join(__dirname,`../docs/reviews/2026-12-03-revised-dragon/${tag}-${label}.json.gz`))));
+}
+function revisedFinaleGame(){
+  const g=revisedEarnedReceiver(revisedDragonSave('before-rescue'),42);
+  g.run('var revisedEndingQueue=new Map(),revisedEndingId=0;window.requestAnimationFrame=requestAnimationFrame=fn=>{revisedEndingQueue.set(++revisedEndingId,fn);return revisedEndingId};window.cancelAnimationFrame=cancelAnimationFrame=id=>revisedEndingQueue.delete(id);var revisedEndingStep=t=>{const f=[...revisedEndingQueue.entries()][0];if(f){revisedEndingQueue.delete(f[0]);f[1](t)}};canvas.focus()');return g;
+}
+
+test('Earned revised100 exact saves preserve ninety-nine keys all ten revised bosses and living rescue boundary',()=>{
+  const g=activationGame(42,true,'town',true);
+  for(const tag of ['42-safety95','42-safety81']){
+    const dto=revisedDragonSave('before-rescue',tag),original=structuredClone(dto);assert.equal(s2Load(g,dto),true);assert.deepEqual(saveFixture(g).run,dto.run);assert.deepEqual(dto,original);
+    assert.equal(g.run('state.campaignId'),'milestones-20-v2');assert.equal(g.run('state.depth'),100);assert.equal(g.run('state.godMode'),false);assert.equal(g.run('state.bossDefeated'),true);assert.equal(g.run('state.floorKey'),null);assert.equal(g.run('state.princess.rescued'),false);assert.equal(g.run('state.ending'),null);assert.equal(g.run('state.won'),false);assert.equal(g.run('!!state.floors[101]'),false);
+    for(let d=1;d<100;d++){assert.equal(g.run(`state.floors[${d}].floorKey.collected`),true);assert.equal(g.run(`state.floors[${d}].descentRewarded`),true);}
+    for(const d of [10,15,20,25,30,40,50,60,80,100])assert.equal(g.run(`state.floors[${d}].bossDefeated`),true);
+    for(let d=1;d<10;d++)assert.equal(g.run(`state.floors[${d}].monsterSpawns.some(m=>m.isBoss)||state.floors[${d}].rooms.some(r=>r.isArena)`),false);
+    assert.equal(g.run('state.unlockedCompanions.filter(x=>x==="dragon").length'),1);g.run('openHelp();closeHelp()');assert.deepEqual(saveFixture(g).run,dto.run);
+  }
+});
+
+test('Earned revised Dragon ranged Bow and paid Barrier retain cooldown and living reset without remote melee',()=>{
+  const g=revisedEarnedReceiver(revisedDragonSave('dragon-first-sight'),42);g.run('canvas.focus()');assert.equal(g.run('nearestVisibleTarget(3)===state.boss'),true);const hp=g.run('state.player.hp'),mp=g.run('state.player.mp'),bossHp=g.run('state.boss.hp'),nextAttack=g.run('state.boss.nextAttackAt');g.key('e');assert.ok(g.run('state.boss.hp')<bossHp);assert.equal(g.run('state.player.hp'),hp);assert.equal(g.run('state.boss.nextAttackAt'),nextAttack);
+  const hit=g.run('state.boss.hp');g.key('z');assert.equal(g.run('Math.max(Math.abs(state.boss.x-state.player.x),Math.abs(state.boss.y-state.player.y))'),6);assert.equal(g.run('state.boss.hp'),hit);assert.equal(g.run('state.player.hp'),hp);assert.equal(g.run('state.player.mp'),mp-14);const pushed=g.json('[state.boss.x,state.boss.y,state.spellReadyAt.magicBarrier]');g.key('z');assert.deepEqual(g.json('[state.boss.x,state.boss.y,state.spellReadyAt.magicBarrier]'),pushed);assert.equal(g.run('state.player.mp'),mp-14);const paid=saveFixture(g);assert.equal(s2Load(g,paid),true);assert.deepEqual(saveFixture(g),paid);
+  const scrolls=g.run('state.townScrolls'),progress=g.json('[state.gold,state.kills,state.player.xp,state.inventory,state.equipment,state.activeTime]');g.run('canvas.focus()');g.key('j');assert.equal(g.run('state.area'),'town');g.key('j');if(g.run('bossCinematicActive()'))g.key('Escape');assert.equal(g.run('state.depth'),100);assert.equal(g.run('state.boss.hp'),2061);assert.equal(g.run('state.bossDefeated'),false);assert.equal(g.run('state.floorKey'),null);assert.equal(g.run('state.townScrolls'),scrolls-1);assert.equal(g.run('state.player.mp'),mp-14);assert.equal(g.run('state.spellReadyAt.magicBarrier'),pushed[2]);assert.deepEqual(g.json('[state.gold,state.kills,state.player.xp,state.inventory,state.equipment,state.activeTime]'),progress);
+});
+
+test('Earned revised princess awards once and actual finale frames heal escape and cry without simulation catch-up',()=>{
+  const g=revisedFinaleGame(),gold=g.run('state.gold'),time=g.run('state.activeTime'),kills=g.run('state.kills');g.key(' ');assert.equal(g.run('state.princess.rescued'),true);assert.equal(g.run('state.won'),true);assert.equal(g.run('state.gold'),gold+1040);assert.equal(g.run('state.ending.phase'),'reveal');assert.equal(g.run('state.companion'),null);assert.equal(g.run('document.getElementById("overlay").style.display'),'none');
+  const phases=new Set();for(let i=0;i<310;i++){g.run(`revisedEndingStep(${i*50});enemyTick()`);phases.add(g.run('state.ending.phase'));}
+  for(const p of ['reveal','heal','escape','sunset','done'])assert.ok(phases.has(p),p);assert.equal(g.run('state.ending.completed'),true);assert.equal(g.run('state.ending.events.size'),4);assert.equal(g.run('state.ending.dragon.hp'),g.run('state.ending.dragon.maxHp'));assert.equal(g.run('endingScene().hero.crying'),true);assert.match(g.run('endingCaption()'),/THE END/);
+  g.key(' ');g.key('Escape');g.run('revisedEndingStep(999999)');assert.equal(g.run('state.gold'),gold+1040);assert.equal(g.run('state.kills'),kills);assert.equal(g.run('state.activeTime'),time);assert.equal(g.run('!!state.floors[101]'),false);assert.equal(g.run('saveLoadAllowed()'),false);
+});
+
+test('Earned revised finale Help Skip mute restart and public reimport reject stale ending callbacks',()=>{
+  const g=revisedFinaleGame(),dto=revisedDragonSave('before-rescue');g.key(' ');g.run('revisedEndingStep(0);revisedEndingStep(50);window.oldRevisedEnding=state.ending');const gold=g.run('state.gold');g.key('?');const frozen=g.json('[state.ending.elapsed,state.gold,state.activeTime]');g.run('revisedEndingStep(10000);enemyTick()');assert.deepEqual(g.json('[state.ending.elapsed,state.gold,state.activeTime]'),frozen);
+  g.key('Escape');assert.equal(g.run('state.helpOpen'),false);assert.equal(g.run('state.ending.completed'),false);g.key('Escape');assert.equal(g.run('state.ending.completed'),true);assert.equal(g.run('state.gold'),gold);g.key('m');const audio=g.run('state.audio.enabled');g.key('r');assert.equal(g.run('state.area'),'town');assert.equal(g.run('state.depth'),1);assert.equal(g.run('state.ending'),null);assert.equal(g.run('state.campaignId'),'milestones-20-v2');assert.equal(g.run('state.audio.enabled'),audio);
+  const fresh=g.json('[state.player,state.gold,state.kills,state.depth,state.messages]');g.run('endingFrame(999999,window.oldRevisedEnding)');assert.deepEqual(g.json('[state.player,state.gold,state.kills,state.depth,state.messages]'),fresh);
+  assert.equal(s2Load(g,dto),true);g.run('canvas.focus()');g.key(' ');const current=g.json('[state.ending.elapsed,state.gold,state.activeTime]');g.run('endingFrame(9999999,window.oldRevisedEnding)');assert.deepEqual(g.json('[state.ending.elapsed,state.gold,state.activeTime]'),current);
+});

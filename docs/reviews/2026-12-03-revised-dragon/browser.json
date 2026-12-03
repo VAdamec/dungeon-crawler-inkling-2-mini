@@ -1,0 +1,173 @@
+{
+  "rows": [
+    {
+      "tag": "42-safety95",
+      "kind": "dragon",
+      "depth": 100,
+      "mobile": false,
+      "source": "42-safety95-dragon-first-sight.json.gz",
+      "start": {
+        "profile": "milestones-20-v2",
+        "hp": 320,
+        "maxHp": 320,
+        "mp": 51,
+        "potions": 369,
+        "scrolls": 32,
+        "level": 25,
+        "depth": 100,
+        "area": "dungeon",
+        "gold": 398542,
+        "kills": 3680,
+        "activeTime": 28376.12000004214,
+        "bossHp": 2061,
+        "bossDefeated": false,
+        "gameOver": false,
+        "position": [
+          83,
+          40
+        ],
+        "pause": null,
+        "messages": [
+          "Slime slain! +357 XP +178 gold",
+          "You shoot Slime with your Bow.",
+          "Potion stored! Press H to drink.",
+          "Potion stored! Press H to drink.",
+          "Potion stored! Press H to drink."
+        ]
+      },
+      "final": {
+        "profile": "milestones-20-v2",
+        "hp": 320,
+        "maxHp": 320,
+        "mp": 17,
+        "potions": 369,
+        "scrolls": 32,
+        "level": 25,
+        "depth": 100,
+        "area": "dungeon",
+        "gold": 403692,
+        "kills": 3681,
+        "activeTime": 28380.666000042165,
+        "bossHp": -56,
+        "bossDefeated": true,
+        "gameOver": false,
+        "position": [
+          83,
+          31
+        ],
+        "pause": null,
+        "messages": [
+          "Dragon is now available at the companion board.",
+          "Dragon agrees to join you as a tiny, reluctant companion.",
+          "Dragon: “I was much taller before our little arrangement.”",
+          "Dragon defeated! +6438 XP +5150 gold. Rescue the princess at depth 100 to win!",
+          "You shoot Dragon with your Bow."
+        ]
+      },
+      "actions": 43,
+      "outcome": "win",
+      "wallSeconds": 4.739,
+      "actualInterval220ms": true,
+      "clockRngOrRafOverrides": false,
+      "download": "42-safety95-dragon-browser-after.json.gz"
+    },
+    {
+      "tag": "42-safety81",
+      "kind": "dragon",
+      "depth": 100,
+      "mobile": true,
+      "source": "42-safety81-dragon-first-sight.json.gz",
+      "start": {
+        "profile": "milestones-20-v2",
+        "hp": 256,
+        "maxHp": 320,
+        "mp": 25,
+        "potions": 416,
+        "scrolls": 32,
+        "level": 25,
+        "depth": 100,
+        "area": "dungeon",
+        "gold": 368684,
+        "kills": 3527,
+        "activeTime": 27026.000000035,
+        "bossHp": 2061,
+        "bossDefeated": false,
+        "gameOver": false,
+        "position": [
+          73,
+          46
+        ],
+        "pause": null,
+        "messages": [
+          "You shoot Skeleton with your Bow.",
+          "Skeleton: “Run away!”",
+          "You shoot Skeleton with your Bow.",
+          "Skeleton slain! +1141 XP +178 gold",
+          "You shoot Skeleton with your Bow."
+        ]
+      },
+      "final": {
+        "profile": "milestones-20-v2",
+        "hp": 320,
+        "maxHp": 320,
+        "mp": 64,
+        "potions": 413,
+        "scrolls": 31,
+        "level": 25,
+        "depth": 100,
+        "area": "dungeon",
+        "gold": 375318,
+        "kills": 3536,
+        "activeTime": 27061.93700003516,
+        "bossHp": -6,
+        "bossDefeated": true,
+        "gameOver": false,
+        "position": [
+          72,
+          15
+        ],
+        "pause": null,
+        "messages": [
+          "Dragon is now available at the companion board.",
+          "Dragon agrees to join you as a tiny, reluctant companion.",
+          "Dragon: “I was much taller before our little arrangement.”",
+          "Dragon defeated! +6438 XP +5150 gold. Rescue the princess at depth 100 to win!",
+          "You shoot Dragon with your Bow."
+        ]
+      },
+      "actions": 380,
+      "outcome": "win",
+      "wallSeconds": 39.949,
+      "actualInterval220ms": true,
+      "clockRngOrRafOverrides": false,
+      "download": "42-safety81-dragon-browser-after.json.gz"
+    }
+  ],
+  "errors": [],
+  "external": [],
+  "browser": "158.0.8127.91",
+  "runtime": [
+    {
+      "file": "index.html",
+      "sha256": "5174248226ee68de12f87349bcbb0fa6cf63359b27a0897738ffdd1f7d963b1d"
+    },
+    {
+      "file": "style.css",
+      "sha256": "cbf783c746123000e580ddfe23b613120322e8cdd5607b8243cd84e3c8e552e6"
+    },
+    {
+      "file": "js/art-runtime.js",
+      "sha256": "7b22dc5901378ced18c29474301647275e083359b336c3ef384627aaa75e28ef"
+    },
+    {
+      "file": "js/sprites.js",
+      "sha256": "023f543e4bdd8a849d25b7e0a83f3f34b87479be3566c6e67f7254f8114eac86"
+    },
+    {
+      "file": "js/game.js",
+      "sha256": "7cae6742ba953d8dfb2081bd8dc623b6d7f9ce952f356a1d4f5accbb71aca048"
+    }
+  ],
+  "nativeGR09": "unverified",
+  "scope": "Real-time keyboard/health dialogs and native220ms timers/rAF, earned public FileReader imports and save downloads, original positions/stats/resources. Informed controller uses visible combined threats/logged damage and pursues only last visible boss. Exact relocated five-file loopback/offline after bootstrap/storage disabled; desktop/touch-emulated viewports, keyboard input. Not browser replay of81–100, native file URL/OS chooser/physical input/listening or human fairness."
+}

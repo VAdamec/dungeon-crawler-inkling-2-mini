@@ -1,0 +1,33 @@
+{
+  "runtimeAndTests": {
+    "index.html": "5174248226ee68de12f87349bcbb0fa6cf63359b27a0897738ffdd1f7d963b1d",
+    "style.css": "cbf783c746123000e580ddfe23b613120322e8cdd5607b8243cd84e3c8e552e6",
+    "js/art-runtime.js": "7b22dc5901378ced18c29474301647275e083359b336c3ef384627aaa75e28ef",
+    "js/sprites.js": "023f543e4bdd8a849d25b7e0a83f3f34b87479be3566c6e67f7254f8114eac86",
+    "js/game.js": "7cae6742ba953d8dfb2081bd8dc623b6d7f9ce952f356a1d4f5accbb71aca048",
+    "tests/game.test.cjs": "1da5e0a12021cec27dca568d3ca97fa6a1c671d86c3def9e024ccf2f82f93313"
+  },
+  "originalPack": {
+    "docs/alpha/2026-12-03-human/BALANCE_REVIEW.md": "f9b1004363f340de120b1464145c17650d1ea28742a36dc91365a50a964c5d4d",
+    "docs/alpha/2026-12-03-human/HINTS.md": "304488ad7fa335b065da994f19b3845b9d66965d61d3cb54aba8e72fde92ce86",
+    "docs/alpha/2026-12-03-human/PLAYER_START.md": "fb6514fcc97fb2a965ce34cd8d2debd95211c43222d43db0188e36c1b22851b4",
+    "docs/alpha/2026-12-03-human/README.md": "e48c5030d533885968cf8ed9bed5df9506affad14ce2b52878c6bfaeed19f652",
+    "docs/alpha/2026-12-03-human/RESULTS.md": "beea2200a4daf3827bf8c39ed4a0dca0a6f0e8588fc84f242e46961dbb97882d",
+    "docs/alpha/2026-12-03-human/SAVE-CARDS.md": "aa9968486c536a6f231fb3bbbca30b8681b98b254da06682d4c053a07d5a6770",
+    "docs/alpha/2026-12-03-human/SCENARIOS.md": "04d8d0cb706284be83485a32e5c5086581dc9c94f4ec873421017079ba7d980c",
+    "docs/alpha/2026-12-03-human/browser-check.json": "64d03334ffbe372dc292a8025f69a5a6cfa71a00c6d0c3e6164234b2bed8c75c",
+    "docs/alpha/2026-12-03-human/browser-check.txt": "1acf4dcc744f35d1cb05243a9d76d374aa349f17c0e4956d0308085cb89a63b2",
+    "docs/alpha/2026-12-03-human/build-pack.py": "e5bec2feff27424a3cdce9a3b44c13a4014f24aab57643feb1883520c21fc6d7",
+    "docs/alpha/2026-12-03-human/determinism-check.json": "fbdab2353f2c9c689e65f10ea9a44f245a0e730c77b74e7709e225bc747e6e6a",
+    "docs/alpha/2026-12-03-human/downloads/dungeon-crawler-human-alpha-2026-12-03.zip": "42c5f2fd5902552210f09e6e0659ba0b9065fb1307607787667e343163e7a6ae",
+    "docs/alpha/2026-12-03-human/manifest.json": "97c79a45689be6993754b1001d8d45f313a1478dae70419e0d190bbcc0e73dc6",
+    "docs/alpha/2026-12-03-human/package-check.json": "edc97eb075164a02a98fa2cef0f34da2f1e06c61cd6b72d91ed9fcfbabf5d082",
+    "docs/alpha/2026-12-03-human/save-check.json": "18e99ef64b2a5d4e649c5c4d8a1f2c4913df55cffd2b9e04c18fd122144eef0e",
+    "docs/alpha/2026-12-03-human/save-check.txt": "2b952136e48dfac96282d00046e00b0fb400ea1b63f9aa8df2b2badbd944750c",
+    "docs/alpha/2026-12-03-human/scope-before.json": "6a8d9dd45262bc7d067221f493e2f59414b01138413fa9807be4e5bf87734a53",
+    "docs/alpha/2026-12-03-human/verification.json": "b367e0925a4448402763049d606efa33365e796a1fa0d243723f0fe7c0630e92",
+    "docs/alpha/2026-12-03-human/verify-browser.cjs": "39d97899ee1e76541b4019142c59a0827f80d8575cfd0693d7e64edc43373ecd",
+    "docs/alpha/2026-12-03-human/verify-pack.py": "48e072525ad3fa4f3ce081979d18f9f554a0716f83e84b5b74e9c9bc8634cbf2",
+    "docs/alpha/2026-12-03-human/verify-saves.cjs": "03b6c59bf5a483b9b2dc448d647780cc37b9dc6c898eaee391adb74469fcfaa7"
+  }
+}

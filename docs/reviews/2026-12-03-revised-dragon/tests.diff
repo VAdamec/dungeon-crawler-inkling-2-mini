@@ -1,0 +1,47 @@
+--- /tmp/dungeon-revised-dragon-before/tests/game.test.cjs	2026-12-03 12:56:14
++++ tests/game.test.cjs	2026-12-03 13:01:07
+@@ -6555,4 +6555,44 @@
+ 
+ test('Earned revised Golem permanent defeat preserves missing key unique companion rewards and portal costs',()=>{
+   const g=revisedEarnedReceiver(revisedGolemSave('golem-defeated','713-key-first-informed'));assert.equal(g.run('state.floorKey.collected'),false,'earned victory does not invent key80');const before=g.json('[state.gold,state.kills,state.player.xp,state.inventory,state.equipment,state.floorKey,state.unlockedCompanions]'),scrolls=g.run('state.townScrolls');g.run('canvas.focus()');g.key('j');assert.equal(g.run('state.area'),'town');g.key('j');assert.equal(g.run('state.depth'),80);assert.equal(g.run('state.boss'),null);assert.equal(g.run('state.monsters.some(m=>m.isBoss&&m.hp>0)'),false);assert.equal(g.run('state.bossDefeated'),true);assert.equal(g.run('state.townScrolls'),scrolls-1);assert.deepEqual(g.json('[state.gold,state.kills,state.player.xp,state.inventory,state.equipment,state.floorKey,state.unlockedCompanions]'),before);const returned=saveFixture(g);assert.equal(s2Load(g,returned),true);assert.deepEqual(saveFixture(g),returned);assert.equal(g.run('state.unlockedCompanions.filter(x=>x==="golem").length'),1);
++});
++
++function revisedDragonSave(label,tag='42-safety95') {
++  return JSON.parse(require('node:zlib').gunzipSync(fs.readFileSync(path.join(__dirname,`../docs/reviews/2026-12-03-revised-dragon/${tag}-${label}.json.gz`))));
++}
++function revisedFinaleGame(){
++  const g=revisedEarnedReceiver(revisedDragonSave('before-rescue'),42);
++  g.run('var revisedEndingQueue=new Map(),revisedEndingId=0;window.requestAnimationFrame=requestAnimationFrame=fn=>{revisedEndingQueue.set(++revisedEndingId,fn);return revisedEndingId};window.cancelAnimationFrame=cancelAnimationFrame=id=>revisedEndingQueue.delete(id);var revisedEndingStep=t=>{const f=[...revisedEndingQueue.entries()][0];if(f){revisedEndingQueue.delete(f[0]);f[1](t)}};canvas.focus()');return g;
++}
++
++test('Earned revised100 exact saves preserve ninety-nine keys all ten revised bosses and living rescue boundary',()=>{
++  const g=activationGame(42,true,'town',true);
++  for(const tag of ['42-safety95','42-safety81']){
++    const dto=revisedDragonSave('before-rescue',tag),original=structuredClone(dto);assert.equal(s2Load(g,dto),true);assert.deepEqual(saveFixture(g).run,dto.run);assert.deepEqual(dto,original);
++    assert.equal(g.run('state.campaignId'),'milestones-20-v2');assert.equal(g.run('state.depth'),100);assert.equal(g.run('state.godMode'),false);assert.equal(g.run('state.bossDefeated'),true);assert.equal(g.run('state.floorKey'),null);assert.equal(g.run('state.princess.rescued'),false);assert.equal(g.run('state.ending'),null);assert.equal(g.run('state.won'),false);assert.equal(g.run('!!state.floors[101]'),false);
++    for(let d=1;d<100;d++){assert.equal(g.run(`state.floors[${d}].floorKey.collected`),true);assert.equal(g.run(`state.floors[${d}].descentRewarded`),true);}
++    for(const d of [10,15,20,25,30,40,50,60,80,100])assert.equal(g.run(`state.floors[${d}].bossDefeated`),true);
++    for(let d=1;d<10;d++)assert.equal(g.run(`state.floors[${d}].monsterSpawns.some(m=>m.isBoss)||state.floors[${d}].rooms.some(r=>r.isArena)`),false);
++    assert.equal(g.run('state.unlockedCompanions.filter(x=>x==="dragon").length'),1);g.run('openHelp();closeHelp()');assert.deepEqual(saveFixture(g).run,dto.run);
++  }
++});
++
++test('Earned revised Dragon ranged Bow and paid Barrier retain cooldown and living reset without remote melee',()=>{
++  const g=revisedEarnedReceiver(revisedDragonSave('dragon-first-sight'),42);g.run('canvas.focus()');assert.equal(g.run('nearestVisibleTarget(3)===state.boss'),true);const hp=g.run('state.player.hp'),mp=g.run('state.player.mp'),bossHp=g.run('state.boss.hp'),nextAttack=g.run('state.boss.nextAttackAt');g.key('e');assert.ok(g.run('state.boss.hp')<bossHp);assert.equal(g.run('state.player.hp'),hp);assert.equal(g.run('state.boss.nextAttackAt'),nextAttack);
++  const hit=g.run('state.boss.hp');g.key('z');assert.equal(g.run('Math.max(Math.abs(state.boss.x-state.player.x),Math.abs(state.boss.y-state.player.y))'),6);assert.equal(g.run('state.boss.hp'),hit);assert.equal(g.run('state.player.hp'),hp);assert.equal(g.run('state.player.mp'),mp-14);const pushed=g.json('[state.boss.x,state.boss.y,state.spellReadyAt.magicBarrier]');g.key('z');assert.deepEqual(g.json('[state.boss.x,state.boss.y,state.spellReadyAt.magicBarrier]'),pushed);assert.equal(g.run('state.player.mp'),mp-14);const paid=saveFixture(g);assert.equal(s2Load(g,paid),true);assert.deepEqual(saveFixture(g),paid);
++  const scrolls=g.run('state.townScrolls'),progress=g.json('[state.gold,state.kills,state.player.xp,state.inventory,state.equipment,state.activeTime]');g.run('canvas.focus()');g.key('j');assert.equal(g.run('state.area'),'town');g.key('j');if(g.run('bossCinematicActive()'))g.key('Escape');assert.equal(g.run('state.depth'),100);assert.equal(g.run('state.boss.hp'),2061);assert.equal(g.run('state.bossDefeated'),false);assert.equal(g.run('state.floorKey'),null);assert.equal(g.run('state.townScrolls'),scrolls-1);assert.equal(g.run('state.player.mp'),mp-14);assert.equal(g.run('state.spellReadyAt.magicBarrier'),pushed[2]);assert.deepEqual(g.json('[state.gold,state.kills,state.player.xp,state.inventory,state.equipment,state.activeTime]'),progress);
+ });
++
++test('Earned revised princess awards once and actual finale frames heal escape and cry without simulation catch-up',()=>{
++  const g=revisedFinaleGame(),gold=g.run('state.gold'),time=g.run('state.activeTime'),kills=g.run('state.kills');g.key(' ');assert.equal(g.run('state.princess.rescued'),true);assert.equal(g.run('state.won'),true);assert.equal(g.run('state.gold'),gold+1040);assert.equal(g.run('state.ending.phase'),'reveal');assert.equal(g.run('state.companion'),null);assert.equal(g.run('document.getElementById("overlay").style.display'),'none');
++  const phases=new Set();for(let i=0;i<310;i++){g.run(`revisedEndingStep(${i*50});enemyTick()`);phases.add(g.run('state.ending.phase'));}
++  for(const p of ['reveal','heal','escape','sunset','done'])assert.ok(phases.has(p),p);assert.equal(g.run('state.ending.completed'),true);assert.equal(g.run('state.ending.events.size'),4);assert.equal(g.run('state.ending.dragon.hp'),g.run('state.ending.dragon.maxHp'));assert.equal(g.run('endingScene().hero.crying'),true);assert.match(g.run('endingCaption()'),/THE END/);
++  g.key(' ');g.key('Escape');g.run('revisedEndingStep(999999)');assert.equal(g.run('state.gold'),gold+1040);assert.equal(g.run('state.kills'),kills);assert.equal(g.run('state.activeTime'),time);assert.equal(g.run('!!state.floors[101]'),false);assert.equal(g.run('saveLoadAllowed()'),false);
++});
++
++test('Earned revised finale Help Skip mute restart and public reimport reject stale ending callbacks',()=>{
++  const g=revisedFinaleGame(),dto=revisedDragonSave('before-rescue');g.key(' ');g.run('revisedEndingStep(0);revisedEndingStep(50);window.oldRevisedEnding=state.ending');const gold=g.run('state.gold');g.key('?');const frozen=g.json('[state.ending.elapsed,state.gold,state.activeTime]');g.run('revisedEndingStep(10000);enemyTick()');assert.deepEqual(g.json('[state.ending.elapsed,state.gold,state.activeTime]'),frozen);
++  g.key('Escape');assert.equal(g.run('state.helpOpen'),false);assert.equal(g.run('state.ending.completed'),false);g.key('Escape');assert.equal(g.run('state.ending.completed'),true);assert.equal(g.run('state.gold'),gold);g.key('m');const audio=g.run('state.audio.enabled');g.key('r');assert.equal(g.run('state.area'),'town');assert.equal(g.run('state.depth'),1);assert.equal(g.run('state.ending'),null);assert.equal(g.run('state.campaignId'),'milestones-20-v2');assert.equal(g.run('state.audio.enabled'),audio);
++  const fresh=g.json('[state.player,state.gold,state.kills,state.depth,state.messages]');g.run('endingFrame(999999,window.oldRevisedEnding)');assert.deepEqual(g.json('[state.player,state.gold,state.kills,state.depth,state.messages]'),fresh);
++  assert.equal(s2Load(g,dto),true);g.run('canvas.focus()');g.key(' ');const current=g.json('[state.ending.elapsed,state.gold,state.activeTime]');g.run('endingFrame(9999999,window.oldRevisedEnding)');assert.deepEqual(g.json('[state.ending.elapsed,state.gold,state.activeTime]'),current);
++});

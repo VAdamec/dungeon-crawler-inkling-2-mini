@@ -1,0 +1,1150 @@
+{
+  "source": "42-key-first-cart-aware",
+  "actions": 13902,
+  "lastDamage": [
+    {
+      "clock": 2644400,
+      "before": {
+        "depth": 72,
+        "hp": 197,
+        "maxHp": 300,
+        "potions": 234,
+        "activeTime": 12989.939999988825,
+        "position": [
+          13,
+          45
+        ],
+        "gameOver": false,
+        "pause": null,
+        "boss": null,
+        "bossDistance": null,
+        "bossVisible": false,
+        "nearby": [
+          {
+            "name": "Skeleton",
+            "hp": 426,
+            "atk": 140,
+            "x": 17,
+            "y": 45,
+            "nextAttackAt": 12924.819999989018,
+            "distance": 4,
+            "los": true
+          },
+          {
+            "name": "Wasp",
+            "hp": 162,
+            "atk": 65,
+            "x": 16,
+            "y": 45,
+            "nextAttackAt": 12990.079999988826,
+            "distance": 3,
+            "los": true
+          }
+        ],
+        "messages": [
+          "You shoot Healer with your Bow.",
+          "Healer slain! +905 XP +129 gold",
+          "You shoot Healer with your Bow.",
+          "You shoot Wasp with your Bow.",
+          "You shoot Wasp with your Bow."
+        ]
+      },
+      "after": {
+        "depth": 72,
+        "hp": 132,
+        "maxHp": 300,
+        "potions": 234,
+        "activeTime": 12990.159999988824,
+        "position": [
+          13,
+          45
+        ],
+        "gameOver": false,
+        "pause": null,
+        "boss": null,
+        "bossDistance": null,
+        "bossVisible": false,
+        "nearby": [
+          {
+            "name": "Skeleton",
+            "hp": 426,
+            "atk": 140,
+            "x": 17,
+            "y": 45,
+            "nextAttackAt": 12924.819999989018,
+            "distance": 4,
+            "los": true
+          },
+          {
+            "name": "Wasp",
+            "hp": 162,
+            "atk": 65,
+            "x": 16,
+            "y": 45,
+            "nextAttackAt": 12990.959999988823,
+            "distance": 3,
+            "los": true
+          }
+        ],
+        "messages": [
+          "Healer slain! +905 XP +129 gold",
+          "You shoot Healer with your Bow.",
+          "You shoot Wasp with your Bow.",
+          "You shoot Wasp with your Bow.",
+          "Wasp shoots you with a stinger for 65!"
+        ]
+      }
+    },
+    {
+      "clock": 2656720,
+      "before": {
+        "depth": 72,
+        "hp": 256,
+        "maxHp": 300,
+        "potions": 232,
+        "activeTime": 13002.259999988788,
+        "position": [
+          30,
+          32
+        ],
+        "gameOver": false,
+        "pause": null,
+        "boss": null,
+        "bossDistance": null,
+        "bossVisible": false,
+        "nearby": [
+          {
+            "name": "Goblin",
+            "hp": 114,
+            "atk": 105,
+            "x": 30,
+            "y": 31,
+            "nextAttackAt": 13002.39999998879,
+            "distance": 1,
+            "los": true
+          },
+          {
+            "name": "Skeleton",
+            "hp": 426,
+            "atk": 140,
+            "x": 30,
+            "y": 25,
+            "nextAttackAt": 12924.819999989018,
+            "distance": 7,
+            "los": true
+          },
+          {
+            "name": "Wasp",
+            "hp": 274,
+            "atk": 65,
+            "x": 29,
+            "y": 26,
+            "nextAttackAt": 12924.819999989018,
+            "distance": 6,
+            "los": true
+          }
+        ],
+        "messages": [
+          "You dodge the Goblin's strike!",
+          "You shoot Goblin with your Bow.",
+          "You shoot Goblin with your Bow.",
+          "You shoot Goblin with your Bow.",
+          "You shoot Goblin with your Bow."
+        ]
+      },
+      "after": {
+        "depth": 72,
+        "hp": 188,
+        "maxHp": 300,
+        "potions": 232,
+        "activeTime": 13002.479999988787,
+        "position": [
+          30,
+          32
+        ],
+        "gameOver": false,
+        "pause": null,
+        "boss": null,
+        "bossDistance": null,
+        "bossVisible": false,
+        "nearby": [
+          {
+            "name": "Goblin",
+            "hp": 114,
+            "atk": 105,
+            "x": 30,
+            "y": 31,
+            "nextAttackAt": 13003.279999988787,
+            "distance": 1,
+            "los": true
+          },
+          {
+            "name": "Skeleton",
+            "hp": 426,
+            "atk": 140,
+            "x": 30,
+            "y": 25,
+            "nextAttackAt": 12924.819999989018,
+            "distance": 7,
+            "los": true
+          },
+          {
+            "name": "Wasp",
+            "hp": 274,
+            "atk": 65,
+            "x": 30,
+            "y": 26,
+            "nextAttackAt": 12924.819999989018,
+            "distance": 6,
+            "los": true
+          }
+        ],
+        "messages": [
+          "You shoot Goblin with your Bow.",
+          "You shoot Goblin with your Bow.",
+          "You shoot Goblin with your Bow.",
+          "You shoot Goblin with your Bow.",
+          "Goblin hits you for 68!"
+        ]
+      }
+    },
+    {
+      "clock": 2657600,
+      "before": {
+        "depth": 72,
+        "hp": 188,
+        "maxHp": 300,
+        "potions": 232,
+        "activeTime": 13003.139999988785,
+        "position": [
+          30,
+          31
+        ],
+        "gameOver": false,
+        "pause": null,
+        "boss": null,
+        "bossDistance": null,
+        "bossVisible": false,
+        "nearby": [
+          {
+            "name": "Skeleton",
+            "hp": 426,
+            "atk": 140,
+            "x": 30,
+            "y": 26,
+            "nextAttackAt": 12924.819999989018,
+            "distance": 5,
+            "los": true
+          },
+          {
+            "name": "Goblin",
+            "hp": 334,
+            "atk": 105,
+            "x": 30,
+            "y": 24,
+            "nextAttackAt": 12924.819999989018,
+            "distance": 7,
+            "los": true
+          },
+          {
+            "name": "Wasp",
+            "hp": 274,
+            "atk": 65,
+            "x": 30,
+            "y": 28,
+            "nextAttackAt": 12924.819999989018,
+            "distance": 3,
+            "los": true
+          }
+        ],
+        "messages": [
+          "Goblin hits you for 68!",
+          "You shoot Goblin with your Bow.",
+          "You shoot Goblin with your Bow.",
+          "Goblin slain! +569 XP +129 gold",
+          "You shoot Goblin with your Bow."
+        ]
+      },
+      "after": {
+        "depth": 72,
+        "hp": 123,
+        "maxHp": 300,
+        "potions": 232,
+        "activeTime": 13003.359999988785,
+        "position": [
+          30,
+          31
+        ],
+        "gameOver": false,
+        "pause": null,
+        "boss": null,
+        "bossDistance": null,
+        "bossVisible": false,
+        "nearby": [
+          {
+            "name": "Skeleton",
+            "hp": 426,
+            "atk": 140,
+            "x": 30,
+            "y": 26,
+            "nextAttackAt": 12924.819999989018,
+            "distance": 5,
+            "los": true
+          },
+          {
+            "name": "Goblin",
+            "hp": 334,
+            "atk": 105,
+            "x": 30,
+            "y": 24,
+            "nextAttackAt": 12924.819999989018,
+            "distance": 7,
+            "los": true
+          },
+          {
+            "name": "Wasp",
+            "hp": 274,
+            "atk": 65,
+            "x": 30,
+            "y": 28,
+            "nextAttackAt": 13004.159999988784,
+            "distance": 3,
+            "los": true
+          }
+        ],
+        "messages": [
+          "You shoot Goblin with your Bow.",
+          "You shoot Goblin with your Bow.",
+          "Goblin slain! +569 XP +129 gold",
+          "You shoot Goblin with your Bow.",
+          "Wasp shoots you with a stinger for 65!"
+        ]
+      }
+    },
+    {
+      "clock": 2658480,
+      "before": {
+        "depth": 72,
+        "hp": 234,
+        "maxHp": 300,
+        "potions": 231,
+        "activeTime": 13004.019999988783,
+        "position": [
+          30,
+          31
+        ],
+        "gameOver": false,
+        "pause": null,
+        "boss": null,
+        "bossDistance": null,
+        "bossVisible": false,
+        "nearby": [
+          {
+            "name": "Skeleton",
+            "hp": 426,
+            "atk": 140,
+            "x": 30,
+            "y": 27,
+            "nextAttackAt": 12924.819999989018,
+            "distance": 4,
+            "los": true
+          },
+          {
+            "name": "Goblin",
+            "hp": 334,
+            "atk": 105,
+            "x": 30,
+            "y": 25,
+            "nextAttackAt": 12924.819999989018,
+            "distance": 6,
+            "los": true
+          },
+          {
+            "name": "Wasp",
+            "hp": 50,
+            "atk": 65,
+            "x": 30,
+            "y": 28,
+            "nextAttackAt": 13004.159999988784,
+            "distance": 3,
+            "los": true
+          }
+        ],
+        "messages": [
+          "You drink a potion. +111 HP",
+          "You shoot Wasp with your Bow.",
+          "You shoot Wasp with your Bow.",
+          "You shoot Wasp with your Bow.",
+          "You shoot Wasp with your Bow."
+        ]
+      },
+      "after": {
+        "depth": 72,
+        "hp": 169,
+        "maxHp": 300,
+        "potions": 231,
+        "activeTime": 13004.239999988782,
+        "position": [
+          30,
+          31
+        ],
+        "gameOver": false,
+        "pause": null,
+        "boss": null,
+        "bossDistance": null,
+        "bossVisible": false,
+        "nearby": [
+          {
+            "name": "Skeleton",
+            "hp": 426,
+            "atk": 140,
+            "x": 30,
+            "y": 27,
+            "nextAttackAt": 12924.819999989018,
+            "distance": 4,
+            "los": true
+          },
+          {
+            "name": "Goblin",
+            "hp": 334,
+            "atk": 105,
+            "x": 30,
+            "y": 25,
+            "nextAttackAt": 12924.819999989018,
+            "distance": 6,
+            "los": true
+          },
+          {
+            "name": "Wasp",
+            "hp": 50,
+            "atk": 65,
+            "x": 30,
+            "y": 28,
+            "nextAttackAt": 13005.039999988781,
+            "distance": 3,
+            "los": true
+          }
+        ],
+        "messages": [
+          "You shoot Wasp with your Bow.",
+          "You shoot Wasp with your Bow.",
+          "You shoot Wasp with your Bow.",
+          "You shoot Wasp with your Bow.",
+          "Wasp shoots you with a stinger for 65!"
+        ]
+      }
+    },
+    {
+      "clock": 2666840,
+      "before": {
+        "depth": 72,
+        "hp": 300,
+        "maxHp": 300,
+        "potions": 229,
+        "activeTime": 13012.379999988758,
+        "position": [
+          30,
+          26
+        ],
+        "gameOver": false,
+        "pause": null,
+        "boss": null,
+        "bossDistance": null,
+        "bossVisible": false,
+        "nearby": [
+          {
+            "name": "Healer",
+            "hp": 456,
+            "atk": 49,
+            "x": 30,
+            "y": 20,
+            "nextAttackAt": 12924.819999989018,
+            "distance": 6,
+            "los": false
+          },
+          {
+            "name": "Wasp",
+            "hp": 274,
+            "atk": 65,
+            "x": 27,
+            "y": 25,
+            "nextAttackAt": 12924.819999989018,
+            "distance": 3,
+            "los": true
+          }
+        ],
+        "messages": [
+          "You shoot Goblin with your Bow.",
+          "You shoot Goblin with your Bow.",
+          "You shoot Goblin with your Bow.",
+          "Goblin slain! +569 XP +129 gold",
+          "You shoot Goblin with your Bow."
+        ]
+      },
+      "after": {
+        "depth": 72,
+        "hp": 235,
+        "maxHp": 300,
+        "potions": 229,
+        "activeTime": 13012.599999988757,
+        "position": [
+          30,
+          26
+        ],
+        "gameOver": false,
+        "pause": null,
+        "boss": null,
+        "bossDistance": null,
+        "bossVisible": false,
+        "nearby": [
+          {
+            "name": "Healer",
+            "hp": 456,
+            "atk": 49,
+            "x": 30,
+            "y": 20,
+            "nextAttackAt": 12924.819999989018,
+            "distance": 6,
+            "los": false
+          },
+          {
+            "name": "Wasp",
+            "hp": 274,
+            "atk": 65,
+            "x": 27,
+            "y": 25,
+            "nextAttackAt": 13013.399999988756,
+            "distance": 3,
+            "los": true
+          }
+        ],
+        "messages": [
+          "You shoot Goblin with your Bow.",
+          "Goblin slain! +569 XP +129 gold",
+          "You shoot Goblin with your Bow.",
+          "Wasp: “Ni!”",
+          "Wasp shoots you with a stinger for 65!"
+        ]
+      }
+    },
+    {
+      "clock": 2755720,
+      "before": {
+        "depth": 73,
+        "hp": 281,
+        "maxHp": 300,
+        "potions": 234,
+        "activeTime": 13101.059999988494,
+        "position": [
+          8,
+          4
+        ],
+        "gameOver": false,
+        "pause": null,
+        "boss": null,
+        "bossDistance": null,
+        "bossVisible": false,
+        "nearby": [
+          {
+            "name": "Wasp",
+            "hp": 277,
+            "atk": 66,
+            "x": 11,
+            "y": 4,
+            "nextAttackAt": 13098.639999988502,
+            "distance": 3,
+            "los": false
+          },
+          {
+            "name": "Skeleton",
+            "hp": 15,
+            "atk": 142,
+            "x": 9,
+            "y": 4,
+            "nextAttackAt": 13101.199999988496,
+            "distance": 1,
+            "los": true
+          },
+          {
+            "name": "Orc",
+            "hp": 616,
+            "atk": 189,
+            "x": 13,
+            "y": 6,
+            "nextAttackAt": 13098.639999988502,
+            "distance": 5,
+            "los": true
+          },
+          {
+            "name": "Skeleton",
+            "hp": 431,
+            "atk": 142,
+            "x": 10,
+            "y": 5,
+            "nextAttackAt": 13098.639999988502,
+            "distance": 2,
+            "los": true
+          }
+        ],
+        "messages": [
+          "You dodge the Skeleton's strike!",
+          "You shoot Skeleton with your Bow.",
+          "You shoot Skeleton with your Bow.",
+          "You shoot Skeleton with your Bow.",
+          "You shoot Skeleton with your Bow."
+        ]
+      },
+      "after": {
+        "depth": 73,
+        "hp": 176,
+        "maxHp": 300,
+        "potions": 234,
+        "activeTime": 13101.279999988494,
+        "position": [
+          8,
+          4
+        ],
+        "gameOver": false,
+        "pause": null,
+        "boss": null,
+        "bossDistance": null,
+        "bossVisible": false,
+        "nearby": [
+          {
+            "name": "Wasp",
+            "hp": 277,
+            "atk": 66,
+            "x": 11,
+            "y": 4,
+            "nextAttackAt": 13098.639999988502,
+            "distance": 3,
+            "los": false
+          },
+          {
+            "name": "Skeleton",
+            "hp": 15,
+            "atk": 142,
+            "x": 9,
+            "y": 4,
+            "nextAttackAt": 13102.079999988493,
+            "distance": 1,
+            "los": true
+          },
+          {
+            "name": "Orc",
+            "hp": 616,
+            "atk": 189,
+            "x": 12,
+            "y": 6,
+            "nextAttackAt": 13098.639999988502,
+            "distance": 4,
+            "los": true
+          },
+          {
+            "name": "Skeleton",
+            "hp": 431,
+            "atk": 142,
+            "x": 10,
+            "y": 5,
+            "nextAttackAt": 13098.639999988502,
+            "distance": 2,
+            "los": true
+          }
+        ],
+        "messages": [
+          "You shoot Skeleton with your Bow.",
+          "You shoot Skeleton with your Bow.",
+          "You shoot Skeleton with your Bow.",
+          "You shoot Skeleton with your Bow.",
+          "Skeleton hits you for 105!"
+        ]
+      }
+    },
+    {
+      "clock": 2778820,
+      "before": {
+        "depth": 73,
+        "hp": 199,
+        "maxHp": 300,
+        "potions": 231,
+        "activeTime": 13123.07999998843,
+        "position": [
+          52,
+          12
+        ],
+        "gameOver": false,
+        "pause": null,
+        "boss": null,
+        "bossDistance": null,
+        "bossVisible": false,
+        "nearby": [
+          {
+            "name": "Wasp",
+            "hp": 277,
+            "atk": 66,
+            "x": 52,
+            "y": 19,
+            "nextAttackAt": 13098.639999988502,
+            "distance": 7,
+            "los": true
+          },
+          {
+            "name": "Orc",
+            "hp": 463,
+            "atk": 189,
+            "x": 50,
+            "y": 13,
+            "nextAttackAt": 13098.639999988502,
+            "distance": 2,
+            "los": true
+          },
+          {
+            "name": "Orc",
+            "hp": 616,
+            "atk": 189,
+            "x": 54,
+            "y": 16,
+            "nextAttackAt": 13098.639999988502,
+            "distance": 4,
+            "los": true
+          },
+          {
+            "name": "Bat",
+            "hp": 154,
+            "atk": 83,
+            "x": 51,
+            "y": 14,
+            "nextAttackAt": 13098.639999988502,
+            "distance": 2,
+            "los": true
+          },
+          {
+            "name": "Mage",
+            "hp": 385,
+            "atk": 82,
+            "x": 48,
+            "y": 14,
+            "nextAttackAt": 13098.639999988502,
+            "distance": 4,
+            "los": true
+          }
+        ],
+        "messages": [
+          "Slime slain! +262 XP +131 gold",
+          "You shoot Slime with your Bow.",
+          "You shoot Orc with your Bow.",
+          "You shoot Orc with your Bow.",
+          "You shoot Orc with your Bow."
+        ]
+      },
+      "after": {
+        "depth": 73,
+        "hp": 117,
+        "maxHp": 300,
+        "potions": 231,
+        "activeTime": 13123.299999988429,
+        "position": [
+          52,
+          12
+        ],
+        "gameOver": false,
+        "pause": null,
+        "boss": null,
+        "bossDistance": null,
+        "bossVisible": false,
+        "nearby": [
+          {
+            "name": "Wasp",
+            "hp": 277,
+            "atk": 66,
+            "x": 52,
+            "y": 19,
+            "nextAttackAt": 13098.639999988502,
+            "distance": 7,
+            "los": true
+          },
+          {
+            "name": "Orc",
+            "hp": 463,
+            "atk": 189,
+            "x": 50,
+            "y": 13,
+            "nextAttackAt": 13098.639999988502,
+            "distance": 2,
+            "los": true
+          },
+          {
+            "name": "Orc",
+            "hp": 616,
+            "atk": 189,
+            "x": 53,
+            "y": 16,
+            "nextAttackAt": 13098.639999988502,
+            "distance": 4,
+            "los": true
+          },
+          {
+            "name": "Bat",
+            "hp": 154,
+            "atk": 83,
+            "x": 52,
+            "y": 14,
+            "nextAttackAt": 13098.639999988502,
+            "distance": 2,
+            "los": true
+          },
+          {
+            "name": "Mage",
+            "hp": 385,
+            "atk": 82,
+            "x": 48,
+            "y": 14,
+            "nextAttackAt": 13124.099999988428,
+            "distance": 4,
+            "los": true
+          }
+        ],
+        "messages": [
+          "You shoot Slime with your Bow.",
+          "You shoot Orc with your Bow.",
+          "You shoot Orc with your Bow.",
+          "You shoot Orc with your Bow.",
+          "Mage casts a spell and hits you for 82!"
+        ]
+      }
+    },
+    {
+      "clock": 2780360,
+      "before": {
+        "depth": 73,
+        "hp": 148,
+        "maxHp": 300,
+        "potions": 229,
+        "activeTime": 13124.619999988425,
+        "position": [
+          52,
+          12
+        ],
+        "gameOver": false,
+        "pause": null,
+        "boss": null,
+        "bossDistance": null,
+        "bossVisible": false,
+        "nearby": [
+          {
+            "name": "Wasp",
+            "hp": 277,
+            "atk": 66,
+            "x": 52,
+            "y": 15,
+            "nextAttackAt": 13098.639999988502,
+            "distance": 3,
+            "los": true
+          },
+          {
+            "name": "Orc",
+            "hp": 361,
+            "atk": 189,
+            "x": 51,
+            "y": 13,
+            "nextAttackAt": 13125.419999988424,
+            "distance": 1,
+            "los": true
+          },
+          {
+            "name": "Orc",
+            "hp": 616,
+            "atk": 189,
+            "x": 52,
+            "y": 13,
+            "nextAttackAt": 13098.639999988502,
+            "distance": 1,
+            "los": true
+          },
+          {
+            "name": "Mage",
+            "hp": 385,
+            "atk": 82,
+            "x": 48,
+            "y": 14,
+            "nextAttackAt": 13124.979999988425,
+            "distance": 4,
+            "los": true
+          }
+        ],
+        "messages": [
+          "Dark Wizard: “A bat. Finally, payroll with wings.”",
+          "You shoot Bat with your Bow.",
+          "You drink a potion. +78 HP",
+          "Orc hits you for 152!",
+          "You shoot Orc with your Bow."
+        ]
+      },
+      "after": {
+        "depth": 73,
+        "hp": 0,
+        "maxHp": 300,
+        "potions": 229,
+        "activeTime": 13124.839999988424,
+        "position": [
+          52,
+          12
+        ],
+        "gameOver": true,
+        "pause": null,
+        "boss": null,
+        "bossDistance": null,
+        "bossVisible": false,
+        "nearby": [
+          {
+            "name": "Wasp",
+            "hp": 277,
+            "atk": 66,
+            "x": 52,
+            "y": 15,
+            "nextAttackAt": 13125.639999988423,
+            "distance": 3,
+            "los": true
+          },
+          {
+            "name": "Orc",
+            "hp": 361,
+            "atk": 189,
+            "x": 51,
+            "y": 13,
+            "nextAttackAt": 13125.419999988424,
+            "distance": 1,
+            "los": true
+          },
+          {
+            "name": "Orc",
+            "hp": 616,
+            "atk": 189,
+            "x": 52,
+            "y": 13,
+            "nextAttackAt": 13125.639999988423,
+            "distance": 1,
+            "los": true
+          },
+          {
+            "name": "Mage",
+            "hp": 385,
+            "atk": 82,
+            "x": 48,
+            "y": 14,
+            "nextAttackAt": 13124.979999988425,
+            "distance": 4,
+            "los": true
+          }
+        ],
+        "messages": [
+          "You drink a potion. +78 HP",
+          "Orc hits you for 152!",
+          "You shoot Orc with your Bow.",
+          "You dodge Wasp's stinger!",
+          "Orc hits you for 152!"
+        ]
+      }
+    }
+  ],
+  "fatal": {
+    "clock": 2780360,
+    "before": {
+      "depth": 73,
+      "hp": 148,
+      "maxHp": 300,
+      "potions": 229,
+      "activeTime": 13124.619999988425,
+      "position": [
+        52,
+        12
+      ],
+      "gameOver": false,
+      "pause": null,
+      "boss": null,
+      "bossDistance": null,
+      "bossVisible": false,
+      "nearby": [
+        {
+          "name": "Wasp",
+          "hp": 277,
+          "atk": 66,
+          "x": 52,
+          "y": 15,
+          "nextAttackAt": 13098.639999988502,
+          "distance": 3,
+          "los": true
+        },
+        {
+          "name": "Orc",
+          "hp": 361,
+          "atk": 189,
+          "x": 51,
+          "y": 13,
+          "nextAttackAt": 13125.419999988424,
+          "distance": 1,
+          "los": true
+        },
+        {
+          "name": "Orc",
+          "hp": 616,
+          "atk": 189,
+          "x": 52,
+          "y": 13,
+          "nextAttackAt": 13098.639999988502,
+          "distance": 1,
+          "los": true
+        },
+        {
+          "name": "Mage",
+          "hp": 385,
+          "atk": 82,
+          "x": 48,
+          "y": 14,
+          "nextAttackAt": 13124.979999988425,
+          "distance": 4,
+          "los": true
+        }
+      ],
+      "messages": [
+        "Dark Wizard: “A bat. Finally, payroll with wings.”",
+        "You shoot Bat with your Bow.",
+        "You drink a potion. +78 HP",
+        "Orc hits you for 152!",
+        "You shoot Orc with your Bow."
+      ]
+    },
+    "after": {
+      "depth": 73,
+      "hp": 0,
+      "maxHp": 300,
+      "potions": 229,
+      "activeTime": 13124.839999988424,
+      "position": [
+        52,
+        12
+      ],
+      "gameOver": true,
+      "pause": null,
+      "boss": null,
+      "bossDistance": null,
+      "bossVisible": false,
+      "nearby": [
+        {
+          "name": "Wasp",
+          "hp": 277,
+          "atk": 66,
+          "x": 52,
+          "y": 15,
+          "nextAttackAt": 13125.639999988423,
+          "distance": 3,
+          "los": true
+        },
+        {
+          "name": "Orc",
+          "hp": 361,
+          "atk": 189,
+          "x": 51,
+          "y": 13,
+          "nextAttackAt": 13125.419999988424,
+          "distance": 1,
+          "los": true
+        },
+        {
+          "name": "Orc",
+          "hp": 616,
+          "atk": 189,
+          "x": 52,
+          "y": 13,
+          "nextAttackAt": 13125.639999988423,
+          "distance": 1,
+          "los": true
+        },
+        {
+          "name": "Mage",
+          "hp": 385,
+          "atk": 82,
+          "x": 48,
+          "y": 14,
+          "nextAttackAt": 13124.979999988425,
+          "distance": 4,
+          "los": true
+        }
+      ],
+      "messages": [
+        "You drink a potion. +78 HP",
+        "Orc hits you for 152!",
+        "You shoot Orc with your Bow.",
+        "You dodge Wasp's stinger!",
+        "Orc hits you for 152!"
+      ]
+    }
+  },
+  "final": {
+    "depth": 73,
+    "hp": 0,
+    "maxHp": 300,
+    "potions": 229,
+    "activeTime": 13124.839999988424,
+    "position": [
+      52,
+      12
+    ],
+    "gameOver": true,
+    "pause": null,
+    "boss": null,
+    "bossDistance": null,
+    "bossVisible": false,
+    "nearby": [
+      {
+        "name": "Wasp",
+        "hp": 277,
+        "atk": 66,
+        "x": 52,
+        "y": 15,
+        "nextAttackAt": 13125.639999988423,
+        "distance": 3,
+        "los": true
+      },
+      {
+        "name": "Orc",
+        "hp": 361,
+        "atk": 189,
+        "x": 51,
+        "y": 13,
+        "nextAttackAt": 13125.419999988424,
+        "distance": 1,
+        "los": true
+      },
+      {
+        "name": "Orc",
+        "hp": 616,
+        "atk": 189,
+        "x": 52,
+        "y": 13,
+        "nextAttackAt": 13125.639999988423,
+        "distance": 1,
+        "los": true
+      },
+      {
+        "name": "Mage",
+        "hp": 385,
+        "atk": 82,
+        "x": 48,
+        "y": 14,
+        "nextAttackAt": 13124.979999988425,
+        "distance": 4,
+        "los": true
+      }
+    ],
+    "messages": [
+      "You drink a potion. +78 HP",
+      "Orc hits you for 152!",
+      "You shoot Orc with your Bow.",
+      "You dodge Wasp's stinger!",
+      "Orc hits you for 152!"
+    ]
+  },
+  "scope": "Same source/receiver seed and ordinary input trace with full220ms ticks; observers only read positions/visibility after decisions. Observer captures the fatal tick HP/logs/visibility; diagnose burst against existing eligibility/formulas, without a fairness claim. No runtime rule change or human fairness claim.",
+  "nativeGR09": "unverified"
+}

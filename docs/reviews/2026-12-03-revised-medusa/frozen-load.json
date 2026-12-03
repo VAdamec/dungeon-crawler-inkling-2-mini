@@ -1,0 +1,27 @@
+{
+  "rows": [
+    {
+      "tag": "42",
+      "exactPublicRoundTrip": true,
+      "deadlineUnchanged": true,
+      "movementBowBlocked": true,
+      "helpPreservesStatus": true
+    },
+    {
+      "tag": "713",
+      "exactPublicRoundTrip": true,
+      "deadlineUnchanged": true,
+      "movementBowBlocked": true,
+      "helpPreservesStatus": true
+    },
+    {
+      "tag": "20261203",
+      "exactPublicRoundTrip": true,
+      "deadlineUnchanged": true,
+      "movementBowBlocked": true,
+      "helpPreservesStatus": true
+    }
+  ],
+  "nativeGR09": "unverified",
+  "scope": "Dependency-free VM public parse/atomic load/exact capture and ordinary blocked inputs on actual earned-contact frozen files; no elapsed AI time or status grants."
+}

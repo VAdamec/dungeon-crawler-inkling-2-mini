@@ -1,0 +1,9 @@
+{
+  "archiveCrcExtractionExactEntries": true,
+  "exactRuntimeCopies": true,
+  "exactDecompressedSaves": true,
+  "extractPath": "/var/folders/lp/737kz569419gglsqmvs0x0200000gn/T/dungeon-human-alpha-verify-6pv7zft3/dungeon-crawler-human-alpha-revised-2026-12-03",
+  "archiveSha256": "c989ad00553a2ca86c57eb812daed9bd37991bb9e6a3aa05fad093f8298f96d5",
+  "runtimeFingerprint": "26fde3c9d007d78f74a0add99845fd6465eeddf486197f73cd644b85c9727bc6",
+  "nativeGR09": "unverified"
+}

@@ -1,0 +1,517 @@
+{
+  "source": "713-key-first-baseline",
+  "actions": 10221,
+  "lastDamage": [
+    {
+      "clock": 1751420,
+      "before": {
+        "depth": 49,
+        "hp": 222,
+        "maxHp": 280,
+        "potions": 216,
+        "activeTime": 7594.800000002407,
+        "position": [
+          71,
+          43
+        ],
+        "gameOver": false,
+        "pause": null,
+        "boss": null,
+        "bossDistance": null,
+        "bossVisible": false,
+        "messages": [
+          "You shoot Goblin with your Bow.",
+          "You shoot Goblin with your Bow.",
+          "You shoot Goblin with your Bow.",
+          "Goblin slain! +392 XP +89 gold",
+          "You shoot Goblin with your Bow."
+        ]
+      },
+      "after": {
+        "depth": 49,
+        "hp": 164,
+        "maxHp": 280,
+        "potions": 216,
+        "activeTime": 7595.020000002407,
+        "position": [
+          71,
+          43
+        ],
+        "gameOver": false,
+        "pause": null,
+        "boss": null,
+        "bossDistance": null,
+        "bossVisible": false,
+        "messages": [
+          "You shoot Goblin with your Bow.",
+          "Goblin slain! +392 XP +89 gold",
+          "You shoot Goblin with your Bow.",
+          "Mage: “Run away!”",
+          "Mage casts a spell and hits you for 58!"
+        ]
+      }
+    },
+    {
+      "clock": 1775620,
+      "before": {
+        "depth": 49,
+        "hp": 219,
+        "maxHp": 280,
+        "potions": 217,
+        "activeTime": 7619.000000002435,
+        "position": [
+          49,
+          38
+        ],
+        "gameOver": false,
+        "pause": null,
+        "boss": null,
+        "bossDistance": null,
+        "bossVisible": false,
+        "messages": [
+          "You shoot Wasp with your Bow.",
+          "Wasp slain! +356 XP +89 gold",
+          "You shoot Wasp with your Bow.",
+          "Elixir! +60 gold",
+          "Potion stored! Press H to drink."
+        ]
+      },
+      "after": {
+        "depth": 49,
+        "hp": 161,
+        "maxHp": 280,
+        "potions": 217,
+        "activeTime": 7619.220000002435,
+        "position": [
+          49,
+          38
+        ],
+        "gameOver": false,
+        "pause": null,
+        "boss": null,
+        "bossDistance": null,
+        "bossVisible": false,
+        "messages": [
+          "You shoot Wasp with your Bow.",
+          "Elixir! +60 gold",
+          "Potion stored! Press H to drink.",
+          "Mage: “'Tis but a scratch.”",
+          "Mage casts a spell and hits you for 58!"
+        ]
+      }
+    },
+    {
+      "clock": 1779140,
+      "before": {
+        "depth": 49,
+        "hp": 161,
+        "maxHp": 280,
+        "potions": 217,
+        "activeTime": 7622.520000002439,
+        "position": [
+          47,
+          30
+        ],
+        "gameOver": false,
+        "pause": null,
+        "boss": null,
+        "bossDistance": null,
+        "bossVisible": false,
+        "messages": [
+          "You shoot Mage with your Bow.",
+          "You shoot Mage with your Bow.",
+          "Mage's spell fizzles!",
+          "Mage slain! +498 XP +89 gold",
+          "You shoot Mage with your Bow."
+        ]
+      },
+      "after": {
+        "depth": 49,
+        "hp": 103,
+        "maxHp": 280,
+        "potions": 217,
+        "activeTime": 7622.740000002439,
+        "position": [
+          47,
+          30
+        ],
+        "gameOver": false,
+        "pause": null,
+        "boss": null,
+        "bossDistance": null,
+        "bossVisible": false,
+        "messages": [
+          "You shoot Mage with your Bow.",
+          "Mage's spell fizzles!",
+          "Mage slain! +498 XP +89 gold",
+          "You shoot Mage with your Bow.",
+          "Mage casts a spell and hits you for 58!"
+        ]
+      }
+    },
+    {
+      "clock": 1809280,
+      "before": {
+        "depth": 49,
+        "hp": 155,
+        "maxHp": 280,
+        "potions": 218,
+        "activeTime": 7652.660000002474,
+        "position": [
+          7,
+          15
+        ],
+        "gameOver": false,
+        "pause": null,
+        "boss": null,
+        "bossDistance": null,
+        "bossVisible": false,
+        "messages": [
+          "Potion stored! Press H to drink.",
+          "Potion stored! Press H to drink.",
+          "Hidden spikes pierce your boots!",
+          "Medusa: “The floor warned you. I admired your commitment.”",
+          "Hidden spikes pierce your boots!"
+        ]
+      },
+      "after": {
+        "depth": 49,
+        "hp": 97,
+        "maxHp": 280,
+        "potions": 218,
+        "activeTime": 7652.880000002474,
+        "position": [
+          7,
+          15
+        ],
+        "gameOver": false,
+        "pause": null,
+        "boss": null,
+        "bossDistance": null,
+        "bossVisible": false,
+        "messages": [
+          "Hidden spikes pierce your boots!",
+          "Medusa: “The floor warned you. I admired your commitment.”",
+          "Hidden spikes pierce your boots!",
+          "Mage: “Ni!”",
+          "Mage casts a spell and hits you for 58!"
+        ]
+      }
+    },
+    {
+      "clock": 1810160,
+      "before": {
+        "depth": 49,
+        "hp": 238,
+        "maxHp": 280,
+        "potions": 217,
+        "activeTime": 7653.540000002475,
+        "position": [
+          7,
+          15
+        ],
+        "gameOver": false,
+        "pause": null,
+        "boss": null,
+        "bossDistance": null,
+        "bossVisible": false,
+        "messages": [
+          "Mage casts a spell and hits you for 58!",
+          "You drink a potion. +141 HP",
+          "You shoot Mage with your Bow.",
+          "You shoot Mage with your Bow.",
+          "You shoot Mage with your Bow."
+        ]
+      },
+      "after": {
+        "depth": 49,
+        "hp": 180,
+        "maxHp": 280,
+        "potions": 217,
+        "activeTime": 7653.760000002475,
+        "position": [
+          7,
+          15
+        ],
+        "gameOver": false,
+        "pause": null,
+        "boss": null,
+        "bossDistance": null,
+        "bossVisible": false,
+        "messages": [
+          "You drink a potion. +141 HP",
+          "You shoot Mage with your Bow.",
+          "You shoot Mage with your Bow.",
+          "You shoot Mage with your Bow.",
+          "Mage casts a spell and hits you for 58!"
+        ]
+      }
+    },
+    {
+      "clock": 2025320,
+      "before": {
+        "depth": 50,
+        "hp": 221,
+        "maxHp": 280,
+        "potions": 223,
+        "activeTime": 7868.700000002724,
+        "position": [
+          44,
+          25
+        ],
+        "gameOver": false,
+        "pause": null,
+        "boss": {
+          "hp": 1032,
+          "atk": 212,
+          "x": 69,
+          "y": 43
+        },
+        "bossDistance": 25,
+        "bossVisible": false,
+        "messages": [
+          "You shoot Wasp with your Bow.",
+          "You shoot Wasp with your Bow.",
+          "You shoot Wasp with your Bow.",
+          "Wasp slain! +363 XP +91 gold",
+          "You shoot Wasp with your Bow."
+        ]
+      },
+      "after": {
+        "depth": 50,
+        "hp": 174,
+        "maxHp": 280,
+        "potions": 223,
+        "activeTime": 7868.920000002724,
+        "position": [
+          44,
+          25
+        ],
+        "gameOver": false,
+        "pause": null,
+        "boss": {
+          "hp": 1032,
+          "atk": 212,
+          "x": 69,
+          "y": 43
+        },
+        "bossDistance": 25,
+        "bossVisible": false,
+        "messages": [
+          "You shoot Wasp with your Bow.",
+          "Wasp slain! +363 XP +91 gold",
+          "You shoot Wasp with your Bow.",
+          "Wasp: “Run away!”",
+          "Wasp shoots you with a stinger for 47!"
+        ]
+      }
+    },
+    {
+      "clock": 2037200,
+      "before": {
+        "depth": 50,
+        "hp": 174,
+        "maxHp": 280,
+        "potions": 223,
+        "activeTime": 7880.5800000027375,
+        "position": [
+          58,
+          23
+        ],
+        "gameOver": false,
+        "pause": null,
+        "boss": {
+          "hp": 1032,
+          "atk": 212,
+          "x": 71,
+          "y": 42
+        },
+        "bossDistance": 19,
+        "bossVisible": false,
+        "messages": [
+          "You shoot Wasp with your Bow.",
+          "You shoot Wasp with your Bow.",
+          "You shoot Wasp with your Bow.",
+          "Wasp slain! +363 XP +91 gold",
+          "You shoot Wasp with your Bow."
+        ]
+      },
+      "after": {
+        "depth": 50,
+        "hp": 115,
+        "maxHp": 280,
+        "potions": 223,
+        "activeTime": 7880.800000002738,
+        "position": [
+          58,
+          23
+        ],
+        "gameOver": false,
+        "pause": null,
+        "boss": {
+          "hp": 1032,
+          "atk": 212,
+          "x": 71,
+          "y": 41
+        },
+        "bossDistance": 18,
+        "bossVisible": false,
+        "messages": [
+          "You shoot Wasp with your Bow.",
+          "You shoot Wasp with your Bow.",
+          "Wasp slain! +363 XP +91 gold",
+          "You shoot Wasp with your Bow.",
+          "Mage casts a spell and hits you for 59!"
+        ]
+      }
+    },
+    {
+      "clock": 2044020,
+      "before": {
+        "depth": 50,
+        "hp": 200,
+        "maxHp": 280,
+        "potions": 222,
+        "activeTime": 7887.400000002745,
+        "position": [
+          71,
+          31
+        ],
+        "gameOver": false,
+        "pause": null,
+        "boss": {
+          "hp": 1032,
+          "atk": 212,
+          "x": 71,
+          "y": 36
+        },
+        "bossDistance": 5,
+        "bossVisible": false,
+        "messages": [
+          "You shoot Slime with your Bow.",
+          "Slime slain! +182 XP +91 gold",
+          "A golden floor key drops! Stand on it and press Space.",
+          "You shoot Slime with your Bow.",
+          "Key collected! This floor’s stairs are permanently unlocked."
+        ]
+      },
+      "after": {
+        "depth": 50,
+        "hp": 0,
+        "maxHp": 280,
+        "potions": 222,
+        "activeTime": 7887.620000002746,
+        "position": [
+          71,
+          31
+        ],
+        "gameOver": true,
+        "pause": null,
+        "boss": {
+          "hp": 1032,
+          "atk": 212,
+          "x": 71,
+          "y": 36
+        },
+        "bossDistance": 5,
+        "bossVisible": false,
+        "messages": [
+          "Slime slain! +182 XP +91 gold",
+          "A golden floor key drops! Stand on it and press Space.",
+          "You shoot Slime with your Bow.",
+          "Key collected! This floor’s stairs are permanently unlocked.",
+          "Skeleton King shoots you with a bone for 212!"
+        ]
+      }
+    }
+  ],
+  "fatal": {
+    "clock": 2044020,
+    "before": {
+      "depth": 50,
+      "hp": 200,
+      "maxHp": 280,
+      "potions": 222,
+      "activeTime": 7887.400000002745,
+      "position": [
+        71,
+        31
+      ],
+      "gameOver": false,
+      "pause": null,
+      "boss": {
+        "hp": 1032,
+        "atk": 212,
+        "x": 71,
+        "y": 36
+      },
+      "bossDistance": 5,
+      "bossVisible": false,
+      "messages": [
+        "You shoot Slime with your Bow.",
+        "Slime slain! +182 XP +91 gold",
+        "A golden floor key drops! Stand on it and press Space.",
+        "You shoot Slime with your Bow.",
+        "Key collected! This floor’s stairs are permanently unlocked."
+      ]
+    },
+    "after": {
+      "depth": 50,
+      "hp": 0,
+      "maxHp": 280,
+      "potions": 222,
+      "activeTime": 7887.620000002746,
+      "position": [
+        71,
+        31
+      ],
+      "gameOver": true,
+      "pause": null,
+      "boss": {
+        "hp": 1032,
+        "atk": 212,
+        "x": 71,
+        "y": 36
+      },
+      "bossDistance": 5,
+      "bossVisible": false,
+      "messages": [
+        "Slime slain! +182 XP +91 gold",
+        "A golden floor key drops! Stand on it and press Space.",
+        "You shoot Slime with your Bow.",
+        "Key collected! This floor’s stairs are permanently unlocked.",
+        "Skeleton King shoots you with a bone for 212!"
+      ]
+    }
+  },
+  "final": {
+    "depth": 50,
+    "hp": 0,
+    "maxHp": 280,
+    "potions": 222,
+    "activeTime": 7887.620000002746,
+    "position": [
+      71,
+      31
+    ],
+    "gameOver": true,
+    "pause": null,
+    "boss": {
+      "hp": 1032,
+      "atk": 212,
+      "x": 71,
+      "y": 36
+    },
+    "bossDistance": 5,
+    "bossVisible": false,
+    "messages": [
+      "Slime slain! +182 XP +91 gold",
+      "A golden floor key drops! Stand on it and press Space.",
+      "You shoot Slime with your Bow.",
+      "Key collected! This floor’s stairs are permanently unlocked.",
+      "Skeleton King shoots you with a bone for 212!"
+    ]
+  },
+  "scope": "Same source/receiver seed and ordinary input trace with full220ms ticks; observers only read positions/visibility after decisions. Fatal incoming damage can exceed current HP above20% pause threshold; enemy reach/LOS rules permit beyond-fog ranged shots. No runtime rule change or human fairness claim.",
+  "nativeGR09": "unverified"
+}

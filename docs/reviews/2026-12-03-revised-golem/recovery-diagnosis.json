@@ -1,0 +1,111 @@
+{
+  "source": "20261203-baseline-final.json.gz",
+  "hp": 174,
+  "maxHp": 310,
+  "mp": 107,
+  "potions": 0,
+  "combatElapsed": 400.4000000000167,
+  "healElapsed": 0,
+  "nearbyWithinThree": [
+    {
+      "name": "Wasp",
+      "x": 63,
+      "y": 38,
+      "hp": 299,
+      "atk": 70
+    }
+  ],
+  "cause": "Controller passive-rest thresholds permit waiting below80% HP, but nearby monster blocks regen. Existing recoveryTick and regenMana behave as specified.",
+  "separateRetry": {
+    "controller": "controller-recovery.js",
+    "policy": "key-first",
+    "sourceUnchanged": true,
+    "receiverSeed": 20267303,
+    "outcome": "death",
+    "final": {
+      "depth": 80,
+      "area": "dungeon",
+      "hp": 0,
+      "maxHp": 310,
+      "mp": 70,
+      "maxMp": 112,
+      "level": 24,
+      "xp": 450832,
+      "atk": 95,
+      "def": 39,
+      "gold": 277117,
+      "potions": 0,
+      "scrolls": 6,
+      "kills": 3039,
+      "turn": 121044,
+      "activeTime": 26786.60000003376,
+      "position": [
+        60,
+        37
+      ],
+      "equipment": {
+        "weapon": {
+          "x": 47,
+          "y": 16,
+          "name": "Bow",
+          "sprite": "bow",
+          "gold": 50,
+          "kind": "weapon",
+          "atk": 8,
+          "str": 1,
+          "range": 3,
+          "id": 0
+        },
+        "armor": {
+          "name": "Armor",
+          "sprite": "armor",
+          "gold": 45,
+          "kind": "armor",
+          "def": 4,
+          "str": 1,
+          "id": 102
+        },
+        "ring": {
+          "x": 37,
+          "y": 32,
+          "name": "Ring",
+          "sprite": "ring",
+          "gold": 80,
+          "kind": "ring",
+          "maxHp": 20,
+          "atk": 3,
+          "def": 2,
+          "str": 1,
+          "dex": 2,
+          "id": 1
+        }
+      },
+      "spells": {
+        "fireball": true,
+        "heal": true,
+        "frostbolt": true,
+        "greaterHeal": true,
+        "magicBarrier": true
+      },
+      "retreatRemaining": 0,
+      "boss": {
+        "name": "Golem",
+        "hp": 1886,
+        "maxHp": 1886
+      },
+      "bossDefeated": false,
+      "messages": [
+        "You shoot Orc with your Bow.",
+        "Healer casts a healing spell on Orc for 101 HP!",
+        "You shoot Orc with your Bow.",
+        "Orc hits you for 167!",
+        "You shoot Orc with your Bow."
+      ],
+      "goal": "combat approach",
+      "stopped": null
+    },
+    "townTrips": 12
+  },
+  "runtimeChange": false,
+  "nativeGR09": "unverified"
+}

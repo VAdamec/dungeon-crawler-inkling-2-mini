@@ -1,0 +1,12 @@
+✔ Earned revised100 exact saves preserve ninety-nine keys all ten revised bosses and living rescue boundary (10633.206875ms)
+✔ Earned revised Dragon ranged Bow and paid Barrier retain cooldown and living reset without remote melee (6958.289791ms)
+✔ Earned revised princess awards once and actual finale frames heal escape and cry without simulation catch-up (2387.662541ms)
+✔ Earned revised finale Help Skip mute restart and public reimport reject stale ending callbacks (4311.501917ms)
+ℹ tests 4
+ℹ suites 0
+ℹ pass 4
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 24424.744416

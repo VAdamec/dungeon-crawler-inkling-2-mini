@@ -1,0 +1,152 @@
+{
+  "rows": [
+    {
+      "kind": "boar",
+      "start": {
+        "depth": 30,
+        "area": "dungeon",
+        "hp": 243,
+        "maxHp": 260,
+        "mp": 92,
+        "maxMp": 92,
+        "potions": 202,
+        "scrolls": 5,
+        "gold": 36570,
+        "kills": 942,
+        "activeTime": 7982.220000002858,
+        "position": [
+          77,
+          56
+        ]
+      },
+      "townArrival": {
+        "depth": 30,
+        "area": "town",
+        "hp": 243,
+        "maxHp": 260,
+        "mp": 82,
+        "maxMp": 92,
+        "potions": 202,
+        "scrolls": 4,
+        "gold": 36570,
+        "kills": 942,
+        "activeTime": 7982.220000002858,
+        "position": [
+          38,
+          26
+        ]
+      },
+      "rested": {
+        "depth": 30,
+        "area": "town",
+        "hp": 260,
+        "maxHp": 260,
+        "mp": 92,
+        "maxMp": 92,
+        "potions": 202,
+        "scrolls": 4,
+        "gold": 36570,
+        "kills": 942,
+        "activeTime": 7982.220000002858,
+        "position": [
+          30,
+          26
+        ]
+      },
+      "returned": {
+        "depth": 30,
+        "area": "dungeon",
+        "hp": 260,
+        "maxHp": 260,
+        "mp": 92,
+        "maxMp": 92,
+        "potions": 202,
+        "scrolls": 4,
+        "gold": 36570,
+        "kills": 942,
+        "activeTime": 7982.220000002858,
+        "position": [
+          77,
+          56
+        ]
+      },
+      "actions": 12,
+      "file": "42-boar-scroll-returned.json.gz"
+    },
+    {
+      "kind": "medusa",
+      "start": {
+        "depth": 40,
+        "area": "dungeon",
+        "hp": 241,
+        "maxHp": 280,
+        "mp": 100,
+        "maxMp": 100,
+        "potions": 301,
+        "scrolls": 6,
+        "gold": 66126,
+        "kills": 1339,
+        "activeTime": 11041.13999999462,
+        "position": [
+          64,
+          53
+        ]
+      },
+      "townArrival": {
+        "depth": 40,
+        "area": "town",
+        "hp": 241,
+        "maxHp": 280,
+        "mp": 90,
+        "maxMp": 100,
+        "potions": 301,
+        "scrolls": 5,
+        "gold": 66126,
+        "kills": 1339,
+        "activeTime": 11041.13999999462,
+        "position": [
+          38,
+          26
+        ]
+      },
+      "rested": {
+        "depth": 40,
+        "area": "town",
+        "hp": 280,
+        "maxHp": 280,
+        "mp": 100,
+        "maxMp": 100,
+        "potions": 301,
+        "scrolls": 5,
+        "gold": 66126,
+        "kills": 1339,
+        "activeTime": 11041.13999999462,
+        "position": [
+          30,
+          26
+        ]
+      },
+      "returned": {
+        "depth": 40,
+        "area": "dungeon",
+        "hp": 280,
+        "maxHp": 280,
+        "mp": 100,
+        "maxMp": 100,
+        "potions": 301,
+        "scrolls": 5,
+        "gold": 66126,
+        "kills": 1339,
+        "activeTime": 11041.13999999462,
+        "position": [
+          64,
+          53
+        ]
+      },
+      "actions": 12,
+      "file": "42-medusa-scroll-returned.json.gz"
+    }
+  ],
+  "nativeGR09": "unverified",
+  "scope": "Branches from genuinely earned revised files, paid Frostbolt/Scroll, normal known-town walking and Inn/portal inputs with all220ms ticks. No resource/position/stat/profile grants. Import receiver has fresh RNG; not isolated same-RNG causality or human scarcity acceptance."
+}

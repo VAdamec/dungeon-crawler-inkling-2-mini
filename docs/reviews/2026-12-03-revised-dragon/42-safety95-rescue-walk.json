@@ -1,0 +1,1936 @@
+{
+  "source": "42-safety95-dragon-defeated.json.gz",
+  "receiverSeed": 2042,
+  "inputMs": 100,
+  "actions": [
+    {
+      "kind": "key",
+      "key": "ArrowDown"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowLeft"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowLeft"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowLeft"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowLeft"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowLeft"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowUp"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowLeft"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowLeft"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowLeft"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowLeft"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowLeft"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowLeft"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowLeft"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowLeft"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowLeft"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowLeft"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowLeft"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "h"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowLeft"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowDown"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowDown"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowLeft"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowLeft"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowLeft"
+    },
+    {
+      "kind": "key",
+      "key": " "
+    },
+    {
+      "kind": "key",
+      "key": "ArrowDown"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowDown"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowDown"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowDown"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowDown"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowLeft"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowLeft"
+    },
+    {
+      "kind": "key",
+      "key": "h"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowLeft"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowLeft"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowLeft"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowLeft"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowLeft"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowLeft"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowLeft"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowLeft"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowLeft"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowUp"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowUp"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowUp"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowLeft"
+    },
+    {
+      "kind": "key",
+      "key": " "
+    },
+    {
+      "kind": "key",
+      "key": "ArrowLeft"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowLeft"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowLeft"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowUp"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowUp"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowUp"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowLeft"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowLeft"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowLeft"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowLeft"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowLeft"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowLeft"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowLeft"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowLeft"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "h"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowDown"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowDown"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowDown"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowDown"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowDown"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowDown"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowDown"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowDown"
+    },
+    {
+      "kind": "key",
+      "key": " "
+    },
+    {
+      "kind": "key",
+      "key": "ArrowDown"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowDown"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowLeft"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowLeft"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowLeft"
+    },
+    {
+      "kind": "key",
+      "key": " "
+    },
+    {
+      "kind": "key",
+      "key": "ArrowDown"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowDown"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowLeft"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowDown"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowDown"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowDown"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowDown"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowDown"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowDown"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowLeft"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowLeft"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowLeft"
+    },
+    {
+      "kind": "key",
+      "key": " "
+    },
+    {
+      "kind": "key",
+      "key": "ArrowLeft"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowLeft"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowLeft"
+    },
+    {
+      "kind": "key",
+      "key": " "
+    },
+    {
+      "kind": "key",
+      "key": "ArrowLeft"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowLeft"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowLeft"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowUp"
+    },
+    {
+      "kind": "key",
+      "key": " "
+    },
+    {
+      "kind": "key",
+      "key": "ArrowLeft"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowLeft"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowLeft"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowUp"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowUp"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowLeft"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowUp"
+    },
+    {
+      "kind": "key",
+      "key": " "
+    },
+    {
+      "kind": "key",
+      "key": "ArrowUp"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowUp"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowLeft"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowLeft"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowLeft"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowUp"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowUp"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowLeft"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowLeft"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowLeft"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowLeft"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowLeft"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowDown"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowDown"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowDown"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowDown"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowDown"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowDown"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowUp"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowUp"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowUp"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowUp"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowUp"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowUp"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowUp"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowUp"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": " "
+    },
+    {
+      "kind": "key",
+      "key": "ArrowUp"
+    },
+    {
+      "kind": "key",
+      "key": " "
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "h"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowUp"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": "h"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowLeft"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowUp"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowUp"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowUp"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "e"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowUp"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowUp"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowUp"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowLeft"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowLeft"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowLeft"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowLeft"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowLeft"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowLeft"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowLeft"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowLeft"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowLeft"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowLeft"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowLeft"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowLeft"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowLeft"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowLeft"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowLeft"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowLeft"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowDown"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowDown"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowDown"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowDown"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowDown"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowDown"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowDown"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowDown"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowLeft"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowDown"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowDown"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowDown"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowDown"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowDown"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowDown"
+    },
+    {
+      "kind": "key",
+      "key": " "
+    },
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowDown"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowUp"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowDown"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowDown"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowDown"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowDown"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowDown"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowLeft"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowLeft"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowLeft"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowDown"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowDown"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowLeft"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowLeft"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowLeft"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowLeft"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowLeft"
+    },
+    {
+      "kind": "key",
+      "key": " "
+    }
+  ],
+  "final": {
+    "depth": 100,
+    "hp": 320,
+    "mp": 24,
+    "potions": 374,
+    "scrolls": 32,
+    "gameOver": true,
+    "ending": true,
+    "known": {
+      "x": 82,
+      "y": 60
+    },
+    "goal": "known princess",
+    "messages": [
+      "You shoot Goblin with your Bow.",
+      "You shoot Goblin with your Bow.",
+      "Goblin slain! +784 XP +178 gold",
+      "You shoot Goblin with your Bow.",
+      "Potion stored! Press H to drink.",
+      "You reach the princess. Your journey earns +1040 gold.",
+      "Dragon: “Heroic. Expensive. Occasionally useful.”",
+      "At last, you reach the princess."
+    ]
+  },
+  "nativeGR09": "unverified"
+}

@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-03",
+  "gameTests": {
+    "passed": 392,
+    "failed": 0,
+    "newGroups": 4,
+    "report": "game-tests.txt"
+  },
+  "artTests": {
+    "passed": 33,
+    "failed": 0,
+    "report": "art-tests.txt"
+  },
+  "syntax": "syntax.txt",
+  "nonWritingBake": "bake.txt",
+  "cohort": {
+    "initialRuns": 5,
+    "initialVictories": 4,
+    "initialDeaths": 1,
+    "separateInformedReplays": 1,
+    "initialReportingFailure": "713-key-first-initial-harness.txt; same-seed baseline recapture with living-save guard only, not another independent run",
+    "nativeGR09": "unverified"
+  },
+  "reportLinkedCheckpoints": 72,
+  "originalPartialSnapshotsUnchangedAndBaselineRecaptureExact": true,
+  "deathDiagnosis": "death-diagnosis.json",
+  "paidSwordMelee": "sword.json",
+  "realKey60ExitsTo61": 5,
+  "browser": "browser.json",
+  "runtimeUnchangedAgainstBefore": {
+    "index.html": "5174248226ee68de12f87349bcbb0fa6cf63359b27a0897738ffdd1f7d963b1d",
+    "style.css": "cbf783c746123000e580ddfe23b613120322e8cdd5607b8243cd84e3c8e552e6",
+    "js/art-runtime.js": "7b22dc5901378ced18c29474301647275e083359b336c3ef384627aaa75e28ef",
+    "js/sprites.js": "023f543e4bdd8a849d25b7e0a83f3f34b87479be3566c6e67f7254f8114eac86",
+    "js/game.js": "7cae6742ba953d8dfb2081bd8dc623b6d7f9ce952f356a1d4f5accbb71aca048"
+  },
+  "testSourceSha256": "2750d3854f65ff6c23d00fd5e5149ac01af212b862ab09ace513e726ef78983b",
+  "bothAlphaTreesUnchanged": true,
+  "git": {
+    "stagingUnchanged": true,
+    "headUnchanged": true,
+    "head": "3841547d5d12d20640f555631dc55064cc2abd70",
+    "agentIndexOrCommitWrites": false
+  },
+  "oldExternalSmoke": "absent; not claimed run",
+  "nativeGR09": "unverified",
+  "remaining": [
+    "Human King warnings/mixed-foe/threshold/input fairness and Wizard low-HP/melee/scarce-supply balance",
+    "Future separately identified pack may add revised50/60 files",
+    "Later revised Golem80 and full100-floor earned progression",
+    "Native file/OS chooser/second engine/physical controls/listening/final-art/full human campaign acceptance"
+  ],
+  "agentCommitsOrPublishing": false
+}

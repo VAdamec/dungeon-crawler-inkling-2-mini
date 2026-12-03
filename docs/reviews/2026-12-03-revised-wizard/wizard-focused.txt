@@ -1,0 +1,9 @@
+✔ Earned revised Wizard resists paid spells and Barrier control while real Bow keys defeat him (3620.810792ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 3744.532833

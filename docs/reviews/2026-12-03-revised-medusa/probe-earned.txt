@@ -1,0 +1,2 @@
+boar {"player":[77,56,243,92],"boss":[77,54,582],"near3":999,"near4":999,"visible":[{"name":"Wild Boar","id":999,"x":77,"y":54}]}
+medusa {"player":[64,53,241,100],"boss":[67,53,653],"near3":999,"near4":999,"visible":[{"name":"Medusa","id":999,"x":67,"y":53}]}

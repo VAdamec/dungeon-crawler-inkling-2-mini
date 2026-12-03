@@ -1,0 +1,1129 @@
+{
+  "source": "713-informed-rapid",
+  "actions": 25855,
+  "lastDamage": [
+    {
+      "clock": 2560800,
+      "before": {
+        "depth": 98,
+        "hp": 235,
+        "maxHp": 320,
+        "potions": 189,
+        "activeTime": 18083.979999987736,
+        "position": [
+          58,
+          36
+        ],
+        "gameOver": false,
+        "pause": null,
+        "boss": null,
+        "bossDistance": null,
+        "bossVisible": false,
+        "nearby": [
+          {
+            "name": "Slime",
+            "hp": 286,
+            "atk": 78,
+            "x": 57,
+            "y": 42,
+            "nextAttackAt": 18013.359999987362,
+            "distance": 6,
+            "los": false
+          },
+          {
+            "name": "Mage",
+            "hp": 222,
+            "atk": 107,
+            "x": 56,
+            "y": 33,
+            "nextAttackAt": 18084.11999998773,
+            "distance": 3,
+            "los": true
+          },
+          {
+            "name": "Healer",
+            "hp": 612,
+            "atk": 64,
+            "x": 62,
+            "y": 36,
+            "nextAttackAt": 18013.359999987362,
+            "distance": 4,
+            "los": true
+          }
+        ],
+        "hazards": [],
+        "messages": [
+          "You shoot Mage with your Bow.",
+          "You shoot Mage with your Bow.",
+          "You shoot Mage with your Bow.",
+          "You shoot Mage with your Bow.",
+          "You shoot Mage with your Bow."
+        ]
+      },
+      "after": {
+        "depth": 98,
+        "hp": 128,
+        "maxHp": 320,
+        "potions": 189,
+        "activeTime": 18084.199999987737,
+        "position": [
+          58,
+          36
+        ],
+        "gameOver": false,
+        "pause": null,
+        "boss": null,
+        "bossDistance": null,
+        "bossVisible": false,
+        "nearby": [
+          {
+            "name": "Slime",
+            "hp": 286,
+            "atk": 78,
+            "x": 57,
+            "y": 42,
+            "nextAttackAt": 18013.359999987362,
+            "distance": 6,
+            "los": false
+          },
+          {
+            "name": "Mage",
+            "hp": 222,
+            "atk": 107,
+            "x": 56,
+            "y": 33,
+            "nextAttackAt": 18084.999999987736,
+            "distance": 3,
+            "los": true
+          },
+          {
+            "name": "Healer",
+            "hp": 612,
+            "atk": 64,
+            "x": 62,
+            "y": 36,
+            "nextAttackAt": 18013.359999987362,
+            "distance": 4,
+            "los": true
+          }
+        ],
+        "hazards": [],
+        "messages": [
+          "You shoot Mage with your Bow.",
+          "You shoot Mage with your Bow.",
+          "You shoot Mage with your Bow.",
+          "You shoot Mage with your Bow.",
+          "Mage casts a spell and hits you for 107!"
+        ]
+      }
+    },
+    {
+      "clock": 2566740,
+      "before": {
+        "depth": 98,
+        "hp": 275,
+        "maxHp": 320,
+        "potions": 187,
+        "activeTime": 18089.919999987767,
+        "position": [
+          70,
+          34
+        ],
+        "gameOver": false,
+        "pause": null,
+        "boss": null,
+        "bossDistance": null,
+        "bossVisible": false,
+        "nearby": [
+          {
+            "name": "Orc",
+            "hp": 816,
+            "atk": 249,
+            "x": 73,
+            "y": 36,
+            "nextAttackAt": 18013.359999987362,
+            "distance": 3,
+            "los": false
+          },
+          {
+            "name": "Mage",
+            "hp": 510,
+            "atk": 107,
+            "x": 74,
+            "y": 33,
+            "nextAttackAt": 18013.359999987362,
+            "distance": 4,
+            "los": true
+          },
+          {
+            "name": "Bat",
+            "hp": 204,
+            "atk": 109,
+            "x": 75,
+            "y": 33,
+            "nextAttackAt": 18013.359999987362,
+            "distance": 5,
+            "los": true
+          }
+        ],
+        "hazards": [],
+        "messages": [
+          "You shoot Bat with your Bow.",
+          "You shoot Bat with your Bow.",
+          "You shoot Bat with your Bow.",
+          "Bat slain! +489 XP +175 gold",
+          "You shoot Bat with your Bow."
+        ]
+      },
+      "after": {
+        "depth": 98,
+        "hp": 168,
+        "maxHp": 320,
+        "potions": 187,
+        "activeTime": 18090.13999998777,
+        "position": [
+          70,
+          34
+        ],
+        "gameOver": false,
+        "pause": null,
+        "boss": null,
+        "bossDistance": null,
+        "bossVisible": false,
+        "nearby": [
+          {
+            "name": "Orc",
+            "hp": 816,
+            "atk": 249,
+            "x": 73,
+            "y": 36,
+            "nextAttackAt": 18013.359999987362,
+            "distance": 3,
+            "los": false
+          },
+          {
+            "name": "Mage",
+            "hp": 510,
+            "atk": 107,
+            "x": 74,
+            "y": 33,
+            "nextAttackAt": 18090.939999987768,
+            "distance": 4,
+            "los": true
+          },
+          {
+            "name": "Bat",
+            "hp": 204,
+            "atk": 109,
+            "x": 76,
+            "y": 32,
+            "nextAttackAt": 18013.359999987362,
+            "distance": 6,
+            "los": false
+          }
+        ],
+        "hazards": [],
+        "messages": [
+          "You shoot Bat with your Bow.",
+          "You shoot Bat with your Bow.",
+          "Bat slain! +489 XP +175 gold",
+          "You shoot Bat with your Bow.",
+          "Mage casts a spell and hits you for 107!"
+        ]
+      }
+    },
+    {
+      "clock": 2567620,
+      "before": {
+        "depth": 98,
+        "hp": 319,
+        "maxHp": 320,
+        "potions": 186,
+        "activeTime": 18090.799999987772,
+        "position": [
+          71,
+          34
+        ],
+        "gameOver": false,
+        "pause": null,
+        "boss": null,
+        "bossDistance": null,
+        "bossVisible": false,
+        "nearby": [
+          {
+            "name": "Orc",
+            "hp": 816,
+            "atk": 249,
+            "x": 74,
+            "y": 36,
+            "nextAttackAt": 18013.359999987362,
+            "distance": 3,
+            "los": false
+          },
+          {
+            "name": "Mage",
+            "hp": 174,
+            "atk": 107,
+            "x": 74,
+            "y": 33,
+            "nextAttackAt": 18090.939999987768,
+            "distance": 3,
+            "los": true
+          },
+          {
+            "name": "Bat",
+            "hp": 204,
+            "atk": 109,
+            "x": 76,
+            "y": 31,
+            "nextAttackAt": 18013.359999987362,
+            "distance": 5,
+            "los": false
+          }
+        ],
+        "hazards": [],
+        "messages": [
+          "You shoot Mage with your Bow.",
+          "You shoot Mage with your Bow.",
+          "You shoot Mage with your Bow.",
+          "You shoot Mage with your Bow.",
+          "You shoot Mage with your Bow."
+        ]
+      },
+      "after": {
+        "depth": 98,
+        "hp": 212,
+        "maxHp": 320,
+        "potions": 186,
+        "activeTime": 18091.019999987773,
+        "position": [
+          71,
+          34
+        ],
+        "gameOver": false,
+        "pause": null,
+        "boss": null,
+        "bossDistance": null,
+        "bossVisible": false,
+        "nearby": [
+          {
+            "name": "Orc",
+            "hp": 816,
+            "atk": 249,
+            "x": 74,
+            "y": 35,
+            "nextAttackAt": 18013.359999987362,
+            "distance": 3,
+            "los": true
+          },
+          {
+            "name": "Mage",
+            "hp": 174,
+            "atk": 107,
+            "x": 74,
+            "y": 33,
+            "nextAttackAt": 18091.819999987772,
+            "distance": 3,
+            "los": true
+          },
+          {
+            "name": "Bat",
+            "hp": 204,
+            "atk": 109,
+            "x": 76,
+            "y": 31,
+            "nextAttackAt": 18013.359999987362,
+            "distance": 5,
+            "los": false
+          }
+        ],
+        "hazards": [],
+        "messages": [
+          "You shoot Mage with your Bow.",
+          "You shoot Mage with your Bow.",
+          "You shoot Mage with your Bow.",
+          "You shoot Mage with your Bow.",
+          "Mage casts a spell and hits you for 107!"
+        ]
+      }
+    },
+    {
+      "clock": 2568500,
+      "before": {
+        "depth": 98,
+        "hp": 212,
+        "maxHp": 320,
+        "potions": 186,
+        "activeTime": 18091.679999987777,
+        "position": [
+          71,
+          34
+        ],
+        "gameOver": false,
+        "pause": null,
+        "boss": null,
+        "bossDistance": null,
+        "bossVisible": false,
+        "nearby": [
+          {
+            "name": "Orc",
+            "hp": 456,
+            "atk": 249,
+            "x": 73,
+            "y": 34,
+            "nextAttackAt": 18013.359999987362,
+            "distance": 2,
+            "los": true
+          },
+          {
+            "name": "Mage",
+            "hp": 174,
+            "atk": 107,
+            "x": 74,
+            "y": 33,
+            "nextAttackAt": 18091.819999987772,
+            "distance": 3,
+            "los": true
+          },
+          {
+            "name": "Bat",
+            "hp": 204,
+            "atk": 109,
+            "x": 75,
+            "y": 32,
+            "nextAttackAt": 18013.359999987362,
+            "distance": 4,
+            "los": true
+          }
+        ],
+        "hazards": [],
+        "messages": [
+          "You shoot Orc with your Bow.",
+          "You shoot Orc with your Bow.",
+          "You shoot Orc with your Bow.",
+          "You shoot Orc with your Bow.",
+          "You shoot Orc with your Bow."
+        ]
+      },
+      "after": {
+        "depth": 98,
+        "hp": 105,
+        "maxHp": 320,
+        "potions": 186,
+        "activeTime": 18091.899999987778,
+        "position": [
+          71,
+          34
+        ],
+        "gameOver": false,
+        "pause": null,
+        "boss": null,
+        "bossDistance": null,
+        "bossVisible": false,
+        "nearby": [
+          {
+            "name": "Orc",
+            "hp": 456,
+            "atk": 249,
+            "x": 72,
+            "y": 34,
+            "nextAttackAt": 18013.359999987362,
+            "distance": 1,
+            "los": true
+          },
+          {
+            "name": "Mage",
+            "hp": 174,
+            "atk": 107,
+            "x": 74,
+            "y": 33,
+            "nextAttackAt": 18092.699999987777,
+            "distance": 3,
+            "los": true
+          },
+          {
+            "name": "Slime",
+            "hp": 286,
+            "atk": 78,
+            "x": 78,
+            "y": 34,
+            "nextAttackAt": 18013.359999987362,
+            "distance": 7,
+            "los": true
+          },
+          {
+            "name": "Bat",
+            "hp": 204,
+            "atk": 109,
+            "x": 75,
+            "y": 32,
+            "nextAttackAt": 18013.359999987362,
+            "distance": 4,
+            "los": true
+          }
+        ],
+        "hazards": [],
+        "messages": [
+          "You shoot Orc with your Bow.",
+          "You shoot Orc with your Bow.",
+          "You shoot Orc with your Bow.",
+          "You shoot Orc with your Bow.",
+          "Mage casts a spell and hits you for 107!"
+        ]
+      }
+    },
+    {
+      "clock": 2569380,
+      "before": {
+        "depth": 98,
+        "hp": 320,
+        "maxHp": 320,
+        "potions": 182,
+        "activeTime": 18092.55999998778,
+        "position": [
+          71,
+          34
+        ],
+        "gameOver": false,
+        "pause": null,
+        "boss": null,
+        "bossDistance": null,
+        "bossVisible": false,
+        "nearby": [
+          {
+            "name": "Orc",
+            "hp": 231,
+            "atk": 249,
+            "x": 73,
+            "y": 34,
+            "nextAttackAt": 18092.699999987777,
+            "distance": 2,
+            "los": true
+          },
+          {
+            "name": "Mage",
+            "hp": 174,
+            "atk": 107,
+            "x": 74,
+            "y": 33,
+            "nextAttackAt": 18092.699999987777,
+            "distance": 3,
+            "los": true
+          },
+          {
+            "name": "Slime",
+            "hp": 286,
+            "atk": 78,
+            "x": 75,
+            "y": 34,
+            "nextAttackAt": 18013.359999987362,
+            "distance": 4,
+            "los": true
+          },
+          {
+            "name": "Bat",
+            "hp": 204,
+            "atk": 109,
+            "x": 74,
+            "y": 32,
+            "nextAttackAt": 18013.359999987362,
+            "distance": 3,
+            "los": false
+          }
+        ],
+        "hazards": [],
+        "messages": [
+          "You drink a potion. +124 HP",
+          "You shoot Orc with your Bow.",
+          "You shoot Orc with your Bow.",
+          "You shoot Orc with your Bow.",
+          "You shoot Orc with your Bow."
+        ]
+      },
+      "after": {
+        "depth": 98,
+        "hp": 213,
+        "maxHp": 320,
+        "potions": 182,
+        "activeTime": 18092.779999987783,
+        "position": [
+          71,
+          34
+        ],
+        "gameOver": false,
+        "pause": null,
+        "boss": null,
+        "bossDistance": null,
+        "bossVisible": false,
+        "nearby": [
+          {
+            "name": "Orc",
+            "hp": 231,
+            "atk": 249,
+            "x": 72,
+            "y": 34,
+            "nextAttackAt": 18092.699999987777,
+            "distance": 1,
+            "los": true
+          },
+          {
+            "name": "Mage",
+            "hp": 174,
+            "atk": 107,
+            "x": 74,
+            "y": 33,
+            "nextAttackAt": 18093.57999998778,
+            "distance": 3,
+            "los": true
+          },
+          {
+            "name": "Slime",
+            "hp": 286,
+            "atk": 78,
+            "x": 75,
+            "y": 34,
+            "nextAttackAt": 18013.359999987362,
+            "distance": 4,
+            "los": true
+          },
+          {
+            "name": "Bat",
+            "hp": 204,
+            "atk": 109,
+            "x": 74,
+            "y": 32,
+            "nextAttackAt": 18013.359999987362,
+            "distance": 3,
+            "los": false
+          }
+        ],
+        "hazards": [],
+        "messages": [
+          "You shoot Orc with your Bow.",
+          "You shoot Orc with your Bow.",
+          "You shoot Orc with your Bow.",
+          "You shoot Orc with your Bow.",
+          "Mage casts a spell and hits you for 107!"
+        ]
+      }
+    },
+    {
+      "clock": 2570260,
+      "before": {
+        "depth": 98,
+        "hp": 320,
+        "maxHp": 320,
+        "potions": 178,
+        "activeTime": 18093.439999987786,
+        "position": [
+          71,
+          34
+        ],
+        "gameOver": false,
+        "pause": null,
+        "boss": null,
+        "bossDistance": null,
+        "bossVisible": false,
+        "nearby": [
+          {
+            "name": "Mage",
+            "hp": 121,
+            "atk": 107,
+            "x": 74,
+            "y": 33,
+            "nextAttackAt": 18093.57999998778,
+            "distance": 3,
+            "los": true
+          },
+          {
+            "name": "Slime",
+            "hp": 232,
+            "atk": 78,
+            "x": 75,
+            "y": 34,
+            "nextAttackAt": 18013.359999987362,
+            "distance": 4,
+            "los": true
+          },
+          {
+            "name": "Bat",
+            "hp": 204,
+            "atk": 109,
+            "x": 73,
+            "y": 32,
+            "nextAttackAt": 18013.359999987362,
+            "distance": 2,
+            "los": false
+          }
+        ],
+        "hazards": [],
+        "messages": [
+          "You cast Fireball at 3 monsters.",
+          "You shoot Orc with your Bow.",
+          "You shoot Orc with your Bow.",
+          "Orc slain! +1747 XP +175 gold",
+          "You shoot Orc with your Bow."
+        ]
+      },
+      "after": {
+        "depth": 98,
+        "hp": 213,
+        "maxHp": 320,
+        "potions": 178,
+        "activeTime": 18093.659999987787,
+        "position": [
+          71,
+          34
+        ],
+        "gameOver": false,
+        "pause": null,
+        "boss": null,
+        "bossDistance": null,
+        "bossVisible": false,
+        "nearby": [
+          {
+            "name": "Mage",
+            "hp": 121,
+            "atk": 107,
+            "x": 74,
+            "y": 33,
+            "nextAttackAt": 18094.459999987786,
+            "distance": 3,
+            "los": true
+          },
+          {
+            "name": "Slime",
+            "hp": 232,
+            "atk": 78,
+            "x": 74,
+            "y": 34,
+            "nextAttackAt": 18013.359999987362,
+            "distance": 3,
+            "los": true
+          },
+          {
+            "name": "Bat",
+            "hp": 204,
+            "atk": 109,
+            "x": 73,
+            "y": 33,
+            "nextAttackAt": 18013.359999987362,
+            "distance": 2,
+            "los": true
+          }
+        ],
+        "hazards": [],
+        "messages": [
+          "You shoot Orc with your Bow.",
+          "You shoot Orc with your Bow.",
+          "Orc slain! +1747 XP +175 gold",
+          "You shoot Orc with your Bow.",
+          "Mage casts a spell and hits you for 107!"
+        ]
+      }
+    },
+    {
+      "clock": 2577740,
+      "before": {
+        "depth": 98,
+        "hp": 216,
+        "maxHp": 320,
+        "potions": 177,
+        "activeTime": 18100.919999987826,
+        "position": [
+          65,
+          15
+        ],
+        "gameOver": false,
+        "pause": null,
+        "boss": null,
+        "bossDistance": null,
+        "bossVisible": false,
+        "nearby": [
+          {
+            "name": "Orc",
+            "hp": 816,
+            "atk": 249,
+            "x": 59,
+            "y": 13,
+            "nextAttackAt": 18013.359999987362,
+            "distance": 6,
+            "los": false
+          },
+          {
+            "name": "Bat",
+            "hp": 204,
+            "atk": 109,
+            "x": 65,
+            "y": 18,
+            "nextAttackAt": 18013.359999987362,
+            "distance": 3,
+            "los": false
+          },
+          {
+            "name": "Mage",
+            "hp": 510,
+            "atk": 107,
+            "x": 61,
+            "y": 11,
+            "nextAttackAt": 18013.359999987362,
+            "distance": 4,
+            "los": true
+          },
+          {
+            "name": "Orc",
+            "hp": 816,
+            "atk": 249,
+            "x": 65,
+            "y": 22,
+            "nextAttackAt": 18013.359999987362,
+            "distance": 7,
+            "los": false
+          }
+        ],
+        "hazards": [],
+        "messages": [
+          "You drink a potion. +179 HP",
+          "Potion stored! Press H to drink.",
+          "Hidden spikes pierce your boots!",
+          "You drink a potion. +136 HP",
+          "Hidden spikes pierce your boots!"
+        ]
+      },
+      "after": {
+        "depth": 98,
+        "hp": 109,
+        "maxHp": 320,
+        "potions": 177,
+        "activeTime": 18101.139999987827,
+        "position": [
+          65,
+          15
+        ],
+        "gameOver": false,
+        "pause": null,
+        "boss": null,
+        "bossDistance": null,
+        "bossVisible": false,
+        "nearby": [
+          {
+            "name": "Orc",
+            "hp": 816,
+            "atk": 249,
+            "x": 59,
+            "y": 13,
+            "nextAttackAt": 18013.359999987362,
+            "distance": 6,
+            "los": false
+          },
+          {
+            "name": "Bat",
+            "hp": 204,
+            "atk": 109,
+            "x": 65,
+            "y": 18,
+            "nextAttackAt": 18013.359999987362,
+            "distance": 3,
+            "los": false
+          },
+          {
+            "name": "Mage",
+            "hp": 510,
+            "atk": 107,
+            "x": 61,
+            "y": 11,
+            "nextAttackAt": 18101.939999987826,
+            "distance": 4,
+            "los": true
+          },
+          {
+            "name": "Orc",
+            "hp": 816,
+            "atk": 249,
+            "x": 65,
+            "y": 21,
+            "nextAttackAt": 18013.359999987362,
+            "distance": 6,
+            "los": false
+          }
+        ],
+        "hazards": [],
+        "messages": [
+          "Potion stored! Press H to drink.",
+          "Hidden spikes pierce your boots!",
+          "You drink a potion. +136 HP",
+          "Hidden spikes pierce your boots!",
+          "Mage casts a spell and hits you for 107!"
+        ]
+      }
+    },
+    {
+      "clock": 2585440,
+      "before": {
+        "depth": 98,
+        "hp": 277,
+        "maxHp": 320,
+        "potions": 178,
+        "activeTime": 18108.619999987866,
+        "position": [
+          56,
+          21
+        ],
+        "gameOver": false,
+        "pause": null,
+        "boss": null,
+        "bossDistance": null,
+        "bossVisible": false,
+        "nearby": [
+          {
+            "name": "Orc",
+            "hp": 816,
+            "atk": 249,
+            "x": 58,
+            "y": 14,
+            "nextAttackAt": 18013.359999987362,
+            "distance": 7,
+            "los": false
+          },
+          {
+            "name": "Orc",
+            "hp": 320,
+            "atk": 249,
+            "x": 56,
+            "y": 20,
+            "nextAttackAt": 18108.759999987862,
+            "distance": 1,
+            "los": true
+          }
+        ],
+        "hazards": [
+          {
+            "x": 56,
+            "y": 21,
+            "type": "rocks",
+            "revealed": true,
+            "triggered": true,
+            "stage": "warning",
+            "offset": 1.3568871770985425,
+            "nextDamageAt": 0,
+            "impactAt": 95.35999999999963
+          }
+        ],
+        "messages": [
+          "You shoot Orc with your Bow.",
+          "You shoot Orc with your Bow.",
+          "You shoot Orc with your Bow.",
+          "You shoot Orc with your Bow.",
+          "You shoot Orc with your Bow."
+        ]
+      },
+      "after": {
+        "depth": 98,
+        "hp": 0,
+        "maxHp": 320,
+        "potions": 178,
+        "activeTime": 18108.839999987867,
+        "position": [
+          56,
+          21
+        ],
+        "gameOver": true,
+        "pause": null,
+        "boss": null,
+        "bossDistance": null,
+        "bossVisible": false,
+        "nearby": [
+          {
+            "name": "Orc",
+            "hp": 320,
+            "atk": 249,
+            "x": 56,
+            "y": 20,
+            "nextAttackAt": 18109.639999987867,
+            "distance": 1,
+            "los": true
+          }
+        ],
+        "hazards": [
+          {
+            "x": 56,
+            "y": 21,
+            "type": "rocks",
+            "revealed": true,
+            "triggered": true,
+            "stage": "spent",
+            "offset": 1.3568871770985425,
+            "nextDamageAt": 0,
+            "impactAt": 95.35999999999963
+          }
+        ],
+        "messages": [
+          "You shoot Orc with your Bow.",
+          "You shoot Orc with your Bow.",
+          "You shoot Orc with your Bow.",
+          "Falling rocks strike you!",
+          "Orc hits you for 209!"
+        ]
+      }
+    }
+  ],
+  "fatal": {
+    "clock": 2585440,
+    "before": {
+      "depth": 98,
+      "hp": 277,
+      "maxHp": 320,
+      "potions": 178,
+      "activeTime": 18108.619999987866,
+      "position": [
+        56,
+        21
+      ],
+      "gameOver": false,
+      "pause": null,
+      "boss": null,
+      "bossDistance": null,
+      "bossVisible": false,
+      "nearby": [
+        {
+          "name": "Orc",
+          "hp": 816,
+          "atk": 249,
+          "x": 58,
+          "y": 14,
+          "nextAttackAt": 18013.359999987362,
+          "distance": 7,
+          "los": false
+        },
+        {
+          "name": "Orc",
+          "hp": 320,
+          "atk": 249,
+          "x": 56,
+          "y": 20,
+          "nextAttackAt": 18108.759999987862,
+          "distance": 1,
+          "los": true
+        }
+      ],
+      "hazards": [
+        {
+          "x": 56,
+          "y": 21,
+          "type": "rocks",
+          "revealed": true,
+          "triggered": true,
+          "stage": "warning",
+          "offset": 1.3568871770985425,
+          "nextDamageAt": 0,
+          "impactAt": 95.35999999999963
+        }
+      ],
+      "messages": [
+        "You shoot Orc with your Bow.",
+        "You shoot Orc with your Bow.",
+        "You shoot Orc with your Bow.",
+        "You shoot Orc with your Bow.",
+        "You shoot Orc with your Bow."
+      ]
+    },
+    "after": {
+      "depth": 98,
+      "hp": 0,
+      "maxHp": 320,
+      "potions": 178,
+      "activeTime": 18108.839999987867,
+      "position": [
+        56,
+        21
+      ],
+      "gameOver": true,
+      "pause": null,
+      "boss": null,
+      "bossDistance": null,
+      "bossVisible": false,
+      "nearby": [
+        {
+          "name": "Orc",
+          "hp": 320,
+          "atk": 249,
+          "x": 56,
+          "y": 20,
+          "nextAttackAt": 18109.639999987867,
+          "distance": 1,
+          "los": true
+        }
+      ],
+      "hazards": [
+        {
+          "x": 56,
+          "y": 21,
+          "type": "rocks",
+          "revealed": true,
+          "triggered": true,
+          "stage": "spent",
+          "offset": 1.3568871770985425,
+          "nextDamageAt": 0,
+          "impactAt": 95.35999999999963
+        }
+      ],
+      "messages": [
+        "You shoot Orc with your Bow.",
+        "You shoot Orc with your Bow.",
+        "You shoot Orc with your Bow.",
+        "Falling rocks strike you!",
+        "Orc hits you for 209!"
+      ]
+    }
+  },
+  "final": {
+    "depth": 98,
+    "hp": 0,
+    "maxHp": 320,
+    "potions": 178,
+    "activeTime": 18108.839999987867,
+    "position": [
+      56,
+      21
+    ],
+    "gameOver": true,
+    "pause": null,
+    "boss": null,
+    "bossDistance": null,
+    "bossVisible": false,
+    "nearby": [
+      {
+        "name": "Orc",
+        "hp": 320,
+        "atk": 249,
+        "x": 56,
+        "y": 20,
+        "nextAttackAt": 18109.639999987867,
+        "distance": 1,
+        "los": true
+      }
+    ],
+    "hazards": [
+      {
+        "x": 56,
+        "y": 21,
+        "type": "rocks",
+        "revealed": true,
+        "triggered": true,
+        "stage": "spent",
+        "offset": 1.3568871770985425,
+        "nextDamageAt": 0,
+        "impactAt": 95.35999999999963
+      }
+    ],
+    "messages": [
+      "You shoot Orc with your Bow.",
+      "You shoot Orc with your Bow.",
+      "You shoot Orc with your Bow.",
+      "Falling rocks strike you!",
+      "Orc hits you for 209!"
+    ]
+  },
+  "scope": "Same source/receiver seed and recorded input interval/ordinary trace with full220ms ticks; observers only read positions/visibility after decisions. Observer captures the fatal tick HP/logs/visibility; diagnose burst against existing eligibility/formulas, without a fairness claim. No runtime rule change or human fairness claim.",
+  "nativeGR09": "unverified"
+}

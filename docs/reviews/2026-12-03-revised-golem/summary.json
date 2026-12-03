@@ -1,0 +1,831 @@
+{
+  "runs": [
+    {
+      "tag": "20261203-baseline",
+      "seed": 20261203,
+      "policy": "explore-all",
+      "outcome": "controller-stuck",
+      "actions": 46597,
+      "won": [],
+      "finalHp": 174,
+      "finalPotions": 0,
+      "continuationActiveMinutes": 153.89,
+      "source": {
+        "file": "docs/reviews/2026-12-03-revised-wizard/20261203-through60.json.gz",
+        "gzipSha256": "1643321e520d1b6996262a8ff806836820078cb46193178d452e2a0b1c3c786b",
+        "startDepth": 61,
+        "campaignId": "milestones-20-v2"
+      },
+      "cohort": "baseline61 continuation",
+      "controller": "controller.js",
+      "controllerSha256": "83d2e5159ceb76f9281c063d56f1843145fd4ede83cccb3063146027ed4fe5c2",
+      "result": "20261203-baseline-result.json",
+      "resultSha256": "c7011a20ef2482daee8d768b370aaf4ab44a9a44a92bfd2b18fe490a79004925",
+      "actionsGzipSha256": "457cb2b6c4ed4cf56005b4e6392164451491177850780fa417faf28550df22ff"
+    },
+    {
+      "tag": "20261203-recovery",
+      "seed": 20261203,
+      "policy": "key-first",
+      "outcome": "death",
+      "actions": 1760,
+      "won": [],
+      "finalHp": 0,
+      "finalPotions": 0,
+      "continuationActiveMinutes": 4.38,
+      "source": {
+        "file": "docs/reviews/2026-12-03-revised-golem/20261203-baseline-final.json.gz",
+        "gzipSha256": "1c466ba1991f822c6a9c772ddc15f4f9a37de168d9c47bb4ae23bc8455e95f17",
+        "startDepth": 79,
+        "campaignId": "milestones-20-v2"
+      },
+      "cohort": "depleted recovery branch",
+      "controller": "controller-recovery.js",
+      "controllerSha256": "ff58b20111533b4bf9e3fd3014fd3a2d3f979b48094267cebe67f02ee9bca73c",
+      "result": "20261203-recovery-result.json",
+      "resultSha256": "4f08617f6acad89dfef26d26e1556fda9f70fa7d096f62441d6989fb17faf7b0",
+      "actionsGzipSha256": "ff2546a86e854b2d064d917159691e7b92891016f357c8137c2b504b14d2c696"
+    },
+    {
+      "tag": "42-key-first-cart-aware",
+      "seed": 42,
+      "policy": "key-first",
+      "outcome": "death",
+      "actions": 13902,
+      "won": [],
+      "finalHp": 0,
+      "finalPotions": 229,
+      "continuationActiveMinutes": 46.2,
+      "source": {
+        "file": "docs/reviews/2026-12-03-revised-wizard/42-key-first-cart-aware-through60.json.gz",
+        "gzipSha256": "b9cb81c8370175c91ec9ee530a43ee13d65175d5b7ce571b30568428bd82e652",
+        "startDepth": 61,
+        "campaignId": "milestones-20-v2"
+      },
+      "cohort": "baseline61 continuation",
+      "controller": "controller.js",
+      "controllerSha256": "83d2e5159ceb76f9281c063d56f1843145fd4ede83cccb3063146027ed4fe5c2",
+      "result": "42-key-first-cart-aware-result.json",
+      "resultSha256": "f46876fef08c39e30483fc987461913027c2477318f308ac75238603dcb2a8f0",
+      "actionsGzipSha256": "0abc38d7c8d844c1a7bd013442d3080aa0dc4c3b3f39c38ec0f827ee1626906f"
+    },
+    {
+      "tag": "42",
+      "seed": 42,
+      "policy": "explore-all",
+      "outcome": "golem-defeated",
+      "actions": 35134,
+      "won": [
+        80
+      ],
+      "finalHp": 310,
+      "finalPotions": 416,
+      "continuationActiveMinutes": 116.6,
+      "source": {
+        "file": "docs/reviews/2026-12-03-revised-wizard/42-through60.json.gz",
+        "gzipSha256": "b2dd4a5810eab223add60c449738f9ee5b1614ed583e69aa38ca8e9904f70b24",
+        "startDepth": 61,
+        "campaignId": "milestones-20-v2"
+      },
+      "cohort": "baseline61 continuation",
+      "controller": "controller.js",
+      "controllerSha256": "83d2e5159ceb76f9281c063d56f1843145fd4ede83cccb3063146027ed4fe5c2",
+      "result": "42-result.json",
+      "resultSha256": "5096d75a94a4a12d8e2d26ec2953aef2863edc74b5dea17ecc689ec203c6c78d",
+      "actionsGzipSha256": "332461faa0202a2ec017886da6b8de0aa6a1974c364b563ea793fc38713f8c78"
+    },
+    {
+      "tag": "42-spacing",
+      "seed": 42,
+      "policy": "explore-all",
+      "outcome": "golem-defeated",
+      "actions": 475,
+      "won": [
+        80
+      ],
+      "finalHp": 310,
+      "finalPotions": 420,
+      "continuationActiveMinutes": 1.58,
+      "source": {
+        "file": "docs/reviews/2026-12-03-revised-golem/42-golem-first-sight.json.gz",
+        "gzipSha256": "b8f095fb9ffa5fcdd675c23c64777a9f8536deaac9cfe41812dd256b5b1de54b",
+        "startDepth": 80,
+        "campaignId": "milestones-20-v2"
+      },
+      "cohort": "spacing branch",
+      "controller": "controller-spacing.js",
+      "controllerSha256": "f28bb65b12396b947fdda506ba18f0e830855c385430919cb40de7282e2832dc",
+      "result": "42-spacing-result.json",
+      "resultSha256": "d90e15a1314eb7994db79a739ac2f5b097bea2807ab196fd1aa52485b97b55af",
+      "actionsGzipSha256": "18f0e618729cf42d0f3bc6a1b7ecd28a8a244d0f6b8e30db6efb28109d0ebdb1"
+    },
+    {
+      "tag": "713-key-first-informed",
+      "seed": 713,
+      "policy": "key-first",
+      "outcome": "golem-defeated",
+      "actions": 22121,
+      "won": [
+        80
+      ],
+      "finalHp": 310,
+      "finalPotions": 199,
+      "continuationActiveMinutes": 73.37,
+      "source": {
+        "file": "docs/reviews/2026-12-03-revised-wizard/713-key-first-informed-through60.json.gz",
+        "gzipSha256": "6e0c865e1df28659cad71c6c8a4b42c8c8eebd1b78ec9bc7dc694def09456202",
+        "startDepth": 61,
+        "campaignId": "milestones-20-v2"
+      },
+      "cohort": "baseline61 continuation",
+      "controller": "controller.js",
+      "controllerSha256": "83d2e5159ceb76f9281c063d56f1843145fd4ede83cccb3063146027ed4fe5c2",
+      "result": "713-key-first-informed-result.json",
+      "resultSha256": "8f23f50dc0f9f4d66b6a5ebf0a1f0eec7b25d02b9d6f95a99e88e2085065fe97",
+      "actionsGzipSha256": "21e92209742a02b9bc471a8e5816d1b2758dddd66cee6c20ea06d7771eb20277"
+    },
+    {
+      "tag": "713",
+      "seed": 713,
+      "policy": "explore-all",
+      "outcome": "death",
+      "actions": 35001,
+      "won": [],
+      "finalHp": 0,
+      "finalPotions": 323,
+      "continuationActiveMinutes": 115.82,
+      "source": {
+        "file": "docs/reviews/2026-12-03-revised-wizard/713-through60.json.gz",
+        "gzipSha256": "5fbd60dc01ef279a0910f0107b0e9a5d41e2d7f84bcbb65ae4d894ad567d3d57",
+        "startDepth": 61,
+        "campaignId": "milestones-20-v2"
+      },
+      "cohort": "baseline61 continuation",
+      "controller": "controller.js",
+      "controllerSha256": "83d2e5159ceb76f9281c063d56f1843145fd4ede83cccb3063146027ed4fe5c2",
+      "result": "713-result.json",
+      "resultSha256": "1e568f5944e35c6031803d67085dc404520ddcbbf6115e56fff1eee6f84fb9f0",
+      "actionsGzipSha256": "cda5fbcada848f381cfd03a7ac67ff5d855f283cd7a67a4555f2b56f404dadd8"
+    }
+  ],
+  "encounters": [
+    {
+      "tag": "42",
+      "boss": "golem",
+      "depth": 80,
+      "level": 24,
+      "hp": 178,
+      "maxHp": 310,
+      "mp": 112,
+      "maxMp": 112,
+      "potions": 425,
+      "scrolls": 27,
+      "atk": 95,
+      "def": 39,
+      "equipment": {
+        "weapon": "Bow",
+        "armor": "Armor",
+        "ring": "Ring"
+      },
+      "spells": {
+        "fireball": true,
+        "heal": true,
+        "greaterHeal": true,
+        "frostbolt": true,
+        "magicBarrier": true
+      },
+      "outcome": "defeated",
+      "keysAfterSight": {
+        "h": 9,
+        "e": 27,
+        "c": 3,
+        "escape": 1
+      },
+      "segmentInputs": 40,
+      "segmentActiveSeconds": 5.9,
+      "endHp": 310,
+      "endMp": 112,
+      "endPotions": 416,
+      "firstSight": "42-golem-first-sight.json.gz",
+      "defeated": "42-golem-defeated.json.gz"
+    },
+    {
+      "tag": "42-spacing",
+      "boss": "golem",
+      "depth": 80,
+      "level": 24,
+      "hp": 178,
+      "maxHp": 310,
+      "mp": 112,
+      "maxMp": 112,
+      "potions": 425,
+      "scrolls": 27,
+      "atk": 95,
+      "def": 39,
+      "equipment": {
+        "weapon": "Bow",
+        "armor": "Armor",
+        "ring": "Ring"
+      },
+      "spells": {
+        "fireball": true,
+        "heal": true,
+        "greaterHeal": true,
+        "frostbolt": true,
+        "magicBarrier": true
+      },
+      "outcome": "defeated",
+      "keysAfterSight": {
+        "h": 7,
+        "z": 8,
+        " ": 2,
+        "arrowright": 103,
+        "arrowdown": 65,
+        "arrowup": 62,
+        "arrowleft": 152,
+        "e": 75,
+        "escape": 1
+      },
+      "segmentInputs": 475,
+      "segmentActiveSeconds": 94.6,
+      "endHp": 310,
+      "endMp": 4,
+      "endPotions": 420,
+      "firstSight": "42-spacing-golem-first-sight.json.gz",
+      "defeated": "42-spacing-golem-defeated.json.gz"
+    },
+    {
+      "tag": "713-key-first-informed",
+      "boss": "golem",
+      "depth": 80,
+      "level": 24,
+      "hp": 236,
+      "maxHp": 310,
+      "mp": 112,
+      "maxMp": 112,
+      "potions": 218,
+      "scrolls": 13,
+      "atk": 95,
+      "def": 39,
+      "equipment": {
+        "weapon": "Bow",
+        "armor": "Armor",
+        "ring": "Ring"
+      },
+      "spells": {
+        "fireball": true,
+        "heal": true,
+        "frostbolt": true,
+        "greaterHeal": true,
+        "magicBarrier": true
+      },
+      "outcome": "defeated",
+      "keysAfterSight": {
+        "h": 19,
+        "escape": 2,
+        "e": 52,
+        "c": 2
+      },
+      "segmentInputs": 75,
+      "segmentActiveSeconds": 13.42,
+      "endHp": 310,
+      "endMp": 112,
+      "endPotions": 199,
+      "firstSight": "713-key-first-informed-golem-first-sight.json.gz",
+      "defeated": "713-key-first-informed-golem-defeated.json.gz"
+    },
+    {
+      "tag": "713",
+      "boss": "golem",
+      "depth": 80,
+      "level": 24,
+      "hp": 233,
+      "maxHp": 310,
+      "mp": 112,
+      "maxMp": 112,
+      "potions": 418,
+      "scrolls": 27,
+      "atk": 95,
+      "def": 39,
+      "equipment": {
+        "weapon": "Bow",
+        "armor": "Armor",
+        "ring": "Ring"
+      },
+      "spells": {
+        "fireball": true,
+        "heal": true,
+        "frostbolt": true,
+        "greaterHeal": true,
+        "magicBarrier": true
+      },
+      "outcome": "death",
+      "keysAfterSight": {
+        "h": 95,
+        "e": 279,
+        "c": 32
+      },
+      "segmentInputs": null,
+      "segmentActiveSeconds": null,
+      "endHp": null,
+      "endMp": null,
+      "endPotions": null,
+      "firstSight": "713-golem-first-sight.json.gz",
+      "defeated": null
+    }
+  ],
+  "checkpoints": [
+    {
+      "tag": "20261203-baseline",
+      "label": "start",
+      "file": "20261203-baseline-start.json.gz",
+      "sha256": "7db6cb375dcc25c0e7d866b719866a8af00a3e6169d3ea8e7bcafcf3210e83d3",
+      "depth": 61
+    },
+    {
+      "tag": "20261203-baseline",
+      "label": "arrival-61",
+      "file": "20261203-baseline-arrival-61.json.gz",
+      "sha256": "7db6cb375dcc25c0e7d866b719866a8af00a3e6169d3ea8e7bcafcf3210e83d3",
+      "depth": 61
+    },
+    {
+      "tag": "20261203-baseline",
+      "label": "arrival-70",
+      "file": "20261203-baseline-arrival-70.json.gz",
+      "sha256": "5362600f2a6c37a1395258c78ced770510a8b00704093e8a65db588b06eca1e9",
+      "depth": 70
+    },
+    {
+      "tag": "20261203-baseline",
+      "label": "arrival-74",
+      "file": "20261203-baseline-arrival-74.json.gz",
+      "sha256": "ce8374c30496f4630e4d1b756e748218c933559381b5ac243b142fb0941d4750",
+      "depth": 74
+    },
+    {
+      "tag": "20261203-baseline",
+      "label": "arrival-75",
+      "file": "20261203-baseline-arrival-75.json.gz",
+      "sha256": "2c5ca811785b5a671271c3eeed0b169b9a856c5e947a19c5618da0bc8761bdb7",
+      "depth": 75
+    },
+    {
+      "tag": "20261203-baseline",
+      "label": "arrival-78",
+      "file": "20261203-baseline-arrival-78.json.gz",
+      "sha256": "ccb51c52ac08196a596f6dcd35e384b7f26aecbab860fe04c585053ccc5c2906",
+      "depth": 78
+    },
+    {
+      "tag": "20261203-baseline",
+      "label": "arrival-78",
+      "file": "20261203-baseline-arrival-78-visit2.json.gz",
+      "sha256": "ad1f57ac1de3da77af760f0d093e95822ef454ff6f2c55979cbc044bd9ba3c7a",
+      "depth": 78
+    },
+    {
+      "tag": "20261203-baseline",
+      "label": "arrival-78",
+      "file": "20261203-baseline-arrival-78-visit3.json.gz",
+      "sha256": "f0dabf1854ebe65e6545b5f468491dd0e3698b5bb04fd223ec86b4e89c4dd754",
+      "depth": 78
+    },
+    {
+      "tag": "20261203-baseline",
+      "label": "arrival-79",
+      "file": "20261203-baseline-arrival-79.json.gz",
+      "sha256": "7b62a2c5075a06f5863a799eb984c0ba58da34bfca6daf19a5dea3602f5c4174",
+      "depth": 79
+    },
+    {
+      "tag": "20261203-baseline",
+      "label": "arrival-79",
+      "file": "20261203-baseline-arrival-79-visit2.json.gz",
+      "sha256": "b1dfae1bb37f975ec5be82044f66b00f4ba1af68941d12099dd54c4477a980f5",
+      "depth": 79
+    },
+    {
+      "tag": "20261203-baseline",
+      "label": "arrival-79",
+      "file": "20261203-baseline-arrival-79-visit3.json.gz",
+      "sha256": "18722fe7c0812da3cb36c19662de10df9d4f87ebd6cda9e19c6a624135db7aea",
+      "depth": 79
+    },
+    {
+      "tag": "20261203-baseline",
+      "label": "final",
+      "file": "20261203-baseline-final.json.gz",
+      "sha256": "34123e2d2cc4c8a071394d9e5ce69f9f6f315f8fff79b74171988dce407ef512",
+      "depth": 79
+    },
+    {
+      "tag": "20261203-recovery",
+      "label": "start",
+      "file": "20261203-recovery-start.json.gz",
+      "sha256": "34123e2d2cc4c8a071394d9e5ce69f9f6f315f8fff79b74171988dce407ef512",
+      "depth": 79
+    },
+    {
+      "tag": "20261203-recovery",
+      "label": "arrival-79",
+      "file": "20261203-recovery-arrival-79.json.gz",
+      "sha256": "34123e2d2cc4c8a071394d9e5ce69f9f6f315f8fff79b74171988dce407ef512",
+      "depth": 79
+    },
+    {
+      "tag": "20261203-recovery",
+      "label": "arrival-79",
+      "file": "20261203-recovery-arrival-79-visit2.json.gz",
+      "sha256": "694a85d55e971a0a2797dc073b4f652a355e4b5cad4720e116872384164b512c",
+      "depth": 79
+    },
+    {
+      "tag": "20261203-recovery",
+      "label": "arrival-79",
+      "file": "20261203-recovery-arrival-79-visit3.json.gz",
+      "sha256": "80c9140752127b8524255271bba1911526e30df20ff43b2f0122c53b0b30460e",
+      "depth": 79
+    },
+    {
+      "tag": "20261203-recovery",
+      "label": "arrival-79",
+      "file": "20261203-recovery-arrival-79-visit4.json.gz",
+      "sha256": "5e7478057a8bba560fbaad09d10be7a9b908ef0a567ba41da7124f9e0204fd15",
+      "depth": 79
+    },
+    {
+      "tag": "20261203-recovery",
+      "label": "before-depth80",
+      "file": "20261203-recovery-before-depth80.json.gz",
+      "sha256": "ace330a07e2baf604f5bbe20edb5f915761b7ad4990969580f158e55efdecb57",
+      "depth": 79
+    },
+    {
+      "tag": "20261203-recovery",
+      "label": "arrival-80",
+      "file": "20261203-recovery-arrival-80.json.gz",
+      "sha256": "4bf55996fcaa87da613807814804a39ff587fe69492af4033f4d0799a2a3a71e",
+      "depth": 80
+    },
+    {
+      "tag": "20261203-recovery",
+      "label": "arrival-80",
+      "file": "20261203-recovery-arrival-80-visit2.json.gz",
+      "sha256": "26e8c573cdf04624dfc0b7c367ec5a453b895308994b55c12540d2e3ac01063f",
+      "depth": 80
+    },
+    {
+      "tag": "20261203-recovery",
+      "label": "arrival-80",
+      "file": "20261203-recovery-arrival-80-visit3.json.gz",
+      "sha256": "1f8676bf43ba6e39f67e907cb48ae45af65e0b9f92b63848f081602986e5168a",
+      "depth": 80
+    },
+    {
+      "tag": "20261203-recovery",
+      "label": "arrival-80",
+      "file": "20261203-recovery-arrival-80-visit4.json.gz",
+      "sha256": "63f66af2696e6bb3819647eeb6e6e20455f2c345bcab6337ead87f2df8886551",
+      "depth": 80
+    },
+    {
+      "tag": "20261203-recovery",
+      "label": "arrival-80",
+      "file": "20261203-recovery-arrival-80-visit5.json.gz",
+      "sha256": "99da5abeac324cea72ee7a80caee0066b9fded0fceb2699d9e7499e8dcb9fcf8",
+      "depth": 80
+    },
+    {
+      "tag": "20261203-recovery",
+      "label": "arrival-80",
+      "file": "20261203-recovery-arrival-80-visit6.json.gz",
+      "sha256": "65dc5d028f35a0694fdc13a55e40cb53807ce9183a8364a5aa4a5684b39a823f",
+      "depth": 80
+    },
+    {
+      "tag": "20261203-recovery",
+      "label": "arrival-80",
+      "file": "20261203-recovery-arrival-80-visit7.json.gz",
+      "sha256": "ae97ab88817105fa26125124f8317c55632f31d21397c495ac1d86ee31f60536",
+      "depth": 80
+    },
+    {
+      "tag": "20261203-recovery",
+      "label": "arrival-80",
+      "file": "20261203-recovery-arrival-80-visit8.json.gz",
+      "sha256": "83a16b905784117fcfbd84a50fd590ed89f2bb58bcea405da4a0b205e34da866",
+      "depth": 80
+    },
+    {
+      "tag": "20261203-recovery",
+      "label": "arrival-80",
+      "file": "20261203-recovery-arrival-80-visit9.json.gz",
+      "sha256": "fa2b02e9563ff00067d4be913280856f1d1e3b599d7a2b77b7119200d35b8ea2",
+      "depth": 80
+    },
+    {
+      "tag": "20261203-recovery",
+      "label": "arrival-80",
+      "file": "20261203-recovery-arrival-80-visit10.json.gz",
+      "sha256": "3e9a723706f7a0a405587c9436712511f9ff7c97e9c4eb3c1bbd9c2dddfd2dcb",
+      "depth": 80
+    },
+    {
+      "tag": "42-key-first-cart-aware",
+      "label": "start",
+      "file": "42-key-first-cart-aware-start.json.gz",
+      "sha256": "c81741708f3cc622ffb09135d9cdd61e46e9f69323479f0fc68c08093079f162",
+      "depth": 61
+    },
+    {
+      "tag": "42-key-first-cart-aware",
+      "label": "arrival-61",
+      "file": "42-key-first-cart-aware-arrival-61.json.gz",
+      "sha256": "c81741708f3cc622ffb09135d9cdd61e46e9f69323479f0fc68c08093079f162",
+      "depth": 61
+    },
+    {
+      "tag": "42-key-first-cart-aware",
+      "label": "arrival-70",
+      "file": "42-key-first-cart-aware-arrival-70.json.gz",
+      "sha256": "70204b4861dbeedcf95d5107f7799daf86e33910d3218135d4d81b96d6e864cb",
+      "depth": 70
+    },
+    {
+      "tag": "42",
+      "label": "start",
+      "file": "42-start.json.gz",
+      "sha256": "c3efb0de09c3175892041c833e524efcac17a296f11db9310f48f563c481b1d5",
+      "depth": 61
+    },
+    {
+      "tag": "42",
+      "label": "arrival-61",
+      "file": "42-arrival-61.json.gz",
+      "sha256": "c3efb0de09c3175892041c833e524efcac17a296f11db9310f48f563c481b1d5",
+      "depth": 61
+    },
+    {
+      "tag": "42",
+      "label": "arrival-70",
+      "file": "42-arrival-70.json.gz",
+      "sha256": "db019fa0d923e5c580b96d9b18744561131ceb9de1a762db7ad85d8959bf7ece",
+      "depth": 70
+    },
+    {
+      "tag": "42",
+      "label": "arrival-74",
+      "file": "42-arrival-74.json.gz",
+      "sha256": "7373d5a6307774d22a14399aca3cc1411c68129d027db3cefe5e69ec567a094d",
+      "depth": 74
+    },
+    {
+      "tag": "42",
+      "label": "arrival-75",
+      "file": "42-arrival-75.json.gz",
+      "sha256": "a03bbe90f612d2baf6df03826e3cebd44b8d55d32ba26c3d897182e4f1a07ba6",
+      "depth": 75
+    },
+    {
+      "tag": "42",
+      "label": "arrival-78",
+      "file": "42-arrival-78.json.gz",
+      "sha256": "a2ea79eff3d21bec0c1914ec0a516210100e6b237b414d00ce099a02c237d9cf",
+      "depth": 78
+    },
+    {
+      "tag": "42",
+      "label": "arrival-79",
+      "file": "42-arrival-79.json.gz",
+      "sha256": "de5230326fd1202914e45b6c92e622ad4bf01ad2f4298d56036b029c6a0243cd",
+      "depth": 79
+    },
+    {
+      "tag": "42",
+      "label": "before-depth80",
+      "file": "42-before-depth80.json.gz",
+      "sha256": "c54b5f397beee220d014db92b619eba9e51f6e8281eec37dcd35a8b2220406ad",
+      "depth": 79
+    },
+    {
+      "tag": "42",
+      "label": "arrival-80",
+      "file": "42-arrival-80.json.gz",
+      "sha256": "635ee268d31d4af3f7c0785c3d49dc0acea423f166c31f1896aa7806c2ff3484",
+      "depth": 80
+    },
+    {
+      "tag": "42",
+      "label": "golem-first-sight",
+      "file": "42-golem-first-sight.json.gz",
+      "sha256": "c481907f596b73ba677a6180438c25a93ac15d55c90eb259dcc5614c3a380e80",
+      "depth": 80
+    },
+    {
+      "tag": "42",
+      "label": "golem-defeated",
+      "file": "42-golem-defeated.json.gz",
+      "sha256": "c9feda494c919d3ba62e6845d3de92c0c6e286faf700f31b668492b4b5d3c4a6",
+      "depth": 80
+    },
+    {
+      "tag": "42",
+      "label": "final",
+      "file": "42-final.json.gz",
+      "sha256": "c9feda494c919d3ba62e6845d3de92c0c6e286faf700f31b668492b4b5d3c4a6",
+      "depth": 80
+    },
+    {
+      "tag": "42-spacing",
+      "label": "start",
+      "file": "42-spacing-start.json.gz",
+      "sha256": "c481907f596b73ba677a6180438c25a93ac15d55c90eb259dcc5614c3a380e80",
+      "depth": 80
+    },
+    {
+      "tag": "42-spacing",
+      "label": "arrival-80",
+      "file": "42-spacing-arrival-80.json.gz",
+      "sha256": "c481907f596b73ba677a6180438c25a93ac15d55c90eb259dcc5614c3a380e80",
+      "depth": 80
+    },
+    {
+      "tag": "42-spacing",
+      "label": "golem-first-sight",
+      "file": "42-spacing-golem-first-sight.json.gz",
+      "sha256": "c481907f596b73ba677a6180438c25a93ac15d55c90eb259dcc5614c3a380e80",
+      "depth": 80
+    },
+    {
+      "tag": "42-spacing",
+      "label": "golem-defeated",
+      "file": "42-spacing-golem-defeated.json.gz",
+      "sha256": "f71737361c87921e77b1befbeef6bf82627b4196422768eef746a8a82d57ac2e",
+      "depth": 80
+    },
+    {
+      "tag": "42-spacing",
+      "label": "final",
+      "file": "42-spacing-final.json.gz",
+      "sha256": "f71737361c87921e77b1befbeef6bf82627b4196422768eef746a8a82d57ac2e",
+      "depth": 80
+    },
+    {
+      "tag": "713-key-first-informed",
+      "label": "start",
+      "file": "713-key-first-informed-start.json.gz",
+      "sha256": "375830b62a75e20a10e997ca334a83dc352b7e0d1be6de5b856941ec52649fa6",
+      "depth": 61
+    },
+    {
+      "tag": "713-key-first-informed",
+      "label": "arrival-61",
+      "file": "713-key-first-informed-arrival-61.json.gz",
+      "sha256": "375830b62a75e20a10e997ca334a83dc352b7e0d1be6de5b856941ec52649fa6",
+      "depth": 61
+    },
+    {
+      "tag": "713-key-first-informed",
+      "label": "arrival-70",
+      "file": "713-key-first-informed-arrival-70.json.gz",
+      "sha256": "0e59f6181e79b40334c05cb634c17a45c439e6967d0ab06c9c8055c7b18a2aed",
+      "depth": 70
+    },
+    {
+      "tag": "713-key-first-informed",
+      "label": "arrival-74",
+      "file": "713-key-first-informed-arrival-74.json.gz",
+      "sha256": "5a3b95e523df8a6f77715acdd582341c43b3077e9304c4593a16209d1e13e6ab",
+      "depth": 74
+    },
+    {
+      "tag": "713-key-first-informed",
+      "label": "arrival-75",
+      "file": "713-key-first-informed-arrival-75.json.gz",
+      "sha256": "8ac59f992d698d139cb686de604a62e49d8af2297f62328f57bb193c5b77c65a",
+      "depth": 75
+    },
+    {
+      "tag": "713-key-first-informed",
+      "label": "arrival-78",
+      "file": "713-key-first-informed-arrival-78.json.gz",
+      "sha256": "0d2be40e7bd24538ce259969a5b483773f99356daf7d9cf14f4d2482b91b8120",
+      "depth": 78
+    },
+    {
+      "tag": "713-key-first-informed",
+      "label": "arrival-79",
+      "file": "713-key-first-informed-arrival-79.json.gz",
+      "sha256": "426de778e3df7dc9b7dc354896d2c85839418c4e49f7afa6726fcafa849e9dc4",
+      "depth": 79
+    },
+    {
+      "tag": "713-key-first-informed",
+      "label": "before-depth80",
+      "file": "713-key-first-informed-before-depth80.json.gz",
+      "sha256": "2f7d5d9543d016fff815720294566be99b2e7d15a52ad58b2d41fb18e9f5f115",
+      "depth": 79
+    },
+    {
+      "tag": "713-key-first-informed",
+      "label": "arrival-80",
+      "file": "713-key-first-informed-arrival-80.json.gz",
+      "sha256": "715503b1dc74f6d1c2fcc09f00745675fa23fb4f7be68e339798a476cc3b84ad",
+      "depth": 80
+    },
+    {
+      "tag": "713-key-first-informed",
+      "label": "golem-first-sight",
+      "file": "713-key-first-informed-golem-first-sight.json.gz",
+      "sha256": "015d59837d61bcdb7a691f4946adfa98c1af65d5438f973d3dfe3ccb7131f2f1",
+      "depth": 80
+    },
+    {
+      "tag": "713-key-first-informed",
+      "label": "golem-defeated",
+      "file": "713-key-first-informed-golem-defeated.json.gz",
+      "sha256": "103a2a12dd63d1c4068cbd5feafd14f71691c24a6b766fbcff6964a1a2adc014",
+      "depth": 80
+    },
+    {
+      "tag": "713-key-first-informed",
+      "label": "final",
+      "file": "713-key-first-informed-final.json.gz",
+      "sha256": "103a2a12dd63d1c4068cbd5feafd14f71691c24a6b766fbcff6964a1a2adc014",
+      "depth": 80
+    },
+    {
+      "tag": "713",
+      "label": "start",
+      "file": "713-start.json.gz",
+      "sha256": "111442cb27f22b1f595fc3509085f849819e9d545363a06b112838a6f8424a81",
+      "depth": 61
+    },
+    {
+      "tag": "713",
+      "label": "arrival-61",
+      "file": "713-arrival-61.json.gz",
+      "sha256": "111442cb27f22b1f595fc3509085f849819e9d545363a06b112838a6f8424a81",
+      "depth": 61
+    },
+    {
+      "tag": "713",
+      "label": "arrival-70",
+      "file": "713-arrival-70.json.gz",
+      "sha256": "b383d6ac7b61aa6c60c0d10cfa198fb788232be85121d99d7b9d2a8bf5dabd02",
+      "depth": 70
+    },
+    {
+      "tag": "713",
+      "label": "arrival-74",
+      "file": "713-arrival-74.json.gz",
+      "sha256": "bcd7dc836b7203e2e6c2e094633bf867024c5649766fa6c6c8d5fcb2ad16680b",
+      "depth": 74
+    },
+    {
+      "tag": "713",
+      "label": "arrival-75",
+      "file": "713-arrival-75.json.gz",
+      "sha256": "cabf1f982ae0b9d9734e8898615ee540e6e042ed81c6ca0896c82696b0389b0c",
+      "depth": 75
+    },
+    {
+      "tag": "713",
+      "label": "arrival-78",
+      "file": "713-arrival-78.json.gz",
+      "sha256": "c8a3f11bd9c75a4816f08c2225a2c7f49ae438a5918f35e0405232d473e5284c",
+      "depth": 78
+    },
+    {
+      "tag": "713",
+      "label": "arrival-79",
+      "file": "713-arrival-79.json.gz",
+      "sha256": "1974272fc74f704a253f40b0968a218cc368ba8e1df74dd9a83316cd42087b1b",
+      "depth": 79
+    },
+    {
+      "tag": "713",
+      "label": "before-depth80",
+      "file": "713-before-depth80.json.gz",
+      "sha256": "f658ec9170afe9aba93952bbe533a510ee5c0f968005435795770697215a1b70",
+      "depth": 79
+    },
+    {
+      "tag": "713",
+      "label": "arrival-80",
+      "file": "713-arrival-80.json.gz",
+      "sha256": "5908b410072435080e0e47609be7809069c933b1e868df7b2c8307a3b0a8620f",
+      "depth": 80
+    },
+    {
+      "tag": "713",
+      "label": "golem-first-sight",
+      "file": "713-golem-first-sight.json.gz",
+      "sha256": "9bae9c63c5d43319bb0b986630c9eadff873676074ae77a158976958a3324eef",
+      "depth": 80
+    }
+  ],
+  "scope": "Sight-to-defeat segments may include exploration/ordinary fights, not isolated boss TTK; H counts differ from net inventory changes. Every continuation loads a genuine revised61/79/80 save; receiver RNG restarts. No human win-rate claim.",
+  "nativeGR09": "unverified"
+}

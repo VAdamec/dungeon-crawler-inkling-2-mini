@@ -1,0 +1,1066 @@
+{
+  "runs": [
+    {
+      "tag": "20261203",
+      "seed": 20261203,
+      "policy": "explore-all",
+      "outcome": "wizard-defeated",
+      "actions": 31685,
+      "won": [
+        50,
+        60
+      ],
+      "finalHp": 300,
+      "finalPotions": 481,
+      "continuationActiveMinutes": 105.49,
+      "source": {
+        "file": "docs/reviews/2026-12-03-revised-medusa/20261203-through40.json.gz",
+        "gzipSha256": "1d37348d326a1240be9d9c30f2ac1efa44188cd561f609389dcdb020daa8544c",
+        "startDepth": 41,
+        "campaignId": "milestones-20-v2"
+      },
+      "cohort": "initial41 continuation",
+      "controller": "controller.js",
+      "controllerSha256": "8b6bffc388dd24c391d82e864d37d805a68476936040a8f20e055dff77aaaf42",
+      "result": "20261203-result.json",
+      "resultSha256": "c371e5d15d26bed95684a553bc18be943e18b78b0950b54d77ec14d20b5ea4ba",
+      "actionsGzipSha256": "1a620c686f05c9d01eacb7a0caf225d8559ef2e1e83a7019ced1c01625a5c88e"
+    },
+    {
+      "tag": "42-key-first-cart-aware",
+      "seed": 42,
+      "policy": "key-first",
+      "outcome": "wizard-defeated",
+      "actions": 19310,
+      "won": [
+        50,
+        60
+      ],
+      "finalHp": 245,
+      "finalPotions": 266,
+      "continuationActiveMinutes": 64.28,
+      "source": {
+        "file": "docs/reviews/2026-12-03-revised-medusa/42-key-first-cart-aware-through40.json.gz",
+        "gzipSha256": "0f88c6c31d26cf9880a0999cdf01d9a79cc42c04735364dd2dc2316d6ec885fb",
+        "startDepth": 41,
+        "campaignId": "milestones-20-v2"
+      },
+      "cohort": "initial41 continuation",
+      "controller": "controller.js",
+      "controllerSha256": "8b6bffc388dd24c391d82e864d37d805a68476936040a8f20e055dff77aaaf42",
+      "result": "42-key-first-cart-aware-result.json",
+      "resultSha256": "a1548803c11549b0c14f3386fe5356c2af5a7951b6783cac864b37b44d9887bf",
+      "actionsGzipSha256": "b83281a68c30afbcbd6921fb2c3bd702e10ee64f951f3225bc184a93d997d005"
+    },
+    {
+      "tag": "42",
+      "seed": 42,
+      "policy": "explore-all",
+      "outcome": "wizard-defeated",
+      "actions": 32136,
+      "won": [
+        50,
+        60
+      ],
+      "finalHp": 248,
+      "finalPotions": 468,
+      "continuationActiveMinutes": 107.04,
+      "source": {
+        "file": "docs/reviews/2026-12-03-revised-medusa/42-through40.json.gz",
+        "gzipSha256": "9b3c6bb317470bc83c32e14ee1f1d017affe2e3f00cc6b7b19dbdb93be6b9d11",
+        "startDepth": 41,
+        "campaignId": "milestones-20-v2"
+      },
+      "cohort": "initial41 continuation",
+      "controller": "controller.js",
+      "controllerSha256": "8b6bffc388dd24c391d82e864d37d805a68476936040a8f20e055dff77aaaf42",
+      "result": "42-result.json",
+      "resultSha256": "9397541f39a7289fb1efab0c96a0706e6bf306027689f2fa644adc1abf51562f",
+      "actionsGzipSha256": "519c51ba2f22a09d3f4ef438c9a59197c08c7060579e02ba70a40fc7ffd9905b"
+    },
+    {
+      "tag": "713-key-first-baseline",
+      "seed": 713,
+      "policy": "key-first",
+      "outcome": "death",
+      "actions": 10221,
+      "won": [],
+      "finalHp": 0,
+      "finalPotions": 222,
+      "continuationActiveMinutes": 34.05,
+      "source": {
+        "file": "docs/reviews/2026-12-03-revised-medusa/713-key-first-through40.json.gz",
+        "gzipSha256": "1453164650c968d1c18fbf68e6ce3746c63b97bd1e779023245d6f0df7ea5cca",
+        "startDepth": 41,
+        "campaignId": "milestones-20-v2"
+      },
+      "cohort": "initial41 continuation",
+      "controller": "controller.js",
+      "controllerSha256": "8b6bffc388dd24c391d82e864d37d805a68476936040a8f20e055dff77aaaf42",
+      "result": "713-key-first-baseline-result.json",
+      "resultSha256": "89e938c43adf4444a491b0d2dd0bbd727c2f4de5ffb62df12f2d8f0d6b8b7aaf",
+      "actionsGzipSha256": "39dd6d9f94ed1365c101dd7a40c2381572c3085ac1a577356e19f2279acdaca2"
+    },
+    {
+      "tag": "713-key-first-informed",
+      "seed": 713,
+      "policy": "key-first",
+      "outcome": "wizard-defeated",
+      "actions": 15144,
+      "won": [
+        50,
+        60
+      ],
+      "finalHp": 300,
+      "finalPotions": 265,
+      "continuationActiveMinutes": 50.34,
+      "source": {
+        "file": "docs/reviews/2026-12-03-revised-wizard/713-key-first-arrival-50.json.gz",
+        "gzipSha256": "df2d318aa58f286af1ec332bf8d280ec1bf04dc47275ae4b860c0eb13b0b7a5b",
+        "startDepth": 50,
+        "campaignId": "milestones-20-v2"
+      },
+      "cohort": "informed replay",
+      "controller": "controller-informed.js",
+      "controllerSha256": "a7cb71b5c6d04a15639ae4098ffb121608f82d251c6f9b8406dca45c5a282dc3",
+      "result": "713-key-first-informed-result.json",
+      "resultSha256": "31d8c7f66edc5e23283aa42d9d3f50527bdd0af1c5399282ec2851d32c00f51a",
+      "actionsGzipSha256": "c8224e5b6638dd676160b1e2e485d25cdffbbc173d9d1508a0d19bdbd5440d61"
+    },
+    {
+      "tag": "713",
+      "seed": 713,
+      "policy": "explore-all",
+      "outcome": "wizard-defeated",
+      "actions": 31884,
+      "won": [
+        50,
+        60
+      ],
+      "finalHp": 255,
+      "finalPotions": 473,
+      "continuationActiveMinutes": 106.17,
+      "source": {
+        "file": "docs/reviews/2026-12-03-revised-medusa/713-through40.json.gz",
+        "gzipSha256": "ebf3ee9c6a9b451aff479650a05c1386e895c89633c38c90c8d1e50426c0255c",
+        "startDepth": 41,
+        "campaignId": "milestones-20-v2"
+      },
+      "cohort": "initial41 continuation",
+      "controller": "controller.js",
+      "controllerSha256": "8b6bffc388dd24c391d82e864d37d805a68476936040a8f20e055dff77aaaf42",
+      "result": "713-result.json",
+      "resultSha256": "13e71d27e241a64ad41e2a3a905734f9d4d9e5a6fee481bd35439ea02af0e877",
+      "actionsGzipSha256": "fe40f024aaea40c961306e59b860b5467d75a75ad7e05b7bd063dcc714e66fd5"
+    }
+  ],
+  "encounters": [
+    {
+      "tag": "20261203",
+      "boss": "king",
+      "depth": 50,
+      "level": 22,
+      "hp": 290,
+      "maxHp": 290,
+      "mp": 104,
+      "maxMp": 104,
+      "potions": 404,
+      "scrolls": 14,
+      "atk": 89,
+      "def": 36,
+      "equipment": {
+        "weapon": "Bow",
+        "armor": "Armor",
+        "ring": "Ring"
+      },
+      "spells": {
+        "fireball": true,
+        "heal": true,
+        "frostbolt": true,
+        "greaterHeal": true,
+        "magicBarrier": true
+      },
+      "outcome": "defeated",
+      "keysAfterSight": {
+        "e": 14,
+        "h": 2,
+        "escape": 1
+      },
+      "segmentInputs": 17,
+      "segmentActiveSeconds": 3.08,
+      "endHp": 290,
+      "endMp": 104,
+      "endPotions": 402,
+      "firstSight": "20261203-king-first-sight.json.gz",
+      "defeated": "20261203-king-defeated.json.gz"
+    },
+    {
+      "tag": "20261203",
+      "boss": "wizard",
+      "depth": 60,
+      "level": 23,
+      "hp": 210,
+      "maxHp": 300,
+      "mp": 108,
+      "maxMp": 108,
+      "potions": 489,
+      "scrolls": 20,
+      "atk": 92,
+      "def": 37,
+      "equipment": {
+        "weapon": "Bow",
+        "armor": "Armor",
+        "ring": "Ring"
+      },
+      "spells": {
+        "fireball": true,
+        "heal": true,
+        "frostbolt": true,
+        "greaterHeal": true,
+        "magicBarrier": true
+      },
+      "outcome": "defeated",
+      "keysAfterSight": {
+        "h": 8,
+        "e": 20,
+        "c": 1,
+        "escape": 1
+      },
+      "segmentInputs": 30,
+      "segmentActiveSeconds": 4.78,
+      "endHp": 300,
+      "endMp": 108,
+      "endPotions": 481,
+      "firstSight": "20261203-wizard-first-sight.json.gz",
+      "defeated": "20261203-wizard-defeated.json.gz"
+    },
+    {
+      "tag": "42-key-first-cart-aware",
+      "boss": "king",
+      "depth": 50,
+      "level": 21,
+      "hp": 280,
+      "maxHp": 280,
+      "mp": 100,
+      "maxMp": 100,
+      "potions": 233,
+      "scrolls": 8,
+      "atk": 86,
+      "def": 35,
+      "equipment": {
+        "weapon": "Bow",
+        "armor": "Armor",
+        "ring": "Ring"
+      },
+      "spells": {
+        "fireball": true,
+        "heal": true,
+        "frostbolt": true,
+        "greaterHeal": true,
+        "magicBarrier": true
+      },
+      "outcome": "defeated",
+      "keysAfterSight": {
+        "arrowdown": 1,
+        "e": 15,
+        "h": 8,
+        "c": 1,
+        "escape": 1
+      },
+      "segmentInputs": 26,
+      "segmentActiveSeconds": 4.42,
+      "endHp": 280,
+      "endMp": 100,
+      "endPotions": 225,
+      "firstSight": "42-key-first-cart-aware-king-first-sight.json.gz",
+      "defeated": "42-key-first-cart-aware-king-defeated.json.gz"
+    },
+    {
+      "tag": "42-key-first-cart-aware",
+      "boss": "wizard",
+      "depth": 60,
+      "level": 22,
+      "hp": 245,
+      "maxHp": 290,
+      "mp": 104,
+      "maxMp": 104,
+      "potions": 266,
+      "scrolls": 11,
+      "atk": 89,
+      "def": 36,
+      "equipment": {
+        "weapon": "Bow",
+        "armor": "Armor",
+        "ring": "Ring"
+      },
+      "spells": {
+        "fireball": true,
+        "heal": true,
+        "frostbolt": true,
+        "greaterHeal": true,
+        "magicBarrier": true
+      },
+      "outcome": "defeated",
+      "keysAfterSight": {
+        "arrowleft": 2,
+        "escape": 2,
+        "e": 14
+      },
+      "segmentInputs": 18,
+      "segmentActiveSeconds": 2.86,
+      "endHp": 245,
+      "endMp": 104,
+      "endPotions": 266,
+      "firstSight": "42-key-first-cart-aware-wizard-first-sight.json.gz",
+      "defeated": "42-key-first-cart-aware-wizard-defeated.json.gz"
+    },
+    {
+      "tag": "42",
+      "boss": "king",
+      "depth": 50,
+      "level": 22,
+      "hp": 290,
+      "maxHp": 290,
+      "mp": 104,
+      "maxMp": 104,
+      "potions": 400,
+      "scrolls": 9,
+      "atk": 89,
+      "def": 36,
+      "equipment": {
+        "weapon": "Bow",
+        "armor": "Armor",
+        "ring": "Ring"
+      },
+      "spells": {
+        "fireball": true,
+        "heal": true,
+        "greaterHeal": true,
+        "frostbolt": true,
+        "magicBarrier": true
+      },
+      "outcome": "defeated",
+      "keysAfterSight": {
+        "e": 19,
+        "h": 1,
+        "escape": 1
+      },
+      "segmentInputs": 21,
+      "segmentActiveSeconds": 3.96,
+      "endHp": 249,
+      "endMp": 104,
+      "endPotions": 399,
+      "firstSight": "42-king-first-sight.json.gz",
+      "defeated": "42-king-defeated.json.gz"
+    },
+    {
+      "tag": "42",
+      "boss": "wizard",
+      "depth": 60,
+      "level": 23,
+      "hp": 195,
+      "maxHp": 300,
+      "mp": 108,
+      "maxMp": 108,
+      "potions": 469,
+      "scrolls": 16,
+      "atk": 92,
+      "def": 37,
+      "equipment": {
+        "weapon": "Bow",
+        "armor": "Armor",
+        "ring": "Ring"
+      },
+      "spells": {
+        "fireball": true,
+        "heal": true,
+        "greaterHeal": true,
+        "frostbolt": true,
+        "magicBarrier": true
+      },
+      "outcome": "defeated",
+      "keysAfterSight": {
+        "h": 1,
+        "e": 17,
+        "arrowright": 2,
+        "escape": 2
+      },
+      "segmentInputs": 22,
+      "segmentActiveSeconds": 3.74,
+      "endHp": 248,
+      "endMp": 108,
+      "endPotions": 468,
+      "firstSight": "42-wizard-first-sight.json.gz",
+      "defeated": "42-wizard-defeated.json.gz"
+    },
+    {
+      "tag": "713-key-first-informed",
+      "boss": "king",
+      "depth": 50,
+      "level": 22,
+      "hp": 268,
+      "maxHp": 290,
+      "mp": 104,
+      "maxMp": 104,
+      "potions": 230,
+      "scrolls": 6,
+      "atk": 89,
+      "def": 36,
+      "equipment": {
+        "weapon": "Bow",
+        "armor": "Armor",
+        "ring": "Ring"
+      },
+      "spells": {
+        "fireball": true,
+        "heal": true,
+        "frostbolt": true,
+        "greaterHeal": true,
+        "magicBarrier": true
+      },
+      "outcome": "defeated",
+      "keysAfterSight": {
+        "e": 14,
+        "h": 5,
+        "c": 1,
+        "escape": 1
+      },
+      "segmentInputs": 21,
+      "segmentActiveSeconds": 3.08,
+      "endHp": 280,
+      "endMp": 104,
+      "endPotions": 225,
+      "firstSight": "713-key-first-informed-king-first-sight.json.gz",
+      "defeated": "713-key-first-informed-king-defeated.json.gz"
+    },
+    {
+      "tag": "713-key-first-informed",
+      "boss": "wizard",
+      "depth": 60,
+      "level": 23,
+      "hp": 279,
+      "maxHp": 300,
+      "mp": 108,
+      "maxMp": 108,
+      "potions": 267,
+      "scrolls": 9,
+      "atk": 92,
+      "def": 37,
+      "equipment": {
+        "weapon": "Bow",
+        "armor": "Armor",
+        "ring": "Ring"
+      },
+      "spells": {
+        "fireball": true,
+        "heal": true,
+        "frostbolt": true,
+        "greaterHeal": true,
+        "magicBarrier": true
+      },
+      "outcome": "defeated",
+      "keysAfterSight": {
+        "arrowleft": 1,
+        "e": 16,
+        "h": 2,
+        "c": 1,
+        "escape": 1
+      },
+      "segmentInputs": 21,
+      "segmentActiveSeconds": 3.16,
+      "endHp": 300,
+      "endMp": 108,
+      "endPotions": 265,
+      "firstSight": "713-key-first-informed-wizard-first-sight.json.gz",
+      "defeated": "713-key-first-informed-wizard-defeated.json.gz"
+    },
+    {
+      "tag": "713",
+      "boss": "king",
+      "depth": 50,
+      "level": 22,
+      "hp": 239,
+      "maxHp": 290,
+      "mp": 104,
+      "maxMp": 104,
+      "potions": 413,
+      "scrolls": 17,
+      "atk": 89,
+      "def": 36,
+      "equipment": {
+        "weapon": "Bow",
+        "armor": "Armor",
+        "ring": "Ring"
+      },
+      "spells": {
+        "fireball": true,
+        "heal": true,
+        "frostbolt": true,
+        "greaterHeal": true,
+        "magicBarrier": true
+      },
+      "outcome": "defeated",
+      "keysAfterSight": {
+        "e": 14,
+        "h": 7,
+        "c": 1,
+        "escape": 1
+      },
+      "segmentInputs": 23,
+      "segmentActiveSeconds": 3.44,
+      "endHp": 290,
+      "endMp": 104,
+      "endPotions": 406,
+      "firstSight": "713-king-first-sight.json.gz",
+      "defeated": "713-king-defeated.json.gz"
+    },
+    {
+      "tag": "713",
+      "boss": "wizard",
+      "depth": 60,
+      "level": 23,
+      "hp": 209,
+      "maxHp": 300,
+      "mp": 108,
+      "maxMp": 108,
+      "potions": 481,
+      "scrolls": 21,
+      "atk": 92,
+      "def": 37,
+      "equipment": {
+        "weapon": "Bow",
+        "armor": "Armor",
+        "ring": "Ring"
+      },
+      "spells": {
+        "fireball": true,
+        "heal": true,
+        "frostbolt": true,
+        "greaterHeal": true,
+        "magicBarrier": true
+      },
+      "outcome": "defeated",
+      "keysAfterSight": {
+        "h": 8,
+        "escape": 2,
+        "e": 13,
+        "c": 1
+      },
+      "segmentInputs": 24,
+      "segmentActiveSeconds": 3.76,
+      "endHp": 255,
+      "endMp": 108,
+      "endPotions": 473,
+      "firstSight": "713-wizard-first-sight.json.gz",
+      "defeated": "713-wizard-defeated.json.gz"
+    }
+  ],
+  "checkpoints": [
+    {
+      "tag": "20261203",
+      "label": "start",
+      "file": "20261203-start.json.gz",
+      "sha256": "bb2afef3be57c424c48f3ccbd55e7bcb9f34a82d7dc8ff4f52e7627884218eab",
+      "depth": 41
+    },
+    {
+      "tag": "20261203",
+      "label": "arrival-41",
+      "file": "20261203-arrival-41.json.gz",
+      "sha256": "bb2afef3be57c424c48f3ccbd55e7bcb9f34a82d7dc8ff4f52e7627884218eab",
+      "depth": 41
+    },
+    {
+      "tag": "20261203",
+      "label": "arrival-49",
+      "file": "20261203-arrival-49.json.gz",
+      "sha256": "9750c282c1c77681a55ef65280dbac7a6d3bc24bd3c45b860609f505e10ca4e4",
+      "depth": 49
+    },
+    {
+      "tag": "20261203",
+      "label": "before-depth50",
+      "file": "20261203-before-depth50.json.gz",
+      "sha256": "cfe6729ef508cc39d833d8aa605e855f8fe4ab468059f7115e383a85b3dcc564",
+      "depth": 49
+    },
+    {
+      "tag": "20261203",
+      "label": "arrival-50",
+      "file": "20261203-arrival-50.json.gz",
+      "sha256": "50d35bcabbbccf852c2462e08f7a4297f7304f9e7deb998d75ffc5f7b6045653",
+      "depth": 50
+    },
+    {
+      "tag": "20261203",
+      "label": "king-first-sight",
+      "file": "20261203-king-first-sight.json.gz",
+      "sha256": "8672cf7aef7ba91d0e58bddbd09825f6527c6e53c8b4682b136ce80cf0448e72",
+      "depth": 50
+    },
+    {
+      "tag": "20261203",
+      "label": "king-defeated",
+      "file": "20261203-king-defeated.json.gz",
+      "sha256": "a13ae62467663c0f58ed12f1b95431e29a0854bdcfeb939aaca937b2b12255a1",
+      "depth": 50
+    },
+    {
+      "tag": "20261203",
+      "label": "arrival-51",
+      "file": "20261203-arrival-51.json.gz",
+      "sha256": "7457eb34a4d6eec45a23fc4aeb2caf33e3cd17faa50454c74be0af7ea430dac1",
+      "depth": 51
+    },
+    {
+      "tag": "20261203",
+      "label": "arrival-59",
+      "file": "20261203-arrival-59.json.gz",
+      "sha256": "dfe4101ec1525aca5f34500b8b69f7eb484ef3a0a0776abd7a1744336f227f79",
+      "depth": 59
+    },
+    {
+      "tag": "20261203",
+      "label": "before-depth60",
+      "file": "20261203-before-depth60.json.gz",
+      "sha256": "c733f3212e4ec941f7d7ce50f21ca6b2bc64700eeb29eeeb6169066dd3dc0251",
+      "depth": 59
+    },
+    {
+      "tag": "20261203",
+      "label": "arrival-60",
+      "file": "20261203-arrival-60.json.gz",
+      "sha256": "66241b0b31d9727fe322730b7089682513ee3608cc7ad50058a3ba2d9ebe68bd",
+      "depth": 60
+    },
+    {
+      "tag": "20261203",
+      "label": "wizard-first-sight",
+      "file": "20261203-wizard-first-sight.json.gz",
+      "sha256": "3f3c51321bb25409e717ae25f54e8c96b21d3e9e9d69bb2a7e77bfc9f7c0705b",
+      "depth": 60
+    },
+    {
+      "tag": "20261203",
+      "label": "wizard-defeated",
+      "file": "20261203-wizard-defeated.json.gz",
+      "sha256": "4868de1147c1da52c405d42cf8a28a850fdf389cdc75e255715d0abd1a511305",
+      "depth": 60
+    },
+    {
+      "tag": "20261203",
+      "label": "final",
+      "file": "20261203-final.json.gz",
+      "sha256": "4868de1147c1da52c405d42cf8a28a850fdf389cdc75e255715d0abd1a511305",
+      "depth": 60
+    },
+    {
+      "tag": "42-key-first-cart-aware",
+      "label": "start",
+      "file": "42-key-first-cart-aware-start.json.gz",
+      "sha256": "621b5773b49598af61c42af6372976d05edebb68fbb8f751171a020f11c208e6",
+      "depth": 41
+    },
+    {
+      "tag": "42-key-first-cart-aware",
+      "label": "arrival-41",
+      "file": "42-key-first-cart-aware-arrival-41.json.gz",
+      "sha256": "621b5773b49598af61c42af6372976d05edebb68fbb8f751171a020f11c208e6",
+      "depth": 41
+    },
+    {
+      "tag": "42-key-first-cart-aware",
+      "label": "arrival-49",
+      "file": "42-key-first-cart-aware-arrival-49.json.gz",
+      "sha256": "046c329da22f5bb4b4ea43a4da3a3bdcd3be869d7bdbdb9c44f0a1f188fb960d",
+      "depth": 49
+    },
+    {
+      "tag": "42-key-first-cart-aware",
+      "label": "before-depth50",
+      "file": "42-key-first-cart-aware-before-depth50.json.gz",
+      "sha256": "f24e7a31ecdb25ff08e22c73782ea620fac68b1eed9a741f07c60cde31c9fa2e",
+      "depth": 49
+    },
+    {
+      "tag": "42-key-first-cart-aware",
+      "label": "arrival-50",
+      "file": "42-key-first-cart-aware-arrival-50.json.gz",
+      "sha256": "1b7cc8c90c1fe383ba4d24feb2cf9231a2762dcb8ef91154c7e64babb1e58d73",
+      "depth": 50
+    },
+    {
+      "tag": "42-key-first-cart-aware",
+      "label": "king-first-sight",
+      "file": "42-key-first-cart-aware-king-first-sight.json.gz",
+      "sha256": "1b811f4373163e89e52ff029ed73520208266fda6ca928ec15e981100f2990c2",
+      "depth": 50
+    },
+    {
+      "tag": "42-key-first-cart-aware",
+      "label": "king-defeated",
+      "file": "42-key-first-cart-aware-king-defeated.json.gz",
+      "sha256": "bd7626998545201226c05f1810d6114ba6f982826c36086d9fa9a3c32db9e927",
+      "depth": 50
+    },
+    {
+      "tag": "42-key-first-cart-aware",
+      "label": "arrival-51",
+      "file": "42-key-first-cart-aware-arrival-51.json.gz",
+      "sha256": "e253ce64f7e946fae0c4e0c7c6627b7fe66e3ae5f8623a3603811af4518c6092",
+      "depth": 51
+    },
+    {
+      "tag": "42-key-first-cart-aware",
+      "label": "arrival-59",
+      "file": "42-key-first-cart-aware-arrival-59.json.gz",
+      "sha256": "731e3179c9a96a97f485793840088118173a1c88658284930596e8f14817a0f3",
+      "depth": 59
+    },
+    {
+      "tag": "42-key-first-cart-aware",
+      "label": "before-depth60",
+      "file": "42-key-first-cart-aware-before-depth60.json.gz",
+      "sha256": "9eae5c67f4cfa754da0788c4ca537cdf4011df4ff58b0a89443eb3a9f39bd55f",
+      "depth": 59
+    },
+    {
+      "tag": "42-key-first-cart-aware",
+      "label": "arrival-60",
+      "file": "42-key-first-cart-aware-arrival-60.json.gz",
+      "sha256": "7730efb8513c38d6ca2e349a4aac96853993db949ad3367470f05bbf641ac2c5",
+      "depth": 60
+    },
+    {
+      "tag": "42-key-first-cart-aware",
+      "label": "wizard-first-sight",
+      "file": "42-key-first-cart-aware-wizard-first-sight.json.gz",
+      "sha256": "15c1f0c5a9331b92ef2a5aacdf7bbd3d7f18d67c4c68c42954329a0b7ad8013a",
+      "depth": 60
+    },
+    {
+      "tag": "42-key-first-cart-aware",
+      "label": "wizard-defeated",
+      "file": "42-key-first-cart-aware-wizard-defeated.json.gz",
+      "sha256": "f2b7df09dc34ea9f6fbf8a278fef4b9e43ac6dbe641ea363dc6d82bf9fbed527",
+      "depth": 60
+    },
+    {
+      "tag": "42-key-first-cart-aware",
+      "label": "final",
+      "file": "42-key-first-cart-aware-final.json.gz",
+      "sha256": "f2b7df09dc34ea9f6fbf8a278fef4b9e43ac6dbe641ea363dc6d82bf9fbed527",
+      "depth": 60
+    },
+    {
+      "tag": "42",
+      "label": "start",
+      "file": "42-start.json.gz",
+      "sha256": "bf5e6a4e38701e814c3a79edcaf2d966b319838f8b05347605d5d55fca5c38e7",
+      "depth": 41
+    },
+    {
+      "tag": "42",
+      "label": "arrival-41",
+      "file": "42-arrival-41.json.gz",
+      "sha256": "bf5e6a4e38701e814c3a79edcaf2d966b319838f8b05347605d5d55fca5c38e7",
+      "depth": 41
+    },
+    {
+      "tag": "42",
+      "label": "arrival-49",
+      "file": "42-arrival-49.json.gz",
+      "sha256": "2756726b0c0a04bc0ce4b84f8da996fcafb50be0a7bd42b44fdbac836b266785",
+      "depth": 49
+    },
+    {
+      "tag": "42",
+      "label": "before-depth50",
+      "file": "42-before-depth50.json.gz",
+      "sha256": "7eb04c18d25b8b8ab40f79167caa7b7619d032bf2b46a00a998cb5870065824d",
+      "depth": 49
+    },
+    {
+      "tag": "42",
+      "label": "arrival-50",
+      "file": "42-arrival-50.json.gz",
+      "sha256": "9baec9c66eea7f760bae436e2e0a8b05cd27990a13424e711c98ca7d3d706d93",
+      "depth": 50
+    },
+    {
+      "tag": "42",
+      "label": "king-first-sight",
+      "file": "42-king-first-sight.json.gz",
+      "sha256": "e00c40448e2b3af4eb806f511c45544ad08f699d462018e1bddd64d9f5100026",
+      "depth": 50
+    },
+    {
+      "tag": "42",
+      "label": "king-defeated",
+      "file": "42-king-defeated.json.gz",
+      "sha256": "e0d12ee77e22255c7579d751dfa99fab4050b0ef36f1ae92326642681558fe1d",
+      "depth": 50
+    },
+    {
+      "tag": "42",
+      "label": "arrival-51",
+      "file": "42-arrival-51.json.gz",
+      "sha256": "223fd48530b303444005985f23a0f28f5f1d4b60b0e8cd85e6dd6f4467fb2e26",
+      "depth": 51
+    },
+    {
+      "tag": "42",
+      "label": "arrival-59",
+      "file": "42-arrival-59.json.gz",
+      "sha256": "b0b51b1406fe0eca33b0b1e0967b400685fa26ac59db5f4cd507abedb9b13752",
+      "depth": 59
+    },
+    {
+      "tag": "42",
+      "label": "before-depth60",
+      "file": "42-before-depth60.json.gz",
+      "sha256": "5d163f3c6d0cc9ae1ccf37878bb51942100d842e0168182c1ca3e69bbf9d5bdd",
+      "depth": 59
+    },
+    {
+      "tag": "42",
+      "label": "arrival-60",
+      "file": "42-arrival-60.json.gz",
+      "sha256": "f935425681abc2779517f44dfab7f3eb2f3c55bf39572ac8ded6a3253feb2766",
+      "depth": 60
+    },
+    {
+      "tag": "42",
+      "label": "wizard-first-sight",
+      "file": "42-wizard-first-sight.json.gz",
+      "sha256": "25793fc28d7652dbf6bd6fde3807eef94be6323868b3c188bfb8585e24e6a494",
+      "depth": 60
+    },
+    {
+      "tag": "42",
+      "label": "wizard-defeated",
+      "file": "42-wizard-defeated.json.gz",
+      "sha256": "da95ecb702a4785a31058e2e9c6d58c33dbb50d87a0f1c0f7d7e2bac6d023e9b",
+      "depth": 60
+    },
+    {
+      "tag": "42",
+      "label": "final",
+      "file": "42-final.json.gz",
+      "sha256": "da95ecb702a4785a31058e2e9c6d58c33dbb50d87a0f1c0f7d7e2bac6d023e9b",
+      "depth": 60
+    },
+    {
+      "tag": "713-key-first-baseline",
+      "label": "start",
+      "file": "713-key-first-baseline-start.json.gz",
+      "sha256": "306423bd69e75c8b8fe9a05f59228b9b6003b7ef5f434ad6eaa3ad753960f2f7",
+      "depth": 41
+    },
+    {
+      "tag": "713-key-first-baseline",
+      "label": "arrival-41",
+      "file": "713-key-first-baseline-arrival-41.json.gz",
+      "sha256": "306423bd69e75c8b8fe9a05f59228b9b6003b7ef5f434ad6eaa3ad753960f2f7",
+      "depth": 41
+    },
+    {
+      "tag": "713-key-first-baseline",
+      "label": "arrival-49",
+      "file": "713-key-first-baseline-arrival-49.json.gz",
+      "sha256": "fe7339f76089d7742d313031425c6f55dfe64ac36e1ac0f6c7a787ddcfede992",
+      "depth": 49
+    },
+    {
+      "tag": "713-key-first-baseline",
+      "label": "before-depth50",
+      "file": "713-key-first-baseline-before-depth50.json.gz",
+      "sha256": "e95723bb47c024ff62b1f29adaf53ed989f02d3adace4127ded4a5c31aa2fb69",
+      "depth": 49
+    },
+    {
+      "tag": "713-key-first-baseline",
+      "label": "arrival-50",
+      "file": "713-key-first-baseline-arrival-50.json.gz",
+      "sha256": "354ace49c6a4130d8f346e8ae1dc44fcee9e7c55e896b08586786970786c7760",
+      "depth": 50
+    },
+    {
+      "tag": "713-key-first-informed",
+      "label": "start",
+      "file": "713-key-first-informed-start.json.gz",
+      "sha256": "354ace49c6a4130d8f346e8ae1dc44fcee9e7c55e896b08586786970786c7760",
+      "depth": 50
+    },
+    {
+      "tag": "713-key-first-informed",
+      "label": "arrival-50",
+      "file": "713-key-first-informed-arrival-50.json.gz",
+      "sha256": "354ace49c6a4130d8f346e8ae1dc44fcee9e7c55e896b08586786970786c7760",
+      "depth": 50
+    },
+    {
+      "tag": "713-key-first-informed",
+      "label": "king-first-sight",
+      "file": "713-key-first-informed-king-first-sight.json.gz",
+      "sha256": "d7ca047b0725b5bd10e305a10f5772ceb957828a628e91123f0bda2b692545fe",
+      "depth": 50
+    },
+    {
+      "tag": "713-key-first-informed",
+      "label": "king-defeated",
+      "file": "713-key-first-informed-king-defeated.json.gz",
+      "sha256": "10deae7a6663fe413f6f362c2f22b565d9fd541b4fd600f7f82584693b69957d",
+      "depth": 50
+    },
+    {
+      "tag": "713-key-first-informed",
+      "label": "arrival-51",
+      "file": "713-key-first-informed-arrival-51.json.gz",
+      "sha256": "557dc2e14e9b486664f5f11db09bb1be299af9acde87e07439347d3d38975eff",
+      "depth": 51
+    },
+    {
+      "tag": "713-key-first-informed",
+      "label": "arrival-59",
+      "file": "713-key-first-informed-arrival-59.json.gz",
+      "sha256": "bd6547973b2e295e447ef1e6f1b95c434dcaa928de905fe25a2fdd008dca27dc",
+      "depth": 59
+    },
+    {
+      "tag": "713-key-first-informed",
+      "label": "before-depth60",
+      "file": "713-key-first-informed-before-depth60.json.gz",
+      "sha256": "10574b0e29cac9fd3cbed1a17041dcb01d2fffcf7b3a5d4886b3707aa2c8c4b3",
+      "depth": 59
+    },
+    {
+      "tag": "713-key-first-informed",
+      "label": "arrival-60",
+      "file": "713-key-first-informed-arrival-60.json.gz",
+      "sha256": "3e2cc7a449963ebf7394988b80adae167a4e0d1b0774547bd5b4990a4856832e",
+      "depth": 60
+    },
+    {
+      "tag": "713-key-first-informed",
+      "label": "wizard-first-sight",
+      "file": "713-key-first-informed-wizard-first-sight.json.gz",
+      "sha256": "719212c174cb2a957aadd8286e188d60f7a73524ee778ebde9f73d45fa961918",
+      "depth": 60
+    },
+    {
+      "tag": "713-key-first-informed",
+      "label": "wizard-defeated",
+      "file": "713-key-first-informed-wizard-defeated.json.gz",
+      "sha256": "52c30bbf25d05bd2650629778b77cc4c16490f98faf12420be6dad5e3c97e74f",
+      "depth": 60
+    },
+    {
+      "tag": "713-key-first-informed",
+      "label": "final",
+      "file": "713-key-first-informed-final.json.gz",
+      "sha256": "52c30bbf25d05bd2650629778b77cc4c16490f98faf12420be6dad5e3c97e74f",
+      "depth": 60
+    },
+    {
+      "tag": "713",
+      "label": "start",
+      "file": "713-start.json.gz",
+      "sha256": "706fe55039c3d488d85abf9ea2776f0e3f7acca4de9ac23cf4d055acb39fd4cb",
+      "depth": 41
+    },
+    {
+      "tag": "713",
+      "label": "arrival-41",
+      "file": "713-arrival-41.json.gz",
+      "sha256": "706fe55039c3d488d85abf9ea2776f0e3f7acca4de9ac23cf4d055acb39fd4cb",
+      "depth": 41
+    },
+    {
+      "tag": "713",
+      "label": "arrival-49",
+      "file": "713-arrival-49.json.gz",
+      "sha256": "d0e587db03b489b853e123ca11a032756403d95109eea4d34b2928ca7b171e2d",
+      "depth": 49
+    },
+    {
+      "tag": "713",
+      "label": "before-depth50",
+      "file": "713-before-depth50.json.gz",
+      "sha256": "79aa940f0a85cdaa9b688668c283026752f23c3caf76d51718c089a55888389d",
+      "depth": 49
+    },
+    {
+      "tag": "713",
+      "label": "arrival-50",
+      "file": "713-arrival-50.json.gz",
+      "sha256": "a3e97172ea8ce2ff94dd49f9327157586dfe7152aebcdfd4947acbab675a7ea0",
+      "depth": 50
+    },
+    {
+      "tag": "713",
+      "label": "king-first-sight",
+      "file": "713-king-first-sight.json.gz",
+      "sha256": "da2162c964f31acdc8c59e60e8c60b237f35cec8a366f503749ec692ca470d08",
+      "depth": 50
+    },
+    {
+      "tag": "713",
+      "label": "king-defeated",
+      "file": "713-king-defeated.json.gz",
+      "sha256": "b8d04cd96374c83ed90395ce952446534fdf3e1cd852dce08b49a1257569c43f",
+      "depth": 50
+    },
+    {
+      "tag": "713",
+      "label": "arrival-51",
+      "file": "713-arrival-51.json.gz",
+      "sha256": "755200f460e2922635169fda9c6c2ed48c6e4353b859165b1c788f14b7b9e385",
+      "depth": 51
+    },
+    {
+      "tag": "713",
+      "label": "arrival-59",
+      "file": "713-arrival-59.json.gz",
+      "sha256": "9471b6c897f74182ea8ccb9b38e7a6b23a38f22f28b1a8276057c8364e419007",
+      "depth": 59
+    },
+    {
+      "tag": "713",
+      "label": "before-depth60",
+      "file": "713-before-depth60.json.gz",
+      "sha256": "1e99b9405757063b6c12634180a4598d09db3df184e39557ea19a64fe1e1d43b",
+      "depth": 59
+    },
+    {
+      "tag": "713",
+      "label": "arrival-60",
+      "file": "713-arrival-60.json.gz",
+      "sha256": "4de4839654dda0a3cfead7d59fb2ee5b66601fa3bce2fad979b7738e8cdc5b7a",
+      "depth": 60
+    },
+    {
+      "tag": "713",
+      "label": "wizard-first-sight",
+      "file": "713-wizard-first-sight.json.gz",
+      "sha256": "7b699230a6809007ca33ee9bd1721328ecd7c1a6c9f93ae54ad5cfdf2ad5eb11",
+      "depth": 60
+    },
+    {
+      "tag": "713",
+      "label": "wizard-defeated",
+      "file": "713-wizard-defeated.json.gz",
+      "sha256": "55b254691afd513414366fd56220bf17cfd338cea1ee005d47018bea4ed01a52",
+      "depth": 60
+    },
+    {
+      "tag": "713",
+      "label": "final",
+      "file": "713-final.json.gz",
+      "sha256": "55b254691afd513414366fd56220bf17cfd338cea1ee005d47018bea4ed01a52",
+      "depth": 60
+    }
+  ],
+  "scope": "Sight-to-defeat segments may include exploration/ordinary fights, not isolated boss TTK; H counts differ from net inventory changes. Every continuation loads a genuine revised41/50 save; receiver RNG restarts. No human win-rate claim.",
+  "nativeGR09": "unverified"
+}

@@ -1,0 +1,886 @@
+{
+  "seed": 42,
+  "receiverSeed": 6142,
+  "tag": "42-spacing",
+  "policy": "explore-all",
+  "source": {
+    "file": "docs/reviews/2026-12-03-revised-golem/42-golem-first-sight.json.gz",
+    "gzipSha256": "b8f095fb9ffa5fcdd675c23c64777a9f8536deaac9cfe41812dd256b5b1de54b",
+    "startDepth": 80,
+    "campaignId": "milestones-20-v2"
+  },
+  "controller": "controller-spacing.js",
+  "outcome": "golem-defeated",
+  "actions": 475,
+  "won": [
+    80
+  ],
+  "final": {
+    "depth": 80,
+    "area": "dungeon",
+    "hp": 310,
+    "maxHp": 310,
+    "mp": 4,
+    "maxMp": 112,
+    "level": 24,
+    "xp": 344833,
+    "atk": 95,
+    "def": 39,
+    "gold": 262593,
+    "potions": 420,
+    "scrolls": 27,
+    "kills": 2899,
+    "turn": 121543,
+    "activeTime": 24836.380000023422,
+    "position": [
+      24,
+      52
+    ],
+    "equipment": {
+      "weapon": {
+        "x": 76,
+        "y": 55,
+        "name": "Bow",
+        "sprite": "bow",
+        "gold": 50,
+        "kind": "weapon",
+        "atk": 8,
+        "str": 1,
+        "range": 3,
+        "id": 0
+      },
+      "armor": {
+        "x": 86,
+        "y": 3,
+        "name": "Armor",
+        "sprite": "armor",
+        "gold": 45,
+        "kind": "armor",
+        "def": 4,
+        "str": 1,
+        "id": 2
+      },
+      "ring": {
+        "x": 44,
+        "y": 50,
+        "name": "Ring",
+        "sprite": "ring",
+        "gold": 80,
+        "kind": "ring",
+        "maxHp": 20,
+        "atk": 3,
+        "def": 2,
+        "str": 1,
+        "dex": 2,
+        "id": 2
+      }
+    },
+    "spells": {
+      "fireball": true,
+      "heal": true,
+      "greaterHeal": true,
+      "frostbolt": true,
+      "magicBarrier": true
+    },
+    "retreatRemaining": 0,
+    "boss": {
+      "name": "Golem",
+      "hp": -36,
+      "maxHp": 1886
+    },
+    "bossDefeated": true,
+    "messages": [
+      "Golem is now available at the companion board.",
+      "Golem agrees to join you as a tiny, reluctant companion.",
+      "Golem: “Technically, I still haunt this floor. Rent free.”",
+      "Golem slain! +4773 XP +3631 gold. Golem is defeated! The stairs are unlocked!",
+      "You shoot Golem with your Bow."
+    ],
+    "goal": "known loot/key/rescue",
+    "stopped": null
+  },
+  "checkpoints": [
+    {
+      "label": "start",
+      "file": "42-spacing-start.json.gz",
+      "step": 0,
+      "depth": 80,
+      "area": "dungeon",
+      "hp": 178,
+      "maxHp": 310,
+      "mp": 112,
+      "maxMp": 112,
+      "level": 24,
+      "xp": 336277,
+      "atk": 95,
+      "def": 39,
+      "gold": 258533,
+      "potions": 425,
+      "scrolls": 27,
+      "kills": 2895,
+      "turn": 121078,
+      "activeTime": 24741.78000002292,
+      "position": [
+        73,
+        49
+      ],
+      "equipment": {
+        "weapon": {
+          "x": 76,
+          "y": 55,
+          "name": "Bow",
+          "sprite": "bow",
+          "gold": 50,
+          "kind": "weapon",
+          "atk": 8,
+          "str": 1,
+          "range": 3,
+          "id": 0
+        },
+        "armor": {
+          "x": 86,
+          "y": 3,
+          "name": "Armor",
+          "sprite": "armor",
+          "gold": 45,
+          "kind": "armor",
+          "def": 4,
+          "str": 1,
+          "id": 2
+        },
+        "ring": {
+          "x": 44,
+          "y": 50,
+          "name": "Ring",
+          "sprite": "ring",
+          "gold": 80,
+          "kind": "ring",
+          "maxHp": 20,
+          "atk": 3,
+          "def": 2,
+          "str": 1,
+          "dex": 2,
+          "id": 2
+        }
+      },
+      "spells": {
+        "fireball": true,
+        "heal": true,
+        "greaterHeal": true,
+        "frostbolt": true,
+        "magicBarrier": true
+      },
+      "retreatRemaining": 0,
+      "boss": {
+        "name": "Golem",
+        "hp": 1886,
+        "maxHp": 1886
+      },
+      "bossDefeated": false,
+      "messages": [
+        "Dark Wizard: “I died to one of those once. You are doing fine.”",
+        "You drink a potion. +129 HP",
+        "Hidden spikes pierce your boots!",
+        "Potion stored! Press H to drink.",
+        "Potion stored! Press H to drink."
+      ],
+      "goal": "",
+      "stopped": null
+    },
+    {
+      "label": "arrival-80",
+      "file": "42-spacing-arrival-80.json.gz",
+      "step": 0,
+      "depth": 80,
+      "area": "dungeon",
+      "hp": 178,
+      "maxHp": 310,
+      "mp": 112,
+      "maxMp": 112,
+      "level": 24,
+      "xp": 336277,
+      "atk": 95,
+      "def": 39,
+      "gold": 258533,
+      "potions": 425,
+      "scrolls": 27,
+      "kills": 2895,
+      "turn": 121078,
+      "activeTime": 24741.78000002292,
+      "position": [
+        73,
+        49
+      ],
+      "equipment": {
+        "weapon": {
+          "x": 76,
+          "y": 55,
+          "name": "Bow",
+          "sprite": "bow",
+          "gold": 50,
+          "kind": "weapon",
+          "atk": 8,
+          "str": 1,
+          "range": 3,
+          "id": 0
+        },
+        "armor": {
+          "x": 86,
+          "y": 3,
+          "name": "Armor",
+          "sprite": "armor",
+          "gold": 45,
+          "kind": "armor",
+          "def": 4,
+          "str": 1,
+          "id": 2
+        },
+        "ring": {
+          "x": 44,
+          "y": 50,
+          "name": "Ring",
+          "sprite": "ring",
+          "gold": 80,
+          "kind": "ring",
+          "maxHp": 20,
+          "atk": 3,
+          "def": 2,
+          "str": 1,
+          "dex": 2,
+          "id": 2
+        }
+      },
+      "spells": {
+        "fireball": true,
+        "heal": true,
+        "greaterHeal": true,
+        "frostbolt": true,
+        "magicBarrier": true
+      },
+      "retreatRemaining": 0,
+      "boss": {
+        "name": "Golem",
+        "hp": 1886,
+        "maxHp": 1886
+      },
+      "bossDefeated": false,
+      "messages": [
+        "Dark Wizard: “I died to one of those once. You are doing fine.”",
+        "You drink a potion. +129 HP",
+        "Hidden spikes pierce your boots!",
+        "Potion stored! Press H to drink.",
+        "Potion stored! Press H to drink."
+      ],
+      "goal": "",
+      "stopped": null
+    },
+    {
+      "label": "golem-first-sight",
+      "file": "42-spacing-golem-first-sight.json.gz",
+      "step": 0,
+      "depth": 80,
+      "area": "dungeon",
+      "hp": 178,
+      "maxHp": 310,
+      "mp": 112,
+      "maxMp": 112,
+      "level": 24,
+      "xp": 336277,
+      "atk": 95,
+      "def": 39,
+      "gold": 258533,
+      "potions": 425,
+      "scrolls": 27,
+      "kills": 2895,
+      "turn": 121078,
+      "activeTime": 24741.78000002292,
+      "position": [
+        73,
+        49
+      ],
+      "equipment": {
+        "weapon": {
+          "x": 76,
+          "y": 55,
+          "name": "Bow",
+          "sprite": "bow",
+          "gold": 50,
+          "kind": "weapon",
+          "atk": 8,
+          "str": 1,
+          "range": 3,
+          "id": 0
+        },
+        "armor": {
+          "x": 86,
+          "y": 3,
+          "name": "Armor",
+          "sprite": "armor",
+          "gold": 45,
+          "kind": "armor",
+          "def": 4,
+          "str": 1,
+          "id": 2
+        },
+        "ring": {
+          "x": 44,
+          "y": 50,
+          "name": "Ring",
+          "sprite": "ring",
+          "gold": 80,
+          "kind": "ring",
+          "maxHp": 20,
+          "atk": 3,
+          "def": 2,
+          "str": 1,
+          "dex": 2,
+          "id": 2
+        }
+      },
+      "spells": {
+        "fireball": true,
+        "heal": true,
+        "greaterHeal": true,
+        "frostbolt": true,
+        "magicBarrier": true
+      },
+      "retreatRemaining": 0,
+      "boss": {
+        "name": "Golem",
+        "hp": 1886,
+        "maxHp": 1886
+      },
+      "bossDefeated": false,
+      "messages": [
+        "Dark Wizard: “I died to one of those once. You are doing fine.”",
+        "You drink a potion. +129 HP",
+        "Hidden spikes pierce your boots!",
+        "Potion stored! Press H to drink.",
+        "Potion stored! Press H to drink."
+      ],
+      "goal": "",
+      "stopped": null
+    },
+    {
+      "label": "golem-defeated",
+      "file": "42-spacing-golem-defeated.json.gz",
+      "step": 475,
+      "depth": 80,
+      "area": "dungeon",
+      "hp": 310,
+      "maxHp": 310,
+      "mp": 4,
+      "maxMp": 112,
+      "level": 24,
+      "xp": 344833,
+      "atk": 95,
+      "def": 39,
+      "gold": 262593,
+      "potions": 420,
+      "scrolls": 27,
+      "kills": 2899,
+      "turn": 121543,
+      "activeTime": 24836.380000023422,
+      "position": [
+        24,
+        52
+      ],
+      "equipment": {
+        "weapon": {
+          "x": 76,
+          "y": 55,
+          "name": "Bow",
+          "sprite": "bow",
+          "gold": 50,
+          "kind": "weapon",
+          "atk": 8,
+          "str": 1,
+          "range": 3,
+          "id": 0
+        },
+        "armor": {
+          "x": 86,
+          "y": 3,
+          "name": "Armor",
+          "sprite": "armor",
+          "gold": 45,
+          "kind": "armor",
+          "def": 4,
+          "str": 1,
+          "id": 2
+        },
+        "ring": {
+          "x": 44,
+          "y": 50,
+          "name": "Ring",
+          "sprite": "ring",
+          "gold": 80,
+          "kind": "ring",
+          "maxHp": 20,
+          "atk": 3,
+          "def": 2,
+          "str": 1,
+          "dex": 2,
+          "id": 2
+        }
+      },
+      "spells": {
+        "fireball": true,
+        "heal": true,
+        "greaterHeal": true,
+        "frostbolt": true,
+        "magicBarrier": true
+      },
+      "retreatRemaining": 0,
+      "boss": {
+        "name": "Golem",
+        "hp": -36,
+        "maxHp": 1886
+      },
+      "bossDefeated": true,
+      "messages": [
+        "Golem is now available at the companion board.",
+        "Golem agrees to join you as a tiny, reluctant companion.",
+        "Golem: “Technically, I still haunt this floor. Rent free.”",
+        "Golem slain! +4773 XP +3631 gold. Golem is defeated! The stairs are unlocked!",
+        "You shoot Golem with your Bow."
+      ],
+      "goal": "known loot/key/rescue",
+      "stopped": null
+    },
+    {
+      "label": "final",
+      "file": "42-spacing-final.json.gz",
+      "step": 475,
+      "depth": 80,
+      "area": "dungeon",
+      "hp": 310,
+      "maxHp": 310,
+      "mp": 4,
+      "maxMp": 112,
+      "level": 24,
+      "xp": 344833,
+      "atk": 95,
+      "def": 39,
+      "gold": 262593,
+      "potions": 420,
+      "scrolls": 27,
+      "kills": 2899,
+      "turn": 121543,
+      "activeTime": 24836.380000023422,
+      "position": [
+        24,
+        52
+      ],
+      "equipment": {
+        "weapon": {
+          "x": 76,
+          "y": 55,
+          "name": "Bow",
+          "sprite": "bow",
+          "gold": 50,
+          "kind": "weapon",
+          "atk": 8,
+          "str": 1,
+          "range": 3,
+          "id": 0
+        },
+        "armor": {
+          "x": 86,
+          "y": 3,
+          "name": "Armor",
+          "sprite": "armor",
+          "gold": 45,
+          "kind": "armor",
+          "def": 4,
+          "str": 1,
+          "id": 2
+        },
+        "ring": {
+          "x": 44,
+          "y": 50,
+          "name": "Ring",
+          "sprite": "ring",
+          "gold": 80,
+          "kind": "ring",
+          "maxHp": 20,
+          "atk": 3,
+          "def": 2,
+          "str": 1,
+          "dex": 2,
+          "id": 2
+        }
+      },
+      "spells": {
+        "fireball": true,
+        "heal": true,
+        "greaterHeal": true,
+        "frostbolt": true,
+        "magicBarrier": true
+      },
+      "retreatRemaining": 0,
+      "boss": {
+        "name": "Golem",
+        "hp": -36,
+        "maxHp": 1886
+      },
+      "bossDefeated": true,
+      "messages": [
+        "Golem is now available at the companion board.",
+        "Golem agrees to join you as a tiny, reluctant companion.",
+        "Golem: “Technically, I still haunt this floor. Rent free.”",
+        "Golem slain! +4773 XP +3631 gold. Golem is defeated! The stairs are unlocked!",
+        "You shoot Golem with your Bow."
+      ],
+      "goal": "known loot/key/rescue",
+      "stopped": null
+    }
+  ],
+  "events": [
+    {
+      "kind": "transition",
+      "step": 0,
+      "depth": 80,
+      "area": "dungeon",
+      "hp": 178,
+      "maxHp": 310,
+      "mp": 112,
+      "maxMp": 112,
+      "level": 24,
+      "xp": 336277,
+      "atk": 95,
+      "def": 39,
+      "gold": 258533,
+      "potions": 425,
+      "scrolls": 27,
+      "kills": 2895,
+      "turn": 121078,
+      "activeTime": 24741.78000002292,
+      "position": [
+        73,
+        49
+      ],
+      "equipment": {
+        "weapon": {
+          "x": 76,
+          "y": 55,
+          "name": "Bow",
+          "sprite": "bow",
+          "gold": 50,
+          "kind": "weapon",
+          "atk": 8,
+          "str": 1,
+          "range": 3,
+          "id": 0
+        },
+        "armor": {
+          "x": 86,
+          "y": 3,
+          "name": "Armor",
+          "sprite": "armor",
+          "gold": 45,
+          "kind": "armor",
+          "def": 4,
+          "str": 1,
+          "id": 2
+        },
+        "ring": {
+          "x": 44,
+          "y": 50,
+          "name": "Ring",
+          "sprite": "ring",
+          "gold": 80,
+          "kind": "ring",
+          "maxHp": 20,
+          "atk": 3,
+          "def": 2,
+          "str": 1,
+          "dex": 2,
+          "id": 2
+        }
+      },
+      "spells": {
+        "fireball": true,
+        "heal": true,
+        "greaterHeal": true,
+        "frostbolt": true,
+        "magicBarrier": true
+      },
+      "retreatRemaining": 0,
+      "boss": {
+        "name": "Golem",
+        "hp": 1886,
+        "maxHp": 1886
+      },
+      "bossDefeated": false,
+      "messages": [
+        "Dark Wizard: “I died to one of those once. You are doing fine.”",
+        "You drink a potion. +129 HP",
+        "Hidden spikes pierce your boots!",
+        "Potion stored! Press H to drink.",
+        "Potion stored! Press H to drink."
+      ],
+      "goal": "",
+      "stopped": null
+    },
+    {
+      "kind": "boss-sight",
+      "step": 0,
+      "depth": 80,
+      "area": "dungeon",
+      "hp": 178,
+      "maxHp": 310,
+      "mp": 112,
+      "maxMp": 112,
+      "level": 24,
+      "xp": 336277,
+      "atk": 95,
+      "def": 39,
+      "gold": 258533,
+      "potions": 425,
+      "scrolls": 27,
+      "kills": 2895,
+      "turn": 121078,
+      "activeTime": 24741.78000002292,
+      "position": [
+        73,
+        49
+      ],
+      "equipment": {
+        "weapon": {
+          "x": 76,
+          "y": 55,
+          "name": "Bow",
+          "sprite": "bow",
+          "gold": 50,
+          "kind": "weapon",
+          "atk": 8,
+          "str": 1,
+          "range": 3,
+          "id": 0
+        },
+        "armor": {
+          "x": 86,
+          "y": 3,
+          "name": "Armor",
+          "sprite": "armor",
+          "gold": 45,
+          "kind": "armor",
+          "def": 4,
+          "str": 1,
+          "id": 2
+        },
+        "ring": {
+          "x": 44,
+          "y": 50,
+          "name": "Ring",
+          "sprite": "ring",
+          "gold": 80,
+          "kind": "ring",
+          "maxHp": 20,
+          "atk": 3,
+          "def": 2,
+          "str": 1,
+          "dex": 2,
+          "id": 2
+        }
+      },
+      "spells": {
+        "fireball": true,
+        "heal": true,
+        "greaterHeal": true,
+        "frostbolt": true,
+        "magicBarrier": true
+      },
+      "retreatRemaining": 0,
+      "boss": {
+        "name": "Golem",
+        "hp": 1886,
+        "maxHp": 1886
+      },
+      "bossDefeated": false,
+      "messages": [
+        "Dark Wizard: “I died to one of those once. You are doing fine.”",
+        "You drink a potion. +129 HP",
+        "Hidden spikes pierce your boots!",
+        "Potion stored! Press H to drink.",
+        "Potion stored! Press H to drink."
+      ],
+      "goal": "",
+      "stopped": null
+    },
+    {
+      "kind": "kills",
+      "step": 0,
+      "depth": 80,
+      "hp": 279,
+      "mp": 112,
+      "kills": 2895,
+      "potions": 424,
+      "gold": 258533,
+      "messages": [
+        "You drink a potion. +129 HP",
+        "Hidden spikes pierce your boots!",
+        "Potion stored! Press H to drink.",
+        "Potion stored! Press H to drink.",
+        "You drink a potion. +101 HP"
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 157,
+      "depth": 80,
+      "hp": 310,
+      "mp": 46,
+      "kills": 2896,
+      "potions": 425,
+      "gold": 258676,
+      "messages": [
+        "Orc: “Ni!”",
+        "You shoot Orc with your Bow.",
+        "You shoot Orc with your Bow.",
+        "Orc slain! +1433 XP +143 gold",
+        "You shoot Orc with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 343,
+      "depth": 80,
+      "hp": 310,
+      "mp": 4,
+      "kills": 2897,
+      "potions": 420,
+      "gold": 258819,
+      "messages": [
+        "You shoot Orc with your Bow.",
+        "You shoot Orc with your Bow.",
+        "You shoot Orc with your Bow.",
+        "Orc slain! +1433 XP +143 gold",
+        "You shoot Orc with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 387,
+      "depth": 80,
+      "hp": 310,
+      "mp": 4,
+      "kills": 2898,
+      "potions": 420,
+      "gold": 258962,
+      "messages": [
+        "Skeleton: “Ni!”",
+        "You shoot Skeleton with your Bow.",
+        "You shoot Skeleton with your Bow.",
+        "Skeleton slain! +917 XP +143 gold",
+        "You shoot Skeleton with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 473,
+      "depth": 80,
+      "hp": 310,
+      "mp": 4,
+      "kills": 2899,
+      "potions": 420,
+      "gold": 262593,
+      "messages": [
+        "Golem is now available at the companion board.",
+        "Golem agrees to join you as a tiny, reluctant companion.",
+        "Golem: “Technically, I still haunt this floor. Rent free.”",
+        "Golem slain! +4773 XP +3631 gold. Golem is defeated! The stairs are unlocked!",
+        "You shoot Golem with your Bow."
+      ]
+    },
+    {
+      "kind": "boss-win",
+      "step": 474,
+      "depth": 80,
+      "area": "dungeon",
+      "hp": 310,
+      "maxHp": 310,
+      "mp": 4,
+      "maxMp": 112,
+      "level": 24,
+      "xp": 344833,
+      "atk": 95,
+      "def": 39,
+      "gold": 262593,
+      "potions": 420,
+      "scrolls": 27,
+      "kills": 2899,
+      "turn": 121543,
+      "activeTime": 24836.380000023422,
+      "position": [
+        24,
+        52
+      ],
+      "equipment": {
+        "weapon": {
+          "x": 76,
+          "y": 55,
+          "name": "Bow",
+          "sprite": "bow",
+          "gold": 50,
+          "kind": "weapon",
+          "atk": 8,
+          "str": 1,
+          "range": 3,
+          "id": 0
+        },
+        "armor": {
+          "x": 86,
+          "y": 3,
+          "name": "Armor",
+          "sprite": "armor",
+          "gold": 45,
+          "kind": "armor",
+          "def": 4,
+          "str": 1,
+          "id": 2
+        },
+        "ring": {
+          "x": 44,
+          "y": 50,
+          "name": "Ring",
+          "sprite": "ring",
+          "gold": 80,
+          "kind": "ring",
+          "maxHp": 20,
+          "atk": 3,
+          "def": 2,
+          "str": 1,
+          "dex": 2,
+          "id": 2
+        }
+      },
+      "spells": {
+        "fireball": true,
+        "heal": true,
+        "greaterHeal": true,
+        "frostbolt": true,
+        "magicBarrier": true
+      },
+      "retreatRemaining": 0,
+      "boss": {
+        "name": "Golem",
+        "hp": -36,
+        "maxHp": 1886
+      },
+      "bossDefeated": true,
+      "messages": [
+        "Golem is now available at the companion board.",
+        "Golem agrees to join you as a tiny, reluctant companion.",
+        "Golem: “Technically, I still haunt this floor. Rent free.”",
+        "Golem slain! +4773 XP +3631 gold. Golem is defeated! The stairs are unlocked!",
+        "You shoot Golem with your Bow."
+      ],
+      "goal": "known loot/key/rescue",
+      "stopped": null
+    }
+  ],
+  "nativeGR09": "unverified",
+  "scope": "Public continuation of genuinely earned revised source checkpoint (actual start depth in source.startDepth); receiver RNG restarts, not restored from file. No profile override, debug travel, scripted damage, position/stat/equipment/HP/MP/item/gold grant. Known-terrain/visible-enemy normal-key controller; actual confirmed market, spells/potions/AI/hazards/keys/stairs/recovery. 200ms inputs and full220ms ticks under accelerated clock; render preserves health/pause/stat effects while canvas/audio stubbed. Requested optional fights deliberately completed before descent, so key-first here does not model bypassing them. Not human balance acceptance."
+}

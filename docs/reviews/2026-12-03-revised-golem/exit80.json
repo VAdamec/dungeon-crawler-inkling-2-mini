@@ -1,0 +1,72 @@
+{
+  "rows": [
+    {
+      "tag": "42",
+      "source": "42-golem-defeated.json.gz",
+      "startGold": 262164,
+      "startKills": 2896,
+      "actions": 39,
+      "final": {
+        "depth": 81,
+        "hp": 310,
+        "mp": 112,
+        "potions": 418,
+        "gold": 262167,
+        "kills": 2896,
+        "key80": true,
+        "defeated80": true,
+        "rewarded80": true,
+        "gameOver": false
+      },
+      "outcome": "reached81",
+      "file": "42-through80.json.gz",
+      "startKey80": true
+    },
+    {
+      "tag": "713-key-first-informed",
+      "source": "713-key-first-informed-golem-defeated.json.gz",
+      "startGold": 223071,
+      "startKills": 2451,
+      "actions": 772,
+      "final": {
+        "depth": 81,
+        "hp": 260,
+        "mp": 112,
+        "potions": 208,
+        "gold": 225934,
+        "kills": 2471,
+        "key80": true,
+        "defeated80": true,
+        "rewarded80": true,
+        "gameOver": false
+      },
+      "outcome": "reached81",
+      "file": "713-key-first-informed-through80.json.gz",
+      "startKey80": false
+    },
+    {
+      "tag": "42-spacing",
+      "source": "42-spacing-golem-defeated.json.gz",
+      "startGold": 262593,
+      "startKills": 2899,
+      "actions": 77,
+      "final": {
+        "depth": 81,
+        "hp": 207,
+        "mp": 8,
+        "potions": 420,
+        "gold": 263025,
+        "kills": 2902,
+        "key80": true,
+        "defeated80": true,
+        "rewarded80": true,
+        "gameOver": false
+      },
+      "outcome": "reached81",
+      "file": "42-spacing-through80.json.gz",
+      "startKey80": true
+    }
+  ],
+  "nativeGR09": "unverified",
+  "scope": "Public imports of earned Golem victories then ordinary observed keys/combat/loot/stairs at200ms with full220ms AI ticks. Receiver RNG restarts; original wins retained. No profile/world/position/resource grants; this continuation is separate from the uninterrupted fresh runs."
+}

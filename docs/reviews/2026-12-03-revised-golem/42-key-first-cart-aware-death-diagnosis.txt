@@ -1,0 +1,1 @@
+REVISED_GOLEM_DEATH_DIAGNOSED {"hpBefore":148,"distance":null,"bossVisible":false,"potions":229,"messages":["You drink a potion. +78 HP","Orc hits you for 152!","You shoot Orc with your Bow.","You dodge Wasp's stinger!","Orc hits you for 152!"]}

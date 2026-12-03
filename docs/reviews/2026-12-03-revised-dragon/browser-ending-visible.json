@@ -1,0 +1,379 @@
+{
+  "rows": [
+    {
+      "tag": "42-visible81",
+      "mobile": false,
+      "before": {
+        "gold": 371266,
+        "kills": 3511,
+        "activeTime": 27127.380000035544
+      },
+      "phases": [
+        {
+          "phase": "reveal",
+          "elapsed": 0.11659999999999991,
+          "dragonHp": 0,
+          "scene": {
+            "time": 0.11659999999999991,
+            "phase": "reveal",
+            "flight": 0,
+            "walk": 0,
+            "hero": {
+              "x": 230,
+              "y": 505,
+              "scale": 4,
+              "crying": false
+            },
+            "princess": {
+              "x": 520,
+              "y": 500
+            },
+            "dragon": {
+              "x": 875,
+              "y": 510,
+              "health": 0
+            }
+          }
+        },
+        {
+          "phase": "heal",
+          "elapsed": 2.2165999999999992,
+          "dragonHp": 0,
+          "scene": {
+            "time": 2.2165999999999992,
+            "phase": "heal",
+            "flight": 0,
+            "walk": 0,
+            "hero": {
+              "x": 230,
+              "y": 505,
+              "scale": 4,
+              "crying": false
+            },
+            "princess": {
+              "x": 558.5818749999999,
+              "y": 500
+            },
+            "dragon": {
+              "x": 875,
+              "y": 510,
+              "health": 0
+            }
+          }
+        },
+        {
+          "phase": "heal",
+          "elapsed": 4.216299999999999,
+          "dragonHp": 907,
+          "scene": {
+            "time": 4.216299999999999,
+            "phase": "heal",
+            "flight": 0,
+            "walk": 0,
+            "hero": {
+              "x": 230,
+              "y": 505,
+              "scale": 4,
+              "crying": false
+            },
+            "princess": {
+              "x": 805,
+              "y": 500
+            },
+            "dragon": {
+              "x": 875,
+              "y": 510,
+              "health": 0.44021428571428467
+            }
+          }
+        },
+        {
+          "phase": "escape",
+          "elapsed": 6.216200000000022,
+          "dragonHp": 2061,
+          "scene": {
+            "time": 6.216200000000022,
+            "phase": "escape",
+            "flight": 0.4054000000000073,
+            "walk": 0,
+            "hero": {
+              "x": 230,
+              "y": 505,
+              "scale": 4,
+              "crying": false
+            },
+            "princess": {
+              "x": 1070.5380000000034,
+              "y": 308.2179999999976
+            },
+            "dragon": {
+              "x": 1065.5380000000034,
+              "y": 376.2179999999976,
+              "health": 1
+            }
+          }
+        },
+        {
+          "phase": "sunset",
+          "elapsed": 9.216200000000024,
+          "dragonHp": 2061,
+          "scene": {
+            "time": 9.216200000000024,
+            "phase": "sunset",
+            "flight": 1,
+            "walk": 0.20270000000000396,
+            "hero": {
+              "x": 483.51320000000044,
+              "y": 557.2300999999994,
+              "scale": 3.7135199999999906,
+              "crying": true
+            },
+            "princess": {
+              "x": 1350,
+              "y": 112
+            },
+            "dragon": {
+              "x": 1345,
+              "y": 180,
+              "health": 1
+            }
+          }
+        },
+        {
+          "phase": "done",
+          "elapsed": 14,
+          "dragonHp": 2061,
+          "scene": {
+            "time": 14,
+            "phase": "done",
+            "flight": 1,
+            "walk": 1,
+            "hero": {
+              "x": 576,
+              "y": 448,
+              "scale": 1.8000000000000003,
+              "crying": true
+            },
+            "princess": {
+              "x": 1350,
+              "y": 112
+            },
+            "dragon": {
+              "x": 1345,
+              "y": 180,
+              "health": 1
+            }
+          }
+        }
+      ],
+      "helpFreeze": true,
+      "oneRescueReward": true,
+      "gameplayFrozen": true,
+      "nativeRafAndInterval": true,
+      "skip": true,
+      "mutePreferenceAcrossRestart": true,
+      "reimportAndRestart": true
+    },
+    {
+      "tag": "42-visible95",
+      "mobile": true,
+      "before": {
+        "gold": 395621,
+        "kills": 3638,
+        "activeTime": 28093.820000040658
+      },
+      "phases": [
+        {
+          "phase": "reveal",
+          "elapsed": 0,
+          "dragonHp": 0,
+          "scene": {
+            "time": 0,
+            "phase": "reveal",
+            "flight": 0,
+            "walk": 0,
+            "hero": {
+              "x": 230,
+              "y": 505,
+              "scale": 4,
+              "crying": false
+            },
+            "princess": {
+              "x": 520,
+              "y": 500
+            },
+            "dragon": {
+              "x": 875,
+              "y": 510,
+              "health": 0
+            }
+          }
+        },
+        {
+          "phase": "heal",
+          "elapsed": 2.2166,
+          "dragonHp": 0,
+          "scene": {
+            "time": 2.2166,
+            "phase": "heal",
+            "flight": 0,
+            "walk": 0,
+            "hero": {
+              "x": 230,
+              "y": 505,
+              "scale": 4,
+              "crying": false
+            },
+            "princess": {
+              "x": 558.5818750000001,
+              "y": 500
+            },
+            "dragon": {
+              "x": 875,
+              "y": 510,
+              "health": 0
+            }
+          }
+        },
+        {
+          "phase": "heal",
+          "elapsed": 4.216400000000001,
+          "dragonHp": 907,
+          "scene": {
+            "time": 4.216400000000001,
+            "phase": "heal",
+            "flight": 0,
+            "walk": 0,
+            "hero": {
+              "x": 230,
+              "y": 505,
+              "scale": 4,
+              "crying": false
+            },
+            "princess": {
+              "x": 805,
+              "y": 500
+            },
+            "dragon": {
+              "x": 875,
+              "y": 510,
+              "health": 0.440285714285715
+            }
+          }
+        },
+        {
+          "phase": "escape",
+          "elapsed": 6.216300000000025,
+          "dragonHp": 2061,
+          "scene": {
+            "time": 6.216300000000025,
+            "phase": "escape",
+            "flight": 0.40543333333334175,
+            "walk": 0,
+            "hero": {
+              "x": 230,
+              "y": 505,
+              "scale": 4,
+              "crying": false
+            },
+            "princess": {
+              "x": 1070.5536666666706,
+              "y": 308.2069999999972
+            },
+            "dragon": {
+              "x": 1065.5536666666706,
+              "y": 376.2069999999972,
+              "health": 1
+            }
+          }
+        },
+        {
+          "phase": "sunset",
+          "elapsed": 9.216200000000025,
+          "dragonHp": 2061,
+          "scene": {
+            "time": 9.216200000000025,
+            "phase": "sunset",
+            "flight": 1,
+            "walk": 0.20270000000000424,
+            "hero": {
+              "x": 483.5132000000005,
+              "y": 557.2300999999994,
+              "scale": 3.71351999999999,
+              "crying": true
+            },
+            "princess": {
+              "x": 1350,
+              "y": 112
+            },
+            "dragon": {
+              "x": 1345,
+              "y": 180,
+              "health": 1
+            }
+          }
+        },
+        {
+          "phase": "done",
+          "elapsed": 14,
+          "dragonHp": 2061,
+          "scene": {
+            "time": 14,
+            "phase": "done",
+            "flight": 1,
+            "walk": 1,
+            "hero": {
+              "x": 576,
+              "y": 448,
+              "scale": 1.8000000000000003,
+              "crying": true
+            },
+            "princess": {
+              "x": 1350,
+              "y": 112
+            },
+            "dragon": {
+              "x": 1345,
+              "y": 180,
+              "health": 1
+            }
+          }
+        }
+      ],
+      "helpFreeze": true,
+      "oneRescueReward": true,
+      "gameplayFrozen": true,
+      "nativeRafAndInterval": true,
+      "skip": true,
+      "mutePreferenceAcrossRestart": true,
+      "reimportAndRestart": true
+    }
+  ],
+  "errors": [],
+  "external": [],
+  "browser": "158.0.8127.91",
+  "runtime": [
+    {
+      "file": "index.html",
+      "sha256": "5174248226ee68de12f87349bcbb0fa6cf63359b27a0897738ffdd1f7d963b1d"
+    },
+    {
+      "file": "style.css",
+      "sha256": "cbf783c746123000e580ddfe23b613120322e8cdd5607b8243cd84e3c8e552e6"
+    },
+    {
+      "file": "js/art-runtime.js",
+      "sha256": "7b22dc5901378ced18c29474301647275e083359b336c3ef384627aaa75e28ef"
+    },
+    {
+      "file": "js/sprites.js",
+      "sha256": "023f543e4bdd8a849d25b7e0a83f3f34b87479be3566c6e67f7254f8114eac86"
+    },
+    {
+      "file": "js/game.js",
+      "sha256": "7cae6742ba953d8dfb2081bd8dc623b6d7f9ce952f356a1d4f5accbb71aca048"
+    }
+  ],
+  "nativeGR09": "unverified",
+  "scope": "Actual earned before-rescue FileReader imports and Space/Help/Mute/Esc/R controls; original rAF and220ms game timer, no clock/RNG/position/flag/stat edits. Restricted hash-matched five-file loopback, offline after bootstrap/storage disabled. Desktop/touch emulation, not all100-floor browser replay, native file URL/OS chooser/physical mobile/listening/background/minimize."
+}

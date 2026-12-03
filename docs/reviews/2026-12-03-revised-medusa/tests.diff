@@ -1,0 +1,46 @@
+--- before/tests/game.test.cjs
++++ after/tests/game.test.cjs
+@@ -6428,3 +6428,43 @@
+     assert.equal(s2Load(g,revisedEarnedSave(label+'-defeated')),true);const earned=g.json('[state.gold,state.kills,state.player.xp,state.player.lvl,state.unlockedCompanions]');g.run(`enterFloor(1,false);enterFloor(${depth},false);clearBossIntro()`);assert.equal(g.run('state.boss'),null);assert.deepEqual(g.json('[state.gold,state.kills,state.player.xp,state.player.lvl,state.unlockedCompanions]'),earned);assert.equal(g.run('state.monsters.some(m=>m.isBoss)'),false);
+   }
+ });
++
++function revisedMedusaSave(label,tag='42') {
++  return JSON.parse(require('node:zlib').gunzipSync(fs.readFileSync(path.join(__dirname,`../docs/reviews/2026-12-03-revised-medusa/${tag}-${label}.json.gz`))));
++}
++
++test('Earned revised40 saves preserve thirty-nine keys revised earlier bosses and exact public state',()=>{
++  const g=activationGame(42,true,'town',true);
++  for(const tag of ['42','713','20261203','713-key-first','42-key-first-cart-aware']){
++    const dto=revisedMedusaSave('medusa-defeated',tag),original=structuredClone(dto);assert.equal(s2Load(g,dto),true);assert.deepEqual(saveFixture(g).run,dto.run);assert.deepEqual(dto,original);
++    assert.equal(g.run('state.campaignId'),'milestones-20-v2');assert.equal(g.run('state.depth'),40);assert.equal(g.run('state.bossDefeated'),true);assert.equal(g.run('state.godMode'),false);
++    for(let depth=1;depth<40;depth++){assert.equal(g.run(`state.floors[${depth}].floorKey.collected`),true);assert.equal(g.run(`state.floors[${depth}].descentRewarded`),true);}
++    for(const depth of [10,15,20,25,30,40])assert.equal(g.run(`state.floors[${depth}].bossDefeated`),true);
++    for(let depth=1;depth<10;depth++)assert.equal(g.run(`state.floors[${depth}].monsterSpawns.some(m=>m.isBoss)||state.floors[${depth}].rooms.some(r=>r.isArena)`),false);
++    for(const id of ['hydra','cook','mimic','bartender','boar','medusa'])assert.equal(g.run(`state.unlockedCompanions.filter(x=>x==='${id}').length`),1);
++    g.run('openHelp();closeHelp()');assert.deepEqual(saveFixture(g).run,dto.run);
++  }
++});
++
++test('Earned revised Boar and Medusa real-key AI fights preserve physical resistance and paid magic',()=>{
++  const controller=fs.readFileSync(path.join(__dirname,'../docs/reviews/2026-12-03-revised-medusa/controller.js'),'utf8');
++  for(const [kind,depth]of [['boar',30],['medusa',40]]){
++    const g=revisedEarnedReceiver(revisedMedusaSave(kind+'-first-sight'),42);g.run('canvas.focus()');assert.equal(g.run('nearestVisibleTarget(3)===state.boss'),true);const hp=g.run('state.boss.hp'),mp=g.run('state.player.mp');g.key('e');
++    if(kind==='medusa'){assert.equal(g.run('state.boss.hp'),hp,'earned Medusa resists a real arrow');g.key('v');assert.equal(g.run('state.player.mp'),mp-10);assert.ok(g.run('state.boss.hp')<hp);const hit=g.run('state.boss.hp');g.key('v');assert.equal(g.run('state.player.mp'),mp-10);assert.equal(g.run('state.boss.hp'),hit,'paid cooldown prevents a second hit');}
++    else{assert.ok(g.run('state.boss.hp')<hp,'earned Boar accepts arrows');assert.equal(g.run('state.player.mp'),mp);}
++    g.run(controller);g.run('natural.focusBoss=true;var revised40Date=Date;var revised40Clock=0;Date=class extends revised40Date{static now(){return revised40Clock}};state.lastTick=0');let nextTick=220;
++    for(let step=0;step<600&&!g.run('state.bossDefeated||state.gameOver');step++){
++      const clock=step*200;while(nextTick<=clock){g.run('revised40Clock='+nextTick+';enemyTick()');nextTick+=220;}g.run('revised40Clock='+clock);if(g.run('state.bossDefeated||state.gameOver'))break;
++      const a=g.json('natural.decide()');assert.ok(a);if(a.kind==='key'){if(!g.run('state.pause||state.trade||state.helpOpen'))g.run('canvas.focus()');g.key(a.key);}else assert.equal(a.kind,'wait');
++    }
++    assert.equal(g.run('state.gameOver'),false,kind);assert.equal(g.run('state.bossDefeated'),true,kind);assert.equal(g.run('state.depth'),depth);if(g.run('!!state.bossDefeat'))g.key('Escape');const won=saveFixture(g);assert.equal(s2Load(g,won),true);assert.deepEqual(saveFixture(g),won);
++  }
++});
++
++test('Earned revised Medusa costs and permanent Boar Medusa defeats preserve missing keys through travel and reload',()=>{
++  const g=revisedEarnedReceiver(revisedMedusaSave('medusa-first-sight'));g.run('canvas.focus()');const mp=g.run('state.player.mp'),scrolls=g.run('state.townScrolls');g.key('v');assert.equal(g.run('state.player.mp'),mp-10);const before=g.json('[state.gold,state.kills,state.inventory,state.equipment,state.activeTime,state.spellReadyAt]');g.key('j');assert.equal(g.run('state.area'),'town');assert.equal(g.run('state.player.mp'),mp-10);g.key('j');g.key('Escape');assert.equal(g.run('state.depth'),40);assert.equal(g.run('state.boss.hp===state.boss.maxHp'),true);assert.equal(g.run('state.bossDefeated'),false);assert.equal(g.run('state.townScrolls'),scrolls-1);assert.deepEqual(g.json('[state.gold,state.kills,state.inventory,state.equipment,state.activeTime,state.spellReadyAt]'),before);assert.equal(g.run('state.player.mp'),mp-10);const returned=saveFixture(g);assert.equal(s2Load(g,returned),true);assert.deepEqual(saveFixture(g),returned);
++  for(const [kind,depth,tag]of [['boar',30,'42'],['medusa',40,'713-key-first']]){
++    const dto=revisedMedusaSave(kind+'-defeated',tag);assert.equal(s2Load(g,dto),true);if(kind==='medusa')assert.equal(g.run('state.floorKey.collected'),false,'natural Medusa victory does not invent the uncollected40 key');
++    const once=g.json('[state.gold,state.kills,state.player.xp,state.inventory,state.equipment,state.floorKey,state.unlockedCompanions]'),scrolls=g.run('state.townScrolls');g.run('canvas.focus()');g.key('j');assert.equal(g.run('state.area'),'town');g.key('j');assert.equal(g.run('state.depth'),depth);assert.equal(g.run('state.boss'),null);assert.equal(g.run('state.bossDefeated'),true);assert.equal(g.run('state.townScrolls'),scrolls-1);assert.deepEqual(g.json('[state.gold,state.kills,state.player.xp,state.inventory,state.equipment,state.floorKey,state.unlockedCompanions]'),once);assert.equal(s2Load(g,saveFixture(g)),true);assert.deepEqual(g.json('[state.gold,state.kills,state.player.xp,state.inventory,state.equipment,state.floorKey,state.unlockedCompanions]'),once);
++  }
++});

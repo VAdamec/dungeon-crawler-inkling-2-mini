@@ -1,0 +1,29 @@
+{"event":"transition","step":0,"depth":41,"area":"dungeon","hp":270,"mp":44,"level":20,"kills":1045,"potions":168}
+PROGRESS {"step":0,"depth":41,"area":"dungeon","hp":270,"maxHp":270,"mp":44,"maxMp":96,"level":20,"xp":72885,"atk":83,"def":34,"gold":52089,"potions":168,"scrolls":3,"kills":1045,"turn":28772,"activeTime":5844.580000000381,"position":[7,5],"equipment":{"weapon":{"x":63,"y":6,"name":"Bow","sprite":"bow","gold":50,"kind":"weapon","atk":8,"str":1,"range":3,"id":0},"armor":{"x":82,"y":28,"name":"Armor","sprite":"armor","gold":45,"kind":"armor","def":4,"str":1,"id":1},"ring":{"x":52,"y":55,"name":"Ring","sprite":"ring","gold":80,"kind":"ring","maxHp":20,"atk":3,"def":2,"str":1,"dex":2,"id":1}},"spells":{"fireball":true,"heal":true,"frostbolt":true,"greaterHeal":true,"magicBarrier":true},"retreatRemaining":0,"boss":null,"bossDefeated":false,"messages":["Potion stored! Press H to drink.","Potion stored! Press H to drink.","Potion stored! Press H to drink.","Potion stored! Press H to drink.","You descend to depth 41. +3 gold"],"goal":"explore known frontier","stopped":null}
+{"event":"transition","step":1536,"depth":42,"area":"dungeon","hp":233,"mp":96,"level":20,"kills":1083,"potions":173}
+{"event":"transition","step":2985,"depth":43,"area":"dungeon","hp":183,"mp":100,"level":21,"kills":1122,"potions":186}
+{"event":"transition","step":4069,"depth":44,"area":"dungeon","hp":280,"mp":100,"level":21,"kills":1154,"potions":188}
+{"event":"transition","step":4512,"depth":45,"area":"dungeon","hp":181,"mp":100,"level":21,"kills":1180,"potions":189}
+{"event":"transition","step":5573,"depth":46,"area":"dungeon","hp":200,"mp":100,"level":21,"kills":1216,"potions":201}
+{"event":"transition","step":5939,"depth":47,"area":"dungeon","hp":260,"mp":100,"level":21,"kills":1241,"potions":197}
+{"event":"transition","step":7138,"depth":48,"area":"dungeon","hp":263,"mp":100,"level":21,"kills":1277,"potions":204}
+{"event":"transition","step":8461,"depth":49,"area":"dungeon","hp":280,"mp":100,"level":21,"kills":1313,"potions":217}
+PROGRESS {"step":10000,"depth":49,"area":"dungeon","hp":165,"maxHp":280,"mp":100,"maxMp":100,"level":21,"xp":121235,"atk":86,"def":35,"gold":78201,"potions":222,"scrolls":4,"kills":1350,"turn":38522,"activeTime":7843.4000000026945,"position":[77,43],"equipment":{"weapon":{"x":63,"y":6,"name":"Bow","sprite":"bow","gold":50,"kind":"weapon","atk":8,"str":1,"range":3,"id":0},"armor":{"x":82,"y":28,"name":"Armor","sprite":"armor","gold":45,"kind":"armor","def":4,"str":1,"id":1},"ring":{"x":52,"y":55,"name":"Ring","sprite":"ring","gold":80,"kind":"ring","maxHp":20,"atk":3,"def":2,"str":1,"dex":2,"id":1}},"spells":{"fireball":true,"heal":true,"frostbolt":true,"greaterHeal":true,"magicBarrier":true},"retreatRemaining":0,"boss":null,"bossDefeated":false,"messages":["The flames burn you!","Potion stored! Press H to drink.","Potion stored! Press H to drink.","The flames burn you!","Medusa: “The floor warned you. I admired your commitment.”"],"goal":"explore known frontier","stopped":null}
+{"event":"transition","step":10019,"depth":50,"area":"dungeon","hp":221,"mp":100,"level":21,"kills":1350,"potions":221}
+evalmachine.<anonymous>:520
+  if (!condition) throw new Error(`Invalid save: ${message}`);
+                  ^
+
+Error: Invalid save: snapshot context is not stable living play
+    at saveRequire (evalmachine.<anonymous>:520:25)
+    at projectSaveData (evalmachine.<anonymous>:940:3)
+    at captureSaveData (evalmachine.<anonymous>:974:68)
+    at serializeSaveData (evalmachine.<anonymous>:976:69)
+    at evalmachine.<anonymous>:1:1
+    at Script.runInContext (node:vm:150:12)
+    at Object.runInContext (node:vm:302:6)
+    at Object.run (evalmachine.<anonymous>:149:21)
+    at save (/Users/vadamec/workspace/ai_tmp/opencode_testing/docs/reviews/2026-12-03-revised-wizard/run-earned.cjs:9:108)
+    at Object.<anonymous> (/Users/vadamec/workspace/ai_tmp/opencode_testing/docs/reviews/2026-12-03-revised-wizard/run-earned.cjs:34:1)
+
+Node.js v26.12.1

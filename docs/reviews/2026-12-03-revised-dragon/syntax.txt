@@ -1,0 +1,15 @@
+js/art-runtime.js: PASS
+js/sprites.js: PASS
+js/game.js: PASS
+docs/reviews/2026-12-03-revised-dragon/check-browser-visible.cjs: PASS
+docs/reviews/2026-12-03-revised-dragon/check-death.cjs: PASS
+docs/reviews/2026-12-03-revised-dragon/check-browser-combat.cjs: PASS
+docs/reviews/2026-12-03-revised-dragon/check-browser-ending-visible.cjs: PASS
+docs/reviews/2026-12-03-revised-dragon/check-saves.cjs: PASS
+docs/reviews/2026-12-03-revised-dragon/check-ending.cjs: PASS
+docs/reviews/2026-12-03-revised-dragon/run-earned.cjs: PASS
+docs/reviews/2026-12-03-revised-dragon/check-browser-ending.cjs: PASS
+docs/reviews/2026-12-03-revised-dragon/controller-warning.js: PASS
+docs/reviews/2026-12-03-revised-dragon/controller-visible.js: PASS
+docs/reviews/2026-12-03-revised-dragon/controller.js: PASS
+docs/reviews/2026-12-03-revised-dragon/controller-safety.js: PASS

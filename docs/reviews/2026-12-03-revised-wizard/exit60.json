@@ -1,0 +1,116 @@
+{
+  "rows": [
+    {
+      "tag": "42",
+      "source": "42-wizard-defeated.json.gz",
+      "startKey60": true,
+      "startGold": 150729,
+      "startKills": 2122,
+      "actions": 194,
+      "final": {
+        "depth": 61,
+        "hp": 300,
+        "mp": 108,
+        "potions": 470,
+        "gold": 151704,
+        "kills": 2131,
+        "key60": true,
+        "defeated60": true,
+        "rewarded60": true,
+        "gameOver": false
+      },
+      "outcome": "reached61",
+      "file": "42-through60.json.gz"
+    },
+    {
+      "tag": "713",
+      "source": "713-wizard-defeated.json.gz",
+      "startKey60": true,
+      "startGold": 149842,
+      "startKills": 2118,
+      "actions": 215,
+      "final": {
+        "depth": 61,
+        "hp": 204,
+        "mp": 108,
+        "potions": 472,
+        "gold": 151897,
+        "kills": 2137,
+        "key60": true,
+        "defeated60": true,
+        "rewarded60": true,
+        "gameOver": false
+      },
+      "outcome": "reached61",
+      "file": "713-through60.json.gz"
+    },
+    {
+      "tag": "20261203",
+      "source": "20261203-wizard-defeated.json.gz",
+      "startKey60": true,
+      "startGold": 150585,
+      "startKills": 2141,
+      "actions": 56,
+      "final": {
+        "depth": 61,
+        "hp": 300,
+        "mp": 108,
+        "potions": 481,
+        "gold": 150588,
+        "kills": 2141,
+        "key60": true,
+        "defeated60": true,
+        "rewarded60": true,
+        "gameOver": false
+      },
+      "outcome": "reached61",
+      "file": "20261203-through60.json.gz"
+    },
+    {
+      "tag": "713-key-first-informed",
+      "source": "713-key-first-informed-wizard-defeated.json.gz",
+      "startKey60": true,
+      "startGold": 126167,
+      "startKills": 1759,
+      "actions": 550,
+      "final": {
+        "depth": 61,
+        "hp": 205,
+        "mp": 108,
+        "potions": 265,
+        "gold": 128990,
+        "kills": 1784,
+        "key60": true,
+        "defeated60": true,
+        "rewarded60": true,
+        "gameOver": false
+      },
+      "outcome": "reached61",
+      "file": "713-key-first-informed-through60.json.gz"
+    },
+    {
+      "tag": "42-key-first-cart-aware",
+      "source": "42-key-first-cart-aware-wizard-defeated.json.gz",
+      "startKey60": true,
+      "startGold": 116518,
+      "startKills": 1692,
+      "actions": 265,
+      "final": {
+        "depth": 61,
+        "hp": 262,
+        "mp": 104,
+        "potions": 267,
+        "gold": 117277,
+        "kills": 1699,
+        "key60": true,
+        "defeated60": true,
+        "rewarded60": true,
+        "gameOver": false
+      },
+      "outcome": "reached61",
+      "file": "42-key-first-cart-aware-through60.json.gz"
+    }
+  ],
+  "nativeGR09": "unverified",
+  "scope": "Public imports of earned Wizard victories then ordinary observed keys/combat/loot/stairs at200ms with full220ms AI ticks. Receiver RNG restarts; original wins retained. No profile/world/position/resource grants; this continuation is separate from the uninterrupted fresh runs."
+}

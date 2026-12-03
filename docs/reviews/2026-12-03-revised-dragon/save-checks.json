@@ -1,0 +1,61 @@
+{
+  "rows": [
+    {
+      "file": "42-safety81-before-rescue.json.gz",
+      "gzipSha256": "e248e5b87c2246c789c4f674918b40fd657439a512ffbd7490ce956b13eb0f06",
+      "exactPublicRoundTrip": true,
+      "priorKeys": 99,
+      "depth": 100
+    },
+    {
+      "file": "42-safety95-before-rescue.json.gz",
+      "gzipSha256": "2dba45dc041baa7b40c04dcbd411304d93f2c5382b8eab944f39422d47c4b0b7",
+      "exactPublicRoundTrip": true,
+      "priorKeys": 99,
+      "depth": 100
+    },
+    {
+      "file": "42-visible81-dragon-first-sight.json.gz",
+      "gzipSha256": "cfecca136ee83d22d30c7801b86364f5aecf0653728c4e591976ee296e03fe54",
+      "exactPublicRoundTrip": true,
+      "priorKeys": 99,
+      "depth": 100
+    },
+    {
+      "file": "42-visible81-dragon-defeated.json.gz",
+      "gzipSha256": "1587a84cb0ce90123759fbb41f004dddee981928dbb6264bc8ba2e1fcd428faa",
+      "exactPublicRoundTrip": true,
+      "priorKeys": 99,
+      "depth": 100
+    },
+    {
+      "file": "42-visible81-before-rescue.json.gz",
+      "gzipSha256": "79fbdcc67e126adbb0140b266f5f1c65bcab504d95a719beec4d7cb413c0f359",
+      "exactPublicRoundTrip": true,
+      "priorKeys": 99,
+      "depth": 100
+    },
+    {
+      "file": "42-visible95-dragon-first-sight.json.gz",
+      "gzipSha256": "3f5ccf491c2d5f0c102810198fb66e81d66a940241bb86f8ab225748f62735ff",
+      "exactPublicRoundTrip": true,
+      "priorKeys": 99,
+      "depth": 100
+    },
+    {
+      "file": "42-visible95-dragon-defeated.json.gz",
+      "gzipSha256": "561c5644013f9bab5cd4b4292c965d327bed64d6297fe7b4846966228ad377a3",
+      "exactPublicRoundTrip": true,
+      "priorKeys": 99,
+      "depth": 100
+    },
+    {
+      "file": "42-visible95-before-rescue.json.gz",
+      "gzipSha256": "fd869591068e453d5a027e7746a74fb924004a84fa259cfc86e1add36f372902",
+      "exactPublicRoundTrip": true,
+      "priorKeys": 99,
+      "depth": 100
+    }
+  ],
+  "nativeGR09": "unverified"
+}

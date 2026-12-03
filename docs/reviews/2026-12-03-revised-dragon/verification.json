@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-03",
+  "gameTests": {
+    "passed": 399,
+    "failed": 0,
+    "newGroups": 4,
+    "report": "game-tests.txt"
+  },
+  "artTests": {
+    "passed": 33,
+    "failed": 0,
+    "report": "art-tests.txt"
+  },
+  "syntax": "syntax.txt",
+  "nonWritingBake": "bake.txt",
+  "cohort": {
+    "initialBaselineRuns": 3,
+    "initialBaselineDeaths": 3,
+    "additionalAdaptive200Deaths": 2,
+    "additional100msRuns": 10,
+    "additional100msVictories": 4,
+    "additional100msDeaths": 6,
+    "visibleWarningOnlyFollowups": 2,
+    "visibleWarningOnlyVictories": 2,
+    "totalRuns": 15,
+    "scope": "Different controller policies, routes and fresh receiver RNG; no controlled causality/human win-rate claim. All deaths retained.",
+    "nativeGR09": "unverified"
+  },
+  "progressionCheckpoints": 69,
+  "publicExactFinaleLoads": 8,
+  "actualPrincessWalksAndCallbackEndings": 4,
+  "browserCombat": {
+    "wins": 3,
+    "incomplete90SecondLiveControllerCap": 1,
+    "deaths": 0,
+    "reports": [
+      "browser.json",
+      "browser-visible.json"
+    ]
+  },
+  "browserFullAndSkipEndings": {
+    "passed": 4,
+    "reports": [
+      "browser-ending.json",
+      "browser-ending-visible.json"
+    ]
+  },
+  "controllerLimitation": "Pre-visible variants route around idle rock metadata. Final controller-visible.js removes this shortcut for its81/95 continuations and rescue walks; does not retroactively certify parent histories or human fairness.",
+  "runtimeUnchangedAgainstBefore": {
+    "index.html": "5174248226ee68de12f87349bcbb0fa6cf63359b27a0897738ffdd1f7d963b1d",
+    "style.css": "cbf783c746123000e580ddfe23b613120322e8cdd5607b8243cd84e3c8e552e6",
+    "js/art-runtime.js": "7b22dc5901378ced18c29474301647275e083359b336c3ef384627aaa75e28ef",
+    "js/sprites.js": "023f543e4bdd8a849d25b7e0a83f3f34b87479be3566c6e67f7254f8114eac86",
+    "js/game.js": "7cae6742ba953d8dfb2081bd8dc623b6d7f9ce952f356a1d4f5accbb71aca048"
+  },
+  "testSourceSha256": "5fb266d6ba65f9a93c1538993d9947fb9c44bd6d6d35ca36259faf9f462534ba",
+  "bothAlphaTreesUnchanged": true,
+  "git": {
+    "stagingUnchanged": true,
+    "headUnchanged": true,
+    "head": "3841547d5d12d20640f555631dc55064cc2abd70",
+    "agentIndexOrCommitWrites": false
+  },
+  "oldExternalSmoke": "absent; not claimed run",
+  "nativeGR09": "unverified",
+  "remaining": [
+    "No successful200ms route in this evidence; human normal-rate/warning/combined-threat/one-hit dragon/scarce-supply/healer/melee/economy acceptance",
+    "Live visible81 browser combat cap remains incomplete",
+    "Separately requested late alpha extension can use actual final-controller files with inherited lineage/active-load limits",
+    "Native file/OS chooser/second engine/physical controls/listening/final-art/full human campaign acceptance"
+  ],
+  "agentCommitsOrPublishing": false
+}

@@ -1,0 +1,1 @@
+REVISED_DRAGON_DEATH_DIAGNOSED {"hpBefore":320,"distance":null,"bossVisible":false,"potions":193,"messages":["You shoot Orc with your Bow.","Orc: “Ni!”","You shoot Orc with your Bow.","Orc hits you for 187!","Orc hits you for 187!"]}

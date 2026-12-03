@@ -1,0 +1,1428 @@
+{
+  "rows": [
+    {
+      "tag": "42",
+      "start": {
+        "depth": 40,
+        "area": "dungeon",
+        "position": [
+          64,
+          53
+        ],
+        "hp": 241,
+        "mp": 100,
+        "potions": 301,
+        "scrolls": 6,
+        "activeTime": 11041.13999999462,
+        "status": {
+          "frozenUntil": 0,
+          "protectedUntil": 0
+        },
+        "frozen": false,
+        "bossHp": 653,
+        "gameOver": false
+      },
+      "frozen": {
+        "depth": 40,
+        "area": "dungeon",
+        "position": [
+          66,
+          53
+        ],
+        "hp": 241,
+        "mp": 100,
+        "potions": 301,
+        "scrolls": 6,
+        "activeTime": 11041.57999999462,
+        "status": {
+          "frozenUntil": 11043.35999999462,
+          "protectedUntil": 11045.35999999462
+        },
+        "frozen": true,
+        "bossHp": 653,
+        "gameOver": false
+      },
+      "beforeScroll": {
+        "depth": 40,
+        "area": "dungeon",
+        "position": [
+          66,
+          53
+        ],
+        "hp": 241,
+        "mp": 90,
+        "potions": 301,
+        "scrolls": 6,
+        "activeTime": 11042.239999994617,
+        "status": {
+          "frozenUntil": 11043.35999999462,
+          "protectedUntil": 11045.35999999462
+        },
+        "frozen": true,
+        "bossHp": 520,
+        "gameOver": false
+      },
+      "returned": {
+        "depth": 40,
+        "area": "dungeon",
+        "position": [
+          66,
+          53
+        ],
+        "hp": 280,
+        "mp": 100,
+        "potions": 301,
+        "scrolls": 5,
+        "activeTime": 11042.459999994617,
+        "status": {
+          "frozenUntil": 0,
+          "protectedUntil": 0
+        },
+        "frozen": false,
+        "bossHp": 653,
+        "gameOver": false
+      },
+      "potionsUsed": 0,
+      "frozenFile": "42-contact-frozen.json.gz",
+      "returnedFile": "42-contact-returned.json.gz",
+      "inputs": [
+        {
+          "key": "ArrowRight",
+          "clock": 0,
+          "depth": 40,
+          "area": "dungeon",
+          "position": [
+            65,
+            53
+          ],
+          "hp": 241,
+          "mp": 100,
+          "potions": 301,
+          "scrolls": 6,
+          "activeTime": 11041.13999999462,
+          "status": {
+            "frozenUntil": 0,
+            "protectedUntil": 0
+          },
+          "frozen": false,
+          "bossHp": 653,
+          "gameOver": false
+        },
+        {
+          "key": "ArrowRight",
+          "clock": 200,
+          "depth": 40,
+          "area": "dungeon",
+          "position": [
+            66,
+            53
+          ],
+          "hp": 241,
+          "mp": 100,
+          "potions": 301,
+          "scrolls": 6,
+          "activeTime": 11041.13999999462,
+          "status": {
+            "frozenUntil": 0,
+            "protectedUntil": 0
+          },
+          "frozen": false,
+          "bossHp": 653,
+          "gameOver": false
+        },
+        {
+          "key": "ArrowRight",
+          "clock": 400,
+          "depth": 40,
+          "area": "dungeon",
+          "position": [
+            66,
+            53
+          ],
+          "hp": 241,
+          "mp": 100,
+          "potions": 301,
+          "scrolls": 6,
+          "activeTime": 11041.35999999462,
+          "status": {
+            "frozenUntil": 11043.35999999462,
+            "protectedUntil": 11045.35999999462
+          },
+          "frozen": true,
+          "bossHp": 653,
+          "gameOver": false
+        },
+        {
+          "key": "ArrowLeft",
+          "clock": 600,
+          "depth": 40,
+          "area": "dungeon",
+          "position": [
+            66,
+            53
+          ],
+          "hp": 241,
+          "mp": 100,
+          "potions": 301,
+          "scrolls": 6,
+          "activeTime": 11041.57999999462,
+          "status": {
+            "frozenUntil": 11043.35999999462,
+            "protectedUntil": 11045.35999999462
+          },
+          "frozen": true,
+          "bossHp": 653,
+          "gameOver": false
+        },
+        {
+          "key": "e",
+          "clock": 800,
+          "depth": 40,
+          "area": "dungeon",
+          "position": [
+            66,
+            53
+          ],
+          "hp": 241,
+          "mp": 100,
+          "potions": 301,
+          "scrolls": 6,
+          "activeTime": 11041.799999994619,
+          "status": {
+            "frozenUntil": 11043.35999999462,
+            "protectedUntil": 11045.35999999462
+          },
+          "frozen": true,
+          "bossHp": 653,
+          "gameOver": false
+        },
+        {
+          "key": "v",
+          "clock": 1000,
+          "depth": 40,
+          "area": "dungeon",
+          "position": [
+            66,
+            53
+          ],
+          "hp": 241,
+          "mp": 90,
+          "potions": 301,
+          "scrolls": 6,
+          "activeTime": 11042.019999994618,
+          "status": {
+            "frozenUntil": 11043.35999999462,
+            "protectedUntil": 11045.35999999462
+          },
+          "frozen": true,
+          "bossHp": 520,
+          "gameOver": false
+        },
+        {
+          "key": "j",
+          "clock": 1200,
+          "depth": 40,
+          "area": "town",
+          "position": [
+            38,
+            26
+          ],
+          "hp": 241,
+          "mp": 90,
+          "potions": 301,
+          "scrolls": 5,
+          "activeTime": 11042.239999994617,
+          "status": {
+            "frozenUntil": 0,
+            "protectedUntil": 0
+          },
+          "frozen": false,
+          "gameOver": false
+        },
+        {
+          "key": "ArrowLeft",
+          "clock": 1400,
+          "depth": 40,
+          "area": "town",
+          "position": [
+            37,
+            26
+          ],
+          "hp": 241,
+          "mp": 90,
+          "potions": 301,
+          "scrolls": 5,
+          "activeTime": 11042.239999994617,
+          "status": {
+            "frozenUntil": 0,
+            "protectedUntil": 0
+          },
+          "frozen": false,
+          "gameOver": false
+        },
+        {
+          "key": "ArrowLeft",
+          "clock": 1600,
+          "depth": 40,
+          "area": "town",
+          "position": [
+            36,
+            26
+          ],
+          "hp": 241,
+          "mp": 90,
+          "potions": 301,
+          "scrolls": 5,
+          "activeTime": 11042.239999994617,
+          "status": {
+            "frozenUntil": 0,
+            "protectedUntil": 0
+          },
+          "frozen": false,
+          "gameOver": false
+        },
+        {
+          "key": "ArrowLeft",
+          "clock": 1800,
+          "depth": 40,
+          "area": "town",
+          "position": [
+            35,
+            26
+          ],
+          "hp": 241,
+          "mp": 90,
+          "potions": 301,
+          "scrolls": 5,
+          "activeTime": 11042.239999994617,
+          "status": {
+            "frozenUntil": 0,
+            "protectedUntil": 0
+          },
+          "frozen": false,
+          "gameOver": false
+        },
+        {
+          "key": "ArrowLeft",
+          "clock": 2000,
+          "depth": 40,
+          "area": "town",
+          "position": [
+            34,
+            26
+          ],
+          "hp": 241,
+          "mp": 90,
+          "potions": 301,
+          "scrolls": 5,
+          "activeTime": 11042.239999994617,
+          "status": {
+            "frozenUntil": 0,
+            "protectedUntil": 0
+          },
+          "frozen": false,
+          "gameOver": false
+        },
+        {
+          "key": "ArrowLeft",
+          "clock": 2200,
+          "depth": 40,
+          "area": "town",
+          "position": [
+            33,
+            26
+          ],
+          "hp": 241,
+          "mp": 90,
+          "potions": 301,
+          "scrolls": 5,
+          "activeTime": 11042.239999994617,
+          "status": {
+            "frozenUntil": 0,
+            "protectedUntil": 0
+          },
+          "frozen": false,
+          "gameOver": false
+        },
+        {
+          "key": "ArrowLeft",
+          "clock": 2400,
+          "depth": 40,
+          "area": "town",
+          "position": [
+            32,
+            26
+          ],
+          "hp": 241,
+          "mp": 90,
+          "potions": 301,
+          "scrolls": 5,
+          "activeTime": 11042.239999994617,
+          "status": {
+            "frozenUntil": 0,
+            "protectedUntil": 0
+          },
+          "frozen": false,
+          "gameOver": false
+        },
+        {
+          "key": "ArrowLeft",
+          "clock": 2600,
+          "depth": 40,
+          "area": "town",
+          "position": [
+            31,
+            26
+          ],
+          "hp": 241,
+          "mp": 90,
+          "potions": 301,
+          "scrolls": 5,
+          "activeTime": 11042.239999994617,
+          "status": {
+            "frozenUntil": 0,
+            "protectedUntil": 0
+          },
+          "frozen": false,
+          "gameOver": false
+        },
+        {
+          "key": "ArrowLeft",
+          "clock": 2800,
+          "depth": 40,
+          "area": "town",
+          "position": [
+            30,
+            26
+          ],
+          "hp": 241,
+          "mp": 90,
+          "potions": 301,
+          "scrolls": 5,
+          "activeTime": 11042.239999994617,
+          "status": {
+            "frozenUntil": 0,
+            "protectedUntil": 0
+          },
+          "frozen": false,
+          "gameOver": false
+        },
+        {
+          "key": " ",
+          "clock": 3000,
+          "depth": 40,
+          "area": "town",
+          "position": [
+            30,
+            26
+          ],
+          "hp": 280,
+          "mp": 100,
+          "potions": 301,
+          "scrolls": 5,
+          "activeTime": 11042.239999994617,
+          "status": {
+            "frozenUntil": 0,
+            "protectedUntil": 0
+          },
+          "frozen": false,
+          "gameOver": false
+        },
+        {
+          "key": "j",
+          "clock": 3200,
+          "depth": 40,
+          "area": "dungeon",
+          "position": [
+            66,
+            53
+          ],
+          "hp": 280,
+          "mp": 100,
+          "potions": 301,
+          "scrolls": 5,
+          "activeTime": 11042.239999994617,
+          "status": {
+            "frozenUntil": 0,
+            "protectedUntil": 0
+          },
+          "frozen": false,
+          "bossHp": 653,
+          "gameOver": false
+        }
+      ]
+    },
+    {
+      "tag": "713",
+      "start": {
+        "depth": 40,
+        "area": "dungeon",
+        "position": [
+          85,
+          41
+        ],
+        "hp": 181,
+        "mp": 100,
+        "potions": 310,
+        "scrolls": 11,
+        "activeTime": 10747.499999995494,
+        "status": {
+          "frozenUntil": 0,
+          "protectedUntil": 0
+        },
+        "frozen": false,
+        "bossHp": 653,
+        "gameOver": false
+      },
+      "frozen": {
+        "depth": 40,
+        "area": "dungeon",
+        "position": [
+          85,
+          43
+        ],
+        "hp": 280,
+        "mp": 100,
+        "potions": 308,
+        "scrolls": 11,
+        "activeTime": 10748.379999995492,
+        "status": {
+          "frozenUntil": 10749.939999995493,
+          "protectedUntil": 10751.939999995493
+        },
+        "frozen": true,
+        "bossHp": 653,
+        "gameOver": false
+      },
+      "beforeScroll": {
+        "depth": 40,
+        "area": "dungeon",
+        "position": [
+          85,
+          43
+        ],
+        "hp": 280,
+        "mp": 90,
+        "potions": 308,
+        "scrolls": 11,
+        "activeTime": 10749.03999999549,
+        "status": {
+          "frozenUntil": 10749.939999995493,
+          "protectedUntil": 10751.939999995493
+        },
+        "frozen": true,
+        "bossHp": 520,
+        "gameOver": false
+      },
+      "returned": {
+        "depth": 40,
+        "area": "dungeon",
+        "position": [
+          85,
+          43
+        ],
+        "hp": 280,
+        "mp": 100,
+        "potions": 308,
+        "scrolls": 10,
+        "activeTime": 10749.25999999549,
+        "status": {
+          "frozenUntil": 0,
+          "protectedUntil": 0
+        },
+        "frozen": false,
+        "bossHp": 653,
+        "gameOver": false
+      },
+      "potionsUsed": 2,
+      "frozenFile": "713-contact-frozen.json.gz",
+      "returnedFile": "713-contact-returned.json.gz",
+      "inputs": [
+        {
+          "key": "h",
+          "clock": 0,
+          "depth": 40,
+          "area": "dungeon",
+          "position": [
+            85,
+            41
+          ],
+          "hp": 255,
+          "mp": 100,
+          "potions": 309,
+          "scrolls": 11,
+          "activeTime": 10747.499999995494,
+          "status": {
+            "frozenUntil": 0,
+            "protectedUntil": 0
+          },
+          "frozen": false,
+          "bossHp": 653,
+          "gameOver": false
+        },
+        {
+          "key": "ArrowDown",
+          "clock": 200,
+          "depth": 40,
+          "area": "dungeon",
+          "position": [
+            85,
+            42
+          ],
+          "hp": 255,
+          "mp": 100,
+          "potions": 309,
+          "scrolls": 11,
+          "activeTime": 10747.499999995494,
+          "status": {
+            "frozenUntil": 0,
+            "protectedUntil": 0
+          },
+          "frozen": false,
+          "bossHp": 653,
+          "gameOver": false
+        },
+        {
+          "key": "ArrowDown",
+          "clock": 400,
+          "depth": 40,
+          "area": "dungeon",
+          "position": [
+            85,
+            43
+          ],
+          "hp": 255,
+          "mp": 100,
+          "potions": 309,
+          "scrolls": 11,
+          "activeTime": 10747.719999995494,
+          "status": {
+            "frozenUntil": 0,
+            "protectedUntil": 0
+          },
+          "frozen": false,
+          "bossHp": 653,
+          "gameOver": false
+        },
+        {
+          "key": "ArrowDown",
+          "clock": 600,
+          "depth": 40,
+          "area": "dungeon",
+          "position": [
+            85,
+            43
+          ],
+          "hp": 255,
+          "mp": 100,
+          "potions": 309,
+          "scrolls": 11,
+          "activeTime": 10747.939999995493,
+          "status": {
+            "frozenUntil": 10749.939999995493,
+            "protectedUntil": 10751.939999995493
+          },
+          "frozen": true,
+          "bossHp": 653,
+          "gameOver": false
+        },
+        {
+          "key": "h",
+          "clock": 800,
+          "depth": 40,
+          "area": "dungeon",
+          "position": [
+            85,
+            43
+          ],
+          "hp": 280,
+          "mp": 100,
+          "potions": 308,
+          "scrolls": 11,
+          "activeTime": 10748.159999995492,
+          "status": {
+            "frozenUntil": 10749.939999995493,
+            "protectedUntil": 10751.939999995493
+          },
+          "frozen": true,
+          "bossHp": 653,
+          "gameOver": false
+        },
+        {
+          "key": "ArrowLeft",
+          "clock": 1000,
+          "depth": 40,
+          "area": "dungeon",
+          "position": [
+            85,
+            43
+          ],
+          "hp": 280,
+          "mp": 100,
+          "potions": 308,
+          "scrolls": 11,
+          "activeTime": 10748.379999995492,
+          "status": {
+            "frozenUntil": 10749.939999995493,
+            "protectedUntil": 10751.939999995493
+          },
+          "frozen": true,
+          "bossHp": 653,
+          "gameOver": false
+        },
+        {
+          "key": "e",
+          "clock": 1200,
+          "depth": 40,
+          "area": "dungeon",
+          "position": [
+            85,
+            43
+          ],
+          "hp": 280,
+          "mp": 100,
+          "potions": 308,
+          "scrolls": 11,
+          "activeTime": 10748.599999995491,
+          "status": {
+            "frozenUntil": 10749.939999995493,
+            "protectedUntil": 10751.939999995493
+          },
+          "frozen": true,
+          "bossHp": 653,
+          "gameOver": false
+        },
+        {
+          "key": "v",
+          "clock": 1400,
+          "depth": 40,
+          "area": "dungeon",
+          "position": [
+            85,
+            43
+          ],
+          "hp": 280,
+          "mp": 90,
+          "potions": 308,
+          "scrolls": 11,
+          "activeTime": 10748.81999999549,
+          "status": {
+            "frozenUntil": 10749.939999995493,
+            "protectedUntil": 10751.939999995493
+          },
+          "frozen": true,
+          "bossHp": 520,
+          "gameOver": false
+        },
+        {
+          "key": "j",
+          "clock": 1600,
+          "depth": 40,
+          "area": "town",
+          "position": [
+            38,
+            26
+          ],
+          "hp": 280,
+          "mp": 90,
+          "potions": 308,
+          "scrolls": 10,
+          "activeTime": 10749.03999999549,
+          "status": {
+            "frozenUntil": 0,
+            "protectedUntil": 0
+          },
+          "frozen": false,
+          "gameOver": false
+        },
+        {
+          "key": "ArrowLeft",
+          "clock": 1800,
+          "depth": 40,
+          "area": "town",
+          "position": [
+            37,
+            26
+          ],
+          "hp": 280,
+          "mp": 90,
+          "potions": 308,
+          "scrolls": 10,
+          "activeTime": 10749.03999999549,
+          "status": {
+            "frozenUntil": 0,
+            "protectedUntil": 0
+          },
+          "frozen": false,
+          "gameOver": false
+        },
+        {
+          "key": "ArrowLeft",
+          "clock": 2000,
+          "depth": 40,
+          "area": "town",
+          "position": [
+            36,
+            26
+          ],
+          "hp": 280,
+          "mp": 90,
+          "potions": 308,
+          "scrolls": 10,
+          "activeTime": 10749.03999999549,
+          "status": {
+            "frozenUntil": 0,
+            "protectedUntil": 0
+          },
+          "frozen": false,
+          "gameOver": false
+        },
+        {
+          "key": "ArrowLeft",
+          "clock": 2200,
+          "depth": 40,
+          "area": "town",
+          "position": [
+            35,
+            26
+          ],
+          "hp": 280,
+          "mp": 90,
+          "potions": 308,
+          "scrolls": 10,
+          "activeTime": 10749.03999999549,
+          "status": {
+            "frozenUntil": 0,
+            "protectedUntil": 0
+          },
+          "frozen": false,
+          "gameOver": false
+        },
+        {
+          "key": "ArrowLeft",
+          "clock": 2400,
+          "depth": 40,
+          "area": "town",
+          "position": [
+            34,
+            26
+          ],
+          "hp": 280,
+          "mp": 90,
+          "potions": 308,
+          "scrolls": 10,
+          "activeTime": 10749.03999999549,
+          "status": {
+            "frozenUntil": 0,
+            "protectedUntil": 0
+          },
+          "frozen": false,
+          "gameOver": false
+        },
+        {
+          "key": "ArrowLeft",
+          "clock": 2600,
+          "depth": 40,
+          "area": "town",
+          "position": [
+            33,
+            26
+          ],
+          "hp": 280,
+          "mp": 90,
+          "potions": 308,
+          "scrolls": 10,
+          "activeTime": 10749.03999999549,
+          "status": {
+            "frozenUntil": 0,
+            "protectedUntil": 0
+          },
+          "frozen": false,
+          "gameOver": false
+        },
+        {
+          "key": "ArrowLeft",
+          "clock": 2800,
+          "depth": 40,
+          "area": "town",
+          "position": [
+            32,
+            26
+          ],
+          "hp": 280,
+          "mp": 90,
+          "potions": 308,
+          "scrolls": 10,
+          "activeTime": 10749.03999999549,
+          "status": {
+            "frozenUntil": 0,
+            "protectedUntil": 0
+          },
+          "frozen": false,
+          "gameOver": false
+        },
+        {
+          "key": "ArrowLeft",
+          "clock": 3000,
+          "depth": 40,
+          "area": "town",
+          "position": [
+            31,
+            26
+          ],
+          "hp": 280,
+          "mp": 90,
+          "potions": 308,
+          "scrolls": 10,
+          "activeTime": 10749.03999999549,
+          "status": {
+            "frozenUntil": 0,
+            "protectedUntil": 0
+          },
+          "frozen": false,
+          "gameOver": false
+        },
+        {
+          "key": "ArrowLeft",
+          "clock": 3200,
+          "depth": 40,
+          "area": "town",
+          "position": [
+            30,
+            26
+          ],
+          "hp": 280,
+          "mp": 90,
+          "potions": 308,
+          "scrolls": 10,
+          "activeTime": 10749.03999999549,
+          "status": {
+            "frozenUntil": 0,
+            "protectedUntil": 0
+          },
+          "frozen": false,
+          "gameOver": false
+        },
+        {
+          "key": " ",
+          "clock": 3400,
+          "depth": 40,
+          "area": "town",
+          "position": [
+            30,
+            26
+          ],
+          "hp": 280,
+          "mp": 100,
+          "potions": 308,
+          "scrolls": 10,
+          "activeTime": 10749.03999999549,
+          "status": {
+            "frozenUntil": 0,
+            "protectedUntil": 0
+          },
+          "frozen": false,
+          "gameOver": false
+        },
+        {
+          "key": "j",
+          "clock": 3600,
+          "depth": 40,
+          "area": "dungeon",
+          "position": [
+            85,
+            43
+          ],
+          "hp": 280,
+          "mp": 100,
+          "potions": 308,
+          "scrolls": 10,
+          "activeTime": 10749.03999999549,
+          "status": {
+            "frozenUntil": 0,
+            "protectedUntil": 0
+          },
+          "frozen": false,
+          "bossHp": 653,
+          "gameOver": false
+        }
+      ]
+    },
+    {
+      "tag": "20261203",
+      "start": {
+        "depth": 40,
+        "area": "dungeon",
+        "position": [
+          39,
+          22
+        ],
+        "hp": 225,
+        "mp": 100,
+        "potions": 318,
+        "scrolls": 9,
+        "activeTime": 10859.019999995162,
+        "status": {
+          "frozenUntil": 0,
+          "protectedUntil": 0
+        },
+        "frozen": false,
+        "bossHp": 653,
+        "gameOver": false
+      },
+      "frozen": {
+        "depth": 40,
+        "area": "dungeon",
+        "position": [
+          41,
+          22
+        ],
+        "hp": 280,
+        "mp": 100,
+        "potions": 317,
+        "scrolls": 9,
+        "activeTime": 10859.67999999516,
+        "status": {
+          "frozenUntil": 10861.45999999516,
+          "protectedUntil": 10863.45999999516
+        },
+        "frozen": true,
+        "bossHp": 653,
+        "gameOver": false
+      },
+      "beforeScroll": {
+        "depth": 40,
+        "area": "dungeon",
+        "position": [
+          41,
+          22
+        ],
+        "hp": 280,
+        "mp": 90,
+        "potions": 317,
+        "scrolls": 9,
+        "activeTime": 10860.339999995158,
+        "status": {
+          "frozenUntil": 10861.45999999516,
+          "protectedUntil": 10863.45999999516
+        },
+        "frozen": true,
+        "bossHp": 520,
+        "gameOver": false
+      },
+      "returned": {
+        "depth": 40,
+        "area": "dungeon",
+        "position": [
+          41,
+          22
+        ],
+        "hp": 280,
+        "mp": 100,
+        "potions": 317,
+        "scrolls": 8,
+        "activeTime": 10860.559999995157,
+        "status": {
+          "frozenUntil": 0,
+          "protectedUntil": 0
+        },
+        "frozen": false,
+        "bossHp": 653,
+        "gameOver": false
+      },
+      "potionsUsed": 1,
+      "frozenFile": "20261203-contact-frozen.json.gz",
+      "returnedFile": "20261203-contact-returned.json.gz",
+      "inputs": [
+        {
+          "key": "h",
+          "clock": 0,
+          "depth": 40,
+          "area": "dungeon",
+          "position": [
+            39,
+            22
+          ],
+          "hp": 280,
+          "mp": 100,
+          "potions": 317,
+          "scrolls": 9,
+          "activeTime": 10859.019999995162,
+          "status": {
+            "frozenUntil": 0,
+            "protectedUntil": 0
+          },
+          "frozen": false,
+          "bossHp": 653,
+          "gameOver": false
+        },
+        {
+          "key": "ArrowRight",
+          "clock": 200,
+          "depth": 40,
+          "area": "dungeon",
+          "position": [
+            40,
+            22
+          ],
+          "hp": 280,
+          "mp": 100,
+          "potions": 317,
+          "scrolls": 9,
+          "activeTime": 10859.019999995162,
+          "status": {
+            "frozenUntil": 0,
+            "protectedUntil": 0
+          },
+          "frozen": false,
+          "bossHp": 653,
+          "gameOver": false
+        },
+        {
+          "key": "ArrowRight",
+          "clock": 400,
+          "depth": 40,
+          "area": "dungeon",
+          "position": [
+            41,
+            22
+          ],
+          "hp": 280,
+          "mp": 100,
+          "potions": 317,
+          "scrolls": 9,
+          "activeTime": 10859.239999995161,
+          "status": {
+            "frozenUntil": 0,
+            "protectedUntil": 0
+          },
+          "frozen": false,
+          "bossHp": 653,
+          "gameOver": false
+        },
+        {
+          "key": "ArrowRight",
+          "clock": 600,
+          "depth": 40,
+          "area": "dungeon",
+          "position": [
+            41,
+            22
+          ],
+          "hp": 280,
+          "mp": 100,
+          "potions": 317,
+          "scrolls": 9,
+          "activeTime": 10859.45999999516,
+          "status": {
+            "frozenUntil": 10861.45999999516,
+            "protectedUntil": 10863.45999999516
+          },
+          "frozen": true,
+          "bossHp": 653,
+          "gameOver": false
+        },
+        {
+          "key": "ArrowLeft",
+          "clock": 800,
+          "depth": 40,
+          "area": "dungeon",
+          "position": [
+            41,
+            22
+          ],
+          "hp": 280,
+          "mp": 100,
+          "potions": 317,
+          "scrolls": 9,
+          "activeTime": 10859.67999999516,
+          "status": {
+            "frozenUntil": 10861.45999999516,
+            "protectedUntil": 10863.45999999516
+          },
+          "frozen": true,
+          "bossHp": 653,
+          "gameOver": false
+        },
+        {
+          "key": "e",
+          "clock": 1000,
+          "depth": 40,
+          "area": "dungeon",
+          "position": [
+            41,
+            22
+          ],
+          "hp": 280,
+          "mp": 100,
+          "potions": 317,
+          "scrolls": 9,
+          "activeTime": 10859.89999999516,
+          "status": {
+            "frozenUntil": 10861.45999999516,
+            "protectedUntil": 10863.45999999516
+          },
+          "frozen": true,
+          "bossHp": 653,
+          "gameOver": false
+        },
+        {
+          "key": "v",
+          "clock": 1200,
+          "depth": 40,
+          "area": "dungeon",
+          "position": [
+            41,
+            22
+          ],
+          "hp": 280,
+          "mp": 90,
+          "potions": 317,
+          "scrolls": 9,
+          "activeTime": 10860.119999995159,
+          "status": {
+            "frozenUntil": 10861.45999999516,
+            "protectedUntil": 10863.45999999516
+          },
+          "frozen": true,
+          "bossHp": 520,
+          "gameOver": false
+        },
+        {
+          "key": "j",
+          "clock": 1400,
+          "depth": 40,
+          "area": "town",
+          "position": [
+            38,
+            26
+          ],
+          "hp": 280,
+          "mp": 90,
+          "potions": 317,
+          "scrolls": 8,
+          "activeTime": 10860.339999995158,
+          "status": {
+            "frozenUntil": 0,
+            "protectedUntil": 0
+          },
+          "frozen": false,
+          "gameOver": false
+        },
+        {
+          "key": "ArrowLeft",
+          "clock": 1600,
+          "depth": 40,
+          "area": "town",
+          "position": [
+            37,
+            26
+          ],
+          "hp": 280,
+          "mp": 90,
+          "potions": 317,
+          "scrolls": 8,
+          "activeTime": 10860.339999995158,
+          "status": {
+            "frozenUntil": 0,
+            "protectedUntil": 0
+          },
+          "frozen": false,
+          "gameOver": false
+        },
+        {
+          "key": "ArrowLeft",
+          "clock": 1800,
+          "depth": 40,
+          "area": "town",
+          "position": [
+            36,
+            26
+          ],
+          "hp": 280,
+          "mp": 90,
+          "potions": 317,
+          "scrolls": 8,
+          "activeTime": 10860.339999995158,
+          "status": {
+            "frozenUntil": 0,
+            "protectedUntil": 0
+          },
+          "frozen": false,
+          "gameOver": false
+        },
+        {
+          "key": "ArrowLeft",
+          "clock": 2000,
+          "depth": 40,
+          "area": "town",
+          "position": [
+            35,
+            26
+          ],
+          "hp": 280,
+          "mp": 90,
+          "potions": 317,
+          "scrolls": 8,
+          "activeTime": 10860.339999995158,
+          "status": {
+            "frozenUntil": 0,
+            "protectedUntil": 0
+          },
+          "frozen": false,
+          "gameOver": false
+        },
+        {
+          "key": "ArrowLeft",
+          "clock": 2200,
+          "depth": 40,
+          "area": "town",
+          "position": [
+            34,
+            26
+          ],
+          "hp": 280,
+          "mp": 90,
+          "potions": 317,
+          "scrolls": 8,
+          "activeTime": 10860.339999995158,
+          "status": {
+            "frozenUntil": 0,
+            "protectedUntil": 0
+          },
+          "frozen": false,
+          "gameOver": false
+        },
+        {
+          "key": "ArrowLeft",
+          "clock": 2400,
+          "depth": 40,
+          "area": "town",
+          "position": [
+            33,
+            26
+          ],
+          "hp": 280,
+          "mp": 90,
+          "potions": 317,
+          "scrolls": 8,
+          "activeTime": 10860.339999995158,
+          "status": {
+            "frozenUntil": 0,
+            "protectedUntil": 0
+          },
+          "frozen": false,
+          "gameOver": false
+        },
+        {
+          "key": "ArrowLeft",
+          "clock": 2600,
+          "depth": 40,
+          "area": "town",
+          "position": [
+            32,
+            26
+          ],
+          "hp": 280,
+          "mp": 90,
+          "potions": 317,
+          "scrolls": 8,
+          "activeTime": 10860.339999995158,
+          "status": {
+            "frozenUntil": 0,
+            "protectedUntil": 0
+          },
+          "frozen": false,
+          "gameOver": false
+        },
+        {
+          "key": "ArrowLeft",
+          "clock": 2800,
+          "depth": 40,
+          "area": "town",
+          "position": [
+            31,
+            26
+          ],
+          "hp": 280,
+          "mp": 90,
+          "potions": 317,
+          "scrolls": 8,
+          "activeTime": 10860.339999995158,
+          "status": {
+            "frozenUntil": 0,
+            "protectedUntil": 0
+          },
+          "frozen": false,
+          "gameOver": false
+        },
+        {
+          "key": "ArrowLeft",
+          "clock": 3000,
+          "depth": 40,
+          "area": "town",
+          "position": [
+            30,
+            26
+          ],
+          "hp": 280,
+          "mp": 90,
+          "potions": 317,
+          "scrolls": 8,
+          "activeTime": 10860.339999995158,
+          "status": {
+            "frozenUntil": 0,
+            "protectedUntil": 0
+          },
+          "frozen": false,
+          "gameOver": false
+        },
+        {
+          "key": " ",
+          "clock": 3200,
+          "depth": 40,
+          "area": "town",
+          "position": [
+            30,
+            26
+          ],
+          "hp": 280,
+          "mp": 100,
+          "potions": 317,
+          "scrolls": 8,
+          "activeTime": 10860.339999995158,
+          "status": {
+            "frozenUntil": 0,
+            "protectedUntil": 0
+          },
+          "frozen": false,
+          "gameOver": false
+        },
+        {
+          "key": "j",
+          "clock": 3400,
+          "depth": 40,
+          "area": "dungeon",
+          "position": [
+            41,
+            22
+          ],
+          "hp": 280,
+          "mp": 100,
+          "potions": 317,
+          "scrolls": 8,
+          "activeTime": 10860.339999995158,
+          "status": {
+            "frozenUntil": 0,
+            "protectedUntil": 0
+          },
+          "frozen": false,
+          "bossHp": 653,
+          "gameOver": false
+        }
+      ]
+    }
+  ],
+  "nativeGR09": "unverified",
+  "scope": "Controlled branches from genuine revised first-sight saves: normally walk/bump visible Medusa, spend stored potions, observe blocked movement/bow and paid spell while frozen, consume Scroll, walk/rest at Inn and return. Every220ms tick executes with200ms inputs. No HP/MP/item/position/deadline/profile grants; controlled contact, not natural arrival or low-stock fairness."
+}

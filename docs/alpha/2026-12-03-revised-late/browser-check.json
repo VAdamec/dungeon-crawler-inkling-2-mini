@@ -1,0 +1,121 @@
+{
+  "buildId": "human-alpha-revised-late-2026-12-03-26fde3c9d007",
+  "archiveSha256": "1b317ce7b9f225070dd46c641d6a41922aee79c838ada7e323d9fbe2f5fae04b",
+  "previews": [
+    {
+      "id": "B30A",
+      "actualFileReaderPreview": true,
+      "cancelPreservesLaunch": true
+    },
+    {
+      "id": "B30B",
+      "actualFileReaderPreview": true,
+      "cancelPreservesLaunch": true
+    },
+    {
+      "id": "M40A",
+      "actualFileReaderPreview": true,
+      "cancelPreservesLaunch": true
+    },
+    {
+      "id": "M40B",
+      "actualFileReaderPreview": true,
+      "cancelPreservesLaunch": true
+    },
+    {
+      "id": "K50A",
+      "actualFileReaderPreview": true,
+      "cancelPreservesLaunch": true
+    },
+    {
+      "id": "K50B",
+      "actualFileReaderPreview": true,
+      "cancelPreservesLaunch": true
+    },
+    {
+      "id": "W60A",
+      "actualFileReaderPreview": true,
+      "cancelPreservesLaunch": true
+    },
+    {
+      "id": "W60B",
+      "actualFileReaderPreview": true,
+      "cancelPreservesLaunch": true
+    },
+    {
+      "id": "G80A",
+      "actualFileReaderPreview": true,
+      "cancelPreservesLaunch": true
+    },
+    {
+      "id": "G80B",
+      "actualFileReaderPreview": true,
+      "cancelPreservesLaunch": true
+    },
+    {
+      "id": "D100A",
+      "actualFileReaderPreview": true,
+      "cancelPreservesLaunch": true
+    },
+    {
+      "id": "D100B",
+      "actualFileReaderPreview": true,
+      "cancelPreservesLaunch": true
+    },
+    {
+      "id": "G80W",
+      "actualFileReaderPreview": true,
+      "cancelPreservesLaunch": true
+    },
+    {
+      "id": "D79R",
+      "actualFileReaderPreview": true,
+      "cancelPreservesLaunch": true
+    },
+    {
+      "id": "D81R",
+      "actualFileReaderPreview": true,
+      "cancelPreservesLaunch": true
+    },
+    {
+      "id": "END",
+      "actualFileReaderPreview": true,
+      "cancelPreservesLaunch": true
+    }
+  ],
+  "commits": [
+    {
+      "id": "M40A",
+      "publicConfirmedLoad": true,
+      "loadResumesLive": true
+    },
+    {
+      "id": "D79R",
+      "publicConfirmedLoad": true,
+      "loadResumesLive": true
+    },
+    {
+      "id": "G80W",
+      "publicConfirmedLoad": true,
+      "loadResumesLive": true
+    },
+    {
+      "id": "END",
+      "publicConfirmedLoad": true,
+      "loadResumesLive": true
+    },
+    {
+      "id": "D81R",
+      "publicConfirmedLoad": true,
+      "loadResumesLive": true
+    }
+  ],
+  "downloadRestartAndReload": true,
+  "downloadRetains80KeysAnd9Defeats": true,
+  "endingRewardHelpSkipRestart": true,
+  "errors": [],
+  "external": [],
+  "browser": "158.0.8127.91",
+  "scope": "Extracted exact ZIP game; original timers/rAF, actual FileReader/Cancel/Confirm/Blob/keyboard controls. Restricted five-file loopback, offline after bootstrap/storage disabled. No native file URL/OS chooser/physical mobile/listening/boss-fight replay/human fairness or GR-09 observation.",
+  "nativeGR09": "unverified"
+}

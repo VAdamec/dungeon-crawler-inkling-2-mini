@@ -1,0 +1,42 @@
+--- /tmp/dungeon-revised-golem-before/tests/game.test.cjs	2026-12-03 12:24:57
++++ tests/game.test.cjs	2026-12-03 12:45:32
+@@ -6520,5 +6520,39 @@
+   const g=activationGame(42,true,'town',true);g.run('render=(preserve=false)=>{if(!preserve&&!state.loadSession){freezePlayerStats();checkHealth();}renderPause();};playSound=()=>{}');
+   for(const [kind,depth,tag]of [['king',50,'42'],['wizard',60,'713-key-first-informed']]){
+     const dto=revisedWizardSave(kind+'-defeated',tag);assert.equal(s2Load(g,dto),true);if(kind==='wizard')assert.equal(g.run('state.floorKey.collected'),false,'natural Wizard victory preceded its key');const before=g.json('[state.gold,state.kills,state.player.xp,state.inventory,state.equipment,state.floorKey,state.unlockedCompanions]'),scrolls=g.run('state.townScrolls');g.run('canvas.focus()');g.key('j');assert.equal(g.run('state.area'),'town');g.key('j');assert.equal(g.run('state.depth'),depth);assert.equal(g.run('state.boss'),null);assert.equal(g.run('state.monsters.some(m=>(m.isBoss||m.isGuard)&&m.hp>0)'),false);assert.equal(g.run('state.townScrolls'),scrolls-1);assert.deepEqual(g.json('[state.gold,state.kills,state.player.xp,state.inventory,state.equipment,state.floorKey,state.unlockedCompanions]'),before);assert.equal(s2Load(g,saveFixture(g)),true);assert.deepEqual(g.json('[state.gold,state.kills,state.player.xp,state.inventory,state.equipment,state.floorKey,state.unlockedCompanions]'),before);
++  }
++});
++
++function revisedGolemSave(label,tag='42') {
++  return JSON.parse(require('node:zlib').gunzipSync(fs.readFileSync(path.join(__dirname,`../docs/reviews/2026-12-03-revised-golem/${tag}-${label}.json.gz`))));
++}
++
++test('Earned revised80 saves preserve seventy-nine keys all revised bosses arena and exact public state',()=>{
++  const g=activationGame(42,true,'town',true);
++  for(const tag of ['42','713-key-first-informed','42-spacing']){
++    const dto=revisedGolemSave('golem-defeated',tag),original=structuredClone(dto);assert.equal(s2Load(g,dto),true);assert.deepEqual(saveFixture(g).run,dto.run);assert.deepEqual(dto,original);
++    assert.equal(g.run('state.campaignId'),'milestones-20-v2');assert.equal(g.run('state.depth'),80);assert.equal(g.run('state.bossDefeated'),true);assert.equal(g.run('state.godMode'),false);
++    for(let d=1;d<80;d++){assert.equal(g.run(`state.floors[${d}].floorKey.collected`),true);assert.equal(g.run(`state.floors[${d}].descentRewarded`),true);}
++    for(const d of [10,15,20,25,30,40,50,60,80])assert.equal(g.run(`state.floors[${d}].bossDefeated`),true);
++    for(let d=1;d<10;d++)assert.equal(g.run(`state.floors[${d}].monsterSpawns.some(m=>m.isBoss)||state.floors[${d}].rooms.some(r=>r.isArena)`),false);
++    assert.equal(g.run('state.rooms.some(r=>r.isArena&&r.w===22&&r.h===18)'),true);assert.equal(g.run('state.unlockedCompanions.filter(x=>x==="golem").length'),1);assert.equal(g.run('state.companion.id'),'golem');
++    g.run('openHelp();closeHelp()');assert.deepEqual(saveFixture(g).run,dto.run);
++  }
++});
++
++test('Earned revised Golem Bow and paid Barrier preserve range cooldown living reset and full ticking victory',()=>{
++  const g=revisedEarnedReceiver(revisedGolemSave('golem-first-sight'),42);g.run('canvas.focus()');assert.equal(g.run('nearestVisibleTarget(3)===state.boss'),true);const hp=g.run('state.player.hp'),mp=g.run('state.player.mp'),bossHp=g.run('state.boss.hp'),nextAttack=g.run('state.boss.nextAttackAt');g.key('e');assert.ok(g.run('state.boss.hp')<bossHp);assert.equal(g.run('state.player.hp'),hp);assert.equal(g.run('state.boss.nextAttackAt'),nextAttack,'distance-two Golem cannot retaliate with remote melee');
++  const shotHp=g.run('state.boss.hp');g.key('z');assert.equal(g.run('Math.max(Math.abs(state.boss.x-state.player.x),Math.abs(state.boss.y-state.player.y))'),5);assert.equal(g.run('state.boss.hp'),shotHp,'clear three-tile push causes no impact damage');assert.equal(g.run('state.player.hp'),hp);assert.equal(g.run('state.player.mp'),mp-14);const pushed=g.json('[state.boss.x,state.boss.y,state.spellReadyAt.magicBarrier]');g.key('z');assert.deepEqual(g.json('[state.boss.x,state.boss.y,state.spellReadyAt.magicBarrier]'),pushed);assert.equal(g.run('state.player.mp'),mp-14);const saved=saveFixture(g);assert.equal(s2Load(g,saved),true);assert.deepEqual(saveFixture(g),saved);
++  const scrolls=g.run('state.townScrolls');g.run('canvas.focus()');g.key('j');assert.equal(g.run('state.area'),'town');g.key('j');if(g.run('bossCinematicActive()'))g.key('Escape');assert.equal(g.run('state.depth'),80);assert.equal(g.run('state.boss.hp===state.boss.maxHp'),true);assert.equal(g.run('state.townScrolls'),scrolls-1);assert.equal(g.run('state.player.mp'),mp-14);assert.equal(g.run('state.spellReadyAt.magicBarrier'),pushed[2]);
++  // Separate public reload of the genuine first sight, normal keys and every AI tick.
++  assert.equal(s2Load(g,revisedGolemSave('golem-first-sight')),true);g.run(fs.readFileSync(path.join(__dirname,'../docs/reviews/2026-12-03-revised-golem/controller-spacing.js'),'utf8'));g.run('natural.focusBoss=true;var revised80Date=Date;var revised80Clock=0;Date=class extends revised80Date{static now(){return revised80Clock}};state.lastTick=0');let nextTick=220;const keys=[];
++  for(let step=0;step<1500&&!g.run('state.bossDefeated||state.gameOver');step++){
++    const clock=step*200;while(nextTick<=clock){g.run('revised80Clock='+nextTick+';enemyTick()');nextTick+=220;}g.run('revised80Clock='+clock);if(g.run('state.bossDefeated||state.gameOver'))break;
++    const a=g.json('natural.decide()');assert.ok(a);if(a.kind==='key'){if(!g.run('state.pause||state.trade||state.helpOpen'))g.run('canvas.focus()');g.key(a.key);keys.push(a.key.toLowerCase());}else assert.equal(a.kind,'wait');
+   }
++  assert.equal(g.run('state.gameOver'),false);assert.equal(g.run('state.bossDefeated'),true);assert.ok(keys.includes('z'));assert.ok(keys.includes('e'));assert.ok(g.run('state.player.mp')<mp);g.key('Escape');const won=saveFixture(g);assert.equal(s2Load(g,won),true);assert.deepEqual(saveFixture(g),won);
+ });
++
++test('Earned revised Golem permanent defeat preserves missing key unique companion rewards and portal costs',()=>{
++  const g=revisedEarnedReceiver(revisedGolemSave('golem-defeated','713-key-first-informed'));assert.equal(g.run('state.floorKey.collected'),false,'earned victory does not invent key80');const before=g.json('[state.gold,state.kills,state.player.xp,state.inventory,state.equipment,state.floorKey,state.unlockedCompanions]'),scrolls=g.run('state.townScrolls');g.run('canvas.focus()');g.key('j');assert.equal(g.run('state.area'),'town');g.key('j');assert.equal(g.run('state.depth'),80);assert.equal(g.run('state.boss'),null);assert.equal(g.run('state.monsters.some(m=>m.isBoss&&m.hp>0)'),false);assert.equal(g.run('state.bossDefeated'),true);assert.equal(g.run('state.townScrolls'),scrolls-1);assert.deepEqual(g.json('[state.gold,state.kills,state.player.xp,state.inventory,state.equipment,state.floorKey,state.unlockedCompanions]'),before);const returned=saveFixture(g);assert.equal(s2Load(g,returned),true);assert.deepEqual(saveFixture(g),returned);assert.equal(g.run('state.unlockedCompanions.filter(x=>x==="golem").length'),1);
++});

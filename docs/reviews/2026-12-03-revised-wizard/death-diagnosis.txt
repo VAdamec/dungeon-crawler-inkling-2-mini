@@ -1,0 +1,1 @@
+REVISED_KING_DEATH_DIAGNOSED {"hpBefore":200,"distance":5,"bossVisible":false,"potions":222,"damage":212}

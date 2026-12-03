@@ -1,0 +1,116 @@
+{
+  "rows": [
+    {
+      "tag": "42",
+      "source": "42-medusa-defeated.json.gz",
+      "startKey40": true,
+      "startGold": 68790,
+      "startKills": 1358,
+      "actions": 51,
+      "final": {
+        "depth": 41,
+        "hp": 232,
+        "mp": 59,
+        "potions": 310,
+        "gold": 69018,
+        "kills": 1358,
+        "key40": true,
+        "defeated40": true,
+        "rewarded40": true,
+        "gameOver": false
+      },
+      "outcome": "reached41",
+      "file": "42-through40.json.gz"
+    },
+    {
+      "tag": "713",
+      "source": "713-medusa-defeated.json.gz",
+      "startKey40": true,
+      "startGold": 69225,
+      "startKills": 1366,
+      "actions": 18,
+      "final": {
+        "depth": 41,
+        "hp": 224,
+        "mp": 56,
+        "potions": 317,
+        "gold": 69228,
+        "kills": 1366,
+        "key40": true,
+        "defeated40": true,
+        "rewarded40": true,
+        "gameOver": false
+      },
+      "outcome": "reached41",
+      "file": "713-through40.json.gz"
+    },
+    {
+      "tag": "20261203",
+      "source": "20261203-medusa-defeated.json.gz",
+      "startKey40": true,
+      "startGold": 66732,
+      "startKills": 1355,
+      "actions": 348,
+      "final": {
+        "depth": 41,
+        "hp": 280,
+        "mp": 48,
+        "potions": 317,
+        "gold": 67293,
+        "kills": 1361,
+        "key40": true,
+        "defeated40": true,
+        "rewarded40": true,
+        "gameOver": false
+      },
+      "outcome": "reached41",
+      "file": "20261203-through40.json.gz"
+    },
+    {
+      "tag": "713-key-first",
+      "source": "713-key-first-medusa-defeated.json.gz",
+      "startKey40": true,
+      "startGold": 50652,
+      "startKills": 1027,
+      "actions": 537,
+      "final": {
+        "depth": 41,
+        "hp": 270,
+        "mp": 44,
+        "potions": 168,
+        "gold": 52089,
+        "kills": 1045,
+        "key40": true,
+        "defeated40": true,
+        "rewarded40": true,
+        "gameOver": false
+      },
+      "outcome": "reached41",
+      "file": "713-key-first-through40.json.gz"
+    },
+    {
+      "tag": "42-key-first-cart-aware",
+      "source": "42-key-first-cart-aware-medusa-defeated.json.gz",
+      "startKey40": true,
+      "startGold": 53350,
+      "startKills": 1077,
+      "actions": 36,
+      "final": {
+        "depth": 41,
+        "hp": 270,
+        "mp": 26,
+        "potions": 175,
+        "gold": 53353,
+        "kills": 1077,
+        "key40": true,
+        "defeated40": true,
+        "rewarded40": true,
+        "gameOver": false
+      },
+      "outcome": "reached41",
+      "file": "42-key-first-cart-aware-through40.json.gz"
+    }
+  ],
+  "nativeGR09": "unverified",
+  "scope": "Public imports of earned Medusa victories then ordinary observed keys/combat/loot/stairs at200ms with full220ms AI ticks. Receiver RNG restarts; original wins retained. No profile/world/position/resource grants; this continuation is separate from the uninterrupted fresh runs."
+}

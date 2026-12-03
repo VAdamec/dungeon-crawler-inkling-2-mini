@@ -1,0 +1,1 @@
+REVISED_DRAGON_DEATH_DIAGNOSED {"hpBefore":189,"distance":null,"bossVisible":false,"potions":359,"messages":["Golem: “The floor warned you. I admired your commitment.”","You drink a potion. +116 HP","The flames burn you!","Dust and falling stones! Move off the cracked tile!","Falling rocks strike you!"]}

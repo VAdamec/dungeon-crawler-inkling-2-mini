@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-03",
+  "gameTests": {
+    "passed": 395,
+    "failed": 0,
+    "newGroups": 3,
+    "report": "game-tests.txt"
+  },
+  "artTests": {
+    "passed": 33,
+    "failed": 0,
+    "report": "art-tests.txt"
+  },
+  "syntax": "syntax.txt",
+  "nonWritingBake": "bake.txt",
+  "cohort": {
+    "baselineRuns": 5,
+    "baselineVictories": 2,
+    "baselineDeaths": 2,
+    "baselineStalls": 1,
+    "separateDepletedRecoveryBranches": 1,
+    "separateSpacingBranches": 1,
+    "initialObserverFailure": "20261203-initial-harness.txt; same-seed recapture with town-stairs observer guard and unique checkpoint filenames only; not another independent game attempt",
+    "nativeGR09": "unverified"
+  },
+  "reportLinkedCheckpoints": 70,
+  "originalPartialSnapshotsUnchangedAndBaselineRecaptureExact": true,
+  "deathDiagnoses": [
+    "713-death-diagnosis.json",
+    "42-key-first-cart-aware-death-diagnosis.json"
+  ],
+  "depletedRecovery": "recovery-diagnosis.json",
+  "realKey80ExitsTo81": 3,
+  "browser": [
+    "browser.json",
+    "browser-spacing.json"
+  ],
+  "runtimeUnchangedAgainstBefore": {
+    "index.html": "5174248226ee68de12f87349bcbb0fa6cf63359b27a0897738ffdd1f7d963b1d",
+    "style.css": "cbf783c746123000e580ddfe23b613120322e8cdd5607b8243cd84e3c8e552e6",
+    "js/art-runtime.js": "7b22dc5901378ced18c29474301647275e083359b336c3ef384627aaa75e28ef",
+    "js/sprites.js": "023f543e4bdd8a849d25b7e0a83f3f34b87479be3566c6e67f7254f8114eac86",
+    "js/game.js": "7cae6742ba953d8dfb2081bd8dc623b6d7f9ce952f356a1d4f5accbb71aca048"
+  },
+  "testSourceSha256": "0a6b7a7782560be71608b731ad075f06b32390e56f74708046fcc26dd3c480aa",
+  "bothAlphaTreesUnchanged": true,
+  "git": {
+    "stagingUnchanged": true,
+    "headUnchanged": true,
+    "head": "3841547d5d12d20640f555631dc55064cc2abd70",
+    "agentIndexOrCommitWrites": false
+  },
+  "oldExternalSmoke": "absent; not claimed run",
+  "nativeGR09": "unverified",
+  "remaining": [
+    "Human near-lethal/combined-enemy/threshold/normal-input/low-stock/healer attrition/melee/economy fairness",
+    "Future separately identified pack may add actual revised80/81 files",
+    "Revised81 through dragon100 and ending",
+    "Native file/OS chooser/second engine/physical controls/listening/final-art/full human campaign acceptance"
+  ],
+  "agentCommitsOrPublishing": false
+}

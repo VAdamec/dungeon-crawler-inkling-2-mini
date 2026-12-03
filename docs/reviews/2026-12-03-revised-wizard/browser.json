@@ -1,0 +1,315 @@
+{
+  "rows": [
+    {
+      "tag": "42",
+      "kind": "king",
+      "depth": 50,
+      "mobile": false,
+      "source": "42-king-first-sight.json.gz",
+      "start": {
+        "profile": "milestones-20-v2",
+        "hp": 290,
+        "maxHp": 290,
+        "mp": 104,
+        "potions": 400,
+        "scrolls": 9,
+        "level": 22,
+        "depth": 50,
+        "area": "dungeon",
+        "gold": 103765,
+        "kills": 1735,
+        "activeTime": 14358.602999984747,
+        "bossHp": 1032,
+        "bossDefeated": false,
+        "gameOver": false,
+        "position": [
+          68,
+          52
+        ],
+        "pause": null,
+        "messages": [
+          "You shoot Skeleton with your Bow.",
+          "Skeleton King: “'Tis but a scratch.”",
+          "Skeleton King shoots you with a bone for 212!",
+          "You drink a potion. +138 HP",
+          "You drink a potion. +141 HP"
+        ]
+      },
+      "final": {
+        "profile": "milestones-20-v2",
+        "hp": 290,
+        "maxHp": 290,
+        "mp": 104,
+        "potions": 397,
+        "scrolls": 9,
+        "level": 22,
+        "depth": 50,
+        "area": "dungeon",
+        "gold": 106332,
+        "kills": 1738,
+        "activeTime": 14362.77899998474,
+        "bossHp": -4,
+        "bossDefeated": true,
+        "gameOver": false,
+        "position": [
+          68,
+          52
+        ],
+        "pause": null,
+        "messages": [
+          "Skeleton King is now available at the companion board.",
+          "Skeleton King agrees to join you as a tiny, reluctant companion.",
+          "Skeleton King: “I was much taller before our little arrangement.”",
+          "Skeleton King slain! +3339 XP +2385 gold. The throne falls silent. Its guards crumble. The stairs are unlocked!",
+          "You shoot Skeleton King with your Bow."
+        ]
+      },
+      "actions": 23,
+      "outcome": "win",
+      "wallSeconds": 4.884,
+      "actualInterval220ms": true,
+      "clockRngOrRafOverrides": false,
+      "download": "42-king-browser-after.json.gz"
+    },
+    {
+      "tag": "713-key-first-informed",
+      "kind": "wizard",
+      "depth": 60,
+      "mobile": false,
+      "source": "713-key-first-informed-wizard-first-sight.json.gz",
+      "start": {
+        "profile": "milestones-20-v2",
+        "hp": 279,
+        "maxHp": 300,
+        "mp": 108,
+        "potions": 267,
+        "scrolls": 9,
+        "level": 23,
+        "depth": 60,
+        "area": "dungeon",
+        "gold": 124011,
+        "kills": 1757,
+        "activeTime": 10864.441999995151,
+        "bossHp": 970,
+        "bossDefeated": false,
+        "gameOver": false,
+        "position": [
+          89,
+          40
+        ],
+        "pause": null,
+        "messages": [
+          "You shoot Goblin with your Bow.",
+          "You dodge Dark Wizard's spell!",
+          "Potion stored! Press H to drink.",
+          "Dark Wizard: “Run away!”",
+          "You dodge Dark Wizard's spell!"
+        ]
+      },
+      "final": {
+        "profile": "milestones-20-v2",
+        "hp": 279,
+        "maxHp": 300,
+        "mp": 108,
+        "potions": 267,
+        "scrolls": 9,
+        "level": 23,
+        "depth": 60,
+        "area": "dungeon",
+        "gold": 126167,
+        "kills": 1759,
+        "activeTime": 10867.734999995146,
+        "bossHp": -31,
+        "bossDefeated": true,
+        "gameOver": false,
+        "position": [
+          88,
+          40
+        ],
+        "pause": null,
+        "messages": [
+          "Dark Wizard is now available at the companion board.",
+          "Dark Wizard agrees to join you as a tiny, reluctant companion.",
+          "Dark Wizard: “I was much taller before our little arrangement.”",
+          "Dark Wizard slain! +2914 XP +2048 gold. Dark Wizard is defeated! Find this floor’s key to open the stairs.",
+          "You shoot Dark Wizard with your Bow."
+        ]
+      },
+      "actions": 17,
+      "outcome": "win",
+      "wallSeconds": 3.517,
+      "actualInterval220ms": true,
+      "clockRngOrRafOverrides": false,
+      "download": "713-key-first-informed-wizard-browser-after.json.gz"
+    },
+    {
+      "tag": "42-key-first-cart-aware",
+      "kind": "king",
+      "depth": 50,
+      "mobile": true,
+      "source": "42-key-first-cart-aware-king-first-sight.json.gz",
+      "start": {
+        "profile": "milestones-20-v2",
+        "hp": 280,
+        "maxHp": 280,
+        "mp": 100,
+        "potions": 233,
+        "scrolls": 8,
+        "level": 21,
+        "depth": 50,
+        "area": "dungeon",
+        "gold": 79860,
+        "kills": 1376,
+        "activeTime": 8333.26000000268,
+        "bossHp": 1032,
+        "bossDefeated": false,
+        "gameOver": false,
+        "position": [
+          56,
+          39
+        ],
+        "pause": null,
+        "messages": [
+          "You shoot Skeleton with your Bow.",
+          "Skeleton King: “Ni!”",
+          "Skeleton King shoots you with a bone for 212!",
+          "You drink a potion. +117 HP",
+          "You drink a potion. +134 HP"
+        ]
+      },
+      "final": {
+        "profile": "milestones-20-v2",
+        "hp": 280,
+        "maxHp": 280,
+        "mp": 100,
+        "potions": 229,
+        "scrolls": 8,
+        "level": 21,
+        "depth": 50,
+        "area": "dungeon",
+        "gold": 82245,
+        "kills": 1377,
+        "activeTime": 8336.871000002671,
+        "bossHp": -33,
+        "bossDefeated": true,
+        "gameOver": false,
+        "position": [
+          56,
+          40
+        ],
+        "pause": null,
+        "messages": [
+          "Skeleton King is now available at the companion board.",
+          "Skeleton King agrees to join you as a tiny, reluctant companion.",
+          "Skeleton King: “Technically, I still haunt this floor. Rent free.”",
+          "Skeleton King slain! +3339 XP +2385 gold. The throne falls silent. Its guards crumble. Find this floor’s key to open the stairs.",
+          "You shoot Skeleton King with your Bow."
+        ]
+      },
+      "actions": 21,
+      "outcome": "win",
+      "wallSeconds": 4.368,
+      "actualInterval220ms": true,
+      "clockRngOrRafOverrides": false,
+      "download": "42-key-first-cart-aware-king-browser-after.json.gz"
+    },
+    {
+      "tag": "42-key-first-cart-aware",
+      "kind": "wizard",
+      "depth": 60,
+      "mobile": true,
+      "source": "42-key-first-cart-aware-wizard-first-sight.json.gz",
+      "start": {
+        "profile": "milestones-20-v2",
+        "hp": 245,
+        "maxHp": 290,
+        "mp": 104,
+        "potions": 266,
+        "scrolls": 11,
+        "level": 22,
+        "depth": 60,
+        "area": "dungeon",
+        "gold": 114470,
+        "kills": 1691,
+        "activeTime": 10296.942999996836,
+        "bossHp": 970,
+        "bossDefeated": false,
+        "gameOver": false,
+        "position": [
+          84,
+          47
+        ],
+        "pause": null,
+        "messages": [
+          "Bat slain! +303 XP +108 gold",
+          "You shoot Bat with your Bow.",
+          "Potion stored! Press H to drink.",
+          "Potion stored! Press H to drink.",
+          "You dodge Dark Wizard's spell!"
+        ]
+      },
+      "final": {
+        "profile": "milestones-20-v2",
+        "hp": 290,
+        "maxHp": 290,
+        "mp": 104,
+        "potions": 261,
+        "scrolls": 11,
+        "level": 22,
+        "depth": 60,
+        "area": "dungeon",
+        "gold": 116518,
+        "kills": 1692,
+        "activeTime": 10300.197999996828,
+        "bossHp": -66,
+        "bossDefeated": true,
+        "gameOver": false,
+        "position": [
+          82,
+          47
+        ],
+        "pause": null,
+        "messages": [
+          "Dark Wizard is now available at the companion board.",
+          "Dark Wizard agrees to join you as a tiny, reluctant companion.",
+          "Dark Wizard: “Congratulations. I now yearn for a smaller office.”",
+          "Dark Wizard slain! +2914 XP +2048 gold. Dark Wizard is defeated! Find this floor’s key to open the stairs.",
+          "You shoot Dark Wizard with your Bow."
+        ]
+      },
+      "actions": 24,
+      "outcome": "win",
+      "wallSeconds": 5.026,
+      "actualInterval220ms": true,
+      "clockRngOrRafOverrides": false,
+      "download": "42-key-first-cart-aware-wizard-browser-after.json.gz"
+    }
+  ],
+  "errors": [],
+  "external": [],
+  "browser": "158.0.8127.91",
+  "runtime": [
+    {
+      "file": "index.html",
+      "sha256": "5174248226ee68de12f87349bcbb0fa6cf63359b27a0897738ffdd1f7d963b1d"
+    },
+    {
+      "file": "style.css",
+      "sha256": "cbf783c746123000e580ddfe23b613120322e8cdd5607b8243cd84e3c8e552e6"
+    },
+    {
+      "file": "js/art-runtime.js",
+      "sha256": "7b22dc5901378ced18c29474301647275e083359b336c3ef384627aaa75e28ef"
+    },
+    {
+      "file": "js/sprites.js",
+      "sha256": "023f543e4bdd8a849d25b7e0a83f3f34b87479be3566c6e67f7254f8114eac86"
+    },
+    {
+      "file": "js/game.js",
+      "sha256": "7cae6742ba953d8dfb2081bd8dc623b6d7f9ce952f356a1d4f5accbb71aca048"
+    }
+  ],
+  "nativeGR09": "unverified",
+  "scope": "Real-time keyboard/health dialogs and native220ms timers/rAF, earned public FileReader imports and save downloads, original positions/stats/resources. Informed controller uses visible combined threats/logged damage and pursues only last visible boss. Exact relocated five-file loopback/offline after bootstrap/storage disabled; desktop/touch-emulated viewports, keyboard input. Not browser replay of41–60, native file URL/OS chooser/physical input/listening or human fairness."
+}

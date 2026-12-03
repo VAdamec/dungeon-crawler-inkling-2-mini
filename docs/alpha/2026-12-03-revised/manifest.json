@@ -1,0 +1,470 @@
+{
+  "buildId": "human-alpha-revised-2026-12-03-26fde3c9d007",
+  "status": "local unreleased revised early human test pack; not a release/publication",
+  "gameLabel": "2.1.0",
+  "createdDate": "2026-12-03",
+  "campaignId": "milestones-20-v2",
+  "runtimeFingerprint": "26fde3c9d007d78f74a0add99845fd6465eeddf486197f73cd644b85c9727bc6",
+  "runtime": [
+    {
+      "file": "index.html",
+      "bytes": 15028,
+      "sha256": "5174248226ee68de12f87349bcbb0fa6cf63359b27a0897738ffdd1f7d963b1d"
+    },
+    {
+      "file": "style.css",
+      "bytes": 19269,
+      "sha256": "cbf783c746123000e580ddfe23b613120322e8cdd5607b8243cd84e3c8e552e6"
+    },
+    {
+      "file": "js/art-runtime.js",
+      "bytes": 16539405,
+      "sha256": "7b22dc5901378ced18c29474301647275e083359b336c3ef384627aaa75e28ef"
+    },
+    {
+      "file": "js/sprites.js",
+      "bytes": 347919,
+      "sha256": "023f543e4bdd8a849d25b7e0a83f3f34b87479be3566c6e67f7254f8114eac86"
+    },
+    {
+      "file": "js/game.js",
+      "bytes": 291888,
+      "sha256": "7cae6742ba953d8dfb2081bd8dc623b6d7f9ce952f356a1d4f5accbb71aca048"
+    }
+  ],
+  "saves": [
+    {
+      "id": "START",
+      "file": "saves/START-town.json",
+      "note": "Town start; no recruited companion or dungeon exploration yet",
+      "source": "docs/reviews/2026-12-03-earned-early/42-start.json.gz",
+      "sourceGzipSha256": "a850dbaf2e68f275d2814ad6bcafebf1dca0b3526c2b5cce9cd4e5c157c55753",
+      "sha256": "aaa82a0a08ee8d0f68db2bfba474952667e386bf15df5f0947ad75cddd2baaf5",
+      "bytes": 42160,
+      "formatVersion": 2,
+      "campaignId": "milestones-20-v2",
+      "depth": 1,
+      "area": "town",
+      "level": 1,
+      "hp": 60,
+      "maxHp": 60,
+      "mp": 20,
+      "maxMp": 20,
+      "potions": 0,
+      "scrolls": 0,
+      "weapon": "None",
+      "bossDefeated": false,
+      "keyCollected": false
+    },
+    {
+      "id": "H10A",
+      "file": "saves/H10A-approach.json",
+      "note": "Hydra approach; new floor, living optional boss",
+      "source": "docs/reviews/2026-12-03-earned-early/42-arrival-10.json.gz",
+      "sourceGzipSha256": "a4c52294ebccc912ea0c27d2e5d96526286d6f058d6a6a324cc057ed0f8245bd",
+      "sha256": "03fcc3e866e438a11a148b93af72daa3d13a8fc463832623a53ca66ebb83aaf4",
+      "bytes": 592613,
+      "formatVersion": 2,
+      "campaignId": "milestones-20-v2",
+      "depth": 10,
+      "area": "dungeon",
+      "level": 13,
+      "hp": 200,
+      "maxHp": 200,
+      "mp": 68,
+      "maxMp": 68,
+      "potions": 48,
+      "scrolls": 2,
+      "weapon": "Bow",
+      "bossDefeated": false,
+      "keyCollected": false
+    },
+    {
+      "id": "H10B",
+      "file": "saves/H10B-hydra.json",
+      "note": "Active Hydra encounter",
+      "source": "docs/reviews/2026-12-03-earned-early/42-hydra-first-sight.json.gz",
+      "sourceGzipSha256": "6e13d9a648fa2f2cac1fb1bdbeb7c9dedfcfeca2101d705adf2316e98c54ed7e",
+      "sha256": "dc5113a3f91a56c708d18a2ebf88669c12d5503657d33f62c1e9e9be2a8b15f1",
+      "bytes": 599343,
+      "formatVersion": 2,
+      "campaignId": "milestones-20-v2",
+      "depth": 10,
+      "area": "dungeon",
+      "level": 13,
+      "hp": 165,
+      "maxHp": 200,
+      "mp": 68,
+      "maxMp": 68,
+      "potions": 48,
+      "scrolls": 2,
+      "weapon": "Bow",
+      "bossDefeated": false,
+      "keyCollected": false
+    },
+    {
+      "id": "H10K",
+      "file": "saves/H10K-alternate.json",
+      "note": "Alternate earned Hydra encounter; different map/history, fewer stored potions",
+      "source": "docs/reviews/2026-12-03-earned-early/713-key-first-hydra-first-sight.json.gz",
+      "sourceGzipSha256": "34f73748db51e8873bd8f093f6e541d0a67f1486280abb25c92618a94cebedfb",
+      "sha256": "518d4166019d629733ceb6f2e98ab9722bb4bb325516253bf1c28b8ab36d68a3",
+      "bytes": 531181,
+      "formatVersion": 2,
+      "campaignId": "milestones-20-v2",
+      "depth": 10,
+      "area": "dungeon",
+      "level": 13,
+      "hp": 165,
+      "maxHp": 200,
+      "mp": 68,
+      "maxMp": 68,
+      "potions": 31,
+      "scrolls": 0,
+      "weapon": "Bow",
+      "bossDefeated": false,
+      "keyCollected": true
+    },
+    {
+      "id": "C15A",
+      "file": "saves/C15A-approach.json",
+      "note": "Cook approach; new floor, living optional boss",
+      "source": "docs/reviews/2026-12-03-earned-early/42-arrival-15.json.gz",
+      "sourceGzipSha256": "47c6dfe4db393e505c451bbd8fd49e031b36cbae98d165a1e609b93ec66de7da",
+      "sha256": "63a556c2600573a0214df562dd8e72bdafd49da55793b29d90f71d923eb2b862",
+      "bytes": 906695,
+      "formatVersion": 2,
+      "campaignId": "milestones-20-v2",
+      "depth": 15,
+      "area": "dungeon",
+      "level": 16,
+      "hp": 230,
+      "maxHp": 230,
+      "mp": 80,
+      "maxMp": 80,
+      "potions": 82,
+      "scrolls": 2,
+      "weapon": "Bow",
+      "bossDefeated": false,
+      "keyCollected": false
+    },
+    {
+      "id": "C15B",
+      "file": "saves/C15B-cook.json",
+      "note": "Active Cook encounter",
+      "source": "docs/reviews/2026-12-03-earned-early/42-cook-first-sight.json.gz",
+      "sourceGzipSha256": "bc98877e51807dbd8bfaf5c3181107692647ca1a69ae011766700782461e41f2",
+      "sha256": "4acaf99c15e74d0349d1aafccbbc1fe84ec6c286028b51bedccbc79cbdbab10d",
+      "bytes": 912801,
+      "formatVersion": 2,
+      "campaignId": "milestones-20-v2",
+      "depth": 15,
+      "area": "dungeon",
+      "level": 16,
+      "hp": 193,
+      "maxHp": 230,
+      "mp": 80,
+      "maxMp": 80,
+      "potions": 85,
+      "scrolls": 2,
+      "weapon": "Bow",
+      "bossDefeated": false,
+      "keyCollected": true
+    },
+    {
+      "id": "M20A",
+      "file": "saves/M20A-approach.json",
+      "note": "Mimic approach; new floor, living main boss",
+      "source": "docs/reviews/2026-12-03-earned-early/42-arrival-20.json.gz",
+      "sourceGzipSha256": "12100b49d21d5dc1b625c2e831be5d571dd9761df564b32bb4e4eee67d28bb63",
+      "sha256": "4b28fd44cdb464a5212af739ee21a063d69cd0d60ba95b1d1bd9be3db2cd680b",
+      "bytes": 1230891,
+      "formatVersion": 2,
+      "campaignId": "milestones-20-v2",
+      "depth": 20,
+      "area": "dungeon",
+      "level": 17,
+      "hp": 240,
+      "maxHp": 240,
+      "mp": 84,
+      "maxMp": 84,
+      "potions": 119,
+      "scrolls": 3,
+      "weapon": "Bow",
+      "bossDefeated": false,
+      "keyCollected": false
+    },
+    {
+      "id": "M20B",
+      "file": "saves/M20B-mimic.json",
+      "note": "Active Mimic encounter",
+      "source": "docs/reviews/2026-12-03-earned-early/42-mimic-first-sight.json.gz",
+      "sourceGzipSha256": "ec30014784d6ffc88ea336cd61683c34f9c6227d493a774ad666ee25491a7c8e",
+      "sha256": "c1325d5d5893e38e3ebc544184d3222c750853dd7c8b50a0c2255a2534cebda7",
+      "bytes": 1237372,
+      "formatVersion": 2,
+      "campaignId": "milestones-20-v2",
+      "depth": 20,
+      "area": "dungeon",
+      "level": 17,
+      "hp": 216,
+      "maxHp": 240,
+      "mp": 84,
+      "maxMp": 84,
+      "potions": 119,
+      "scrolls": 3,
+      "weapon": "Bow",
+      "bossDefeated": false,
+      "keyCollected": false
+    },
+    {
+      "id": "B25A",
+      "file": "saves/B25A-approach.json",
+      "note": "Bartender approach; new floor, living optional boss",
+      "source": "docs/reviews/2026-12-03-earned-early/42-arrival-25.json.gz",
+      "sourceGzipSha256": "efffe222a4678c39611ccc07c9e49cc3a73c6bd51861560c1d6793c9d3969dd4",
+      "sha256": "7be7fee639cf1e62521a9251923b77091ec56d05d26264068c661841b79dce9f",
+      "bytes": 1557253,
+      "formatVersion": 2,
+      "campaignId": "milestones-20-v2",
+      "depth": 25,
+      "area": "dungeon",
+      "level": 19,
+      "hp": 189,
+      "maxHp": 260,
+      "mp": 92,
+      "maxMp": 92,
+      "potions": 163,
+      "scrolls": 3,
+      "weapon": "Bow",
+      "bossDefeated": false,
+      "keyCollected": false
+    },
+    {
+      "id": "B25B",
+      "file": "saves/B25B-bartender.json",
+      "note": "Active Bartender encounter",
+      "source": "docs/reviews/2026-12-03-earned-early/42-bartender-first-sight.json.gz",
+      "sourceGzipSha256": "a40662414313aa0d60f8e4fade58005de7ea96db6261eb650aa56dfb4f0a0e0b",
+      "sha256": "24256c9f8aaf1dae46325601dd428dcbdd0639b8f73534925e29dd4e276927ee",
+      "bytes": 1563846,
+      "formatVersion": 2,
+      "campaignId": "milestones-20-v2",
+      "depth": 25,
+      "area": "dungeon",
+      "level": 19,
+      "hp": 236,
+      "maxHp": 260,
+      "mp": 92,
+      "maxMp": 92,
+      "potions": 165,
+      "scrolls": 3,
+      "weapon": "Bow",
+      "bossDefeated": false,
+      "keyCollected": true
+    },
+    {
+      "id": "B25K",
+      "file": "saves/B25K-alternate.json",
+      "note": "Alternate earned Bartender encounter; different map/history, fewer stored potions",
+      "source": "docs/reviews/2026-12-03-earned-early/713-key-first-bartender-first-sight.json.gz",
+      "sourceGzipSha256": "267ca479af56c9df875c79b41d201357af8b14894109882e441801e5a9b0af0d",
+      "sha256": "5300316af3b8f02662d9088aa062885db3164674691e2b826dfacae13148f346",
+      "bytes": 1261298,
+      "formatVersion": 2,
+      "campaignId": "milestones-20-v2",
+      "depth": 25,
+      "area": "dungeon",
+      "level": 18,
+      "hp": 194,
+      "maxHp": 250,
+      "mp": 88,
+      "maxMp": 88,
+      "potions": 100,
+      "scrolls": 1,
+      "weapon": "Bow",
+      "bossDefeated": false,
+      "keyCollected": false
+    },
+    {
+      "id": "B25W",
+      "file": "saves/B25W-victory.json",
+      "note": "Bartender defeated; real floor25 key still missing",
+      "source": "docs/reviews/2026-12-03-earned-early/713-key-first-bartender-defeated.json.gz",
+      "sourceGzipSha256": "e37dec4f38915c6030709ee9cda4564f09b745059c8a19242333f0f9e03ab572",
+      "sha256": "bfc5566fcaa80c0e7ca3e50daf0d102a07947a900417e36053d0a59622640c2f",
+      "bytes": 1261506,
+      "formatVersion": 2,
+      "campaignId": "milestones-20-v2",
+      "depth": 25,
+      "area": "dungeon",
+      "level": 18,
+      "hp": 192,
+      "maxHp": 250,
+      "mp": 88,
+      "maxMp": 88,
+      "potions": 99,
+      "scrolls": 1,
+      "weapon": "Bow",
+      "bossDefeated": true,
+      "keyCollected": false
+    },
+    {
+      "id": "D26",
+      "file": "saves/D26-continuation.json",
+      "note": "Earned arrival26; all prior25 keys/descent flags and four victories retained",
+      "source": "docs/reviews/2026-12-03-earned-early/42-key-first-cart-aware-through25.json.gz",
+      "sourceGzipSha256": "9fb05fde8c43ee1bfbdf1ea5b93f8ce120a67b9bec99541fbb3bd5da7be995f9",
+      "sha256": "ffa311d873864525637387c14e9718b4f72b84192e42425cf6a97db6b364a173",
+      "bytes": 1319156,
+      "formatVersion": 2,
+      "campaignId": "milestones-20-v2",
+      "depth": 26,
+      "area": "dungeon",
+      "level": 18,
+      "hp": 241,
+      "maxHp": 250,
+      "mp": 88,
+      "maxMp": 88,
+      "potions": 105,
+      "scrolls": 4,
+      "weapon": "Bow",
+      "bossDefeated": false,
+      "keyCollected": false
+    }
+  ],
+  "saveTransformation": "gzip decompression only; exact original JSON bytes, no field/value edits",
+  "archive": "docs/alpha/2026-12-03-revised/downloads/dungeon-crawler-human-alpha-revised-2026-12-03.zip",
+  "archivePrefix": "dungeon-crawler-human-alpha-revised-2026-12-03/",
+  "archiveBytes": 9525313,
+  "archiveSha256": "c989ad00553a2ca86c57eb812daed9bd37991bb9e6a3aa05fad093f8298f96d5",
+  "entries": [
+    {
+      "file": "BUILD-ID.txt",
+      "bytes": 220,
+      "sha256": "febc8e43694eaf54d4d7967f9dfd1ecbeac1317a4653d9bb7adb748b511a1879"
+    },
+    {
+      "file": "CREDITS.md",
+      "bytes": 6053,
+      "sha256": "49ec1b97424a824bdaa45212f811aa032fe25559350d7096ba498131e5550ea8"
+    },
+    {
+      "file": "HINTS.md",
+      "bytes": 1847,
+      "sha256": "8fb18742503ae496d2d981013c839d2d9171b58c44ec51635d6580194d49cb38"
+    },
+    {
+      "file": "RESULTS.md",
+      "bytes": 1394,
+      "sha256": "36f6faa14f13927ee4d7cdfa5a1e49774f8964573341e5816d48c03afb8b307a"
+    },
+    {
+      "file": "SAVE-CARDS.md",
+      "bytes": 2673,
+      "sha256": "4a29d1c370819c120e4c0fdfcc40334eb10fec3fa0831e4544d94add54a029e0"
+    },
+    {
+      "file": "SCENARIOS.md",
+      "bytes": 6600,
+      "sha256": "e033e5f260c6620953a63ebc3b2fbae59c2e628ac2b1c06e8066bc5be68dc531"
+    },
+    {
+      "file": "START-HERE.md",
+      "bytes": 2299,
+      "sha256": "949582955c3fceaaf4713fb7afee466e05ec43f1768c827c7376500173d0b205"
+    },
+    {
+      "file": "game/index.html",
+      "bytes": 15028,
+      "sha256": "5174248226ee68de12f87349bcbb0fa6cf63359b27a0897738ffdd1f7d963b1d"
+    },
+    {
+      "file": "game/js/art-runtime.js",
+      "bytes": 16539405,
+      "sha256": "7b22dc5901378ced18c29474301647275e083359b336c3ef384627aaa75e28ef"
+    },
+    {
+      "file": "game/js/game.js",
+      "bytes": 291888,
+      "sha256": "7cae6742ba953d8dfb2081bd8dc623b6d7f9ce952f356a1d4f5accbb71aca048"
+    },
+    {
+      "file": "game/js/sprites.js",
+      "bytes": 347919,
+      "sha256": "023f543e4bdd8a849d25b7e0a83f3f34b87479be3566c6e67f7254f8114eac86"
+    },
+    {
+      "file": "game/style.css",
+      "bytes": 19269,
+      "sha256": "cbf783c746123000e580ddfe23b613120322e8cdd5607b8243cd84e3c8e552e6"
+    },
+    {
+      "file": "saves/B25A-approach.json",
+      "bytes": 1557253,
+      "sha256": "7be7fee639cf1e62521a9251923b77091ec56d05d26264068c661841b79dce9f"
+    },
+    {
+      "file": "saves/B25B-bartender.json",
+      "bytes": 1563846,
+      "sha256": "24256c9f8aaf1dae46325601dd428dcbdd0639b8f73534925e29dd4e276927ee"
+    },
+    {
+      "file": "saves/B25K-alternate.json",
+      "bytes": 1261298,
+      "sha256": "5300316af3b8f02662d9088aa062885db3164674691e2b826dfacae13148f346"
+    },
+    {
+      "file": "saves/B25W-victory.json",
+      "bytes": 1261506,
+      "sha256": "bfc5566fcaa80c0e7ca3e50daf0d102a07947a900417e36053d0a59622640c2f"
+    },
+    {
+      "file": "saves/C15A-approach.json",
+      "bytes": 906695,
+      "sha256": "63a556c2600573a0214df562dd8e72bdafd49da55793b29d90f71d923eb2b862"
+    },
+    {
+      "file": "saves/C15B-cook.json",
+      "bytes": 912801,
+      "sha256": "4acaf99c15e74d0349d1aafccbbc1fe84ec6c286028b51bedccbc79cbdbab10d"
+    },
+    {
+      "file": "saves/D26-continuation.json",
+      "bytes": 1319156,
+      "sha256": "ffa311d873864525637387c14e9718b4f72b84192e42425cf6a97db6b364a173"
+    },
+    {
+      "file": "saves/H10A-approach.json",
+      "bytes": 592613,
+      "sha256": "03fcc3e866e438a11a148b93af72daa3d13a8fc463832623a53ca66ebb83aaf4"
+    },
+    {
+      "file": "saves/H10B-hydra.json",
+      "bytes": 599343,
+      "sha256": "dc5113a3f91a56c708d18a2ebf88669c12d5503657d33f62c1e9e9be2a8b15f1"
+    },
+    {
+      "file": "saves/H10K-alternate.json",
+      "bytes": 531181,
+      "sha256": "518d4166019d629733ceb6f2e98ab9722bb4bb325516253bf1c28b8ab36d68a3"
+    },
+    {
+      "file": "saves/M20A-approach.json",
+      "bytes": 1230891,
+      "sha256": "4b28fd44cdb464a5212af739ee21a063d69cd0d60ba95b1d1bd9be3db2cd680b"
+    },
+    {
+      "file": "saves/M20B-mimic.json",
+      "bytes": 1237372,
+      "sha256": "c1325d5d5893e38e3ebc544184d3222c750853dd7c8b50a0c2255a2534cebda7"
+    },
+    {
+      "file": "saves/START-town.json",
+      "bytes": 42160,
+      "sha256": "aaa82a0a08ee8d0f68db2bfba474952667e386bf15df5f0947ad75cddd2baaf5"
+    }
+  ],
+  "originalPackPreservation": "separate sibling folder and ZIP; original tree hash-pinned unchanged",
+  "nativeGR09": "unverified"
+}

@@ -1,0 +1,10 @@
+{
+  "baselineRuns": 5,
+  "baselineVictories": 2,
+  "baselineDeaths": 2,
+  "baselineStalls": 1,
+  "separateDepletedRecoveryBranches": 1,
+  "separateSpacingBranches": 1,
+  "initialObserverFailure": "20261203-initial-harness.txt; same-seed recapture with town-stairs observer guard and unique checkpoint filenames only; not another independent game attempt",
+  "nativeGR09": "unverified"
+}

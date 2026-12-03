@@ -1,0 +1,1051 @@
+{
+  "runs": [
+    {
+      "tag": "20261203",
+      "seed": 20261203,
+      "policy": "explore-all",
+      "outcome": "medusa-defeated",
+      "actions": 21334,
+      "won": [
+        30,
+        40
+      ],
+      "finalHp": 220,
+      "finalPotions": 315,
+      "continuationActiveMinutes": 71.06,
+      "source": {
+        "file": "docs/reviews/2026-12-03-earned-early/20261203-through25.json.gz",
+        "gzipSha256": "8bdc3f3dca0d420f2619f80602152197821284253d81026c53c319577415f933",
+        "startDepth": 26,
+        "campaignId": "milestones-20-v2"
+      },
+      "controller": "controller.js",
+      "controllerSha256": "008f4fdc87fdf418d6d3bd4277f5a7dec518bbea11c73bd8d3c0d5f7801bc7a0",
+      "result": "20261203-result.json",
+      "resultSha256": "599b66dd7d8f1baaaffe7b0fefeb7981f44d15e17e505e3bb2bc7951510cb129",
+      "actionsGzipSha256": "8387d3736948c265b9c6c532e3788499e83d7bd115de911cc5888c26fcef20b2"
+    },
+    {
+      "tag": "42-key-first-cart-aware",
+      "seed": 42,
+      "policy": "key-first",
+      "outcome": "medusa-defeated",
+      "actions": 13356,
+      "won": [
+        30,
+        40
+      ],
+      "finalHp": 270,
+      "finalPotions": 175,
+      "continuationActiveMinutes": 44.47,
+      "source": {
+        "file": "docs/reviews/2026-12-03-earned-early/42-key-first-cart-aware-through25.json.gz",
+        "gzipSha256": "9fb05fde8c43ee1bfbdf1ea5b93f8ce120a67b9bec99541fbb3bd5da7be995f9",
+        "startDepth": 26,
+        "campaignId": "milestones-20-v2"
+      },
+      "controller": "controller.js",
+      "controllerSha256": "008f4fdc87fdf418d6d3bd4277f5a7dec518bbea11c73bd8d3c0d5f7801bc7a0",
+      "result": "42-key-first-cart-aware-result.json",
+      "resultSha256": "a3b5bdcc21c5f6bd77c03e4613ae0ca6956ace54ef93faf85544f6afc72fb04f",
+      "actionsGzipSha256": "dd7d6559726bc0fc8a1e6c6803024f6e688764115173158ea0e016a7c70d56da"
+    },
+    {
+      "tag": "42",
+      "seed": 42,
+      "policy": "explore-all",
+      "outcome": "medusa-defeated",
+      "actions": 23244,
+      "won": [
+        30,
+        40
+      ],
+      "finalHp": 226,
+      "finalPotions": 310,
+      "continuationActiveMinutes": 77.43,
+      "source": {
+        "file": "docs/reviews/2026-12-03-earned-early/42-through25.json.gz",
+        "gzipSha256": "10e21c3ba98dbec1d78fa5e998928d6e4b6acb0db41dcaad85952fd84f02a05b",
+        "startDepth": 26,
+        "campaignId": "milestones-20-v2"
+      },
+      "controller": "controller.js",
+      "controllerSha256": "008f4fdc87fdf418d6d3bd4277f5a7dec518bbea11c73bd8d3c0d5f7801bc7a0",
+      "result": "42-result.json",
+      "resultSha256": "b15902963e2de200fff24b3d4adab21a08e07a8493e7ab21fe34b3ce973d8778",
+      "actionsGzipSha256": "b73041b998489a860fdf62728a8eb8f048a4d66416cfe4fa8ab407cd86256fe5"
+    },
+    {
+      "tag": "713-key-first",
+      "seed": 713,
+      "policy": "key-first",
+      "outcome": "medusa-defeated",
+      "actions": 11301,
+      "won": [
+        30,
+        40
+      ],
+      "finalHp": 187,
+      "finalPotions": 161,
+      "continuationActiveMinutes": 37.58,
+      "source": {
+        "file": "docs/reviews/2026-12-03-earned-early/713-key-first-through25.json.gz",
+        "gzipSha256": "6103753046acca30b25d976751e463c3968e63dba1eff4a807ac8c15cfe7ab2a",
+        "startDepth": 26,
+        "campaignId": "milestones-20-v2"
+      },
+      "controller": "controller.js",
+      "controllerSha256": "008f4fdc87fdf418d6d3bd4277f5a7dec518bbea11c73bd8d3c0d5f7801bc7a0",
+      "result": "713-key-first-result.json",
+      "resultSha256": "fe6a93d760d430a18f419d588c2aa4337ab569b65003d92215b1e7f54b92cb61",
+      "actionsGzipSha256": "b90ec22db797d43e148aa6626f6b49a9696f30562094b7f6714905886804911a"
+    },
+    {
+      "tag": "713",
+      "seed": 713,
+      "policy": "explore-all",
+      "outcome": "medusa-defeated",
+      "actions": 23045,
+      "won": [
+        30,
+        40
+      ],
+      "finalHp": 224,
+      "finalPotions": 317,
+      "continuationActiveMinutes": 76.75,
+      "source": {
+        "file": "docs/reviews/2026-12-03-earned-early/713-through25.json.gz",
+        "gzipSha256": "eeac7a530aaa21cfcaf07140a7832d78e42c4aa63e37c9ed2c615c483fec4b73",
+        "startDepth": 26,
+        "campaignId": "milestones-20-v2"
+      },
+      "controller": "controller.js",
+      "controllerSha256": "008f4fdc87fdf418d6d3bd4277f5a7dec518bbea11c73bd8d3c0d5f7801bc7a0",
+      "result": "713-result.json",
+      "resultSha256": "b5137eb6ea638e7267a92c8c4097c08e642f9ea6c3f8fb880ae73b8696a614f1",
+      "actionsGzipSha256": "cc084ed138be8e8000e7ceab34922b09981ba63d479ce47fef4889f8682c7cc0"
+    }
+  ],
+  "encounters": [
+    {
+      "tag": "20261203",
+      "boss": "boar",
+      "depth": 30,
+      "level": 19,
+      "hp": 260,
+      "maxHp": 260,
+      "mp": 92,
+      "maxMp": 92,
+      "potions": 218,
+      "scrolls": 8,
+      "atk": 80,
+      "def": 33,
+      "equipment": {
+        "weapon": "Bow",
+        "armor": "Armor",
+        "ring": "Ring"
+      },
+      "spells": {
+        "fireball": true,
+        "heal": true,
+        "frostbolt": true,
+        "greaterHeal": true,
+        "magicBarrier": true
+      },
+      "outcome": "defeated",
+      "keysAfterSight": {
+        "arrowright": 1,
+        "arrowup": 1,
+        "e": 9,
+        "escape": 1
+      },
+      "segmentInputs": 12,
+      "segmentActiveSeconds": 1.98,
+      "endHp": 169,
+      "endMp": 92,
+      "endPotions": 218,
+      "firstSight": "20261203-boar-first-sight.json.gz",
+      "defeated": "20261203-boar-defeated.json.gz"
+    },
+    {
+      "tag": "20261203",
+      "boss": "medusa",
+      "depth": 40,
+      "level": 21,
+      "hp": 225,
+      "maxHp": 280,
+      "mp": 100,
+      "maxMp": 100,
+      "potions": 318,
+      "scrolls": 9,
+      "atk": 86,
+      "def": 35,
+      "equipment": {
+        "weapon": "Bow",
+        "armor": "Armor",
+        "ring": "Ring"
+      },
+      "spells": {
+        "fireball": true,
+        "heal": true,
+        "frostbolt": true,
+        "greaterHeal": true,
+        "magicBarrier": true
+      },
+      "outcome": "defeated",
+      "keysAfterSight": {
+        "v": 5,
+        "f": 3,
+        "arrowleft": 16,
+        "arrowup": 9,
+        "e": 40,
+        "arrowright": 13,
+        "arrowdown": 22,
+        "h": 3,
+        "escape": 1
+      },
+      "segmentInputs": 112,
+      "segmentActiveSeconds": 22.0,
+      "endHp": 220,
+      "endMp": 26,
+      "endPotions": 315,
+      "firstSight": "20261203-medusa-first-sight.json.gz",
+      "defeated": "20261203-medusa-defeated.json.gz"
+    },
+    {
+      "tag": "42-key-first-cart-aware",
+      "boss": "boar",
+      "depth": 30,
+      "level": 19,
+      "hp": 205,
+      "maxHp": 260,
+      "mp": 92,
+      "maxMp": 92,
+      "potions": 138,
+      "scrolls": 4,
+      "atk": 80,
+      "def": 33,
+      "equipment": {
+        "weapon": "Bow",
+        "armor": "Armor",
+        "ring": "Ring"
+      },
+      "spells": {
+        "fireball": true,
+        "heal": true,
+        "frostbolt": true,
+        "greaterHeal": true,
+        "magicBarrier": true
+      },
+      "outcome": "defeated",
+      "keysAfterSight": {
+        "e": 9,
+        "h": 1,
+        "escape": 1
+      },
+      "segmentInputs": 11,
+      "segmentActiveSeconds": 1.76,
+      "endHp": 169,
+      "endMp": 92,
+      "endPotions": 137,
+      "firstSight": "42-key-first-cart-aware-boar-first-sight.json.gz",
+      "defeated": "42-key-first-cart-aware-boar-defeated.json.gz"
+    },
+    {
+      "tag": "42-key-first-cart-aware",
+      "boss": "medusa",
+      "depth": 40,
+      "level": 20,
+      "hp": 224,
+      "maxHp": 270,
+      "mp": 96,
+      "maxMp": 96,
+      "potions": 180,
+      "scrolls": 6,
+      "atk": 83,
+      "def": 34,
+      "equipment": {
+        "weapon": "Bow",
+        "armor": "Armor",
+        "ring": "Ring"
+      },
+      "spells": {
+        "fireball": true,
+        "heal": true,
+        "frostbolt": true,
+        "greaterHeal": true,
+        "magicBarrier": true
+      },
+      "outcome": "defeated",
+      "keysAfterSight": {
+        "arrowright": 76,
+        "arrowdown": 92,
+        "arrowleft": 100,
+        "arrowup": 83,
+        "escape": 2,
+        "e": 43,
+        " ": 3,
+        "v": 4,
+        "f": 4,
+        "h": 7,
+        "c": 2
+      },
+      "segmentInputs": 416,
+      "segmentActiveSeconds": 81.2,
+      "endHp": 270,
+      "endMp": 24,
+      "endPotions": 175,
+      "firstSight": "42-key-first-cart-aware-medusa-first-sight.json.gz",
+      "defeated": "42-key-first-cart-aware-medusa-defeated.json.gz"
+    },
+    {
+      "tag": "42",
+      "boss": "boar",
+      "depth": 30,
+      "level": 19,
+      "hp": 243,
+      "maxHp": 260,
+      "mp": 92,
+      "maxMp": 92,
+      "potions": 202,
+      "scrolls": 5,
+      "atk": 80,
+      "def": 33,
+      "equipment": {
+        "weapon": "Bow",
+        "armor": "Armor",
+        "ring": "Ring"
+      },
+      "spells": {
+        "fireball": true,
+        "heal": true,
+        "greaterHeal": true,
+        "frostbolt": true,
+        "magicBarrier": true
+      },
+      "outcome": "defeated",
+      "keysAfterSight": {
+        "e": 9,
+        "escape": 1
+      },
+      "segmentInputs": 10,
+      "segmentActiveSeconds": 1.54,
+      "endHp": 152,
+      "endMp": 92,
+      "endPotions": 202,
+      "firstSight": "42-boar-first-sight.json.gz",
+      "defeated": "42-boar-defeated.json.gz"
+    },
+    {
+      "tag": "42",
+      "boss": "medusa",
+      "depth": 40,
+      "level": 21,
+      "hp": 241,
+      "maxHp": 280,
+      "mp": 100,
+      "maxMp": 100,
+      "potions": 301,
+      "scrolls": 6,
+      "atk": 86,
+      "def": 35,
+      "equipment": {
+        "weapon": "Bow",
+        "armor": "Armor",
+        "ring": "Ring"
+      },
+      "spells": {
+        "fireball": true,
+        "heal": true,
+        "greaterHeal": true,
+        "frostbolt": true,
+        "magicBarrier": true
+      },
+      "outcome": "defeated",
+      "keysAfterSight": {
+        "v": 3,
+        "f": 4,
+        "arrowleft": 316,
+        "h": 4,
+        "arrowdown": 230,
+        " ": 14,
+        "arrowup": 249,
+        "arrowright": 312,
+        "e": 70,
+        "escape": 1
+      },
+      "segmentInputs": 1203,
+      "segmentActiveSeconds": 240.24,
+      "endHp": 226,
+      "endMp": 56,
+      "endPotions": 310,
+      "firstSight": "42-medusa-first-sight.json.gz",
+      "defeated": "42-medusa-defeated.json.gz"
+    },
+    {
+      "tag": "713-key-first",
+      "boss": "boar",
+      "depth": 30,
+      "level": 19,
+      "hp": 173,
+      "maxHp": 260,
+      "mp": 92,
+      "maxMp": 92,
+      "potions": 132,
+      "scrolls": 1,
+      "atk": 80,
+      "def": 33,
+      "equipment": {
+        "weapon": "Bow",
+        "armor": "Armor",
+        "ring": "Ring"
+      },
+      "spells": {
+        "fireball": true,
+        "heal": true,
+        "frostbolt": true,
+        "greaterHeal": true,
+        "magicBarrier": true
+      },
+      "outcome": "defeated",
+      "keysAfterSight": {
+        "arrowleft": 1,
+        "escape": 2,
+        "e": 9
+      },
+      "segmentInputs": 12,
+      "segmentActiveSeconds": 1.76,
+      "endHp": 173,
+      "endMp": 92,
+      "endPotions": 132,
+      "firstSight": "713-key-first-boar-first-sight.json.gz",
+      "defeated": "713-key-first-boar-defeated.json.gz"
+    },
+    {
+      "tag": "713-key-first",
+      "boss": "medusa",
+      "depth": 40,
+      "level": 20,
+      "hp": 221,
+      "maxHp": 270,
+      "mp": 96,
+      "maxMp": 96,
+      "potions": 179,
+      "scrolls": 3,
+      "atk": 83,
+      "def": 34,
+      "equipment": {
+        "weapon": "Bow",
+        "armor": "Armor",
+        "ring": "Ring"
+      },
+      "spells": {
+        "fireball": true,
+        "heal": true,
+        "frostbolt": true,
+        "greaterHeal": true,
+        "magicBarrier": true
+      },
+      "outcome": "defeated",
+      "keysAfterSight": {
+        "v": 5,
+        "f": 4,
+        "arrowleft": 10,
+        "arrowup": 3,
+        "arrowright": 2,
+        "arrowdown": 4,
+        "e": 65,
+        "h": 18,
+        "c": 3,
+        "escape": 1
+      },
+      "segmentInputs": 115,
+      "segmentActiveSeconds": 20.38,
+      "endHp": 187,
+      "endMp": 14,
+      "endPotions": 161,
+      "firstSight": "713-key-first-medusa-first-sight.json.gz",
+      "defeated": "713-key-first-medusa-defeated.json.gz"
+    },
+    {
+      "tag": "713",
+      "boss": "boar",
+      "depth": 30,
+      "level": 19,
+      "hp": 215,
+      "maxHp": 260,
+      "mp": 92,
+      "maxMp": 92,
+      "potions": 215,
+      "scrolls": 8,
+      "atk": 80,
+      "def": 33,
+      "equipment": {
+        "weapon": "Bow",
+        "armor": "Armor",
+        "ring": "Ring"
+      },
+      "spells": {
+        "fireball": true,
+        "heal": true,
+        "frostbolt": true,
+        "greaterHeal": true,
+        "magicBarrier": true
+      },
+      "outcome": "defeated",
+      "keysAfterSight": {
+        "arrowleft": 1,
+        "e": 9,
+        "escape": 1
+      },
+      "segmentInputs": 11,
+      "segmentActiveSeconds": 1.76,
+      "endHp": 235,
+      "endMp": 96,
+      "endPotions": 215,
+      "firstSight": "713-boar-first-sight.json.gz",
+      "defeated": "713-boar-defeated.json.gz"
+    },
+    {
+      "tag": "713",
+      "boss": "medusa",
+      "depth": 40,
+      "level": 21,
+      "hp": 181,
+      "maxHp": 280,
+      "mp": 100,
+      "maxMp": 100,
+      "potions": 310,
+      "scrolls": 11,
+      "atk": 86,
+      "def": 35,
+      "equipment": {
+        "weapon": "Bow",
+        "armor": "Armor",
+        "ring": "Ring"
+      },
+      "spells": {
+        "fireball": true,
+        "heal": true,
+        "frostbolt": true,
+        "greaterHeal": true,
+        "magicBarrier": true
+      },
+      "outcome": "defeated",
+      "keysAfterSight": {
+        "v": 3,
+        "f": 4,
+        "arrowup": 191,
+        "h": 9,
+        "c": 1,
+        "arrowleft": 264,
+        "arrowdown": 192,
+        "e": 120,
+        "arrowright": 262,
+        " ": 18,
+        "escape": 1
+      },
+      "segmentInputs": 1065,
+      "segmentActiveSeconds": 212.0,
+      "endHp": 224,
+      "endMp": 56,
+      "endPotions": 317,
+      "firstSight": "713-medusa-first-sight.json.gz",
+      "defeated": "713-medusa-defeated.json.gz"
+    }
+  ],
+  "checkpoints": [
+    {
+      "tag": "20261203",
+      "label": "start",
+      "file": "20261203-start.json.gz",
+      "sha256": "c4b8a0a9a5165141aab92467e273ad2191a2c8968248b1ab38713a423972ae57",
+      "depth": 26
+    },
+    {
+      "tag": "20261203",
+      "label": "arrival-26",
+      "file": "20261203-arrival-26.json.gz",
+      "sha256": "c4b8a0a9a5165141aab92467e273ad2191a2c8968248b1ab38713a423972ae57",
+      "depth": 26
+    },
+    {
+      "tag": "20261203",
+      "label": "arrival-29",
+      "file": "20261203-arrival-29.json.gz",
+      "sha256": "cf2e1c84b28f78e0553dbe0816fa438a2b31db5c623cf5072dfafee17b6476a7",
+      "depth": 29
+    },
+    {
+      "tag": "20261203",
+      "label": "before-depth30",
+      "file": "20261203-before-depth30.json.gz",
+      "sha256": "af7161d0337d0f8915338b4de969e522943182df8468ca40c66a63a9f39b4fbb",
+      "depth": 29
+    },
+    {
+      "tag": "20261203",
+      "label": "arrival-30",
+      "file": "20261203-arrival-30.json.gz",
+      "sha256": "3daf578adf9f7a5300c0dfb181d3a17074482f8434c73aa7dad0ac92b31f1dfd",
+      "depth": 30
+    },
+    {
+      "tag": "20261203",
+      "label": "boar-first-sight",
+      "file": "20261203-boar-first-sight.json.gz",
+      "sha256": "54be3ddf1ffb294068754dabc073527a5658073ec1e08317894bbcafe2e3c244",
+      "depth": 30
+    },
+    {
+      "tag": "20261203",
+      "label": "boar-defeated",
+      "file": "20261203-boar-defeated.json.gz",
+      "sha256": "3242e6a79e20937d1a5facc98e1fdd56d8fbd1dca9ee5b8af9193d6626578ef6",
+      "depth": 30
+    },
+    {
+      "tag": "20261203",
+      "label": "arrival-31",
+      "file": "20261203-arrival-31.json.gz",
+      "sha256": "e5d296071dc6aad43eba3242d95b2d59e4d9d8883d825a4cc1d79b4408958a28",
+      "depth": 31
+    },
+    {
+      "tag": "20261203",
+      "label": "arrival-39",
+      "file": "20261203-arrival-39.json.gz",
+      "sha256": "752933a4a7b315a4ed26538f487aaca6d086b92a413503a12b077c70c6e68cdd",
+      "depth": 39
+    },
+    {
+      "tag": "20261203",
+      "label": "before-depth40",
+      "file": "20261203-before-depth40.json.gz",
+      "sha256": "dbba8baf2f85a7135ae59dabea7b3ec35619c7a5e3eb274afb343a7ee728bcb3",
+      "depth": 39
+    },
+    {
+      "tag": "20261203",
+      "label": "arrival-40",
+      "file": "20261203-arrival-40.json.gz",
+      "sha256": "f76a1e671d36cc34d87c9fd11b13b18e70b89c0827035a9c626e3339c02b215a",
+      "depth": 40
+    },
+    {
+      "tag": "20261203",
+      "label": "medusa-first-sight",
+      "file": "20261203-medusa-first-sight.json.gz",
+      "sha256": "e62149638c4e569b1f8438d82824a9a1a0f99a00b9505ba4bc325b57c88c5586",
+      "depth": 40
+    },
+    {
+      "tag": "20261203",
+      "label": "medusa-defeated",
+      "file": "20261203-medusa-defeated.json.gz",
+      "sha256": "490fad5678391d9f6efe8e268f2085db3df9627857f916ca56a39168c1daabe9",
+      "depth": 40
+    },
+    {
+      "tag": "20261203",
+      "label": "final",
+      "file": "20261203-final.json.gz",
+      "sha256": "490fad5678391d9f6efe8e268f2085db3df9627857f916ca56a39168c1daabe9",
+      "depth": 40
+    },
+    {
+      "tag": "42-key-first-cart-aware",
+      "label": "start",
+      "file": "42-key-first-cart-aware-start.json.gz",
+      "sha256": "ffa311d873864525637387c14e9718b4f72b84192e42425cf6a97db6b364a173",
+      "depth": 26
+    },
+    {
+      "tag": "42-key-first-cart-aware",
+      "label": "arrival-26",
+      "file": "42-key-first-cart-aware-arrival-26.json.gz",
+      "sha256": "ffa311d873864525637387c14e9718b4f72b84192e42425cf6a97db6b364a173",
+      "depth": 26
+    },
+    {
+      "tag": "42-key-first-cart-aware",
+      "label": "arrival-29",
+      "file": "42-key-first-cart-aware-arrival-29.json.gz",
+      "sha256": "c26c5e79ef34f13f2940d0aa1aefc34248519a9989c3004af074ce4eb60836c5",
+      "depth": 29
+    },
+    {
+      "tag": "42-key-first-cart-aware",
+      "label": "before-depth30",
+      "file": "42-key-first-cart-aware-before-depth30.json.gz",
+      "sha256": "32f85bbf9226794cb13bc05d39af3a50c56d8f2efd5102135f732c911232c4bf",
+      "depth": 29
+    },
+    {
+      "tag": "42-key-first-cart-aware",
+      "label": "arrival-30",
+      "file": "42-key-first-cart-aware-arrival-30.json.gz",
+      "sha256": "fd70505687d3a72749b315a017a6539984b83b02dd178a4c1eb338019fc33a5e",
+      "depth": 30
+    },
+    {
+      "tag": "42-key-first-cart-aware",
+      "label": "boar-first-sight",
+      "file": "42-key-first-cart-aware-boar-first-sight.json.gz",
+      "sha256": "761392ac279b809b29eb92bbdf7e882268fde7f162df329c4e399e74938ea72f",
+      "depth": 30
+    },
+    {
+      "tag": "42-key-first-cart-aware",
+      "label": "boar-defeated",
+      "file": "42-key-first-cart-aware-boar-defeated.json.gz",
+      "sha256": "073272f3cd4afb226c675744949de7e38f5c1ea6469ab4d7d55a16d1db84d875",
+      "depth": 30
+    },
+    {
+      "tag": "42-key-first-cart-aware",
+      "label": "arrival-31",
+      "file": "42-key-first-cart-aware-arrival-31.json.gz",
+      "sha256": "e92754285bae8d7cb5644bd040c93f09d5b76c5b670b705053620b7b5f9e1fe5",
+      "depth": 31
+    },
+    {
+      "tag": "42-key-first-cart-aware",
+      "label": "arrival-39",
+      "file": "42-key-first-cart-aware-arrival-39.json.gz",
+      "sha256": "7ade53f7361b5dd5b04c1b3dafec9310f768ce2bd9782dede91ce2235f37d6fc",
+      "depth": 39
+    },
+    {
+      "tag": "42-key-first-cart-aware",
+      "label": "before-depth40",
+      "file": "42-key-first-cart-aware-before-depth40.json.gz",
+      "sha256": "aa1643b57c79ecabce34b9865776cdd7cf488d1d5f9e8d7bd37d2486f3eaa687",
+      "depth": 39
+    },
+    {
+      "tag": "42-key-first-cart-aware",
+      "label": "arrival-40",
+      "file": "42-key-first-cart-aware-arrival-40.json.gz",
+      "sha256": "336f31bc995826747a1c14256e279f8fc50af962493fe43b568f153789fc0d51",
+      "depth": 40
+    },
+    {
+      "tag": "42-key-first-cart-aware",
+      "label": "medusa-first-sight",
+      "file": "42-key-first-cart-aware-medusa-first-sight.json.gz",
+      "sha256": "27752cc345cc42581c8a910b8154bbd7537e5279465d91c214b4ff991874dd31",
+      "depth": 40
+    },
+    {
+      "tag": "42-key-first-cart-aware",
+      "label": "medusa-defeated",
+      "file": "42-key-first-cart-aware-medusa-defeated.json.gz",
+      "sha256": "90c9b3bbe9afd835f421a58b4e062f81279532c4fbf42bc1a9ceda8afd685aae",
+      "depth": 40
+    },
+    {
+      "tag": "42-key-first-cart-aware",
+      "label": "final",
+      "file": "42-key-first-cart-aware-final.json.gz",
+      "sha256": "90c9b3bbe9afd835f421a58b4e062f81279532c4fbf42bc1a9ceda8afd685aae",
+      "depth": 40
+    },
+    {
+      "tag": "42",
+      "label": "start",
+      "file": "42-start.json.gz",
+      "sha256": "8098caebe5665c08f03d7c9031c7d54d5d646bd236bdc49be3a8a0d1f4d480c0",
+      "depth": 26
+    },
+    {
+      "tag": "42",
+      "label": "arrival-26",
+      "file": "42-arrival-26.json.gz",
+      "sha256": "8098caebe5665c08f03d7c9031c7d54d5d646bd236bdc49be3a8a0d1f4d480c0",
+      "depth": 26
+    },
+    {
+      "tag": "42",
+      "label": "arrival-29",
+      "file": "42-arrival-29.json.gz",
+      "sha256": "faca3643bb6565caf4e5c4eb8fb70b679c23f5374f647a685f7b116295fb008d",
+      "depth": 29
+    },
+    {
+      "tag": "42",
+      "label": "before-depth30",
+      "file": "42-before-depth30.json.gz",
+      "sha256": "44cad18468e25528983e49e284434cde0e37aad8c8e02b8eec125b799368fc70",
+      "depth": 29
+    },
+    {
+      "tag": "42",
+      "label": "arrival-30",
+      "file": "42-arrival-30.json.gz",
+      "sha256": "b02e061e57fbd8f3c6a9bc24493a3c783fd1cb8cd4d3a9803b7256b5775bd2f3",
+      "depth": 30
+    },
+    {
+      "tag": "42",
+      "label": "boar-first-sight",
+      "file": "42-boar-first-sight.json.gz",
+      "sha256": "35085dd473c2364ec07adf7baf3fb72d3c19e8657c6915834ae918aaf83b059c",
+      "depth": 30
+    },
+    {
+      "tag": "42",
+      "label": "boar-defeated",
+      "file": "42-boar-defeated.json.gz",
+      "sha256": "3d83fdafa38fe566a2c796bb2b512f8c87cc3d71237b32f4a8c437b8edb54b43",
+      "depth": 30
+    },
+    {
+      "tag": "42",
+      "label": "arrival-31",
+      "file": "42-arrival-31.json.gz",
+      "sha256": "bcee28ee9d88d911631cd013f2f49237155059bbe0cda908014df6417f57da98",
+      "depth": 31
+    },
+    {
+      "tag": "42",
+      "label": "arrival-39",
+      "file": "42-arrival-39.json.gz",
+      "sha256": "dd782e6447a5af49853a4b81709ff06dadecc8c11a5090ee3c1b51bb1ed70c76",
+      "depth": 39
+    },
+    {
+      "tag": "42",
+      "label": "before-depth40",
+      "file": "42-before-depth40.json.gz",
+      "sha256": "dc1d7b94e4f3a23c0c05623517e540f5fdca04c16b3d5cbf36b226d951497bfa",
+      "depth": 39
+    },
+    {
+      "tag": "42",
+      "label": "arrival-40",
+      "file": "42-arrival-40.json.gz",
+      "sha256": "41a960c6a686baad409b3156fa9fa47c9e6c88337d9db2f1b47f2d19800dd8e1",
+      "depth": 40
+    },
+    {
+      "tag": "42",
+      "label": "medusa-first-sight",
+      "file": "42-medusa-first-sight.json.gz",
+      "sha256": "d2dd86634ded25906799e0cb0d828c2456c67984977be98172544ab519f35f64",
+      "depth": 40
+    },
+    {
+      "tag": "42",
+      "label": "medusa-defeated",
+      "file": "42-medusa-defeated.json.gz",
+      "sha256": "5167d3e479cd3a2bf8f33ae551219b7307818a25249defe925991111fa1e4995",
+      "depth": 40
+    },
+    {
+      "tag": "42",
+      "label": "final",
+      "file": "42-final.json.gz",
+      "sha256": "5167d3e479cd3a2bf8f33ae551219b7307818a25249defe925991111fa1e4995",
+      "depth": 40
+    },
+    {
+      "tag": "713-key-first",
+      "label": "start",
+      "file": "713-key-first-start.json.gz",
+      "sha256": "b6d8ffb863ecd3daac03271221c7257f50e9c142476643bab7eb0ca06f34ebb8",
+      "depth": 26
+    },
+    {
+      "tag": "713-key-first",
+      "label": "arrival-26",
+      "file": "713-key-first-arrival-26.json.gz",
+      "sha256": "b6d8ffb863ecd3daac03271221c7257f50e9c142476643bab7eb0ca06f34ebb8",
+      "depth": 26
+    },
+    {
+      "tag": "713-key-first",
+      "label": "arrival-29",
+      "file": "713-key-first-arrival-29.json.gz",
+      "sha256": "592a2c631d03e8768f2d979f285de6da03150ec56fd3d8a38730f83433085c29",
+      "depth": 29
+    },
+    {
+      "tag": "713-key-first",
+      "label": "before-depth30",
+      "file": "713-key-first-before-depth30.json.gz",
+      "sha256": "d5d71c65d6bbf08fb001ab46155d417591ac7ae48e52679db0f7d6109910e878",
+      "depth": 29
+    },
+    {
+      "tag": "713-key-first",
+      "label": "arrival-30",
+      "file": "713-key-first-arrival-30.json.gz",
+      "sha256": "03f406447e8834ce139e0ecad5eae1bd2d809334941234d07d6a948da8fd3bdd",
+      "depth": 30
+    },
+    {
+      "tag": "713-key-first",
+      "label": "boar-first-sight",
+      "file": "713-key-first-boar-first-sight.json.gz",
+      "sha256": "8a8160d85167dbe5c0e84cf054884e065d16902ff5ab41017551d245e9b6f335",
+      "depth": 30
+    },
+    {
+      "tag": "713-key-first",
+      "label": "boar-defeated",
+      "file": "713-key-first-boar-defeated.json.gz",
+      "sha256": "3d9be539618f906568c7447a3a1ed688966ed134a4f57f959ee79d7ec1e74620",
+      "depth": 30
+    },
+    {
+      "tag": "713-key-first",
+      "label": "arrival-31",
+      "file": "713-key-first-arrival-31.json.gz",
+      "sha256": "c475125d4569d13b90ca1013909c79e9bbc81acfaecb4c84c5a86ca98a127ce6",
+      "depth": 31
+    },
+    {
+      "tag": "713-key-first",
+      "label": "arrival-39",
+      "file": "713-key-first-arrival-39.json.gz",
+      "sha256": "d116db2fa7849220e4ce5fc869c08a1dfdfad9f886fbf3bea5d31485bbae3fb8",
+      "depth": 39
+    },
+    {
+      "tag": "713-key-first",
+      "label": "before-depth40",
+      "file": "713-key-first-before-depth40.json.gz",
+      "sha256": "7bb29d62cc9273b12f25762c255cea69bdfced5d89c72e9a89f0221318482154",
+      "depth": 39
+    },
+    {
+      "tag": "713-key-first",
+      "label": "arrival-40",
+      "file": "713-key-first-arrival-40.json.gz",
+      "sha256": "e577a531586fbd6e8fdce37c9033a5204823a0813d5abc80153279f10c4f36f7",
+      "depth": 40
+    },
+    {
+      "tag": "713-key-first",
+      "label": "medusa-first-sight",
+      "file": "713-key-first-medusa-first-sight.json.gz",
+      "sha256": "659005bdf25431f6e7d1e09871a73b9f413baf4b2aee9e9a927608a51de95325",
+      "depth": 40
+    },
+    {
+      "tag": "713-key-first",
+      "label": "medusa-defeated",
+      "file": "713-key-first-medusa-defeated.json.gz",
+      "sha256": "5ebbdc2df1272efbb49741e9bcc26bb9ea05e7bf96a78c3aad7e687f593be46a",
+      "depth": 40
+    },
+    {
+      "tag": "713-key-first",
+      "label": "final",
+      "file": "713-key-first-final.json.gz",
+      "sha256": "5ebbdc2df1272efbb49741e9bcc26bb9ea05e7bf96a78c3aad7e687f593be46a",
+      "depth": 40
+    },
+    {
+      "tag": "713",
+      "label": "start",
+      "file": "713-start.json.gz",
+      "sha256": "56f74863f3ba862c507eb1370f25e47b0c5caa1bbac219230b189af3d76822a2",
+      "depth": 26
+    },
+    {
+      "tag": "713",
+      "label": "arrival-26",
+      "file": "713-arrival-26.json.gz",
+      "sha256": "56f74863f3ba862c507eb1370f25e47b0c5caa1bbac219230b189af3d76822a2",
+      "depth": 26
+    },
+    {
+      "tag": "713",
+      "label": "arrival-29",
+      "file": "713-arrival-29.json.gz",
+      "sha256": "5049ba4c65dc07357f87ed1df3a38427398abf850f07004fad6ca6fa7565f20c",
+      "depth": 29
+    },
+    {
+      "tag": "713",
+      "label": "before-depth30",
+      "file": "713-before-depth30.json.gz",
+      "sha256": "717052f8a37570dc6cbc85a2d6e02fa6c6a8026a1c042b22efacc8a4822982f3",
+      "depth": 29
+    },
+    {
+      "tag": "713",
+      "label": "arrival-30",
+      "file": "713-arrival-30.json.gz",
+      "sha256": "6c4ff2908c75dccb98e40bf54c764e553e75878b3e04e5acab481be15d724f50",
+      "depth": 30
+    },
+    {
+      "tag": "713",
+      "label": "boar-first-sight",
+      "file": "713-boar-first-sight.json.gz",
+      "sha256": "159362923ba6cfb6522f31b1ac3433ac12b4cdcb11ab7a7b8d111374f61dca1d",
+      "depth": 30
+    },
+    {
+      "tag": "713",
+      "label": "boar-defeated",
+      "file": "713-boar-defeated.json.gz",
+      "sha256": "069f46cccf68bc098c2e5dcae82e6d9d3146ede331ab3cb3f5810239a8e962d4",
+      "depth": 30
+    },
+    {
+      "tag": "713",
+      "label": "arrival-31",
+      "file": "713-arrival-31.json.gz",
+      "sha256": "01b5aa2dab77906002f252d8f5452d74b63360991b3726fce8423db5fb4dbad5",
+      "depth": 31
+    },
+    {
+      "tag": "713",
+      "label": "arrival-39",
+      "file": "713-arrival-39.json.gz",
+      "sha256": "67d355202e63c1b53305e2ae27883d4f7f4322033d647a844aeb7d797cdfb690",
+      "depth": 39
+    },
+    {
+      "tag": "713",
+      "label": "before-depth40",
+      "file": "713-before-depth40.json.gz",
+      "sha256": "e808209d264a7e1270cd8d69b7a2cce93eeb00f776679c17961574f959697b68",
+      "depth": 39
+    },
+    {
+      "tag": "713",
+      "label": "arrival-40",
+      "file": "713-arrival-40.json.gz",
+      "sha256": "f8c881f33a35a5e6acf8f0746a57c204b3f1cf1fdbd7694c756166afc31bc350",
+      "depth": 40
+    },
+    {
+      "tag": "713",
+      "label": "medusa-first-sight",
+      "file": "713-medusa-first-sight.json.gz",
+      "sha256": "3de02c0b3452974afbdf81d232d5eced116bfe66ba98b69b139c6ae277371f8f",
+      "depth": 40
+    },
+    {
+      "tag": "713",
+      "label": "medusa-defeated",
+      "file": "713-medusa-defeated.json.gz",
+      "sha256": "dcd3936c949d134166ccb94b9a223ac1a2dd1fbadf6db2658e8690146e03bb29",
+      "depth": 40
+    },
+    {
+      "tag": "713",
+      "label": "final",
+      "file": "713-final.json.gz",
+      "sha256": "dcd3936c949d134166ccb94b9a223ac1a2dd1fbadf6db2658e8690146e03bb29",
+      "depth": 40
+    }
+  ],
+  "scope": "Sight-to-defeat segments may include exploration/ordinary fights, not isolated boss TTK; H counts differ from net inventory changes. Every continuation loads a genuine revised26 save; receiver RNG restarts. No human win-rate claim.",
+  "nativeGR09": "unverified"
+}

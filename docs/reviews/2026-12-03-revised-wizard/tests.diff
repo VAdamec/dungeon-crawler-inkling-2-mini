@@ -1,0 +1,60 @@
+--- before/tests/game.test.cjs
++++ after/tests/game.test.cjs
+@@ -6468,3 +6468,57 @@
+     const once=g.json('[state.gold,state.kills,state.player.xp,state.inventory,state.equipment,state.floorKey,state.unlockedCompanions]'),scrolls=g.run('state.townScrolls');g.run('canvas.focus()');g.key('j');assert.equal(g.run('state.area'),'town');g.key('j');assert.equal(g.run('state.depth'),depth);assert.equal(g.run('state.boss'),null);assert.equal(g.run('state.bossDefeated'),true);assert.equal(g.run('state.townScrolls'),scrolls-1);assert.deepEqual(g.json('[state.gold,state.kills,state.player.xp,state.inventory,state.equipment,state.floorKey,state.unlockedCompanions]'),once);assert.equal(s2Load(g,saveFixture(g)),true);assert.deepEqual(g.json('[state.gold,state.kills,state.player.xp,state.inventory,state.equipment,state.floorKey,state.unlockedCompanions]'),once);
+   }
+ });
++
++function revisedWizardSave(label,tag='42') {
++  return JSON.parse(require('node:zlib').gunzipSync(fs.readFileSync(path.join(__dirname,`../docs/reviews/2026-12-03-revised-wizard/${tag}-${label}.json.gz`))));
++}
++function earnedFullHealth(g){
++  g.run('canvas.focus()');for(let i=0;i<8&&g.run('state.player.hp<state.player.maxHp');i++)g.key('h');if(g.run('!!state.pause'))g.key('c');assert.equal(g.run('state.gameOver'),false);assert.equal(g.run('state.player.hp'),g.run('state.player.maxHp'));
++}
++function revisedWizardFight(g){
++  g.run(fs.readFileSync(path.join(__dirname,'../docs/reviews/2026-12-03-revised-wizard/controller-informed.js'),'utf8'));g.run('natural.focusBoss=true;natural.physicalOnly=true;var revised60Date=Date;var revised60Clock=0;Date=class extends revised60Date{static now(){return revised60Clock}};state.lastTick=0');let nextTick=220;const keys=[];
++  for(let step=0;step<900&&!g.run('state.bossDefeated||state.gameOver');step++){
++    const clock=step*200;while(nextTick<=clock){g.run('revised60Clock='+nextTick+';enemyTick()');nextTick+=220;}g.run('revised60Clock='+clock);if(g.run('state.bossDefeated||state.gameOver'))break;
++    const a=g.json('natural.decide()');assert.ok(a);if(a.kind==='key'){if(!g.run('state.pause||state.trade||state.helpOpen'))g.run('canvas.focus()');g.key(a.key);keys.push(a.key.toLowerCase());}else assert.equal(a.kind,'wait');
++  }
++  assert.equal(g.run('state.gameOver'),false);assert.equal(g.run('state.bossDefeated'),true);return keys;
++}
++
++test('Earned revised60 saves preserve fifty-nine keys throne history eight defeats and exact public state',()=>{
++  const g=activationGame(42,true,'town',true);
++  for(const tag of ['42','713','20261203','42-key-first-cart-aware','713-key-first-informed']){
++    const dto=revisedWizardSave('wizard-defeated',tag),original=structuredClone(dto);assert.equal(s2Load(g,dto),true);assert.deepEqual(saveFixture(g).run,dto.run);assert.deepEqual(dto,original);
++    assert.equal(g.run('state.campaignId'),'milestones-20-v2');assert.equal(g.run('state.depth'),60);assert.equal(g.run('state.bossDefeated'),true);assert.equal(g.run('state.godMode'),false);
++    for(let d=1;d<60;d++){assert.equal(g.run(`state.floors[${d}].floorKey.collected`),true);assert.equal(g.run(`state.floors[${d}].descentRewarded`),true);}
++    for(const d of [10,15,20,25,30,40,50,60])assert.equal(g.run(`state.floors[${d}].bossDefeated`),true);
++    assert.equal(g.run('state.floors[50].rooms.some(r=>r.isThroneRoom&&r.w===24&&r.h===18)'),true);assert.equal(g.run('state.floors[50].props.some(p=>p.sprite==="throne")'),true);assert.equal(g.run('state.unlockedCompanions.filter(x=>x==="skeletonKing").length'),1);assert.equal(g.run('state.unlockedCompanions.filter(x=>x==="wizard").length'),1);
++    g.run('openHelp();closeHelp()');assert.deepEqual(saveFixture(g).run,dto.run);
++  }
++});
++
++test('Earned revised King guard rows round trip and real-key throne victory collapses guards once',()=>{
++  const dto=revisedWizardSave('king-first-sight'),g=revisedEarnedReceiver(dto,42);assert.equal(g.run('state.monsters.some(m=>m.isGuard&&m.hp>0)'),true);assert.equal(g.run('state.monsterSpawns.some(m=>m.isGuard)'),false,'audited current guard rows remain separate from revisit templates');assert.deepEqual(saveFixture(g).run,dto.run);
++  const before=g.json('[state.gold,state.kills]');revisedWizardFight(g);assert.equal(g.run('state.depth'),50);assert.equal(g.run('state.bossDefeat.kind'),'skeletonKing');assert.equal(g.run('state.monsters.some(m=>m.isGuard&&m.hp>0)'),false);assert.equal(g.run('state.unlockedCompanions.filter(x=>x==="skeletonKing").length'),1);assert.ok(g.run('state.gold')>before[0]);assert.ok(g.run('state.kills')>before[1]);g.key('Escape');const won=saveFixture(g);assert.equal(s2Load(g,won),true);assert.deepEqual(saveFixture(g),won);
++});
++
++test('Earned revised Wizard resists paid spells and Barrier control while real Bow keys defeat him',()=>{
++  const g=revisedEarnedReceiver(revisedWizardSave('wizard-first-sight','713-key-first-informed'),42);earnedFullHealth(g);
++  // First sight can be outside spell range or behind another eligible target.
++  // Approach through ordinary inputs rather than moving the saved actor directly.
++  g.run(fs.readFileSync(path.join(__dirname,'../docs/reviews/2026-12-03-revised-wizard/controller-informed.js'),'utf8'));g.run('window.knownWizard={x:state.boss.x,y:state.boss.y}');
++  for(let i=0;i<40&&!g.run('nearestVisibleTarget(3)===state.boss');i++){
++    if(g.run('natural.distance(state.player,window.knownWizard)<=3&&hasLineOfSight(state.player.x,state.player.y,window.knownWizard.x,window.knownWizard.y)'))g.key('e');
++    else{const a=g.json('natural.navigate(t=>natural.distance(t,window.knownWizard)<=3&&hasLineOfSight(t.x,t.y,window.knownWizard.x,window.knownWizard.y),"observed Wizard approach")');assert.ok(a);g.key(a.key);}
++    earnedFullHealth(g);
++  }
++  assert.equal(g.run('nearestVisibleTarget(3)===state.boss'),true);const hp=g.run('state.boss.hp'),mp=g.run('state.player.mp');g.key('f');assert.equal(g.run('state.boss.hp'),hp);assert.equal(g.run('state.player.mp'),mp-8);earnedFullHealth(g);
++  const pose=g.json('[state.boss.x,state.boss.y,state.boss.hp]');g.key('z');assert.deepEqual(g.json('[state.boss.x,state.boss.y,state.boss.hp]'),pose);assert.equal(g.run('state.player.mp'),mp-22);g.key('z');assert.equal(g.run('state.player.mp'),mp-22,'Barrier cooldown cannot charge twice');g.key('v');assert.equal(g.run('state.boss.hp'),hp);assert.equal(g.run('state.player.mp'),mp-32);earnedFullHealth(g);
++  const arrowHp=g.run('state.boss.hp');g.key('e');assert.ok(g.run('state.boss.hp')<arrowHp);const keys=revisedWizardFight(g);assert.equal(keys.some(k=>['f','v','z'].includes(k)),false,'physical route does not use offensive magic');assert.equal(g.run('state.depth'),60);g.key('Escape');const won=saveFixture(g);assert.equal(s2Load(g,won),true);assert.deepEqual(saveFixture(g),won);
++});
++
++test('Earned revised King Wizard permanent victories keep missing keys costs and unique rewards on portal return',()=>{
++  const g=activationGame(42,true,'town',true);g.run('render=(preserve=false)=>{if(!preserve&&!state.loadSession){freezePlayerStats();checkHealth();}renderPause();};playSound=()=>{}');
++  for(const [kind,depth,tag]of [['king',50,'42'],['wizard',60,'713-key-first-informed']]){
++    const dto=revisedWizardSave(kind+'-defeated',tag);assert.equal(s2Load(g,dto),true);if(kind==='wizard')assert.equal(g.run('state.floorKey.collected'),false,'natural Wizard victory preceded its key');const before=g.json('[state.gold,state.kills,state.player.xp,state.inventory,state.equipment,state.floorKey,state.unlockedCompanions]'),scrolls=g.run('state.townScrolls');g.run('canvas.focus()');g.key('j');assert.equal(g.run('state.area'),'town');g.key('j');assert.equal(g.run('state.depth'),depth);assert.equal(g.run('state.boss'),null);assert.equal(g.run('state.monsters.some(m=>(m.isBoss||m.isGuard)&&m.hp>0)'),false);assert.equal(g.run('state.townScrolls'),scrolls-1);assert.deepEqual(g.json('[state.gold,state.kills,state.player.xp,state.inventory,state.equipment,state.floorKey,state.unlockedCompanions]'),before);assert.equal(s2Load(g,saveFixture(g)),true);assert.deepEqual(g.json('[state.gold,state.kills,state.player.xp,state.inventory,state.equipment,state.floorKey,state.unlockedCompanions]'),before);
++  }
++});

@@ -1,0 +1,28 @@
+{"event":"transition","step":0,"depth":79,"area":"dungeon","hp":174,"mp":107,"level":24,"kills":2952,"potions":0}
+PROGRESS {"step":0,"depth":79,"area":"dungeon","hp":174,"maxHp":310,"mp":107,"maxMp":112,"level":24,"xp":390965,"atk":95,"def":39,"gold":264682,"potions":0,"scrolls":17,"kills":2952,"turn":119358,"activeTime":26524.10000003237,"position":[60,38],"equipment":{"weapon":{"x":47,"y":16,"name":"Bow","sprite":"bow","gold":50,"kind":"weapon","atk":8,"str":1,"range":3,"id":0},"armor":{"name":"Armor","sprite":"armor","gold":45,"kind":"armor","def":4,"str":1,"id":102},"ring":{"x":37,"y":32,"name":"Ring","sprite":"ring","gold":80,"kind":"ring","maxHp":20,"atk":3,"def":2,"str":1,"dex":2,"id":1}},"spells":{"fireball":true,"heal":true,"frostbolt":true,"greaterHeal":true,"magicBarrier":true},"retreatRemaining":0,"boss":null,"bossDefeated":false,"messages":["You shoot Slime with your Bow.","You shoot Slime with your Bow.","You shoot Slime with your Bow.","Slime slain! +283 XP +142 gold","You shoot Slime with your Bow."],"goal":"","stopped":null}
+{"event":"transition","step":2,"depth":79,"area":"town","hp":174,"mp":107,"level":24,"kills":2952,"potions":0}
+{"event":"transition","step":39,"depth":79,"area":"dungeon","hp":310,"mp":112,"level":24,"kills":2952,"potions":0}
+{"event":"transition","step":89,"depth":79,"area":"town","hp":240,"mp":94,"level":24,"kills":2955,"potions":0}
+{"event":"transition","step":126,"depth":79,"area":"dungeon","hp":310,"mp":112,"level":24,"kills":2955,"potions":0}
+{"event":"transition","step":135,"depth":79,"area":"town","hp":235,"mp":112,"level":24,"kills":2956,"potions":0}
+{"event":"transition","step":172,"depth":79,"area":"dungeon","hp":310,"mp":112,"level":24,"kills":2956,"potions":0}
+{"event":"transition","step":305,"depth":80,"area":"dungeon","hp":230,"mp":97,"level":24,"kills":2961,"potions":2}
+{"event":"transition","step":477,"depth":80,"area":"town","hp":221,"mp":99,"level":24,"kills":2974,"potions":0}
+{"event":"transition","step":514,"depth":80,"area":"dungeon","hp":310,"mp":112,"level":24,"kills":2974,"potions":0}
+{"event":"transition","step":772,"depth":80,"area":"town","hp":121,"mp":4,"level":24,"kills":2996,"potions":0}
+{"event":"transition","step":809,"depth":80,"area":"dungeon","hp":310,"mp":112,"level":24,"kills":2996,"potions":0}
+{"event":"transition","step":879,"depth":80,"area":"town","hp":119,"mp":82,"level":24,"kills":2999,"potions":0}
+{"event":"transition","step":916,"depth":80,"area":"dungeon","hp":310,"mp":112,"level":24,"kills":2999,"potions":0}
+{"event":"transition","step":1100,"depth":80,"area":"town","hp":221,"mp":34,"level":24,"kills":3013,"potions":0}
+{"event":"transition","step":1137,"depth":80,"area":"dungeon","hp":310,"mp":112,"level":24,"kills":3013,"potions":0}
+{"event":"transition","step":1160,"depth":80,"area":"town","hp":233,"mp":112,"level":24,"kills":3015,"potions":0}
+{"event":"transition","step":1197,"depth":80,"area":"dungeon","hp":310,"mp":112,"level":24,"kills":3015,"potions":0}
+{"event":"transition","step":1275,"depth":80,"area":"town","hp":119,"mp":82,"level":24,"kills":3021,"potions":0}
+{"event":"transition","step":1312,"depth":80,"area":"dungeon","hp":310,"mp":112,"level":24,"kills":3021,"potions":0}
+{"event":"transition","step":1529,"depth":80,"area":"town","hp":80,"mp":4,"level":24,"kills":3036,"potions":0}
+{"event":"transition","step":1566,"depth":80,"area":"dungeon","hp":310,"mp":112,"level":24,"kills":3036,"potions":0}
+{"event":"transition","step":1609,"depth":80,"area":"town","hp":239,"mp":112,"level":24,"kills":3039,"potions":0}
+{"event":"transition","step":1646,"depth":80,"area":"dungeon","hp":310,"mp":112,"level":24,"kills":3039,"potions":0}
+{"event":"transition","step":1694,"depth":80,"area":"town","hp":94,"mp":82,"level":24,"kills":3039,"potions":0}
+{"event":"transition","step":1731,"depth":80,"area":"dungeon","hp":310,"mp":112,"level":24,"kills":3039,"potions":0}
+REVISED_GOLEM_DONE {"outcome":"death","actions":1760,"depth":80,"area":"dungeon","hp":0,"maxHp":310,"mp":70,"maxMp":112,"level":24,"xp":450832,"atk":95,"def":39,"gold":277117,"potions":0,"scrolls":6,"kills":3039,"turn":121044,"activeTime":26786.60000003376,"position":[60,37],"equipment":{"weapon":{"x":47,"y":16,"name":"Bow","sprite":"bow","gold":50,"kind":"weapon","atk":8,"str":1,"range":3,"id":0},"armor":{"name":"Armor","sprite":"armor","gold":45,"kind":"armor","def":4,"str":1,"id":102},"ring":{"x":37,"y":32,"name":"Ring","sprite":"ring","gold":80,"kind":"ring","maxHp":20,"atk":3,"def":2,"str":1,"dex":2,"id":1}},"spells":{"fireball":true,"heal":true,"frostbolt":true,"greaterHeal":true,"magicBarrier":true},"retreatRemaining":0,"boss":{"name":"Golem","hp":1886,"maxHp":1886},"bossDefeated":false,"messages":["You shoot Orc with your Bow.","Healer casts a healing spell on Orc for 101 HP!","You shoot Orc with your Bow.","Orc hits you for 167!","You shoot Orc with your Bow."],"goal":"combat approach","stopped":null}

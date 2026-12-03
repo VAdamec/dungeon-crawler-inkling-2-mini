@@ -1,0 +1,100 @@
+{
+  "buildId": "human-alpha-revised-2026-12-03-26fde3c9d007",
+  "archiveSha256": "c989ad00553a2ca86c57eb812daed9bd37991bb9e6a3aa05fad093f8298f96d5",
+  "previews": [
+    {
+      "id": "START",
+      "actualFileReaderPreview": true,
+      "cancelPreservesLaunch": true
+    },
+    {
+      "id": "H10A",
+      "actualFileReaderPreview": true,
+      "cancelPreservesLaunch": true
+    },
+    {
+      "id": "H10B",
+      "actualFileReaderPreview": true,
+      "cancelPreservesLaunch": true
+    },
+    {
+      "id": "H10K",
+      "actualFileReaderPreview": true,
+      "cancelPreservesLaunch": true
+    },
+    {
+      "id": "C15A",
+      "actualFileReaderPreview": true,
+      "cancelPreservesLaunch": true
+    },
+    {
+      "id": "C15B",
+      "actualFileReaderPreview": true,
+      "cancelPreservesLaunch": true
+    },
+    {
+      "id": "M20A",
+      "actualFileReaderPreview": true,
+      "cancelPreservesLaunch": true
+    },
+    {
+      "id": "M20B",
+      "actualFileReaderPreview": true,
+      "cancelPreservesLaunch": true
+    },
+    {
+      "id": "B25A",
+      "actualFileReaderPreview": true,
+      "cancelPreservesLaunch": true
+    },
+    {
+      "id": "B25B",
+      "actualFileReaderPreview": true,
+      "cancelPreservesLaunch": true
+    },
+    {
+      "id": "B25K",
+      "actualFileReaderPreview": true,
+      "cancelPreservesLaunch": true
+    },
+    {
+      "id": "B25W",
+      "actualFileReaderPreview": true,
+      "cancelPreservesLaunch": true
+    },
+    {
+      "id": "D26",
+      "actualFileReaderPreview": true,
+      "cancelPreservesLaunch": true
+    }
+  ],
+  "commits": [
+    {
+      "id": "START",
+      "publicConfirmedLoad": true,
+      "loadResumesLive": true
+    },
+    {
+      "id": "H10B",
+      "publicConfirmedLoad": true,
+      "loadResumesLive": true
+    },
+    {
+      "id": "B25W",
+      "publicConfirmedLoad": true,
+      "loadResumesLive": true
+    },
+    {
+      "id": "D26",
+      "publicConfirmedLoad": true,
+      "loadResumesLive": true
+    }
+  ],
+  "downloadRestartAndReload": true,
+  "downloadRetains25KeysAnd4Defeats": true,
+  "errors": [],
+  "external": [],
+  "browser": "158.0.8127.91",
+  "scope": "Extracted exact ZIP game; original timers/rAF, actual FileReader/Cancel/Confirm/Blob/keyboard controls. Restricted five-file loopback, offline after bootstrap/storage disabled. No native file URL/OS chooser/physical mobile/listening/boss-fight replay/human fairness or GR-09 observation.",
+  "nativeGR09": "unverified"
+}

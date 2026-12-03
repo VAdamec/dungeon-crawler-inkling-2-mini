@@ -1,0 +1,136 @@
+{
+  "rows": [
+    {
+      "id": "START",
+      "strictPublicParse": true,
+      "publicCommit": true,
+      "exactRoundTrip": true,
+      "depth": 1,
+      "hp": 60,
+      "mp": 20,
+      "potions": 0
+    },
+    {
+      "id": "H10A",
+      "strictPublicParse": true,
+      "publicCommit": true,
+      "exactRoundTrip": true,
+      "depth": 10,
+      "hp": 200,
+      "mp": 68,
+      "potions": 48
+    },
+    {
+      "id": "H10B",
+      "strictPublicParse": true,
+      "publicCommit": true,
+      "exactRoundTrip": true,
+      "depth": 10,
+      "hp": 165,
+      "mp": 68,
+      "potions": 48
+    },
+    {
+      "id": "H10K",
+      "strictPublicParse": true,
+      "publicCommit": true,
+      "exactRoundTrip": true,
+      "depth": 10,
+      "hp": 165,
+      "mp": 68,
+      "potions": 31
+    },
+    {
+      "id": "C15A",
+      "strictPublicParse": true,
+      "publicCommit": true,
+      "exactRoundTrip": true,
+      "depth": 15,
+      "hp": 230,
+      "mp": 80,
+      "potions": 82
+    },
+    {
+      "id": "C15B",
+      "strictPublicParse": true,
+      "publicCommit": true,
+      "exactRoundTrip": true,
+      "depth": 15,
+      "hp": 193,
+      "mp": 80,
+      "potions": 85
+    },
+    {
+      "id": "M20A",
+      "strictPublicParse": true,
+      "publicCommit": true,
+      "exactRoundTrip": true,
+      "depth": 20,
+      "hp": 240,
+      "mp": 84,
+      "potions": 119
+    },
+    {
+      "id": "M20B",
+      "strictPublicParse": true,
+      "publicCommit": true,
+      "exactRoundTrip": true,
+      "depth": 20,
+      "hp": 216,
+      "mp": 84,
+      "potions": 119
+    },
+    {
+      "id": "B25A",
+      "strictPublicParse": true,
+      "publicCommit": true,
+      "exactRoundTrip": true,
+      "depth": 25,
+      "hp": 189,
+      "mp": 92,
+      "potions": 163
+    },
+    {
+      "id": "B25B",
+      "strictPublicParse": true,
+      "publicCommit": true,
+      "exactRoundTrip": true,
+      "depth": 25,
+      "hp": 236,
+      "mp": 92,
+      "potions": 165
+    },
+    {
+      "id": "B25K",
+      "strictPublicParse": true,
+      "publicCommit": true,
+      "exactRoundTrip": true,
+      "depth": 25,
+      "hp": 194,
+      "mp": 88,
+      "potions": 100
+    },
+    {
+      "id": "B25W",
+      "strictPublicParse": true,
+      "publicCommit": true,
+      "exactRoundTrip": true,
+      "depth": 25,
+      "hp": 192,
+      "mp": 88,
+      "potions": 99
+    },
+    {
+      "id": "D26",
+      "strictPublicParse": true,
+      "publicCommit": true,
+      "exactRoundTrip": true,
+      "depth": 26,
+      "hp": 241,
+      "mp": 88,
+      "potions": 105
+    }
+  ],
+  "scope": "Extracted five-file plain scripts in dependency-free VM; real public parsing/atomic hydration/roundtrip of each untouched file; no browser/file URL/human acceptance claim",
+  "nativeGR09": "unverified"
+}

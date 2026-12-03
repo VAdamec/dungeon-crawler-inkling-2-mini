@@ -1,0 +1,2139 @@
+{
+  "source": "713",
+  "actions": 35001,
+  "lastDamage": [
+    {
+      "clock": 6964540,
+      "before": {
+        "depth": 80,
+        "hp": 310,
+        "maxHp": 310,
+        "potions": 361,
+        "activeTime": 24299.18000002058,
+        "position": [
+          33,
+          36
+        ],
+        "gameOver": false,
+        "pause": null,
+        "boss": {
+          "hp": 1744,
+          "atk": 341,
+          "x": 34,
+          "y": 36
+        },
+        "bossDistance": 1,
+        "bossVisible": true,
+        "nearby": [
+          {
+            "name": "Slime",
+            "hp": 235,
+            "atk": 64,
+            "x": 37,
+            "y": 36,
+            "nextAttackAt": 24209.880000020115,
+            "distance": 4,
+            "los": true
+          },
+          {
+            "name": "Bat",
+            "hp": 168,
+            "atk": 90,
+            "x": 36,
+            "y": 32,
+            "nextAttackAt": 24209.880000020115,
+            "distance": 4,
+            "los": false
+          },
+          {
+            "name": "Wasp",
+            "hp": 302,
+            "atk": 71,
+            "x": 38,
+            "y": 36,
+            "nextAttackAt": 24209.880000020115,
+            "distance": 5,
+            "los": true
+          },
+          {
+            "name": "Healer",
+            "hp": 504,
+            "atk": 53,
+            "x": 36,
+            "y": 34,
+            "nextAttackAt": 24299.76000002058,
+            "distance": 3,
+            "los": true
+          },
+          {
+            "name": "Mage",
+            "hp": 420,
+            "atk": 89,
+            "x": 39,
+            "y": 36,
+            "nextAttackAt": 24209.880000020115,
+            "distance": 6,
+            "los": true
+          },
+          {
+            "name": "Slime",
+            "hp": 234,
+            "atk": 64,
+            "x": 35,
+            "y": 36,
+            "nextAttackAt": 24209.880000020115,
+            "distance": 2,
+            "los": true
+          },
+          {
+            "name": "Healer",
+            "hp": 504,
+            "atk": 53,
+            "x": 36,
+            "y": 36,
+            "nextAttackAt": 24299.540000020577,
+            "distance": 3,
+            "los": true
+          },
+          {
+            "name": "Golem",
+            "hp": 1744,
+            "atk": 341,
+            "x": 34,
+            "y": 36,
+            "nextAttackAt": 24299.320000020576,
+            "distance": 1,
+            "los": true
+          }
+        ],
+        "messages": [
+          "You shoot Golem with your Bow.",
+          "Healer: “'Tis but a scratch.”",
+          "Healer casts a healing spell on Golem for 283 HP!",
+          "You shoot Golem with your Bow.",
+          "You shoot Golem with your Bow."
+        ]
+      },
+      "after": {
+        "depth": 80,
+        "hp": 8,
+        "maxHp": 310,
+        "potions": 361,
+        "activeTime": 24299.40000002058,
+        "position": [
+          33,
+          36
+        ],
+        "gameOver": false,
+        "pause": {
+          "kind": "health"
+        },
+        "boss": {
+          "hp": 1744,
+          "atk": 341,
+          "x": 34,
+          "y": 36
+        },
+        "bossDistance": 1,
+        "bossVisible": true,
+        "nearby": [
+          {
+            "name": "Slime",
+            "hp": 235,
+            "atk": 64,
+            "x": 37,
+            "y": 36,
+            "nextAttackAt": 24209.880000020115,
+            "distance": 4,
+            "los": true
+          },
+          {
+            "name": "Bat",
+            "hp": 168,
+            "atk": 90,
+            "x": 36,
+            "y": 32,
+            "nextAttackAt": 24209.880000020115,
+            "distance": 4,
+            "los": false
+          },
+          {
+            "name": "Wasp",
+            "hp": 302,
+            "atk": 71,
+            "x": 38,
+            "y": 36,
+            "nextAttackAt": 24209.880000020115,
+            "distance": 5,
+            "los": true
+          },
+          {
+            "name": "Healer",
+            "hp": 504,
+            "atk": 53,
+            "x": 36,
+            "y": 34,
+            "nextAttackAt": 24299.76000002058,
+            "distance": 3,
+            "los": true
+          },
+          {
+            "name": "Mage",
+            "hp": 420,
+            "atk": 89,
+            "x": 39,
+            "y": 36,
+            "nextAttackAt": 24209.880000020115,
+            "distance": 6,
+            "los": true
+          },
+          {
+            "name": "Slime",
+            "hp": 234,
+            "atk": 64,
+            "x": 35,
+            "y": 36,
+            "nextAttackAt": 24209.880000020115,
+            "distance": 2,
+            "los": true
+          },
+          {
+            "name": "Healer",
+            "hp": 504,
+            "atk": 53,
+            "x": 36,
+            "y": 36,
+            "nextAttackAt": 24299.540000020577,
+            "distance": 3,
+            "los": true
+          },
+          {
+            "name": "Golem",
+            "hp": 1744,
+            "atk": 341,
+            "x": 34,
+            "y": 36,
+            "nextAttackAt": 24300.20000002058,
+            "distance": 1,
+            "los": true
+          }
+        ],
+        "messages": [
+          "Healer: “'Tis but a scratch.”",
+          "Healer casts a healing spell on Golem for 283 HP!",
+          "You shoot Golem with your Bow.",
+          "You shoot Golem with your Bow.",
+          "Golem hits you for 302!"
+        ]
+      }
+    },
+    {
+      "clock": 6979280,
+      "before": {
+        "depth": 80,
+        "hp": 310,
+        "maxHp": 310,
+        "potions": 350,
+        "activeTime": 24310.80000002064,
+        "position": [
+          33,
+          36
+        ],
+        "gameOver": false,
+        "pause": null,
+        "boss": {
+          "hp": 1744,
+          "atk": 341,
+          "x": 34,
+          "y": 36
+        },
+        "bossDistance": 1,
+        "bossVisible": true,
+        "nearby": [
+          {
+            "name": "Slime",
+            "hp": 235,
+            "atk": 64,
+            "x": 37,
+            "y": 36,
+            "nextAttackAt": 24209.880000020115,
+            "distance": 4,
+            "los": true
+          },
+          {
+            "name": "Bat",
+            "hp": 168,
+            "atk": 90,
+            "x": 36,
+            "y": 32,
+            "nextAttackAt": 24209.880000020115,
+            "distance": 4,
+            "los": false
+          },
+          {
+            "name": "Wasp",
+            "hp": 302,
+            "atk": 71,
+            "x": 38,
+            "y": 36,
+            "nextAttackAt": 24209.880000020115,
+            "distance": 5,
+            "los": true
+          },
+          {
+            "name": "Healer",
+            "hp": 504,
+            "atk": 53,
+            "x": 36,
+            "y": 34,
+            "nextAttackAt": 24311.38000002064,
+            "distance": 3,
+            "los": true
+          },
+          {
+            "name": "Mage",
+            "hp": 420,
+            "atk": 89,
+            "x": 39,
+            "y": 36,
+            "nextAttackAt": 24209.880000020115,
+            "distance": 6,
+            "los": true
+          },
+          {
+            "name": "Slime",
+            "hp": 230,
+            "atk": 64,
+            "x": 35,
+            "y": 36,
+            "nextAttackAt": 24209.880000020115,
+            "distance": 2,
+            "los": true
+          },
+          {
+            "name": "Healer",
+            "hp": 504,
+            "atk": 53,
+            "x": 36,
+            "y": 36,
+            "nextAttackAt": 24311.160000020638,
+            "distance": 3,
+            "los": true
+          },
+          {
+            "name": "Golem",
+            "hp": 1744,
+            "atk": 341,
+            "x": 34,
+            "y": 36,
+            "nextAttackAt": 24310.940000020637,
+            "distance": 1,
+            "los": true
+          }
+        ],
+        "messages": [
+          "Healer casts a healing spell on Golem for 283 HP!",
+          "You shoot Golem with your Bow.",
+          "Healer casts a healing spell on Golem for 283 HP!",
+          "You shoot Golem with your Bow.",
+          "You shoot Golem with your Bow."
+        ]
+      },
+      "after": {
+        "depth": 80,
+        "hp": 8,
+        "maxHp": 310,
+        "potions": 350,
+        "activeTime": 24311.020000020642,
+        "position": [
+          33,
+          36
+        ],
+        "gameOver": false,
+        "pause": {
+          "kind": "health"
+        },
+        "boss": {
+          "hp": 1744,
+          "atk": 341,
+          "x": 34,
+          "y": 36
+        },
+        "bossDistance": 1,
+        "bossVisible": true,
+        "nearby": [
+          {
+            "name": "Slime",
+            "hp": 235,
+            "atk": 64,
+            "x": 37,
+            "y": 36,
+            "nextAttackAt": 24209.880000020115,
+            "distance": 4,
+            "los": true
+          },
+          {
+            "name": "Bat",
+            "hp": 168,
+            "atk": 90,
+            "x": 36,
+            "y": 32,
+            "nextAttackAt": 24209.880000020115,
+            "distance": 4,
+            "los": false
+          },
+          {
+            "name": "Wasp",
+            "hp": 302,
+            "atk": 71,
+            "x": 38,
+            "y": 36,
+            "nextAttackAt": 24209.880000020115,
+            "distance": 5,
+            "los": true
+          },
+          {
+            "name": "Healer",
+            "hp": 504,
+            "atk": 53,
+            "x": 36,
+            "y": 34,
+            "nextAttackAt": 24311.38000002064,
+            "distance": 3,
+            "los": true
+          },
+          {
+            "name": "Mage",
+            "hp": 420,
+            "atk": 89,
+            "x": 39,
+            "y": 36,
+            "nextAttackAt": 24209.880000020115,
+            "distance": 6,
+            "los": true
+          },
+          {
+            "name": "Slime",
+            "hp": 230,
+            "atk": 64,
+            "x": 35,
+            "y": 36,
+            "nextAttackAt": 24209.880000020115,
+            "distance": 2,
+            "los": true
+          },
+          {
+            "name": "Healer",
+            "hp": 504,
+            "atk": 53,
+            "x": 36,
+            "y": 36,
+            "nextAttackAt": 24311.160000020638,
+            "distance": 3,
+            "los": true
+          },
+          {
+            "name": "Golem",
+            "hp": 1744,
+            "atk": 341,
+            "x": 34,
+            "y": 36,
+            "nextAttackAt": 24311.82000002064,
+            "distance": 1,
+            "los": true
+          }
+        ],
+        "messages": [
+          "You shoot Golem with your Bow.",
+          "Healer casts a healing spell on Golem for 283 HP!",
+          "You shoot Golem with your Bow.",
+          "You shoot Golem with your Bow.",
+          "Golem hits you for 302!"
+        ]
+      }
+    },
+    {
+      "clock": 6981700,
+      "before": {
+        "depth": 80,
+        "hp": 310,
+        "maxHp": 310,
+        "potions": 347,
+        "activeTime": 24312.50000002065,
+        "position": [
+          33,
+          36
+        ],
+        "gameOver": false,
+        "pause": null,
+        "boss": {
+          "hp": 1744,
+          "atk": 341,
+          "x": 34,
+          "y": 36
+        },
+        "bossDistance": 1,
+        "bossVisible": true,
+        "nearby": [
+          {
+            "name": "Slime",
+            "hp": 235,
+            "atk": 64,
+            "x": 37,
+            "y": 36,
+            "nextAttackAt": 24209.880000020115,
+            "distance": 4,
+            "los": true
+          },
+          {
+            "name": "Bat",
+            "hp": 168,
+            "atk": 90,
+            "x": 36,
+            "y": 33,
+            "nextAttackAt": 24209.880000020115,
+            "distance": 3,
+            "los": false
+          },
+          {
+            "name": "Wasp",
+            "hp": 302,
+            "atk": 71,
+            "x": 38,
+            "y": 36,
+            "nextAttackAt": 24209.880000020115,
+            "distance": 5,
+            "los": true
+          },
+          {
+            "name": "Healer",
+            "hp": 504,
+            "atk": 53,
+            "x": 36,
+            "y": 34,
+            "nextAttackAt": 24313.080000020647,
+            "distance": 3,
+            "los": true
+          },
+          {
+            "name": "Mage",
+            "hp": 420,
+            "atk": 89,
+            "x": 39,
+            "y": 36,
+            "nextAttackAt": 24209.880000020115,
+            "distance": 6,
+            "los": true
+          },
+          {
+            "name": "Slime",
+            "hp": 230,
+            "atk": 64,
+            "x": 35,
+            "y": 36,
+            "nextAttackAt": 24209.880000020115,
+            "distance": 2,
+            "los": true
+          },
+          {
+            "name": "Healer",
+            "hp": 504,
+            "atk": 53,
+            "x": 36,
+            "y": 36,
+            "nextAttackAt": 24312.860000020646,
+            "distance": 3,
+            "los": true
+          },
+          {
+            "name": "Golem",
+            "hp": 1744,
+            "atk": 341,
+            "x": 34,
+            "y": 36,
+            "nextAttackAt": 24312.640000020645,
+            "distance": 1,
+            "los": true
+          }
+        ],
+        "messages": [
+          "Healer casts a healing spell on Golem for 283 HP!",
+          "You shoot Golem with your Bow.",
+          "Healer casts a healing spell on Golem for 283 HP!",
+          "You shoot Golem with your Bow.",
+          "You shoot Golem with your Bow."
+        ]
+      },
+      "after": {
+        "depth": 80,
+        "hp": 8,
+        "maxHp": 310,
+        "potions": 347,
+        "activeTime": 24312.72000002065,
+        "position": [
+          33,
+          36
+        ],
+        "gameOver": false,
+        "pause": {
+          "kind": "health"
+        },
+        "boss": {
+          "hp": 1744,
+          "atk": 341,
+          "x": 34,
+          "y": 36
+        },
+        "bossDistance": 1,
+        "bossVisible": true,
+        "nearby": [
+          {
+            "name": "Slime",
+            "hp": 235,
+            "atk": 64,
+            "x": 37,
+            "y": 36,
+            "nextAttackAt": 24209.880000020115,
+            "distance": 4,
+            "los": true
+          },
+          {
+            "name": "Bat",
+            "hp": 168,
+            "atk": 90,
+            "x": 36,
+            "y": 33,
+            "nextAttackAt": 24209.880000020115,
+            "distance": 3,
+            "los": false
+          },
+          {
+            "name": "Wasp",
+            "hp": 302,
+            "atk": 71,
+            "x": 38,
+            "y": 36,
+            "nextAttackAt": 24209.880000020115,
+            "distance": 5,
+            "los": true
+          },
+          {
+            "name": "Healer",
+            "hp": 504,
+            "atk": 53,
+            "x": 36,
+            "y": 34,
+            "nextAttackAt": 24313.080000020647,
+            "distance": 3,
+            "los": true
+          },
+          {
+            "name": "Mage",
+            "hp": 420,
+            "atk": 89,
+            "x": 39,
+            "y": 36,
+            "nextAttackAt": 24209.880000020115,
+            "distance": 6,
+            "los": true
+          },
+          {
+            "name": "Slime",
+            "hp": 230,
+            "atk": 64,
+            "x": 35,
+            "y": 36,
+            "nextAttackAt": 24209.880000020115,
+            "distance": 2,
+            "los": true
+          },
+          {
+            "name": "Healer",
+            "hp": 504,
+            "atk": 53,
+            "x": 36,
+            "y": 36,
+            "nextAttackAt": 24312.860000020646,
+            "distance": 3,
+            "los": true
+          },
+          {
+            "name": "Golem",
+            "hp": 1744,
+            "atk": 341,
+            "x": 34,
+            "y": 36,
+            "nextAttackAt": 24313.52000002065,
+            "distance": 1,
+            "los": true
+          }
+        ],
+        "messages": [
+          "You shoot Golem with your Bow.",
+          "Healer casts a healing spell on Golem for 283 HP!",
+          "You shoot Golem with your Bow.",
+          "You shoot Golem with your Bow.",
+          "Golem hits you for 302!"
+        ]
+      }
+    },
+    {
+      "clock": 6983460,
+      "before": {
+        "depth": 80,
+        "hp": 310,
+        "maxHp": 310,
+        "potions": 343,
+        "activeTime": 24313.360000020653,
+        "position": [
+          33,
+          36
+        ],
+        "gameOver": false,
+        "pause": null,
+        "boss": {
+          "hp": 1744,
+          "atk": 341,
+          "x": 34,
+          "y": 36
+        },
+        "bossDistance": 1,
+        "bossVisible": true,
+        "nearby": [
+          {
+            "name": "Slime",
+            "hp": 235,
+            "atk": 64,
+            "x": 37,
+            "y": 36,
+            "nextAttackAt": 24209.880000020115,
+            "distance": 4,
+            "los": true
+          },
+          {
+            "name": "Bat",
+            "hp": 168,
+            "atk": 90,
+            "x": 36,
+            "y": 33,
+            "nextAttackAt": 24209.880000020115,
+            "distance": 3,
+            "los": false
+          },
+          {
+            "name": "Wasp",
+            "hp": 302,
+            "atk": 71,
+            "x": 38,
+            "y": 36,
+            "nextAttackAt": 24209.880000020115,
+            "distance": 5,
+            "los": true
+          },
+          {
+            "name": "Healer",
+            "hp": 504,
+            "atk": 53,
+            "x": 36,
+            "y": 34,
+            "nextAttackAt": 24313.94000002065,
+            "distance": 3,
+            "los": true
+          },
+          {
+            "name": "Mage",
+            "hp": 420,
+            "atk": 89,
+            "x": 39,
+            "y": 36,
+            "nextAttackAt": 24209.880000020115,
+            "distance": 6,
+            "los": true
+          },
+          {
+            "name": "Slime",
+            "hp": 229,
+            "atk": 64,
+            "x": 35,
+            "y": 36,
+            "nextAttackAt": 24209.880000020115,
+            "distance": 2,
+            "los": true
+          },
+          {
+            "name": "Healer",
+            "hp": 504,
+            "atk": 53,
+            "x": 36,
+            "y": 36,
+            "nextAttackAt": 24313.72000002065,
+            "distance": 3,
+            "los": true
+          },
+          {
+            "name": "Golem",
+            "hp": 1744,
+            "atk": 341,
+            "x": 34,
+            "y": 36,
+            "nextAttackAt": 24313.52000002065,
+            "distance": 1,
+            "los": true
+          }
+        ],
+        "messages": [
+          "You shoot Golem with your Bow.",
+          "You shoot Golem with your Bow.",
+          "Healer casts a healing spell on Golem for 283 HP!",
+          "You shoot Golem with your Bow.",
+          "You shoot Golem with your Bow."
+        ]
+      },
+      "after": {
+        "depth": 80,
+        "hp": 8,
+        "maxHp": 310,
+        "potions": 343,
+        "activeTime": 24313.580000020655,
+        "position": [
+          33,
+          36
+        ],
+        "gameOver": false,
+        "pause": {
+          "kind": "health"
+        },
+        "boss": {
+          "hp": 1744,
+          "atk": 341,
+          "x": 34,
+          "y": 36
+        },
+        "bossDistance": 1,
+        "bossVisible": true,
+        "nearby": [
+          {
+            "name": "Slime",
+            "hp": 235,
+            "atk": 64,
+            "x": 37,
+            "y": 36,
+            "nextAttackAt": 24209.880000020115,
+            "distance": 4,
+            "los": true
+          },
+          {
+            "name": "Bat",
+            "hp": 168,
+            "atk": 90,
+            "x": 36,
+            "y": 33,
+            "nextAttackAt": 24209.880000020115,
+            "distance": 3,
+            "los": false
+          },
+          {
+            "name": "Wasp",
+            "hp": 302,
+            "atk": 71,
+            "x": 38,
+            "y": 36,
+            "nextAttackAt": 24209.880000020115,
+            "distance": 5,
+            "los": true
+          },
+          {
+            "name": "Healer",
+            "hp": 504,
+            "atk": 53,
+            "x": 36,
+            "y": 34,
+            "nextAttackAt": 24313.94000002065,
+            "distance": 3,
+            "los": true
+          },
+          {
+            "name": "Mage",
+            "hp": 420,
+            "atk": 89,
+            "x": 39,
+            "y": 36,
+            "nextAttackAt": 24209.880000020115,
+            "distance": 6,
+            "los": true
+          },
+          {
+            "name": "Slime",
+            "hp": 229,
+            "atk": 64,
+            "x": 35,
+            "y": 36,
+            "nextAttackAt": 24209.880000020115,
+            "distance": 2,
+            "los": true
+          },
+          {
+            "name": "Healer",
+            "hp": 504,
+            "atk": 53,
+            "x": 36,
+            "y": 36,
+            "nextAttackAt": 24313.72000002065,
+            "distance": 3,
+            "los": true
+          },
+          {
+            "name": "Golem",
+            "hp": 1744,
+            "atk": 341,
+            "x": 34,
+            "y": 36,
+            "nextAttackAt": 24314.380000020654,
+            "distance": 1,
+            "los": true
+          }
+        ],
+        "messages": [
+          "You shoot Golem with your Bow.",
+          "Healer casts a healing spell on Golem for 283 HP!",
+          "You shoot Golem with your Bow.",
+          "You shoot Golem with your Bow.",
+          "Golem hits you for 302!"
+        ]
+      }
+    },
+    {
+      "clock": 6985000,
+      "before": {
+        "depth": 80,
+        "hp": 310,
+        "maxHp": 310,
+        "potions": 340,
+        "activeTime": 24314.160000020656,
+        "position": [
+          33,
+          36
+        ],
+        "gameOver": false,
+        "pause": null,
+        "boss": {
+          "hp": 1744,
+          "atk": 341,
+          "x": 34,
+          "y": 36
+        },
+        "bossDistance": 1,
+        "bossVisible": true,
+        "nearby": [
+          {
+            "name": "Slime",
+            "hp": 235,
+            "atk": 64,
+            "x": 37,
+            "y": 36,
+            "nextAttackAt": 24209.880000020115,
+            "distance": 4,
+            "los": true
+          },
+          {
+            "name": "Bat",
+            "hp": 168,
+            "atk": 90,
+            "x": 36,
+            "y": 33,
+            "nextAttackAt": 24209.880000020115,
+            "distance": 3,
+            "los": false
+          },
+          {
+            "name": "Wasp",
+            "hp": 302,
+            "atk": 71,
+            "x": 38,
+            "y": 36,
+            "nextAttackAt": 24209.880000020115,
+            "distance": 5,
+            "los": true
+          },
+          {
+            "name": "Healer",
+            "hp": 504,
+            "atk": 53,
+            "x": 36,
+            "y": 34,
+            "nextAttackAt": 24314.740000020654,
+            "distance": 3,
+            "los": true
+          },
+          {
+            "name": "Mage",
+            "hp": 420,
+            "atk": 89,
+            "x": 39,
+            "y": 36,
+            "nextAttackAt": 24209.880000020115,
+            "distance": 6,
+            "los": true
+          },
+          {
+            "name": "Slime",
+            "hp": 229,
+            "atk": 64,
+            "x": 35,
+            "y": 36,
+            "nextAttackAt": 24209.880000020115,
+            "distance": 2,
+            "los": true
+          },
+          {
+            "name": "Healer",
+            "hp": 504,
+            "atk": 53,
+            "x": 36,
+            "y": 36,
+            "nextAttackAt": 24314.520000020653,
+            "distance": 3,
+            "los": true
+          },
+          {
+            "name": "Golem",
+            "hp": 1744,
+            "atk": 341,
+            "x": 34,
+            "y": 36,
+            "nextAttackAt": 24314.380000020654,
+            "distance": 1,
+            "los": true
+          }
+        ],
+        "messages": [
+          "You shoot Golem with your Bow.",
+          "Healer casts a healing spell on Golem for 283 HP!",
+          "You shoot Golem with your Bow.",
+          "Golem: “None shall pass!”",
+          "You shoot Golem with your Bow."
+        ]
+      },
+      "after": {
+        "depth": 80,
+        "hp": 8,
+        "maxHp": 310,
+        "potions": 340,
+        "activeTime": 24314.380000020657,
+        "position": [
+          33,
+          36
+        ],
+        "gameOver": false,
+        "pause": {
+          "kind": "health"
+        },
+        "boss": {
+          "hp": 1744,
+          "atk": 341,
+          "x": 34,
+          "y": 36
+        },
+        "bossDistance": 1,
+        "bossVisible": true,
+        "nearby": [
+          {
+            "name": "Slime",
+            "hp": 235,
+            "atk": 64,
+            "x": 37,
+            "y": 36,
+            "nextAttackAt": 24209.880000020115,
+            "distance": 4,
+            "los": true
+          },
+          {
+            "name": "Bat",
+            "hp": 168,
+            "atk": 90,
+            "x": 36,
+            "y": 33,
+            "nextAttackAt": 24209.880000020115,
+            "distance": 3,
+            "los": false
+          },
+          {
+            "name": "Wasp",
+            "hp": 302,
+            "atk": 71,
+            "x": 38,
+            "y": 36,
+            "nextAttackAt": 24209.880000020115,
+            "distance": 5,
+            "los": true
+          },
+          {
+            "name": "Healer",
+            "hp": 504,
+            "atk": 53,
+            "x": 36,
+            "y": 34,
+            "nextAttackAt": 24314.740000020654,
+            "distance": 3,
+            "los": true
+          },
+          {
+            "name": "Mage",
+            "hp": 420,
+            "atk": 89,
+            "x": 39,
+            "y": 36,
+            "nextAttackAt": 24209.880000020115,
+            "distance": 6,
+            "los": true
+          },
+          {
+            "name": "Slime",
+            "hp": 229,
+            "atk": 64,
+            "x": 35,
+            "y": 36,
+            "nextAttackAt": 24209.880000020115,
+            "distance": 2,
+            "los": true
+          },
+          {
+            "name": "Healer",
+            "hp": 504,
+            "atk": 53,
+            "x": 36,
+            "y": 36,
+            "nextAttackAt": 24314.520000020653,
+            "distance": 3,
+            "los": true
+          },
+          {
+            "name": "Golem",
+            "hp": 1744,
+            "atk": 341,
+            "x": 34,
+            "y": 36,
+            "nextAttackAt": 24315.180000020657,
+            "distance": 1,
+            "los": true
+          }
+        ],
+        "messages": [
+          "Healer casts a healing spell on Golem for 283 HP!",
+          "You shoot Golem with your Bow.",
+          "Golem: “None shall pass!”",
+          "You shoot Golem with your Bow.",
+          "Golem hits you for 302!"
+        ]
+      }
+    },
+    {
+      "clock": 6989840,
+      "before": {
+        "depth": 80,
+        "hp": 310,
+        "maxHp": 310,
+        "potions": 335,
+        "activeTime": 24317.680000020675,
+        "position": [
+          33,
+          36
+        ],
+        "gameOver": false,
+        "pause": null,
+        "boss": {
+          "hp": 1673,
+          "atk": 341,
+          "x": 34,
+          "y": 36
+        },
+        "bossDistance": 1,
+        "bossVisible": true,
+        "nearby": [
+          {
+            "name": "Slime",
+            "hp": 235,
+            "atk": 64,
+            "x": 37,
+            "y": 36,
+            "nextAttackAt": 24209.880000020115,
+            "distance": 4,
+            "los": true
+          },
+          {
+            "name": "Bat",
+            "hp": 168,
+            "atk": 90,
+            "x": 36,
+            "y": 33,
+            "nextAttackAt": 24209.880000020115,
+            "distance": 3,
+            "los": false
+          },
+          {
+            "name": "Wasp",
+            "hp": 302,
+            "atk": 71,
+            "x": 38,
+            "y": 36,
+            "nextAttackAt": 24209.880000020115,
+            "distance": 5,
+            "los": true
+          },
+          {
+            "name": "Healer",
+            "hp": 504,
+            "atk": 53,
+            "x": 36,
+            "y": 34,
+            "nextAttackAt": 24318.260000020673,
+            "distance": 3,
+            "los": true
+          },
+          {
+            "name": "Mage",
+            "hp": 420,
+            "atk": 89,
+            "x": 39,
+            "y": 36,
+            "nextAttackAt": 24209.880000020115,
+            "distance": 6,
+            "los": true
+          },
+          {
+            "name": "Slime",
+            "hp": 228,
+            "atk": 64,
+            "x": 35,
+            "y": 36,
+            "nextAttackAt": 24209.880000020115,
+            "distance": 2,
+            "los": true
+          },
+          {
+            "name": "Healer",
+            "hp": 504,
+            "atk": 53,
+            "x": 36,
+            "y": 36,
+            "nextAttackAt": 24318.040000020672,
+            "distance": 3,
+            "los": true
+          },
+          {
+            "name": "Golem",
+            "hp": 1673,
+            "atk": 341,
+            "x": 34,
+            "y": 36,
+            "nextAttackAt": 24317.86000002067,
+            "distance": 1,
+            "los": true
+          }
+        ],
+        "messages": [
+          "You shoot Golem with your Bow.",
+          "Healer casts a healing spell on Golem for 283 HP!",
+          "You shoot Golem with your Bow.",
+          "You shoot Golem with your Bow.",
+          "You shoot Golem with your Bow."
+        ]
+      },
+      "after": {
+        "depth": 80,
+        "hp": 8,
+        "maxHp": 310,
+        "potions": 335,
+        "activeTime": 24317.900000020676,
+        "position": [
+          33,
+          36
+        ],
+        "gameOver": false,
+        "pause": {
+          "kind": "health"
+        },
+        "boss": {
+          "hp": 1673,
+          "atk": 341,
+          "x": 34,
+          "y": 36
+        },
+        "bossDistance": 1,
+        "bossVisible": true,
+        "nearby": [
+          {
+            "name": "Slime",
+            "hp": 235,
+            "atk": 64,
+            "x": 37,
+            "y": 36,
+            "nextAttackAt": 24209.880000020115,
+            "distance": 4,
+            "los": true
+          },
+          {
+            "name": "Bat",
+            "hp": 168,
+            "atk": 90,
+            "x": 36,
+            "y": 33,
+            "nextAttackAt": 24209.880000020115,
+            "distance": 3,
+            "los": false
+          },
+          {
+            "name": "Wasp",
+            "hp": 302,
+            "atk": 71,
+            "x": 38,
+            "y": 36,
+            "nextAttackAt": 24209.880000020115,
+            "distance": 5,
+            "los": true
+          },
+          {
+            "name": "Healer",
+            "hp": 504,
+            "atk": 53,
+            "x": 36,
+            "y": 34,
+            "nextAttackAt": 24318.260000020673,
+            "distance": 3,
+            "los": true
+          },
+          {
+            "name": "Mage",
+            "hp": 420,
+            "atk": 89,
+            "x": 39,
+            "y": 36,
+            "nextAttackAt": 24209.880000020115,
+            "distance": 6,
+            "los": true
+          },
+          {
+            "name": "Slime",
+            "hp": 228,
+            "atk": 64,
+            "x": 35,
+            "y": 36,
+            "nextAttackAt": 24209.880000020115,
+            "distance": 2,
+            "los": true
+          },
+          {
+            "name": "Healer",
+            "hp": 504,
+            "atk": 53,
+            "x": 36,
+            "y": 36,
+            "nextAttackAt": 24318.040000020672,
+            "distance": 3,
+            "los": true
+          },
+          {
+            "name": "Golem",
+            "hp": 1673,
+            "atk": 341,
+            "x": 34,
+            "y": 36,
+            "nextAttackAt": 24318.700000020675,
+            "distance": 1,
+            "los": true
+          }
+        ],
+        "messages": [
+          "Healer casts a healing spell on Golem for 283 HP!",
+          "You shoot Golem with your Bow.",
+          "You shoot Golem with your Bow.",
+          "You shoot Golem with your Bow.",
+          "Golem hits you for 302!"
+        ]
+      }
+    },
+    {
+      "clock": 6996880,
+      "before": {
+        "depth": 80,
+        "hp": 310,
+        "maxHp": 310,
+        "potions": 326,
+        "activeTime": 24322.3200000207,
+        "position": [
+          33,
+          36
+        ],
+        "gameOver": false,
+        "pause": null,
+        "boss": {
+          "hp": 1744,
+          "atk": 341,
+          "x": 34,
+          "y": 36
+        },
+        "bossDistance": 1,
+        "bossVisible": true,
+        "nearby": [
+          {
+            "name": "Slime",
+            "hp": 235,
+            "atk": 64,
+            "x": 37,
+            "y": 36,
+            "nextAttackAt": 24209.880000020115,
+            "distance": 4,
+            "los": true
+          },
+          {
+            "name": "Bat",
+            "hp": 168,
+            "atk": 90,
+            "x": 36,
+            "y": 33,
+            "nextAttackAt": 24209.880000020115,
+            "distance": 3,
+            "los": false
+          },
+          {
+            "name": "Wasp",
+            "hp": 302,
+            "atk": 71,
+            "x": 38,
+            "y": 36,
+            "nextAttackAt": 24209.880000020115,
+            "distance": 5,
+            "los": true
+          },
+          {
+            "name": "Healer",
+            "hp": 504,
+            "atk": 53,
+            "x": 36,
+            "y": 34,
+            "nextAttackAt": 24322.900000020698,
+            "distance": 3,
+            "los": true
+          },
+          {
+            "name": "Mage",
+            "hp": 420,
+            "atk": 89,
+            "x": 39,
+            "y": 36,
+            "nextAttackAt": 24209.880000020115,
+            "distance": 6,
+            "los": true
+          },
+          {
+            "name": "Slime",
+            "hp": 227,
+            "atk": 64,
+            "x": 35,
+            "y": 36,
+            "nextAttackAt": 24209.880000020115,
+            "distance": 2,
+            "los": true
+          },
+          {
+            "name": "Healer",
+            "hp": 504,
+            "atk": 53,
+            "x": 36,
+            "y": 36,
+            "nextAttackAt": 24322.680000020697,
+            "distance": 3,
+            "los": true
+          },
+          {
+            "name": "Golem",
+            "hp": 1744,
+            "atk": 341,
+            "x": 34,
+            "y": 36,
+            "nextAttackAt": 24322.460000020696,
+            "distance": 1,
+            "los": true
+          }
+        ],
+        "messages": [
+          "Healer casts a healing spell on Golem for 283 HP!",
+          "You shoot Golem with your Bow.",
+          "Healer casts a healing spell on Golem for 283 HP!",
+          "You shoot Golem with your Bow.",
+          "You shoot Golem with your Bow."
+        ]
+      },
+      "after": {
+        "depth": 80,
+        "hp": 8,
+        "maxHp": 310,
+        "potions": 326,
+        "activeTime": 24322.5400000207,
+        "position": [
+          33,
+          36
+        ],
+        "gameOver": false,
+        "pause": {
+          "kind": "health"
+        },
+        "boss": {
+          "hp": 1744,
+          "atk": 341,
+          "x": 34,
+          "y": 36
+        },
+        "bossDistance": 1,
+        "bossVisible": true,
+        "nearby": [
+          {
+            "name": "Slime",
+            "hp": 235,
+            "atk": 64,
+            "x": 37,
+            "y": 36,
+            "nextAttackAt": 24209.880000020115,
+            "distance": 4,
+            "los": true
+          },
+          {
+            "name": "Bat",
+            "hp": 168,
+            "atk": 90,
+            "x": 37,
+            "y": 32,
+            "nextAttackAt": 24209.880000020115,
+            "distance": 4,
+            "los": false
+          },
+          {
+            "name": "Wasp",
+            "hp": 302,
+            "atk": 71,
+            "x": 38,
+            "y": 36,
+            "nextAttackAt": 24209.880000020115,
+            "distance": 5,
+            "los": true
+          },
+          {
+            "name": "Healer",
+            "hp": 504,
+            "atk": 53,
+            "x": 36,
+            "y": 34,
+            "nextAttackAt": 24322.900000020698,
+            "distance": 3,
+            "los": true
+          },
+          {
+            "name": "Mage",
+            "hp": 420,
+            "atk": 89,
+            "x": 39,
+            "y": 36,
+            "nextAttackAt": 24209.880000020115,
+            "distance": 6,
+            "los": true
+          },
+          {
+            "name": "Slime",
+            "hp": 226,
+            "atk": 64,
+            "x": 35,
+            "y": 36,
+            "nextAttackAt": 24209.880000020115,
+            "distance": 2,
+            "los": true
+          },
+          {
+            "name": "Healer",
+            "hp": 504,
+            "atk": 53,
+            "x": 36,
+            "y": 36,
+            "nextAttackAt": 24322.680000020697,
+            "distance": 3,
+            "los": true
+          },
+          {
+            "name": "Golem",
+            "hp": 1744,
+            "atk": 341,
+            "x": 34,
+            "y": 36,
+            "nextAttackAt": 24323.3400000207,
+            "distance": 1,
+            "los": true
+          }
+        ],
+        "messages": [
+          "You shoot Golem with your Bow.",
+          "Healer casts a healing spell on Golem for 283 HP!",
+          "You shoot Golem with your Bow.",
+          "You shoot Golem with your Bow.",
+          "Golem hits you for 302!"
+        ]
+      }
+    },
+    {
+      "clock": 7000180,
+      "before": {
+        "depth": 80,
+        "hp": 259,
+        "maxHp": 310,
+        "potions": 323,
+        "activeTime": 24324.900000020712,
+        "position": [
+          33,
+          36
+        ],
+        "gameOver": false,
+        "pause": null,
+        "boss": {
+          "hp": 1815,
+          "atk": 341,
+          "x": 34,
+          "y": 36
+        },
+        "bossDistance": 1,
+        "bossVisible": true,
+        "nearby": [
+          {
+            "name": "Slime",
+            "hp": 235,
+            "atk": 64,
+            "x": 37,
+            "y": 36,
+            "nextAttackAt": 24209.880000020115,
+            "distance": 4,
+            "los": true
+          },
+          {
+            "name": "Bat",
+            "hp": 113,
+            "atk": 90,
+            "x": 34,
+            "y": 35,
+            "nextAttackAt": 24325.70000002071,
+            "distance": 1,
+            "los": true
+          },
+          {
+            "name": "Wasp",
+            "hp": 302,
+            "atk": 71,
+            "x": 38,
+            "y": 36,
+            "nextAttackAt": 24209.880000020115,
+            "distance": 5,
+            "los": true
+          },
+          {
+            "name": "Healer",
+            "hp": 504,
+            "atk": 53,
+            "x": 36,
+            "y": 34,
+            "nextAttackAt": 24325.48000002071,
+            "distance": 3,
+            "los": true
+          },
+          {
+            "name": "Mage",
+            "hp": 420,
+            "atk": 89,
+            "x": 40,
+            "y": 36,
+            "nextAttackAt": 24209.880000020115,
+            "distance": 7,
+            "los": true
+          },
+          {
+            "name": "Slime",
+            "hp": 235,
+            "atk": 64,
+            "x": 35,
+            "y": 36,
+            "nextAttackAt": 24209.880000020115,
+            "distance": 2,
+            "los": true
+          },
+          {
+            "name": "Healer",
+            "hp": 504,
+            "atk": 53,
+            "x": 36,
+            "y": 36,
+            "nextAttackAt": 24325.26000002071,
+            "distance": 3,
+            "los": true
+          },
+          {
+            "name": "Golem",
+            "hp": 1815,
+            "atk": 341,
+            "x": 34,
+            "y": 36,
+            "nextAttackAt": 24325.04000002071,
+            "distance": 1,
+            "los": true
+          }
+        ],
+        "messages": [
+          "You shoot Golem with your Bow.",
+          "Healer casts a healing spell on Golem for 283 HP!",
+          "You shoot Golem with your Bow.",
+          "Bat hits you for 51!",
+          "You shoot Bat with your Bow."
+        ]
+      },
+      "after": {
+        "depth": 80,
+        "hp": 0,
+        "maxHp": 310,
+        "potions": 323,
+        "activeTime": 24325.120000020714,
+        "position": [
+          33,
+          36
+        ],
+        "gameOver": true,
+        "pause": null,
+        "boss": {
+          "hp": 1815,
+          "atk": 341,
+          "x": 34,
+          "y": 36
+        },
+        "bossDistance": 1,
+        "bossVisible": true,
+        "nearby": [
+          {
+            "name": "Slime",
+            "hp": 235,
+            "atk": 64,
+            "x": 37,
+            "y": 36,
+            "nextAttackAt": 24209.880000020115,
+            "distance": 4,
+            "los": true
+          },
+          {
+            "name": "Bat",
+            "hp": 113,
+            "atk": 90,
+            "x": 34,
+            "y": 35,
+            "nextAttackAt": 24325.70000002071,
+            "distance": 1,
+            "los": true
+          },
+          {
+            "name": "Wasp",
+            "hp": 302,
+            "atk": 71,
+            "x": 39,
+            "y": 36,
+            "nextAttackAt": 24209.880000020115,
+            "distance": 6,
+            "los": true
+          },
+          {
+            "name": "Healer",
+            "hp": 504,
+            "atk": 53,
+            "x": 36,
+            "y": 34,
+            "nextAttackAt": 24325.48000002071,
+            "distance": 3,
+            "los": true
+          },
+          {
+            "name": "Mage",
+            "hp": 420,
+            "atk": 89,
+            "x": 40,
+            "y": 36,
+            "nextAttackAt": 24209.880000020115,
+            "distance": 7,
+            "los": true
+          },
+          {
+            "name": "Slime",
+            "hp": 235,
+            "atk": 64,
+            "x": 35,
+            "y": 36,
+            "nextAttackAt": 24209.880000020115,
+            "distance": 2,
+            "los": true
+          },
+          {
+            "name": "Healer",
+            "hp": 504,
+            "atk": 53,
+            "x": 36,
+            "y": 36,
+            "nextAttackAt": 24325.26000002071,
+            "distance": 3,
+            "los": true
+          },
+          {
+            "name": "Golem",
+            "hp": 1815,
+            "atk": 341,
+            "x": 34,
+            "y": 36,
+            "nextAttackAt": 24325.920000020713,
+            "distance": 1,
+            "los": true
+          }
+        ],
+        "messages": [
+          "Healer casts a healing spell on Golem for 283 HP!",
+          "You shoot Golem with your Bow.",
+          "Bat hits you for 51!",
+          "You shoot Bat with your Bow.",
+          "Golem hits you for 302!"
+        ]
+      }
+    }
+  ],
+  "fatal": {
+    "clock": 7000180,
+    "before": {
+      "depth": 80,
+      "hp": 259,
+      "maxHp": 310,
+      "potions": 323,
+      "activeTime": 24324.900000020712,
+      "position": [
+        33,
+        36
+      ],
+      "gameOver": false,
+      "pause": null,
+      "boss": {
+        "hp": 1815,
+        "atk": 341,
+        "x": 34,
+        "y": 36
+      },
+      "bossDistance": 1,
+      "bossVisible": true,
+      "nearby": [
+        {
+          "name": "Slime",
+          "hp": 235,
+          "atk": 64,
+          "x": 37,
+          "y": 36,
+          "nextAttackAt": 24209.880000020115,
+          "distance": 4,
+          "los": true
+        },
+        {
+          "name": "Bat",
+          "hp": 113,
+          "atk": 90,
+          "x": 34,
+          "y": 35,
+          "nextAttackAt": 24325.70000002071,
+          "distance": 1,
+          "los": true
+        },
+        {
+          "name": "Wasp",
+          "hp": 302,
+          "atk": 71,
+          "x": 38,
+          "y": 36,
+          "nextAttackAt": 24209.880000020115,
+          "distance": 5,
+          "los": true
+        },
+        {
+          "name": "Healer",
+          "hp": 504,
+          "atk": 53,
+          "x": 36,
+          "y": 34,
+          "nextAttackAt": 24325.48000002071,
+          "distance": 3,
+          "los": true
+        },
+        {
+          "name": "Mage",
+          "hp": 420,
+          "atk": 89,
+          "x": 40,
+          "y": 36,
+          "nextAttackAt": 24209.880000020115,
+          "distance": 7,
+          "los": true
+        },
+        {
+          "name": "Slime",
+          "hp": 235,
+          "atk": 64,
+          "x": 35,
+          "y": 36,
+          "nextAttackAt": 24209.880000020115,
+          "distance": 2,
+          "los": true
+        },
+        {
+          "name": "Healer",
+          "hp": 504,
+          "atk": 53,
+          "x": 36,
+          "y": 36,
+          "nextAttackAt": 24325.26000002071,
+          "distance": 3,
+          "los": true
+        },
+        {
+          "name": "Golem",
+          "hp": 1815,
+          "atk": 341,
+          "x": 34,
+          "y": 36,
+          "nextAttackAt": 24325.04000002071,
+          "distance": 1,
+          "los": true
+        }
+      ],
+      "messages": [
+        "You shoot Golem with your Bow.",
+        "Healer casts a healing spell on Golem for 283 HP!",
+        "You shoot Golem with your Bow.",
+        "Bat hits you for 51!",
+        "You shoot Bat with your Bow."
+      ]
+    },
+    "after": {
+      "depth": 80,
+      "hp": 0,
+      "maxHp": 310,
+      "potions": 323,
+      "activeTime": 24325.120000020714,
+      "position": [
+        33,
+        36
+      ],
+      "gameOver": true,
+      "pause": null,
+      "boss": {
+        "hp": 1815,
+        "atk": 341,
+        "x": 34,
+        "y": 36
+      },
+      "bossDistance": 1,
+      "bossVisible": true,
+      "nearby": [
+        {
+          "name": "Slime",
+          "hp": 235,
+          "atk": 64,
+          "x": 37,
+          "y": 36,
+          "nextAttackAt": 24209.880000020115,
+          "distance": 4,
+          "los": true
+        },
+        {
+          "name": "Bat",
+          "hp": 113,
+          "atk": 90,
+          "x": 34,
+          "y": 35,
+          "nextAttackAt": 24325.70000002071,
+          "distance": 1,
+          "los": true
+        },
+        {
+          "name": "Wasp",
+          "hp": 302,
+          "atk": 71,
+          "x": 39,
+          "y": 36,
+          "nextAttackAt": 24209.880000020115,
+          "distance": 6,
+          "los": true
+        },
+        {
+          "name": "Healer",
+          "hp": 504,
+          "atk": 53,
+          "x": 36,
+          "y": 34,
+          "nextAttackAt": 24325.48000002071,
+          "distance": 3,
+          "los": true
+        },
+        {
+          "name": "Mage",
+          "hp": 420,
+          "atk": 89,
+          "x": 40,
+          "y": 36,
+          "nextAttackAt": 24209.880000020115,
+          "distance": 7,
+          "los": true
+        },
+        {
+          "name": "Slime",
+          "hp": 235,
+          "atk": 64,
+          "x": 35,
+          "y": 36,
+          "nextAttackAt": 24209.880000020115,
+          "distance": 2,
+          "los": true
+        },
+        {
+          "name": "Healer",
+          "hp": 504,
+          "atk": 53,
+          "x": 36,
+          "y": 36,
+          "nextAttackAt": 24325.26000002071,
+          "distance": 3,
+          "los": true
+        },
+        {
+          "name": "Golem",
+          "hp": 1815,
+          "atk": 341,
+          "x": 34,
+          "y": 36,
+          "nextAttackAt": 24325.920000020713,
+          "distance": 1,
+          "los": true
+        }
+      ],
+      "messages": [
+        "Healer casts a healing spell on Golem for 283 HP!",
+        "You shoot Golem with your Bow.",
+        "Bat hits you for 51!",
+        "You shoot Bat with your Bow.",
+        "Golem hits you for 302!"
+      ]
+    }
+  },
+  "final": {
+    "depth": 80,
+    "hp": 0,
+    "maxHp": 310,
+    "potions": 323,
+    "activeTime": 24325.120000020714,
+    "position": [
+      33,
+      36
+    ],
+    "gameOver": true,
+    "pause": null,
+    "boss": {
+      "hp": 1815,
+      "atk": 341,
+      "x": 34,
+      "y": 36
+    },
+    "bossDistance": 1,
+    "bossVisible": true,
+    "nearby": [
+      {
+        "name": "Slime",
+        "hp": 235,
+        "atk": 64,
+        "x": 37,
+        "y": 36,
+        "nextAttackAt": 24209.880000020115,
+        "distance": 4,
+        "los": true
+      },
+      {
+        "name": "Bat",
+        "hp": 113,
+        "atk": 90,
+        "x": 34,
+        "y": 35,
+        "nextAttackAt": 24325.70000002071,
+        "distance": 1,
+        "los": true
+      },
+      {
+        "name": "Wasp",
+        "hp": 302,
+        "atk": 71,
+        "x": 39,
+        "y": 36,
+        "nextAttackAt": 24209.880000020115,
+        "distance": 6,
+        "los": true
+      },
+      {
+        "name": "Healer",
+        "hp": 504,
+        "atk": 53,
+        "x": 36,
+        "y": 34,
+        "nextAttackAt": 24325.48000002071,
+        "distance": 3,
+        "los": true
+      },
+      {
+        "name": "Mage",
+        "hp": 420,
+        "atk": 89,
+        "x": 40,
+        "y": 36,
+        "nextAttackAt": 24209.880000020115,
+        "distance": 7,
+        "los": true
+      },
+      {
+        "name": "Slime",
+        "hp": 235,
+        "atk": 64,
+        "x": 35,
+        "y": 36,
+        "nextAttackAt": 24209.880000020115,
+        "distance": 2,
+        "los": true
+      },
+      {
+        "name": "Healer",
+        "hp": 504,
+        "atk": 53,
+        "x": 36,
+        "y": 36,
+        "nextAttackAt": 24325.26000002071,
+        "distance": 3,
+        "los": true
+      },
+      {
+        "name": "Golem",
+        "hp": 1815,
+        "atk": 341,
+        "x": 34,
+        "y": 36,
+        "nextAttackAt": 24325.920000020713,
+        "distance": 1,
+        "los": true
+      }
+    ],
+    "messages": [
+      "Healer casts a healing spell on Golem for 283 HP!",
+      "You shoot Golem with your Bow.",
+      "Bat hits you for 51!",
+      "You shoot Bat with your Bow.",
+      "Golem hits you for 302!"
+    ]
+  },
+  "scope": "Same source/receiver seed and ordinary input trace with full220ms ticks; observers only read positions/visibility after decisions. Observer captures the fatal tick HP/logs/visibility; diagnose burst against existing eligibility/formulas, without a fairness claim. No runtime rule change or human fairness claim.",
+  "nativeGR09": "unverified"
+}
