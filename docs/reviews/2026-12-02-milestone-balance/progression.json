@@ -1,0 +1,2388 @@
+{
+  "seedCount": 3,
+  "policies": 2,
+  "scope": "Optimistic reward/supply envelopes: staged key/all ordinary kills and positions; market uses paid real cart commits; no repeat XP awarded for town revisits. Not natural progression or won combat.",
+  "work": "/tmp/dungeon-balance-checkpoints-Obz3Or",
+  "rows": [
+    {
+      "seed": 42,
+      "policy": "key-and-shop",
+      "depth": 20,
+      "hero": {
+        "x": 6,
+        "y": 5,
+        "hp": 170,
+        "maxHp": 170,
+        "mp": 56,
+        "maxMp": 56,
+        "str": 39,
+        "dex": 19,
+        "def": 12,
+        "lvl": 10,
+        "xp": 299,
+        "xpNext": 1547,
+        "spells": {
+          "fireball": true,
+          "heal": true,
+          "frostbolt": true
+        }
+      },
+      "equipment": {
+        "weapon": {
+          "name": "Sword",
+          "sprite": "sword",
+          "gold": 40,
+          "kind": "weapon",
+          "atk": 6,
+          "str": 2,
+          "id": 201
+        },
+        "armor": {
+          "name": "Armor",
+          "sprite": "armor",
+          "gold": 45,
+          "kind": "armor",
+          "def": 4,
+          "str": 1,
+          "id": 202
+        },
+        "ring": {
+          "name": "Ring",
+          "sprite": "ring",
+          "gold": 80,
+          "kind": "ring",
+          "maxHp": 20,
+          "atk": 3,
+          "def": 2,
+          "str": 1,
+          "dex": 2,
+          "id": 203
+        }
+      },
+      "gold": 845,
+      "potions": 0,
+      "scrolls": 0,
+      "bowSeen": false,
+      "boss": {
+        "name": "Mimic",
+        "hp": 262,
+        "atk": 73,
+        "def": 6
+      },
+      "atk": 52,
+      "def": 22,
+      "dodge": 0.22
+    },
+    {
+      "seed": 42,
+      "policy": "key-and-shop",
+      "depth": 40,
+      "hero": {
+        "x": 6,
+        "y": 5,
+        "hp": 200,
+        "maxHp": 200,
+        "mp": 68,
+        "maxMp": 68,
+        "str": 48,
+        "dex": 22,
+        "def": 15,
+        "lvl": 13,
+        "xp": 876,
+        "xpNext": 5223,
+        "spells": {
+          "fireball": true,
+          "heal": true,
+          "frostbolt": true
+        }
+      },
+      "equipment": {
+        "weapon": {
+          "name": "Sword",
+          "sprite": "sword",
+          "gold": 40,
+          "kind": "weapon",
+          "atk": 6,
+          "str": 2,
+          "id": 201
+        },
+        "armor": {
+          "name": "Armor",
+          "sprite": "armor",
+          "gold": 45,
+          "kind": "armor",
+          "def": 4,
+          "str": 1,
+          "id": 202
+        },
+        "ring": {
+          "name": "Ring",
+          "sprite": "ring",
+          "gold": 80,
+          "kind": "ring",
+          "maxHp": 20,
+          "atk": 3,
+          "def": 2,
+          "str": 1,
+          "dex": 2,
+          "id": 203
+        }
+      },
+      "gold": 3389,
+      "potions": 0,
+      "scrolls": 0,
+      "bowSeen": false,
+      "boss": {
+        "name": "Medusa",
+        "hp": 653,
+        "atk": 152,
+        "def": 11
+      },
+      "atk": 61,
+      "def": 25,
+      "dodge": 0.28
+    },
+    {
+      "seed": 42,
+      "policy": "key-and-shop",
+      "depth": 60,
+      "hero": {
+        "x": 6,
+        "y": 5,
+        "hp": 220,
+        "maxHp": 220,
+        "mp": 76,
+        "maxMp": 76,
+        "str": 54,
+        "dex": 24,
+        "def": 17,
+        "lvl": 15,
+        "xp": 5085,
+        "xpNext": 11753,
+        "spells": {
+          "fireball": true,
+          "heal": true,
+          "frostbolt": true
+        }
+      },
+      "equipment": {
+        "weapon": {
+          "name": "Sword",
+          "sprite": "sword",
+          "gold": 40,
+          "kind": "weapon",
+          "atk": 6,
+          "str": 2,
+          "id": 201
+        },
+        "armor": {
+          "name": "Armor",
+          "sprite": "armor",
+          "gold": 45,
+          "kind": "armor",
+          "def": 4,
+          "str": 1,
+          "id": 202
+        },
+        "ring": {
+          "name": "Ring",
+          "sprite": "ring",
+          "gold": 80,
+          "kind": "ring",
+          "maxHp": 20,
+          "atk": 3,
+          "def": 2,
+          "str": 1,
+          "dex": 2,
+          "id": 203
+        }
+      },
+      "gold": 8897,
+      "potions": 0,
+      "scrolls": 0,
+      "bowSeen": false,
+      "boss": {
+        "name": "Dark Wizard",
+        "hp": 970,
+        "atk": 240,
+        "def": 15
+      },
+      "atk": 67,
+      "def": 28,
+      "dodge": 0.32
+    },
+    {
+      "seed": 42,
+      "policy": "key-and-shop",
+      "depth": 80,
+      "hero": {
+        "x": 6,
+        "y": 5,
+        "hp": 230,
+        "maxHp": 230,
+        "mp": 80,
+        "maxMp": 80,
+        "str": 57,
+        "dex": 25,
+        "def": 18,
+        "lvl": 16,
+        "xp": 10759,
+        "xpNext": 17630,
+        "spells": {
+          "fireball": true,
+          "heal": true,
+          "frostbolt": true
+        }
+      },
+      "equipment": {
+        "weapon": {
+          "name": "Sword",
+          "sprite": "sword",
+          "gold": 40,
+          "kind": "weapon",
+          "atk": 6,
+          "str": 2,
+          "id": 201
+        },
+        "armor": {
+          "name": "Armor",
+          "sprite": "armor",
+          "gold": 45,
+          "kind": "armor",
+          "def": 4,
+          "str": 1,
+          "id": 202
+        },
+        "ring": {
+          "name": "Ring",
+          "sprite": "ring",
+          "gold": 80,
+          "kind": "ring",
+          "maxHp": 20,
+          "atk": 3,
+          "def": 2,
+          "str": 1,
+          "dex": 2,
+          "id": 203
+        }
+      },
+      "gold": 13479,
+      "potions": 0,
+      "scrolls": 0,
+      "bowSeen": false,
+      "boss": {
+        "name": "Golem",
+        "hp": 1886,
+        "atk": 341,
+        "def": 24
+      },
+      "atk": 70,
+      "def": 29,
+      "dodge": 0.34
+    },
+    {
+      "seed": 42,
+      "policy": "key-and-shop",
+      "depth": 100,
+      "hero": {
+        "x": 6,
+        "y": 5,
+        "hp": 240,
+        "maxHp": 240,
+        "mp": 84,
+        "maxMp": 84,
+        "str": 60,
+        "dex": 26,
+        "def": 19,
+        "lvl": 17,
+        "xp": 15976,
+        "xpNext": 26445,
+        "spells": {
+          "fireball": true,
+          "heal": true,
+          "frostbolt": true
+        }
+      },
+      "equipment": {
+        "weapon": {
+          "name": "Sword",
+          "sprite": "sword",
+          "gold": 40,
+          "kind": "weapon",
+          "atk": 6,
+          "str": 2,
+          "id": 201
+        },
+        "armor": {
+          "name": "Armor",
+          "sprite": "armor",
+          "gold": 45,
+          "kind": "armor",
+          "def": 4,
+          "str": 1,
+          "id": 202
+        },
+        "ring": {
+          "name": "Ring",
+          "sprite": "ring",
+          "gold": 80,
+          "kind": "ring",
+          "maxHp": 20,
+          "atk": 3,
+          "def": 2,
+          "str": 1,
+          "dex": 2,
+          "id": 203
+        }
+      },
+      "gold": 20167,
+      "potions": 0,
+      "scrolls": 0,
+      "bowSeen": false,
+      "boss": {
+        "name": "Dragon",
+        "hp": 2061,
+        "atk": 438,
+        "def": 24
+      },
+      "atk": 73,
+      "def": 30,
+      "dodge": 0.36
+    },
+    {
+      "seed": 42,
+      "policy": "clear-and-loot",
+      "depth": 20,
+      "hero": {
+        "x": 6,
+        "y": 5,
+        "hp": 250,
+        "maxHp": 250,
+        "mp": 88,
+        "maxMp": 88,
+        "str": 63,
+        "dex": 27,
+        "def": 20,
+        "lvl": 18,
+        "xp": 3109,
+        "xpNext": 39668,
+        "spells": {
+          "fireball": true,
+          "heal": true,
+          "frostbolt": true,
+          "magicBarrier": true,
+          "greaterHeal": true
+        }
+      },
+      "equipment": {
+        "weapon": {
+          "x": 29,
+          "y": 12,
+          "name": "Bow",
+          "sprite": "bow",
+          "gold": 50,
+          "kind": "weapon",
+          "atk": 8,
+          "str": 1,
+          "range": 3,
+          "id": 5
+        },
+        "armor": {
+          "x": 59,
+          "y": 8,
+          "name": "Armor",
+          "sprite": "armor",
+          "gold": 45,
+          "kind": "armor",
+          "def": 4,
+          "str": 1,
+          "id": 3
+        },
+        "ring": {
+          "x": 25,
+          "y": 5,
+          "name": "Ring",
+          "sprite": "ring",
+          "gold": 80,
+          "kind": "ring",
+          "maxHp": 20,
+          "atk": 3,
+          "def": 2,
+          "str": 1,
+          "dex": 2,
+          "id": 0
+        }
+      },
+      "gold": 16023,
+      "potions": 146,
+      "scrolls": 4,
+      "bowSeen": true,
+      "boss": {
+        "name": "Mimic",
+        "hp": 262,
+        "atk": 73,
+        "def": 6
+      },
+      "atk": 77,
+      "def": 31,
+      "dodge": 0.38
+    },
+    {
+      "seed": 42,
+      "policy": "clear-and-loot",
+      "depth": 40,
+      "hero": {
+        "x": 6,
+        "y": 5,
+        "hp": 280,
+        "maxHp": 280,
+        "mp": 100,
+        "maxMp": 100,
+        "str": 72,
+        "dex": 30,
+        "def": 23,
+        "lvl": 21,
+        "xp": 59558,
+        "xpNext": 133880,
+        "spells": {
+          "fireball": true,
+          "heal": true,
+          "frostbolt": true,
+          "magicBarrier": true,
+          "greaterHeal": true
+        }
+      },
+      "equipment": {
+        "weapon": {
+          "x": 62,
+          "y": 46,
+          "name": "Bow",
+          "sprite": "bow",
+          "gold": 50,
+          "kind": "weapon",
+          "atk": 8,
+          "str": 1,
+          "range": 3,
+          "id": 10
+        },
+        "armor": {
+          "x": 8,
+          "y": 46,
+          "name": "Shield",
+          "sprite": "shield",
+          "gold": 55,
+          "kind": "armor",
+          "def": 5,
+          "id": 8
+        },
+        "ring": {
+          "x": 22,
+          "y": 30,
+          "name": "Ring",
+          "sprite": "ring",
+          "gold": 80,
+          "kind": "ring",
+          "maxHp": 20,
+          "atk": 3,
+          "def": 2,
+          "str": 1,
+          "dex": 2,
+          "id": 9
+        }
+      },
+      "gold": 63585,
+      "potions": 432,
+      "scrolls": 12,
+      "bowSeen": true,
+      "boss": {
+        "name": "Medusa",
+        "hp": 653,
+        "atk": 152,
+        "def": 11
+      },
+      "atk": 85,
+      "def": 36,
+      "dodge": 0.44
+    },
+    {
+      "seed": 42,
+      "policy": "clear-and-loot",
+      "depth": 60,
+      "hero": {
+        "x": 6,
+        "y": 5,
+        "hp": 300,
+        "maxHp": 300,
+        "mp": 108,
+        "maxMp": 108,
+        "str": 78,
+        "dex": 32,
+        "def": 25,
+        "lvl": 23,
+        "xp": 131746,
+        "xpNext": 301230,
+        "spells": {
+          "fireball": true,
+          "heal": true,
+          "frostbolt": true,
+          "magicBarrier": true,
+          "greaterHeal": true
+        }
+      },
+      "equipment": {
+        "weapon": {
+          "x": 43,
+          "y": 30,
+          "name": "Bow",
+          "sprite": "bow",
+          "gold": 50,
+          "kind": "weapon",
+          "atk": 8,
+          "str": 1,
+          "range": 3,
+          "id": 18
+        },
+        "armor": {
+          "x": 72,
+          "y": 40,
+          "name": "Armor",
+          "sprite": "armor",
+          "gold": 45,
+          "kind": "armor",
+          "def": 4,
+          "str": 1,
+          "id": 16
+        },
+        "ring": {
+          "x": 44,
+          "y": 28,
+          "name": "Ring",
+          "sprite": "ring",
+          "gold": 80,
+          "kind": "ring",
+          "maxHp": 20,
+          "atk": 3,
+          "def": 2,
+          "str": 1,
+          "dex": 2,
+          "id": 10
+        }
+      },
+      "gold": 141046,
+      "potions": 852,
+      "scrolls": 14,
+      "bowSeen": true,
+      "boss": {
+        "name": "Dark Wizard",
+        "hp": 970,
+        "atk": 240,
+        "def": 15
+      },
+      "atk": 92,
+      "def": 37,
+      "dodge": 0.45
+    },
+    {
+      "seed": 42,
+      "policy": "clear-and-loot",
+      "depth": 80,
+      "hero": {
+        "x": 6,
+        "y": 5,
+        "hp": 310,
+        "maxHp": 310,
+        "mp": 112,
+        "maxMp": 112,
+        "str": 81,
+        "dex": 33,
+        "def": 26,
+        "lvl": 24,
+        "xp": 383819,
+        "xpNext": 451845,
+        "spells": {
+          "fireball": true,
+          "heal": true,
+          "frostbolt": true,
+          "magicBarrier": true,
+          "greaterHeal": true
+        }
+      },
+      "equipment": {
+        "weapon": {
+          "x": 18,
+          "y": 45,
+          "name": "Bow",
+          "sprite": "bow",
+          "gold": 50,
+          "kind": "weapon",
+          "atk": 8,
+          "str": 1,
+          "range": 3,
+          "id": 12
+        },
+        "armor": {
+          "x": 78,
+          "y": 28,
+          "name": "Shield",
+          "sprite": "shield",
+          "gold": 55,
+          "kind": "armor",
+          "def": 5,
+          "id": 19
+        },
+        "ring": {
+          "x": 7,
+          "y": 35,
+          "name": "Ring",
+          "sprite": "ring",
+          "gold": 80,
+          "kind": "ring",
+          "maxHp": 20,
+          "atk": 3,
+          "def": 2,
+          "str": 1,
+          "dex": 2,
+          "id": 20
+        }
+      },
+      "gold": 244144,
+      "potions": 1439,
+      "scrolls": 19,
+      "bowSeen": true,
+      "boss": {
+        "name": "Golem",
+        "hp": 1886,
+        "atk": 341,
+        "def": 24
+      },
+      "atk": 94,
+      "def": 40,
+      "dodge": 0.45
+    },
+    {
+      "seed": 42,
+      "policy": "clear-and-loot",
+      "depth": 100,
+      "hero": {
+        "x": 6,
+        "y": 5,
+        "hp": 320,
+        "maxHp": 320,
+        "mp": 116,
+        "maxMp": 116,
+        "str": 84,
+        "dex": 34,
+        "def": 27,
+        "lvl": 25,
+        "xp": 631309,
+        "xpNext": 677768,
+        "spells": {
+          "fireball": true,
+          "heal": true,
+          "frostbolt": true,
+          "magicBarrier": true,
+          "greaterHeal": true
+        }
+      },
+      "equipment": {
+        "weapon": {
+          "x": 72,
+          "y": 40,
+          "name": "Bow",
+          "sprite": "bow",
+          "gold": 50,
+          "kind": "weapon",
+          "atk": 8,
+          "str": 1,
+          "range": 3,
+          "id": 21
+        },
+        "armor": {
+          "x": 23,
+          "y": 9,
+          "name": "Armor",
+          "sprite": "armor",
+          "gold": 45,
+          "kind": "armor",
+          "def": 4,
+          "str": 1,
+          "id": 25
+        },
+        "ring": {
+          "x": 2,
+          "y": 30,
+          "name": "Ring",
+          "sprite": "ring",
+          "gold": 80,
+          "kind": "ring",
+          "maxHp": 20,
+          "atk": 3,
+          "def": 2,
+          "str": 1,
+          "dex": 2,
+          "id": 12
+        }
+      },
+      "gold": 378524,
+      "potions": 2153,
+      "scrolls": 27,
+      "bowSeen": true,
+      "boss": {
+        "name": "Dragon",
+        "hp": 2061,
+        "atk": 438,
+        "def": 24
+      },
+      "atk": 98,
+      "def": 40,
+      "dodge": 0.45
+    },
+    {
+      "seed": 713,
+      "policy": "key-and-shop",
+      "depth": 20,
+      "hero": {
+        "x": 6,
+        "y": 5,
+        "hp": 170,
+        "maxHp": 170,
+        "mp": 56,
+        "maxMp": 56,
+        "str": 39,
+        "dex": 19,
+        "def": 12,
+        "lvl": 10,
+        "xp": 717,
+        "xpNext": 1547,
+        "spells": {
+          "fireball": true,
+          "heal": true,
+          "frostbolt": true
+        }
+      },
+      "equipment": {
+        "weapon": {
+          "name": "Sword",
+          "sprite": "sword",
+          "gold": 40,
+          "kind": "weapon",
+          "atk": 6,
+          "str": 2,
+          "id": 201
+        },
+        "armor": {
+          "name": "Armor",
+          "sprite": "armor",
+          "gold": 45,
+          "kind": "armor",
+          "def": 4,
+          "str": 1,
+          "id": 202
+        },
+        "ring": {
+          "name": "Ring",
+          "sprite": "ring",
+          "gold": 80,
+          "kind": "ring",
+          "maxHp": 20,
+          "atk": 3,
+          "def": 2,
+          "str": 1,
+          "dex": 2,
+          "id": 203
+        }
+      },
+      "gold": 845,
+      "potions": 0,
+      "scrolls": 0,
+      "bowSeen": false,
+      "boss": {
+        "name": "Mimic",
+        "hp": 262,
+        "atk": 73,
+        "def": 6
+      },
+      "atk": 52,
+      "def": 22,
+      "dodge": 0.22
+    },
+    {
+      "seed": 713,
+      "policy": "key-and-shop",
+      "depth": 40,
+      "hero": {
+        "x": 6,
+        "y": 5,
+        "hp": 200,
+        "maxHp": 200,
+        "mp": 68,
+        "maxMp": 68,
+        "str": 48,
+        "dex": 22,
+        "def": 15,
+        "lvl": 13,
+        "xp": 1593,
+        "xpNext": 5223,
+        "spells": {
+          "fireball": true,
+          "heal": true,
+          "frostbolt": true
+        }
+      },
+      "equipment": {
+        "weapon": {
+          "name": "Sword",
+          "sprite": "sword",
+          "gold": 40,
+          "kind": "weapon",
+          "atk": 6,
+          "str": 2,
+          "id": 201
+        },
+        "armor": {
+          "name": "Armor",
+          "sprite": "armor",
+          "gold": 45,
+          "kind": "armor",
+          "def": 4,
+          "str": 1,
+          "id": 202
+        },
+        "ring": {
+          "name": "Ring",
+          "sprite": "ring",
+          "gold": 80,
+          "kind": "ring",
+          "maxHp": 20,
+          "atk": 3,
+          "def": 2,
+          "str": 1,
+          "dex": 2,
+          "id": 203
+        }
+      },
+      "gold": 3389,
+      "potions": 0,
+      "scrolls": 0,
+      "bowSeen": false,
+      "boss": {
+        "name": "Medusa",
+        "hp": 653,
+        "atk": 152,
+        "def": 11
+      },
+      "atk": 61,
+      "def": 25,
+      "dodge": 0.28
+    },
+    {
+      "seed": 713,
+      "policy": "key-and-shop",
+      "depth": 60,
+      "hero": {
+        "x": 6,
+        "y": 5,
+        "hp": 220,
+        "maxHp": 220,
+        "mp": 76,
+        "maxMp": 76,
+        "str": 54,
+        "dex": 24,
+        "def": 17,
+        "lvl": 15,
+        "xp": 4051,
+        "xpNext": 11753,
+        "spells": {
+          "fireball": true,
+          "heal": true,
+          "frostbolt": true
+        }
+      },
+      "equipment": {
+        "weapon": {
+          "name": "Sword",
+          "sprite": "sword",
+          "gold": 40,
+          "kind": "weapon",
+          "atk": 6,
+          "str": 2,
+          "id": 201
+        },
+        "armor": {
+          "name": "Armor",
+          "sprite": "armor",
+          "gold": 45,
+          "kind": "armor",
+          "def": 4,
+          "str": 1,
+          "id": 202
+        },
+        "ring": {
+          "name": "Ring",
+          "sprite": "ring",
+          "gold": 80,
+          "kind": "ring",
+          "maxHp": 20,
+          "atk": 3,
+          "def": 2,
+          "str": 1,
+          "dex": 2,
+          "id": 203
+        }
+      },
+      "gold": 8897,
+      "potions": 0,
+      "scrolls": 0,
+      "bowSeen": false,
+      "boss": {
+        "name": "Dark Wizard",
+        "hp": 970,
+        "atk": 240,
+        "def": 15
+      },
+      "atk": 67,
+      "def": 28,
+      "dodge": 0.32
+    },
+    {
+      "seed": 713,
+      "policy": "key-and-shop",
+      "depth": 80,
+      "hero": {
+        "x": 6,
+        "y": 5,
+        "hp": 230,
+        "maxHp": 230,
+        "mp": 80,
+        "maxMp": 80,
+        "str": 57,
+        "dex": 25,
+        "def": 18,
+        "lvl": 16,
+        "xp": 9873,
+        "xpNext": 17630,
+        "spells": {
+          "fireball": true,
+          "heal": true,
+          "frostbolt": true
+        }
+      },
+      "equipment": {
+        "weapon": {
+          "name": "Sword",
+          "sprite": "sword",
+          "gold": 40,
+          "kind": "weapon",
+          "atk": 6,
+          "str": 2,
+          "id": 201
+        },
+        "armor": {
+          "name": "Armor",
+          "sprite": "armor",
+          "gold": 45,
+          "kind": "armor",
+          "def": 4,
+          "str": 1,
+          "id": 202
+        },
+        "ring": {
+          "name": "Ring",
+          "sprite": "ring",
+          "gold": 80,
+          "kind": "ring",
+          "maxHp": 20,
+          "atk": 3,
+          "def": 2,
+          "str": 1,
+          "dex": 2,
+          "id": 203
+        }
+      },
+      "gold": 13479,
+      "potions": 0,
+      "scrolls": 0,
+      "bowSeen": false,
+      "boss": {
+        "name": "Golem",
+        "hp": 1886,
+        "atk": 341,
+        "def": 24
+      },
+      "atk": 70,
+      "def": 29,
+      "dodge": 0.34
+    },
+    {
+      "seed": 713,
+      "policy": "key-and-shop",
+      "depth": 100,
+      "hero": {
+        "x": 6,
+        "y": 5,
+        "hp": 240,
+        "maxHp": 240,
+        "mp": 84,
+        "maxMp": 84,
+        "str": 60,
+        "dex": 26,
+        "def": 19,
+        "lvl": 17,
+        "xp": 17845,
+        "xpNext": 26445,
+        "spells": {
+          "fireball": true,
+          "heal": true,
+          "frostbolt": true
+        }
+      },
+      "equipment": {
+        "weapon": {
+          "name": "Sword",
+          "sprite": "sword",
+          "gold": 40,
+          "kind": "weapon",
+          "atk": 6,
+          "str": 2,
+          "id": 201
+        },
+        "armor": {
+          "name": "Armor",
+          "sprite": "armor",
+          "gold": 45,
+          "kind": "armor",
+          "def": 4,
+          "str": 1,
+          "id": 202
+        },
+        "ring": {
+          "name": "Ring",
+          "sprite": "ring",
+          "gold": 80,
+          "kind": "ring",
+          "maxHp": 20,
+          "atk": 3,
+          "def": 2,
+          "str": 1,
+          "dex": 2,
+          "id": 203
+        }
+      },
+      "gold": 20167,
+      "potions": 0,
+      "scrolls": 0,
+      "bowSeen": false,
+      "boss": {
+        "name": "Dragon",
+        "hp": 2061,
+        "atk": 438,
+        "def": 24
+      },
+      "atk": 73,
+      "def": 30,
+      "dodge": 0.36
+    },
+    {
+      "seed": 713,
+      "policy": "clear-and-loot",
+      "depth": 20,
+      "hero": {
+        "x": 6,
+        "y": 5,
+        "hp": 250,
+        "maxHp": 250,
+        "mp": 88,
+        "maxMp": 88,
+        "str": 63,
+        "dex": 27,
+        "def": 20,
+        "lvl": 18,
+        "xp": 4803,
+        "xpNext": 39668,
+        "spells": {
+          "fireball": true,
+          "heal": true,
+          "frostbolt": true,
+          "greaterHeal": true,
+          "magicBarrier": true
+        }
+      },
+      "equipment": {
+        "weapon": {
+          "x": 64,
+          "y": 17,
+          "name": "Bow",
+          "sprite": "bow",
+          "gold": 50,
+          "kind": "weapon",
+          "atk": 8,
+          "str": 1,
+          "range": 3,
+          "id": 3
+        },
+        "armor": {
+          "x": 5,
+          "y": 59,
+          "name": "Armor",
+          "sprite": "armor",
+          "gold": 45,
+          "kind": "armor",
+          "def": 4,
+          "str": 1,
+          "id": 5
+        },
+        "ring": {
+          "x": 25,
+          "y": 25,
+          "name": "Ring",
+          "sprite": "ring",
+          "gold": 80,
+          "kind": "ring",
+          "maxHp": 20,
+          "atk": 3,
+          "def": 2,
+          "str": 1,
+          "dex": 2,
+          "id": 0
+        }
+      },
+      "gold": 16371,
+      "potions": 142,
+      "scrolls": 3,
+      "bowSeen": true,
+      "boss": {
+        "name": "Mimic",
+        "hp": 262,
+        "atk": 73,
+        "def": 6
+      },
+      "atk": 77,
+      "def": 31,
+      "dodge": 0.38
+    },
+    {
+      "seed": 713,
+      "policy": "clear-and-loot",
+      "depth": 40,
+      "hero": {
+        "x": 6,
+        "y": 5,
+        "hp": 280,
+        "maxHp": 280,
+        "mp": 100,
+        "maxMp": 100,
+        "str": 72,
+        "dex": 30,
+        "def": 23,
+        "lvl": 21,
+        "xp": 62966,
+        "xpNext": 133880,
+        "spells": {
+          "fireball": true,
+          "heal": true,
+          "frostbolt": true,
+          "greaterHeal": true,
+          "magicBarrier": true
+        }
+      },
+      "equipment": {
+        "weapon": {
+          "x": 16,
+          "y": 31,
+          "name": "Bow",
+          "sprite": "bow",
+          "gold": 50,
+          "kind": "weapon",
+          "atk": 8,
+          "str": 1,
+          "range": 3,
+          "id": 6
+        },
+        "armor": {
+          "x": 70,
+          "y": 40,
+          "name": "Armor",
+          "sprite": "armor",
+          "gold": 45,
+          "kind": "armor",
+          "def": 4,
+          "str": 1,
+          "id": 9
+        },
+        "ring": {
+          "x": 66,
+          "y": 12,
+          "name": "Ring",
+          "sprite": "ring",
+          "gold": 80,
+          "kind": "ring",
+          "maxHp": 20,
+          "atk": 3,
+          "def": 2,
+          "str": 1,
+          "dex": 2,
+          "id": 10
+        }
+      },
+      "gold": 63984,
+      "potions": 432,
+      "scrolls": 8,
+      "bowSeen": true,
+      "boss": {
+        "name": "Medusa",
+        "hp": 653,
+        "atk": 152,
+        "def": 11
+      },
+      "atk": 86,
+      "def": 35,
+      "dodge": 0.44
+    },
+    {
+      "seed": 713,
+      "policy": "clear-and-loot",
+      "depth": 60,
+      "hero": {
+        "x": 6,
+        "y": 5,
+        "hp": 300,
+        "maxHp": 300,
+        "mp": 108,
+        "maxMp": 108,
+        "str": 78,
+        "dex": 32,
+        "def": 25,
+        "lvl": 23,
+        "xp": 120412,
+        "xpNext": 301230,
+        "spells": {
+          "fireball": true,
+          "heal": true,
+          "frostbolt": true,
+          "greaterHeal": true,
+          "magicBarrier": true
+        }
+      },
+      "equipment": {
+        "weapon": {
+          "x": 1,
+          "y": 47,
+          "name": "Bow",
+          "sprite": "bow",
+          "gold": 50,
+          "kind": "weapon",
+          "atk": 8,
+          "str": 1,
+          "range": 3,
+          "id": 1
+        },
+        "armor": {
+          "x": 75,
+          "y": 23,
+          "name": "Shield",
+          "sprite": "shield",
+          "gold": 55,
+          "kind": "armor",
+          "def": 5,
+          "id": 7
+        },
+        "ring": {
+          "x": 87,
+          "y": 1,
+          "name": "Ring",
+          "sprite": "ring",
+          "gold": 80,
+          "kind": "ring",
+          "maxHp": 20,
+          "atk": 3,
+          "def": 2,
+          "str": 1,
+          "dex": 2,
+          "id": 12
+        }
+      },
+      "gold": 141227,
+      "potions": 862,
+      "scrolls": 14,
+      "bowSeen": true,
+      "boss": {
+        "name": "Dark Wizard",
+        "hp": 970,
+        "atk": 240,
+        "def": 15
+      },
+      "atk": 91,
+      "def": 38,
+      "dodge": 0.45
+    },
+    {
+      "seed": 713,
+      "policy": "clear-and-loot",
+      "depth": 80,
+      "hero": {
+        "x": 6,
+        "y": 5,
+        "hp": 310,
+        "maxHp": 310,
+        "mp": 112,
+        "maxMp": 112,
+        "str": 81,
+        "dex": 33,
+        "def": 26,
+        "lvl": 24,
+        "xp": 358692,
+        "xpNext": 451845,
+        "spells": {
+          "fireball": true,
+          "heal": true,
+          "frostbolt": true,
+          "greaterHeal": true,
+          "magicBarrier": true
+        }
+      },
+      "equipment": {
+        "weapon": {
+          "x": 58,
+          "y": 21,
+          "name": "Bow",
+          "sprite": "bow",
+          "gold": 50,
+          "kind": "weapon",
+          "atk": 8,
+          "str": 1,
+          "range": 3,
+          "id": 16
+        },
+        "armor": {
+          "x": 62,
+          "y": 34,
+          "name": "Armor",
+          "sprite": "armor",
+          "gold": 45,
+          "kind": "armor",
+          "def": 4,
+          "str": 1,
+          "id": 22
+        },
+        "ring": {
+          "x": 43,
+          "y": 5,
+          "name": "Ring",
+          "sprite": "ring",
+          "gold": 80,
+          "kind": "ring",
+          "maxHp": 20,
+          "atk": 3,
+          "def": 2,
+          "str": 1,
+          "dex": 2,
+          "id": 5
+        }
+      },
+      "gold": 244753,
+      "potions": 1429,
+      "scrolls": 27,
+      "bowSeen": true,
+      "boss": {
+        "name": "Golem",
+        "hp": 1886,
+        "atk": 341,
+        "def": 24
+      },
+      "atk": 95,
+      "def": 39,
+      "dodge": 0.45
+    },
+    {
+      "seed": 713,
+      "policy": "clear-and-loot",
+      "depth": 100,
+      "hero": {
+        "x": 6,
+        "y": 5,
+        "hp": 320,
+        "maxHp": 320,
+        "mp": 116,
+        "maxMp": 116,
+        "str": 84,
+        "dex": 34,
+        "def": 27,
+        "lvl": 25,
+        "xp": 618359,
+        "xpNext": 677768,
+        "spells": {
+          "fireball": true,
+          "heal": true,
+          "frostbolt": true,
+          "greaterHeal": true,
+          "magicBarrier": true
+        }
+      },
+      "equipment": {
+        "weapon": {
+          "x": 23,
+          "y": 33,
+          "name": "Bow",
+          "sprite": "bow",
+          "gold": 50,
+          "kind": "weapon",
+          "atk": 8,
+          "str": 1,
+          "range": 3,
+          "id": 28
+        },
+        "armor": {
+          "x": 6,
+          "y": 37,
+          "name": "Armor",
+          "sprite": "armor",
+          "gold": 45,
+          "kind": "armor",
+          "def": 4,
+          "str": 1,
+          "id": 26
+        },
+        "ring": {
+          "x": 36,
+          "y": 42,
+          "name": "Ring",
+          "sprite": "ring",
+          "gold": 80,
+          "kind": "ring",
+          "maxHp": 20,
+          "atk": 3,
+          "def": 2,
+          "str": 1,
+          "dex": 2,
+          "id": 18
+        }
+      },
+      "gold": 376613,
+      "potions": 2143,
+      "scrolls": 38,
+      "bowSeen": true,
+      "boss": {
+        "name": "Dragon",
+        "hp": 2061,
+        "atk": 438,
+        "def": 24
+      },
+      "atk": 98,
+      "def": 40,
+      "dodge": 0.45
+    },
+    {
+      "seed": 20261202,
+      "policy": "key-and-shop",
+      "depth": 20,
+      "hero": {
+        "x": 6,
+        "y": 5,
+        "hp": 170,
+        "maxHp": 170,
+        "mp": 56,
+        "maxMp": 56,
+        "str": 39,
+        "dex": 19,
+        "def": 12,
+        "lvl": 10,
+        "xp": 153,
+        "xpNext": 1547,
+        "spells": {
+          "fireball": true,
+          "heal": true,
+          "frostbolt": true
+        }
+      },
+      "equipment": {
+        "weapon": {
+          "name": "Sword",
+          "sprite": "sword",
+          "gold": 40,
+          "kind": "weapon",
+          "atk": 6,
+          "str": 2,
+          "id": 201
+        },
+        "armor": {
+          "name": "Armor",
+          "sprite": "armor",
+          "gold": 45,
+          "kind": "armor",
+          "def": 4,
+          "str": 1,
+          "id": 202
+        },
+        "ring": {
+          "name": "Ring",
+          "sprite": "ring",
+          "gold": 80,
+          "kind": "ring",
+          "maxHp": 20,
+          "atk": 3,
+          "def": 2,
+          "str": 1,
+          "dex": 2,
+          "id": 203
+        }
+      },
+      "gold": 845,
+      "potions": 0,
+      "scrolls": 0,
+      "bowSeen": false,
+      "boss": {
+        "name": "Mimic",
+        "hp": 262,
+        "atk": 73,
+        "def": 6
+      },
+      "atk": 52,
+      "def": 22,
+      "dodge": 0.22
+    },
+    {
+      "seed": 20261202,
+      "policy": "key-and-shop",
+      "depth": 40,
+      "hero": {
+        "x": 6,
+        "y": 5,
+        "hp": 200,
+        "maxHp": 200,
+        "mp": 68,
+        "maxMp": 68,
+        "str": 48,
+        "dex": 22,
+        "def": 15,
+        "lvl": 13,
+        "xp": 740,
+        "xpNext": 5223,
+        "spells": {
+          "fireball": true,
+          "heal": true,
+          "frostbolt": true
+        }
+      },
+      "equipment": {
+        "weapon": {
+          "name": "Sword",
+          "sprite": "sword",
+          "gold": 40,
+          "kind": "weapon",
+          "atk": 6,
+          "str": 2,
+          "id": 201
+        },
+        "armor": {
+          "name": "Armor",
+          "sprite": "armor",
+          "gold": 45,
+          "kind": "armor",
+          "def": 4,
+          "str": 1,
+          "id": 202
+        },
+        "ring": {
+          "name": "Ring",
+          "sprite": "ring",
+          "gold": 80,
+          "kind": "ring",
+          "maxHp": 20,
+          "atk": 3,
+          "def": 2,
+          "str": 1,
+          "dex": 2,
+          "id": 203
+        }
+      },
+      "gold": 3389,
+      "potions": 0,
+      "scrolls": 0,
+      "bowSeen": false,
+      "boss": {
+        "name": "Medusa",
+        "hp": 653,
+        "atk": 152,
+        "def": 11
+      },
+      "atk": 61,
+      "def": 25,
+      "dodge": 0.28
+    },
+    {
+      "seed": 20261202,
+      "policy": "key-and-shop",
+      "depth": 60,
+      "hero": {
+        "x": 6,
+        "y": 5,
+        "hp": 220,
+        "maxHp": 220,
+        "mp": 76,
+        "maxMp": 76,
+        "str": 54,
+        "dex": 24,
+        "def": 17,
+        "lvl": 15,
+        "xp": 3890,
+        "xpNext": 11753,
+        "spells": {
+          "fireball": true,
+          "heal": true,
+          "frostbolt": true
+        }
+      },
+      "equipment": {
+        "weapon": {
+          "name": "Sword",
+          "sprite": "sword",
+          "gold": 40,
+          "kind": "weapon",
+          "atk": 6,
+          "str": 2,
+          "id": 201
+        },
+        "armor": {
+          "name": "Armor",
+          "sprite": "armor",
+          "gold": 45,
+          "kind": "armor",
+          "def": 4,
+          "str": 1,
+          "id": 202
+        },
+        "ring": {
+          "name": "Ring",
+          "sprite": "ring",
+          "gold": 80,
+          "kind": "ring",
+          "maxHp": 20,
+          "atk": 3,
+          "def": 2,
+          "str": 1,
+          "dex": 2,
+          "id": 203
+        }
+      },
+      "gold": 8897,
+      "potions": 0,
+      "scrolls": 0,
+      "bowSeen": false,
+      "boss": {
+        "name": "Dark Wizard",
+        "hp": 970,
+        "atk": 240,
+        "def": 15
+      },
+      "atk": 67,
+      "def": 28,
+      "dodge": 0.32
+    },
+    {
+      "seed": 20261202,
+      "policy": "key-and-shop",
+      "depth": 80,
+      "hero": {
+        "x": 6,
+        "y": 5,
+        "hp": 230,
+        "maxHp": 230,
+        "mp": 80,
+        "maxMp": 80,
+        "str": 57,
+        "dex": 25,
+        "def": 18,
+        "lvl": 16,
+        "xp": 9704,
+        "xpNext": 17630,
+        "spells": {
+          "fireball": true,
+          "heal": true,
+          "frostbolt": true
+        }
+      },
+      "equipment": {
+        "weapon": {
+          "name": "Sword",
+          "sprite": "sword",
+          "gold": 40,
+          "kind": "weapon",
+          "atk": 6,
+          "str": 2,
+          "id": 201
+        },
+        "armor": {
+          "name": "Armor",
+          "sprite": "armor",
+          "gold": 45,
+          "kind": "armor",
+          "def": 4,
+          "str": 1,
+          "id": 202
+        },
+        "ring": {
+          "name": "Ring",
+          "sprite": "ring",
+          "gold": 80,
+          "kind": "ring",
+          "maxHp": 20,
+          "atk": 3,
+          "def": 2,
+          "str": 1,
+          "dex": 2,
+          "id": 203
+        }
+      },
+      "gold": 13479,
+      "potions": 0,
+      "scrolls": 0,
+      "bowSeen": false,
+      "boss": {
+        "name": "Golem",
+        "hp": 1886,
+        "atk": 341,
+        "def": 24
+      },
+      "atk": 70,
+      "def": 29,
+      "dodge": 0.34
+    },
+    {
+      "seed": 20261202,
+      "policy": "key-and-shop",
+      "depth": 100,
+      "hero": {
+        "x": 6,
+        "y": 5,
+        "hp": 240,
+        "maxHp": 240,
+        "mp": 84,
+        "maxMp": 84,
+        "str": 60,
+        "dex": 26,
+        "def": 19,
+        "lvl": 17,
+        "xp": 12220,
+        "xpNext": 26445,
+        "spells": {
+          "fireball": true,
+          "heal": true,
+          "frostbolt": true
+        }
+      },
+      "equipment": {
+        "weapon": {
+          "name": "Sword",
+          "sprite": "sword",
+          "gold": 40,
+          "kind": "weapon",
+          "atk": 6,
+          "str": 2,
+          "id": 201
+        },
+        "armor": {
+          "name": "Armor",
+          "sprite": "armor",
+          "gold": 45,
+          "kind": "armor",
+          "def": 4,
+          "str": 1,
+          "id": 202
+        },
+        "ring": {
+          "name": "Ring",
+          "sprite": "ring",
+          "gold": 80,
+          "kind": "ring",
+          "maxHp": 20,
+          "atk": 3,
+          "def": 2,
+          "str": 1,
+          "dex": 2,
+          "id": 203
+        }
+      },
+      "gold": 20167,
+      "potions": 0,
+      "scrolls": 0,
+      "bowSeen": false,
+      "boss": {
+        "name": "Dragon",
+        "hp": 2061,
+        "atk": 438,
+        "def": 24
+      },
+      "atk": 73,
+      "def": 30,
+      "dodge": 0.36
+    },
+    {
+      "seed": 20261202,
+      "policy": "clear-and-loot",
+      "depth": 20,
+      "hero": {
+        "x": 6,
+        "y": 5,
+        "hp": 250,
+        "maxHp": 250,
+        "mp": 88,
+        "maxMp": 88,
+        "str": 63,
+        "dex": 27,
+        "def": 20,
+        "lvl": 18,
+        "xp": 5633,
+        "xpNext": 39668,
+        "spells": {
+          "fireball": true,
+          "heal": true,
+          "frostbolt": true,
+          "magicBarrier": true,
+          "greaterHeal": true
+        }
+      },
+      "equipment": {
+        "weapon": {
+          "x": 29,
+          "y": 47,
+          "name": "Bow",
+          "sprite": "bow",
+          "gold": 50,
+          "kind": "weapon",
+          "atk": 8,
+          "str": 1,
+          "range": 3,
+          "id": 6
+        },
+        "armor": {
+          "x": 12,
+          "y": 35,
+          "name": "Shield",
+          "sprite": "shield",
+          "gold": 55,
+          "kind": "armor",
+          "def": 5,
+          "id": 5
+        },
+        "ring": {
+          "x": 20,
+          "y": 36,
+          "name": "Ring",
+          "sprite": "ring",
+          "gold": 80,
+          "kind": "ring",
+          "maxHp": 20,
+          "atk": 3,
+          "def": 2,
+          "str": 1,
+          "dex": 2,
+          "id": 8
+        }
+      },
+      "gold": 16494,
+      "potions": 147,
+      "scrolls": 1,
+      "bowSeen": true,
+      "boss": {
+        "name": "Mimic",
+        "hp": 262,
+        "atk": 73,
+        "def": 6
+      },
+      "atk": 76,
+      "def": 32,
+      "dodge": 0.38
+    },
+    {
+      "seed": 20261202,
+      "policy": "clear-and-loot",
+      "depth": 40,
+      "hero": {
+        "x": 6,
+        "y": 5,
+        "hp": 280,
+        "maxHp": 280,
+        "mp": 100,
+        "maxMp": 100,
+        "str": 72,
+        "dex": 30,
+        "def": 23,
+        "lvl": 21,
+        "xp": 72495,
+        "xpNext": 133880,
+        "spells": {
+          "fireball": true,
+          "heal": true,
+          "frostbolt": true,
+          "magicBarrier": true,
+          "greaterHeal": true
+        }
+      },
+      "equipment": {
+        "weapon": {
+          "x": 54,
+          "y": 25,
+          "name": "Bow",
+          "sprite": "bow",
+          "gold": 50,
+          "kind": "weapon",
+          "atk": 8,
+          "str": 1,
+          "range": 3,
+          "id": 1
+        },
+        "armor": {
+          "x": 50,
+          "y": 8,
+          "name": "Shield",
+          "sprite": "shield",
+          "gold": 55,
+          "kind": "armor",
+          "def": 5,
+          "id": 13
+        },
+        "ring": {
+          "x": 80,
+          "y": 19,
+          "name": "Ring",
+          "sprite": "ring",
+          "gold": 80,
+          "kind": "ring",
+          "maxHp": 20,
+          "atk": 3,
+          "def": 2,
+          "str": 1,
+          "dex": 2,
+          "id": 7
+        }
+      },
+      "gold": 64009,
+      "potions": 432,
+      "scrolls": 11,
+      "bowSeen": true,
+      "boss": {
+        "name": "Medusa",
+        "hp": 653,
+        "atk": 152,
+        "def": 11
+      },
+      "atk": 85,
+      "def": 36,
+      "dodge": 0.44
+    },
+    {
+      "seed": 20261202,
+      "policy": "clear-and-loot",
+      "depth": 60,
+      "hero": {
+        "x": 6,
+        "y": 5,
+        "hp": 300,
+        "maxHp": 300,
+        "mp": 108,
+        "maxMp": 108,
+        "str": 78,
+        "dex": 32,
+        "def": 25,
+        "lvl": 23,
+        "xp": 138693,
+        "xpNext": 301230,
+        "spells": {
+          "fireball": true,
+          "heal": true,
+          "frostbolt": true,
+          "magicBarrier": true,
+          "greaterHeal": true
+        }
+      },
+      "equipment": {
+        "weapon": {
+          "x": 19,
+          "y": 23,
+          "name": "Bow",
+          "sprite": "bow",
+          "gold": 50,
+          "kind": "weapon",
+          "atk": 8,
+          "str": 1,
+          "range": 3,
+          "id": 12
+        },
+        "armor": {
+          "x": 28,
+          "y": 51,
+          "name": "Shield",
+          "sprite": "shield",
+          "gold": 55,
+          "kind": "armor",
+          "def": 5,
+          "id": 16
+        },
+        "ring": {
+          "x": 72,
+          "y": 21,
+          "name": "Ring",
+          "sprite": "ring",
+          "gold": 80,
+          "kind": "ring",
+          "maxHp": 20,
+          "atk": 3,
+          "def": 2,
+          "str": 1,
+          "dex": 2,
+          "id": 17
+        }
+      },
+      "gold": 141466,
+      "potions": 858,
+      "scrolls": 16,
+      "bowSeen": true,
+      "boss": {
+        "name": "Dark Wizard",
+        "hp": 970,
+        "atk": 240,
+        "def": 15
+      },
+      "atk": 91,
+      "def": 38,
+      "dodge": 0.45
+    },
+    {
+      "seed": 20261202,
+      "policy": "clear-and-loot",
+      "depth": 80,
+      "hero": {
+        "x": 6,
+        "y": 5,
+        "hp": 310,
+        "maxHp": 310,
+        "mp": 112,
+        "maxMp": 112,
+        "str": 81,
+        "dex": 33,
+        "def": 26,
+        "lvl": 24,
+        "xp": 388630,
+        "xpNext": 451845,
+        "spells": {
+          "fireball": true,
+          "heal": true,
+          "frostbolt": true,
+          "magicBarrier": true,
+          "greaterHeal": true
+        }
+      },
+      "equipment": {
+        "weapon": {
+          "x": 32,
+          "y": 36,
+          "name": "Bow",
+          "sprite": "bow",
+          "gold": 50,
+          "kind": "weapon",
+          "atk": 8,
+          "str": 1,
+          "range": 3,
+          "id": 11
+        },
+        "armor": {
+          "x": 51,
+          "y": 54,
+          "name": "Armor",
+          "sprite": "armor",
+          "gold": 45,
+          "kind": "armor",
+          "def": 4,
+          "str": 1,
+          "id": 22
+        },
+        "ring": {
+          "x": 19,
+          "y": 9,
+          "name": "Ring",
+          "sprite": "ring",
+          "gold": 80,
+          "kind": "ring",
+          "maxHp": 20,
+          "atk": 3,
+          "def": 2,
+          "str": 1,
+          "dex": 2,
+          "id": 19
+        }
+      },
+      "gold": 246631,
+      "potions": 1418,
+      "scrolls": 26,
+      "bowSeen": true,
+      "boss": {
+        "name": "Golem",
+        "hp": 1886,
+        "atk": 341,
+        "def": 24
+      },
+      "atk": 95,
+      "def": 39,
+      "dodge": 0.45
+    },
+    {
+      "seed": 20261202,
+      "policy": "clear-and-loot",
+      "depth": 100,
+      "hero": {
+        "x": 6,
+        "y": 5,
+        "hp": 320,
+        "maxHp": 320,
+        "mp": 116,
+        "maxMp": 116,
+        "str": 84,
+        "dex": 34,
+        "def": 27,
+        "lvl": 25,
+        "xp": 636223,
+        "xpNext": 677768,
+        "spells": {
+          "fireball": true,
+          "heal": true,
+          "frostbolt": true,
+          "magicBarrier": true,
+          "greaterHeal": true
+        }
+      },
+      "equipment": {
+        "weapon": {
+          "x": 16,
+          "y": 56,
+          "name": "Bow",
+          "sprite": "bow",
+          "gold": 50,
+          "kind": "weapon",
+          "atk": 8,
+          "str": 1,
+          "range": 3,
+          "id": 10
+        },
+        "armor": {
+          "x": 4,
+          "y": 2,
+          "name": "Shield",
+          "sprite": "shield",
+          "gold": 55,
+          "kind": "armor",
+          "def": 5,
+          "id": 21
+        },
+        "ring": {
+          "x": 90,
+          "y": 12,
+          "name": "Ring",
+          "sprite": "ring",
+          "gold": 80,
+          "kind": "ring",
+          "maxHp": 20,
+          "atk": 3,
+          "def": 2,
+          "str": 1,
+          "dex": 2,
+          "id": 4
+        }
+      },
+      "gold": 380315,
+      "potions": 2130,
+      "scrolls": 36,
+      "bowSeen": true,
+      "boss": {
+        "name": "Dragon",
+        "hp": 2061,
+        "atk": 438,
+        "def": 24
+      },
+      "atk": 97,
+      "def": 41,
+      "dodge": 0.45
+    }
+  ],
+  "fixtures": [
+    {
+      "seed": 42,
+      "policy": "key-and-shop",
+      "depth": 20,
+      "file": "/tmp/dungeon-balance-checkpoints-Obz3Or/42-key-and-shop-20.json"
+    },
+    {
+      "seed": 42,
+      "policy": "key-and-shop",
+      "depth": 40,
+      "file": "/tmp/dungeon-balance-checkpoints-Obz3Or/42-key-and-shop-40.json"
+    },
+    {
+      "seed": 42,
+      "policy": "key-and-shop",
+      "depth": 60,
+      "file": "/tmp/dungeon-balance-checkpoints-Obz3Or/42-key-and-shop-60.json"
+    },
+    {
+      "seed": 42,
+      "policy": "key-and-shop",
+      "depth": 80,
+      "file": "/tmp/dungeon-balance-checkpoints-Obz3Or/42-key-and-shop-80.json"
+    },
+    {
+      "seed": 42,
+      "policy": "key-and-shop",
+      "depth": 100,
+      "file": "/tmp/dungeon-balance-checkpoints-Obz3Or/42-key-and-shop-100.json"
+    },
+    {
+      "seed": 42,
+      "policy": "clear-and-loot",
+      "depth": 20,
+      "file": "/tmp/dungeon-balance-checkpoints-Obz3Or/42-clear-and-loot-20.json"
+    },
+    {
+      "seed": 42,
+      "policy": "clear-and-loot",
+      "depth": 40,
+      "file": "/tmp/dungeon-balance-checkpoints-Obz3Or/42-clear-and-loot-40.json"
+    },
+    {
+      "seed": 42,
+      "policy": "clear-and-loot",
+      "depth": 60,
+      "file": "/tmp/dungeon-balance-checkpoints-Obz3Or/42-clear-and-loot-60.json"
+    },
+    {
+      "seed": 42,
+      "policy": "clear-and-loot",
+      "depth": 80,
+      "file": "/tmp/dungeon-balance-checkpoints-Obz3Or/42-clear-and-loot-80.json"
+    },
+    {
+      "seed": 42,
+      "policy": "clear-and-loot",
+      "depth": 100,
+      "file": "/tmp/dungeon-balance-checkpoints-Obz3Or/42-clear-and-loot-100.json"
+    },
+    {
+      "seed": 713,
+      "policy": "key-and-shop",
+      "depth": 20,
+      "file": "/tmp/dungeon-balance-checkpoints-Obz3Or/713-key-and-shop-20.json"
+    },
+    {
+      "seed": 713,
+      "policy": "key-and-shop",
+      "depth": 40,
+      "file": "/tmp/dungeon-balance-checkpoints-Obz3Or/713-key-and-shop-40.json"
+    },
+    {
+      "seed": 713,
+      "policy": "key-and-shop",
+      "depth": 60,
+      "file": "/tmp/dungeon-balance-checkpoints-Obz3Or/713-key-and-shop-60.json"
+    },
+    {
+      "seed": 713,
+      "policy": "key-and-shop",
+      "depth": 80,
+      "file": "/tmp/dungeon-balance-checkpoints-Obz3Or/713-key-and-shop-80.json"
+    },
+    {
+      "seed": 713,
+      "policy": "key-and-shop",
+      "depth": 100,
+      "file": "/tmp/dungeon-balance-checkpoints-Obz3Or/713-key-and-shop-100.json"
+    },
+    {
+      "seed": 713,
+      "policy": "clear-and-loot",
+      "depth": 20,
+      "file": "/tmp/dungeon-balance-checkpoints-Obz3Or/713-clear-and-loot-20.json"
+    },
+    {
+      "seed": 713,
+      "policy": "clear-and-loot",
+      "depth": 40,
+      "file": "/tmp/dungeon-balance-checkpoints-Obz3Or/713-clear-and-loot-40.json"
+    },
+    {
+      "seed": 713,
+      "policy": "clear-and-loot",
+      "depth": 60,
+      "file": "/tmp/dungeon-balance-checkpoints-Obz3Or/713-clear-and-loot-60.json"
+    },
+    {
+      "seed": 713,
+      "policy": "clear-and-loot",
+      "depth": 80,
+      "file": "/tmp/dungeon-balance-checkpoints-Obz3Or/713-clear-and-loot-80.json"
+    },
+    {
+      "seed": 713,
+      "policy": "clear-and-loot",
+      "depth": 100,
+      "file": "/tmp/dungeon-balance-checkpoints-Obz3Or/713-clear-and-loot-100.json"
+    },
+    {
+      "seed": 20261202,
+      "policy": "key-and-shop",
+      "depth": 20,
+      "file": "/tmp/dungeon-balance-checkpoints-Obz3Or/20261202-key-and-shop-20.json"
+    },
+    {
+      "seed": 20261202,
+      "policy": "key-and-shop",
+      "depth": 40,
+      "file": "/tmp/dungeon-balance-checkpoints-Obz3Or/20261202-key-and-shop-40.json"
+    },
+    {
+      "seed": 20261202,
+      "policy": "key-and-shop",
+      "depth": 60,
+      "file": "/tmp/dungeon-balance-checkpoints-Obz3Or/20261202-key-and-shop-60.json"
+    },
+    {
+      "seed": 20261202,
+      "policy": "key-and-shop",
+      "depth": 80,
+      "file": "/tmp/dungeon-balance-checkpoints-Obz3Or/20261202-key-and-shop-80.json"
+    },
+    {
+      "seed": 20261202,
+      "policy": "key-and-shop",
+      "depth": 100,
+      "file": "/tmp/dungeon-balance-checkpoints-Obz3Or/20261202-key-and-shop-100.json"
+    },
+    {
+      "seed": 20261202,
+      "policy": "clear-and-loot",
+      "depth": 20,
+      "file": "/tmp/dungeon-balance-checkpoints-Obz3Or/20261202-clear-and-loot-20.json"
+    },
+    {
+      "seed": 20261202,
+      "policy": "clear-and-loot",
+      "depth": 40,
+      "file": "/tmp/dungeon-balance-checkpoints-Obz3Or/20261202-clear-and-loot-40.json"
+    },
+    {
+      "seed": 20261202,
+      "policy": "clear-and-loot",
+      "depth": 60,
+      "file": "/tmp/dungeon-balance-checkpoints-Obz3Or/20261202-clear-and-loot-60.json"
+    },
+    {
+      "seed": 20261202,
+      "policy": "clear-and-loot",
+      "depth": 80,
+      "file": "/tmp/dungeon-balance-checkpoints-Obz3Or/20261202-clear-and-loot-80.json"
+    },
+    {
+      "seed": 20261202,
+      "policy": "clear-and-loot",
+      "depth": 100,
+      "file": "/tmp/dungeon-balance-checkpoints-Obz3Or/20261202-clear-and-loot-100.json"
+    }
+  ]
+}

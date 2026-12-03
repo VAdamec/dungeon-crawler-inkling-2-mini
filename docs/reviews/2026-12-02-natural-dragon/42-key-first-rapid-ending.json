@@ -1,0 +1,414 @@
+{
+  "source": "42-key-first-rapid-dragon-defeated.json.gz",
+  "before": {
+    "gold": 346087,
+    "kills": 3107,
+    "activeTime": 23167.64000001462,
+    "depth": 100,
+    "hp": 320,
+    "maxHp": 320
+  },
+  "after": {
+    "gold": 347127,
+    "kills": 3107,
+    "depth": 100,
+    "won": true,
+    "caption": "THE END — The princess chose the dragon.",
+    "overlay": "none",
+    "messages": [
+      "Hidden spikes pierce your boots!",
+      "You drink a potion. +106 HP",
+      "You reach the princess. Your journey earns +1040 gold.",
+      "At last, you reach the princess.",
+      "Princess: “I love him!”",
+      "The princess runs to the wounded dragon and heals him.",
+      "The dragon is healed. They fly away together.",
+      "Hero: “…Oh.” He walks toward the sunset, crying."
+    ]
+  },
+  "actions": [
+    {
+      "kind": "key",
+      "key": "ArrowDown"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowDown"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowLeft"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowLeft"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowLeft"
+    },
+    {
+      "kind": "key",
+      "key": "h"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowLeft"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowLeft"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowLeft"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowDown"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowDown"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowDown"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowDown"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowDown"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowDown"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowDown"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowDown"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowRight"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowDown"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowDown"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowDown"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowDown"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowDown"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowDown"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowDown"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowDown"
+    },
+    {
+      "kind": "key",
+      "key": "ArrowDown"
+    },
+    {
+      "kind": "key",
+      "key": " "
+    }
+  ],
+  "samples": [
+    {
+      "scene": {
+        "time": 0,
+        "phase": "reveal",
+        "flight": 0,
+        "walk": 0,
+        "hero": {
+          "x": 230,
+          "y": 505,
+          "scale": 4,
+          "crying": false
+        },
+        "princess": {
+          "x": 520,
+          "y": 500
+        },
+        "dragon": {
+          "x": 875,
+          "y": 510,
+          "health": 0
+        }
+      },
+      "dragonHp": 0,
+      "events": [],
+      "gold": 347127,
+      "activeTime": 23167.64000001462
+    },
+    {
+      "scene": {
+        "time": 2.1000000000000005,
+        "phase": "heal",
+        "flight": 0,
+        "walk": 0,
+        "hero": {
+          "x": 230,
+          "y": 505,
+          "scale": 4,
+          "crying": false
+        },
+        "princess": {
+          "x": 537.8125000000001,
+          "y": 500
+        },
+        "dragon": {
+          "x": 875,
+          "y": 510,
+          "health": 0
+        }
+      },
+      "dragonHp": 0,
+      "events": [
+        "love"
+      ],
+      "gold": 347127,
+      "activeTime": 23167.64000001462
+    },
+    {
+      "scene": {
+        "time": 3.8499999999999943,
+        "phase": "heal",
+        "flight": 0,
+        "walk": 0,
+        "hero": {
+          "x": 230,
+          "y": 505,
+          "scale": 4,
+          "crying": false
+        },
+        "princess": {
+          "x": 805,
+          "y": 500
+        },
+        "dragon": {
+          "x": 875,
+          "y": 510,
+          "health": 0.17857142857142447
+        }
+      },
+      "dragonHp": 368,
+      "events": [
+        "love",
+        "healing"
+      ],
+      "gold": 347127,
+      "activeTime": 23167.64000001462
+    },
+    {
+      "scene": {
+        "time": 5.549999999999988,
+        "phase": "escape",
+        "flight": 0.18333333333332943,
+        "walk": 0,
+        "hero": {
+          "x": 230,
+          "y": 505,
+          "scale": 4,
+          "crying": false
+        },
+        "princess": {
+          "x": 966.1666666666648,
+          "y": 381.5000000000013
+        },
+        "dragon": {
+          "x": 961.1666666666648,
+          "y": 449.5000000000013,
+          "health": 1
+        }
+      },
+      "dragonHp": 2061,
+      "events": [
+        "love",
+        "healing",
+        "escape"
+      ],
+      "gold": 347127,
+      "activeTime": 23167.64000001462
+    },
+    {
+      "scene": {
+        "time": 9.049999999999994,
+        "phase": "sunset",
+        "flight": 1,
+        "walk": 0.17499999999999893,
+        "hero": {
+          "x": 480.2999999999999,
+          "y": 561.0250000000001,
+          "scale": 3.780000000000003,
+          "crying": true
+        },
+        "princess": {
+          "x": 1350,
+          "y": 112
+        },
+        "dragon": {
+          "x": 1345,
+          "y": 180,
+          "health": 1
+        }
+      },
+      "dragonHp": 2061,
+      "events": [
+        "love",
+        "healing",
+        "escape",
+        "sunset"
+      ],
+      "gold": 347127,
+      "activeTime": 23167.64000001462
+    },
+    {
+      "scene": {
+        "time": 14,
+        "phase": "done",
+        "flight": 1,
+        "walk": 1,
+        "hero": {
+          "x": 576,
+          "y": 448,
+          "scale": 1.8000000000000003,
+          "crying": true
+        },
+        "princess": {
+          "x": 1350,
+          "y": 112
+        },
+        "dragon": {
+          "x": 1345,
+          "y": 180,
+          "health": 1
+        }
+      },
+      "dragonHp": 2061,
+      "events": [
+        "love",
+        "healing",
+        "escape",
+        "sunset"
+      ],
+      "gold": 347127,
+      "activeTime": 23167.64000001462
+    }
+  ],
+  "helpFreeze": true,
+  "restartRejectsStaleCallback": true,
+  "nativeGR09": "unverified",
+  "scope": "Normal observed-terrain walk/pickup from earned victory, Space rescue; deterministic scheduler invokes actual identity-bound endingFrame every50ms. All enemy ticks called; ending freezes gameplay. Help pause observed, not native hidden/background. No direct rescue flags/rewards/stats or ending phase assignment."
+}

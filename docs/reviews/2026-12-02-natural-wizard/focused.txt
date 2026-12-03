@@ -1,0 +1,11 @@
+✔ Earned Wizard60 cumulative saves preserve fifty-nine keys throne history and exact public state (5678.703708ms)
+✔ Earned Wizard60 offensive magic spends its costs but cannot damage or push while self-healing still works (1024.730333ms)
+✔ Earned Wizard60 bow combat commits rewards once and permanent defeat survives Scroll and reload (2987.313167ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 9812.715541

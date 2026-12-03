@@ -1,0 +1,779 @@
+{
+  "rows": [
+    {
+      "tag": "20261202",
+      "source": {
+        "file": "docs/reviews/2026-12-02-natural-golem/20261202-browser-after.json.gz",
+        "sha256": "53793ce8b7de7a1a940122a86833b8081cfcb0cecd8622edec43f93b971bfbde",
+        "startDepth": 80,
+        "startBossDefeated": true
+      },
+      "inputMs": 200,
+      "tactic": "risk-aware",
+      "outcome": "death",
+      "actions": 13130,
+      "firstSight": null,
+      "after": {
+        "depth": 87,
+        "area": "dungeon",
+        "hp": 0,
+        "maxHp": 320,
+        "mp": 116,
+        "maxMp": 116,
+        "level": 25,
+        "xp": 118177,
+        "atk": 98,
+        "def": 40,
+        "gold": 306541,
+        "potions": 336,
+        "scrolls": 29,
+        "kills": 3196,
+        "turn": 134379,
+        "activeTime": 27499.48700003751,
+        "position": [
+          52,
+          17
+        ],
+        "equipment": {
+          "weapon": {
+            "x": 36,
+            "y": 38,
+            "name": "Bow",
+            "sprite": "bow",
+            "gold": 50,
+            "kind": "weapon",
+            "atk": 8,
+            "str": 1,
+            "range": 3,
+            "id": 3
+          },
+          "armor": {
+            "x": 6,
+            "y": 35,
+            "name": "Armor",
+            "sprite": "armor",
+            "gold": 45,
+            "kind": "armor",
+            "def": 4,
+            "str": 1,
+            "id": 1
+          },
+          "ring": {
+            "x": 18,
+            "y": 4,
+            "name": "Ring",
+            "sprite": "ring",
+            "gold": 80,
+            "kind": "ring",
+            "maxHp": 20,
+            "atk": 3,
+            "def": 2,
+            "str": 1,
+            "dex": 2,
+            "id": 0
+          }
+        },
+        "spells": {
+          "fireball": true,
+          "heal": true,
+          "frostbolt": true,
+          "greaterHeal": true,
+          "magicBarrier": true
+        },
+        "retreatRemaining": 0,
+        "boss": null,
+        "bossDefeated": false,
+        "messages": [
+          "You shoot Orc with your Bow.",
+          "You shoot Orc with your Bow.",
+          "Orc hits you for 182!",
+          "You shoot Orc with your Bow.",
+          "Orc hits you for 182!"
+        ],
+        "goal": "explore known frontier",
+        "stopped": null
+      },
+      "dragonInputCounts": {},
+      "firstSightToDefeatActiveSeconds": null
+    },
+    {
+      "tag": "42-key-first",
+      "source": {
+        "file": "docs/reviews/2026-12-02-natural-golem/42-key-first-golem-defeated.json.gz",
+        "sha256": "19cba5dcbe56699d6585133a412f8dff1e0c63332fb1033a3b5d4695bb3a52dd",
+        "startDepth": 80,
+        "startBossDefeated": true
+      },
+      "inputMs": 200,
+      "tactic": "risk-aware",
+      "outcome": "controller-stuck",
+      "actions": 34064,
+      "firstSight": null,
+      "after": {
+        "depth": 89,
+        "area": "dungeon",
+        "hp": 212,
+        "maxHp": 310,
+        "mp": 112,
+        "maxMp": 112,
+        "level": 24,
+        "xp": 386333,
+        "atk": 95,
+        "def": 39,
+        "gold": 257412,
+        "potions": 0,
+        "scrolls": 23,
+        "kills": 2630,
+        "turn": 84772,
+        "activeTime": 21507.140000005846,
+        "position": [
+          27,
+          15
+        ],
+        "equipment": {
+          "weapon": {
+            "name": "Bow",
+            "sprite": "bow",
+            "gold": 50,
+            "kind": "weapon",
+            "atk": 8,
+            "str": 1,
+            "range": 3,
+            "id": 103
+          },
+          "armor": {
+            "x": 86,
+            "y": 3,
+            "name": "Armor",
+            "sprite": "armor",
+            "gold": 45,
+            "kind": "armor",
+            "def": 4,
+            "str": 1,
+            "id": 2
+          },
+          "ring": {
+            "x": 44,
+            "y": 50,
+            "name": "Ring",
+            "sprite": "ring",
+            "gold": 80,
+            "kind": "ring",
+            "maxHp": 20,
+            "atk": 3,
+            "def": 2,
+            "str": 1,
+            "dex": 2,
+            "id": 2
+          }
+        },
+        "spells": {
+          "fireball": true,
+          "heal": true,
+          "magicBarrier": true,
+          "frostbolt": true,
+          "greaterHeal": true
+        },
+        "retreatRemaining": 0,
+        "boss": null,
+        "bossDefeated": false,
+        "messages": [
+          "Mage slain! +890 XP +159 gold",
+          "You shoot Mage with your Bow.",
+          "Orc: \u201c'Tis but a scratch.\u201d",
+          "You shoot Orc with your Bow.",
+          "You shoot Orc with your Bow."
+        ],
+        "goal": "explore known frontier",
+        "stopped": null
+      },
+      "dragonInputCounts": {},
+      "firstSightToDefeatActiveSeconds": null
+    },
+    {
+      "tag": "20261202-adaptive",
+      "source": {
+        "file": "docs/reviews/2026-12-02-natural-dragon/20261202-arrival-81.json.gz",
+        "sha256": "23e670f247b48ac97920480ac8dc66a38f51cbd8aacdff2366ed9a494800f2e6",
+        "startDepth": 81,
+        "startBossDefeated": false
+      },
+      "inputMs": 200,
+      "tactic": "adaptive",
+      "outcome": "death",
+      "actions": 5459,
+      "firstSight": null,
+      "after": {
+        "depth": 83,
+        "area": "dungeon",
+        "hp": 0,
+        "maxHp": 320,
+        "mp": 38,
+        "maxMp": 116,
+        "level": 25,
+        "xp": 34531,
+        "atk": 98,
+        "def": 40,
+        "gold": 286465,
+        "potions": 355,
+        "scrolls": 24,
+        "kills": 3083,
+        "turn": 128086,
+        "activeTime": 26163.187000030448,
+        "position": [
+          28,
+          7
+        ],
+        "equipment": {
+          "weapon": {
+            "x": 36,
+            "y": 38,
+            "name": "Bow",
+            "sprite": "bow",
+            "gold": 50,
+            "kind": "weapon",
+            "atk": 8,
+            "str": 1,
+            "range": 3,
+            "id": 3
+          },
+          "armor": {
+            "x": 6,
+            "y": 35,
+            "name": "Armor",
+            "sprite": "armor",
+            "gold": 45,
+            "kind": "armor",
+            "def": 4,
+            "str": 1,
+            "id": 1
+          },
+          "ring": {
+            "x": 18,
+            "y": 4,
+            "name": "Ring",
+            "sprite": "ring",
+            "gold": 80,
+            "kind": "ring",
+            "maxHp": 20,
+            "atk": 3,
+            "def": 2,
+            "str": 1,
+            "dex": 2,
+            "id": 0
+          }
+        },
+        "spells": {
+          "fireball": true,
+          "heal": true,
+          "frostbolt": true,
+          "greaterHeal": true,
+          "magicBarrier": true
+        },
+        "retreatRemaining": 0,
+        "boss": null,
+        "bossDefeated": false,
+        "messages": [
+          "You shoot Orc with your Bow.",
+          "You shoot Orc with your Bow.",
+          "Orc hits you for 173!",
+          "Magic Barrier shoves Orc 3 tiles away.",
+          "Orc hits you for 173!"
+        ],
+        "goal": "combat approach",
+        "stopped": null
+      },
+      "dragonInputCounts": {},
+      "firstSightToDefeatActiveSeconds": null
+    },
+    {
+      "tag": "42-key-first-adaptive",
+      "source": {
+        "file": "docs/reviews/2026-12-02-natural-dragon/42-key-first-final.json.gz",
+        "sha256": "326d07fcf6b7c3f52d4b1a3157622b1cab21ff9d5109712f1c0b4f72c7193761",
+        "startDepth": 89,
+        "startBossDefeated": false
+      },
+      "inputMs": 200,
+      "tactic": "adaptive",
+      "outcome": "death",
+      "actions": 1489,
+      "firstSight": null,
+      "after": {
+        "depth": 89,
+        "area": "dungeon",
+        "hp": 0,
+        "maxHp": 310,
+        "mp": 68,
+        "maxMp": 112,
+        "level": 24,
+        "xp": 416698,
+        "atk": 95,
+        "def": 39,
+        "gold": 262341,
+        "potions": 0,
+        "scrolls": 13,
+        "kills": 2661,
+        "turn": 85935,
+        "activeTime": 21722.780000006987,
+        "position": [
+          44,
+          47
+        ],
+        "equipment": {
+          "weapon": {
+            "name": "Bow",
+            "sprite": "bow",
+            "gold": 50,
+            "kind": "weapon",
+            "atk": 8,
+            "str": 1,
+            "range": 3,
+            "id": 103
+          },
+          "armor": {
+            "x": 86,
+            "y": 3,
+            "name": "Armor",
+            "sprite": "armor",
+            "gold": 45,
+            "kind": "armor",
+            "def": 4,
+            "str": 1,
+            "id": 2
+          },
+          "ring": {
+            "x": 44,
+            "y": 50,
+            "name": "Ring",
+            "sprite": "ring",
+            "gold": 80,
+            "kind": "ring",
+            "maxHp": 20,
+            "atk": 3,
+            "def": 2,
+            "str": 1,
+            "dex": 2,
+            "id": 2
+          }
+        },
+        "spells": {
+          "fireball": true,
+          "heal": true,
+          "magicBarrier": true,
+          "frostbolt": true,
+          "greaterHeal": true
+        },
+        "retreatRemaining": 0,
+        "boss": null,
+        "bossDefeated": false,
+        "messages": [
+          "You shoot Skeleton with your Bow.",
+          "Skeleton hits you for 131!",
+          "Skeleton slain! +1018 XP +159 gold",
+          "Magic Barrier slams Skeleton into the wall for 109 damage!",
+          "Mage casts a spell and hits you for 98!"
+        ],
+        "goal": "known loot/key/rescue",
+        "stopped": null
+      },
+      "dragonInputCounts": {},
+      "firstSightToDefeatActiveSeconds": null
+    },
+    {
+      "tag": "20261202-rapid",
+      "source": {
+        "file": "docs/reviews/2026-12-02-natural-dragon/20261202-arrival-81.json.gz",
+        "sha256": "23e670f247b48ac97920480ac8dc66a38f51cbd8aacdff2366ed9a494800f2e6",
+        "startDepth": 81,
+        "startBossDefeated": false
+      },
+      "inputMs": 100,
+      "tactic": "rapid",
+      "outcome": "dragon-defeated",
+      "actions": 40382,
+      "firstSight": {
+        "label": "dragon-first-sight",
+        "file": "20261202-rapid-dragon-first-sight.json.gz",
+        "step": 37642,
+        "depth": 100,
+        "area": "dungeon",
+        "hp": 245,
+        "maxHp": 320,
+        "mp": 30,
+        "maxMp": 116,
+        "level": 25,
+        "xp": 540090,
+        "atk": 98,
+        "def": 40,
+        "gold": 397964,
+        "potions": 499,
+        "scrolls": 39,
+        "kills": 3695,
+        "turn": 159074,
+        "activeTime": 28858.487000044697,
+        "position": [
+          69,
+          51
+        ],
+        "equipment": {
+          "weapon": {
+            "x": 36,
+            "y": 38,
+            "name": "Bow",
+            "sprite": "bow",
+            "gold": 50,
+            "kind": "weapon",
+            "atk": 8,
+            "str": 1,
+            "range": 3,
+            "id": 3
+          },
+          "armor": {
+            "x": 6,
+            "y": 35,
+            "name": "Armor",
+            "sprite": "armor",
+            "gold": 45,
+            "kind": "armor",
+            "def": 4,
+            "str": 1,
+            "id": 1
+          },
+          "ring": {
+            "x": 18,
+            "y": 4,
+            "name": "Ring",
+            "sprite": "ring",
+            "gold": 80,
+            "kind": "ring",
+            "maxHp": 20,
+            "atk": 3,
+            "def": 2,
+            "str": 1,
+            "dex": 2,
+            "id": 0
+          }
+        },
+        "spells": {
+          "fireball": true,
+          "heal": true,
+          "frostbolt": true,
+          "greaterHeal": true,
+          "magicBarrier": true
+        },
+        "retreatRemaining": 0,
+        "boss": {
+          "name": "Dragon",
+          "hp": 2061,
+          "maxHp": 2061
+        },
+        "bossDefeated": false,
+        "messages": [
+          "You drink a potion. +92 HP",
+          "Hidden spikes pierce your boots!",
+          "You drink a potion. +123 HP",
+          "Potion stored! Press H to drink.",
+          "Potion stored! Press H to drink."
+        ],
+        "goal": "explore known frontier",
+        "stopped": null
+      },
+      "after": {
+        "depth": 100,
+        "area": "dungeon",
+        "hp": 320,
+        "maxHp": 320,
+        "mp": 42,
+        "maxMp": 116,
+        "level": 25,
+        "xp": 586282,
+        "atk": 98,
+        "def": 40,
+        "gold": 410056,
+        "potions": 492,
+        "scrolls": 38,
+        "kills": 3735,
+        "turn": 161758,
+        "activeTime": 29128.427000046126,
+        "position": [
+          60,
+          52
+        ],
+        "equipment": {
+          "weapon": {
+            "x": 36,
+            "y": 38,
+            "name": "Bow",
+            "sprite": "bow",
+            "gold": 50,
+            "kind": "weapon",
+            "atk": 8,
+            "str": 1,
+            "range": 3,
+            "id": 3
+          },
+          "armor": {
+            "x": 6,
+            "y": 35,
+            "name": "Armor",
+            "sprite": "armor",
+            "gold": 45,
+            "kind": "armor",
+            "def": 4,
+            "str": 1,
+            "id": 1
+          },
+          "ring": {
+            "x": 18,
+            "y": 4,
+            "name": "Ring",
+            "sprite": "ring",
+            "gold": 80,
+            "kind": "ring",
+            "maxHp": 20,
+            "atk": 3,
+            "def": 2,
+            "str": 1,
+            "dex": 2,
+            "id": 0
+          }
+        },
+        "spells": {
+          "fireball": true,
+          "heal": true,
+          "frostbolt": true,
+          "greaterHeal": true,
+          "magicBarrier": true
+        },
+        "retreatRemaining": 0,
+        "boss": {
+          "name": "Dragon",
+          "hp": -8,
+          "maxHp": 2061
+        },
+        "bossDefeated": true,
+        "messages": [
+          "Dragon is now available at the companion board.",
+          "Dragon agrees to join you as a tiny, reluctant companion.",
+          "Dragon: \u201cI was much taller before our little arrangement.\u201d",
+          "Dragon defeated! +6438 XP +5150 gold. Rescue the princess at depth 100 to win!",
+          "You shoot Dragon with your Bow."
+        ],
+        "goal": "combat approach",
+        "stopped": null
+      },
+      "dragonInputCounts": {
+        "z": 4,
+        "ArrowLeft": 636,
+        "ArrowRight": 643,
+        "h": 29,
+        "e": 517,
+        "j": 1,
+        " ": 24,
+        "ArrowDown": 438,
+        "v": 8,
+        "ArrowUp": 434,
+        "f": 4,
+        "Escape": 2
+      },
+      "firstSightToDefeatActiveSeconds": 269.9400000014284
+    },
+    {
+      "tag": "42-key-first-rapid",
+      "source": {
+        "file": "docs/reviews/2026-12-02-natural-dragon/42-key-first-final.json.gz",
+        "sha256": "326d07fcf6b7c3f52d4b1a3157622b1cab21ff9d5109712f1c0b4f72c7193761",
+        "startDepth": 89,
+        "startBossDefeated": false
+      },
+      "inputMs": 100,
+      "tactic": "rapid",
+      "outcome": "dragon-defeated",
+      "actions": 17500,
+      "firstSight": {
+        "label": "dragon-first-sight",
+        "file": "42-key-first-rapid-dragon-first-sight.json.gz",
+        "step": 17331,
+        "depth": 100,
+        "area": "dungeon",
+        "hp": 248,
+        "maxHp": 320,
+        "mp": 25,
+        "maxMp": 116,
+        "level": 25,
+        "xp": 358446,
+        "atk": 98,
+        "def": 40,
+        "gold": 340581,
+        "potions": 15,
+        "scrolls": 3,
+        "kills": 3104,
+        "turn": 100791,
+        "activeTime": 23150.040000014527,
+        "position": [
+          59,
+          43
+        ],
+        "equipment": {
+          "weapon": {
+            "name": "Bow",
+            "sprite": "bow",
+            "gold": 50,
+            "kind": "weapon",
+            "atk": 8,
+            "str": 1,
+            "range": 3,
+            "id": 103
+          },
+          "armor": {
+            "x": 86,
+            "y": 3,
+            "name": "Armor",
+            "sprite": "armor",
+            "gold": 45,
+            "kind": "armor",
+            "def": 4,
+            "str": 1,
+            "id": 2
+          },
+          "ring": {
+            "x": 44,
+            "y": 50,
+            "name": "Ring",
+            "sprite": "ring",
+            "gold": 80,
+            "kind": "ring",
+            "maxHp": 20,
+            "atk": 3,
+            "def": 2,
+            "str": 1,
+            "dex": 2,
+            "id": 2
+          }
+        },
+        "spells": {
+          "fireball": true,
+          "heal": true,
+          "magicBarrier": true,
+          "frostbolt": true,
+          "greaterHeal": true
+        },
+        "retreatRemaining": 0,
+        "boss": {
+          "name": "Dragon",
+          "hp": 2061,
+          "maxHp": 2061
+        },
+        "bossDefeated": false,
+        "messages": [
+          "You shoot Orc with your Bow.",
+          "You drink a potion. +142 HP",
+          "You shoot Orc with your Bow.",
+          "Orc slain! +1783 XP +178 gold",
+          "You shoot Orc with your Bow."
+        ],
+        "goal": "explore known frontier",
+        "stopped": null
+      },
+      "after": {
+        "depth": 100,
+        "area": "dungeon",
+        "hp": 320,
+        "maxHp": 320,
+        "mp": 82,
+        "maxMp": 116,
+        "level": 25,
+        "xp": 367166,
+        "atk": 98,
+        "def": 40,
+        "gold": 346087,
+        "potions": 11,
+        "scrolls": 2,
+        "kills": 3107,
+        "turn": 100951,
+        "activeTime": 23163.020000014596,
+        "position": [
+          66,
+          41
+        ],
+        "equipment": {
+          "weapon": {
+            "name": "Bow",
+            "sprite": "bow",
+            "gold": 50,
+            "kind": "weapon",
+            "atk": 8,
+            "str": 1,
+            "range": 3,
+            "id": 103
+          },
+          "armor": {
+            "x": 86,
+            "y": 3,
+            "name": "Armor",
+            "sprite": "armor",
+            "gold": 45,
+            "kind": "armor",
+            "def": 4,
+            "str": 1,
+            "id": 2
+          },
+          "ring": {
+            "x": 44,
+            "y": 50,
+            "name": "Ring",
+            "sprite": "ring",
+            "gold": 80,
+            "kind": "ring",
+            "maxHp": 20,
+            "atk": 3,
+            "def": 2,
+            "str": 1,
+            "dex": 2,
+            "id": 2
+          }
+        },
+        "spells": {
+          "fireball": true,
+          "heal": true,
+          "magicBarrier": true,
+          "frostbolt": true,
+          "greaterHeal": true
+        },
+        "retreatRemaining": 0,
+        "boss": {
+          "name": "Dragon",
+          "hp": -5,
+          "maxHp": 2061
+        },
+        "bossDefeated": true,
+        "messages": [
+          "Dragon is now available at the companion board.",
+          "Dragon agrees to join you as a tiny, reluctant companion.",
+          "Dragon: \u201cCongratulations. I now yearn for a smaller office.\u201d",
+          "Dragon defeated! +6438 XP +5150 gold. Rescue the princess at depth 100 to win!",
+          "You cast Frostbolt at Dragon."
+        ],
+        "goal": "explore known frontier",
+        "stopped": null
+      },
+      "dragonInputCounts": {
+        "h": 4,
+        "v": 3,
+        "ArrowLeft": 32,
+        "e": 55,
+        "z": 2,
+        "j": 1,
+        " ": 2,
+        "ArrowRight": 55,
+        "ArrowDown": 7,
+        "ArrowUp": 6,
+        "Escape": 2
+      },
+      "firstSightToDefeatActiveSeconds": 12.980000000068685
+    }
+  ],
+  "nativeGR09": "unverified",
+  "scope": "Original200ms policies, failed adaptive prototypes and separate100ms rapid-input earned victories. Imports restart receiver RNG; no controlled causality/human completion-rate claim."
+}

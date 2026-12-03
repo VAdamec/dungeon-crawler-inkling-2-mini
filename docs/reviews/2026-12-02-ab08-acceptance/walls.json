@@ -1,0 +1,14 @@
+{
+  "parity": {
+    "rawMaskBiomePixelMatches": 1280,
+    "sameSceneLightingPixelMatches": 21,
+    "opaqueBounded": true,
+    "noRenderRng": true,
+    "fixturesUnchanged": true
+  },
+  "errors": [],
+  "external": [],
+  "failed": [],
+  "nativeGR09": "unverified",
+  "transport": "restricted loopback/offline standalone approved wall fixture comparison"
+}

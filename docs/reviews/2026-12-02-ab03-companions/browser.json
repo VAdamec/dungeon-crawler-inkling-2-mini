@@ -1,0 +1,131 @@
+{
+  "browser": "158.0.8127.91",
+  "measurements": [
+    {
+      "id": "marmalade",
+      "sourceUnionHeight": 14,
+      "scale": 1.7142857142857142,
+      "unionHeight": 24,
+      "heroUnionHeight": 48,
+      "ratio": 0.5,
+      "authoredFrameCount": 16,
+      "minPoseHeight": 20.57142857142857,
+      "maxPoseHeight": 24
+    },
+    {
+      "id": "pip",
+      "sourceUnionHeight": 14,
+      "scale": 1.7142857142857142,
+      "unionHeight": 24,
+      "heroUnionHeight": 48,
+      "ratio": 0.5,
+      "authoredFrameCount": 16,
+      "minPoseHeight": 19.71428571428571,
+      "maxPoseHeight": 24
+    },
+    {
+      "id": "mimic",
+      "sourceUnionHeight": 33,
+      "scale": 0.7272727272727273,
+      "unionHeight": 24,
+      "heroUnionHeight": 48,
+      "ratio": 0.5,
+      "authoredFrameCount": 16,
+      "minPoseHeight": 14.90909090909091,
+      "maxPoseHeight": 24
+    },
+    {
+      "id": "hydra",
+      "sourceUnionHeight": 48,
+      "scale": 0.5,
+      "unionHeight": 24,
+      "heroUnionHeight": 48,
+      "ratio": 0.5,
+      "authoredFrameCount": 16,
+      "minPoseHeight": 21.5,
+      "maxPoseHeight": 24
+    },
+    {
+      "id": "boar",
+      "sourceUnionHeight": 36,
+      "scale": 0.6666666666666666,
+      "unionHeight": 24,
+      "heroUnionHeight": 48,
+      "ratio": 0.5,
+      "authoredFrameCount": 16,
+      "minPoseHeight": 17.666666666666664,
+      "maxPoseHeight": 24
+    },
+    {
+      "id": "medusa",
+      "sourceUnionHeight": 48,
+      "scale": 0.5,
+      "unionHeight": 24,
+      "heroUnionHeight": 48,
+      "ratio": 0.5,
+      "authoredFrameCount": 16,
+      "minPoseHeight": 23.5,
+      "maxPoseHeight": 24
+    },
+    {
+      "id": "wizard",
+      "sourceUnionHeight": 48,
+      "scale": 0.5,
+      "unionHeight": 24,
+      "heroUnionHeight": 48,
+      "ratio": 0.5,
+      "authoredFrameCount": 16,
+      "minPoseHeight": 22.5,
+      "maxPoseHeight": 24
+    },
+    {
+      "id": "skeletonKing",
+      "sourceUnionHeight": 51,
+      "scale": 0.47058823529411764,
+      "unionHeight": 24,
+      "heroUnionHeight": 48,
+      "ratio": 0.5,
+      "authoredFrameCount": 16,
+      "minPoseHeight": 23.294117647058822,
+      "maxPoseHeight": 24
+    },
+    {
+      "id": "dragon",
+      "sourceUnionHeight": 52,
+      "scale": 0.46153846153846156,
+      "unionHeight": 24,
+      "heroUnionHeight": 48,
+      "ratio": 0.5,
+      "authoredFrameCount": 16,
+      "minPoseHeight": 18.230769230769234,
+      "maxPoseHeight": 24
+    },
+    {
+      "id": "cook",
+      "sourceUnionHeight": 33,
+      "scale": 0.7272727272727273,
+      "unionHeight": 24,
+      "heroUnionHeight": 48,
+      "ratio": 0.5,
+      "authoredFrameCount": 16,
+      "minPoseHeight": 22.90909090909091,
+      "maxPoseHeight": 24
+    },
+    {
+      "id": "bartender",
+      "sourceUnionHeight": 30,
+      "scale": 0.8,
+      "unionHeight": 24,
+      "heroUnionHeight": 48,
+      "ratio": 0.5,
+      "authoredFrameCount": 16,
+      "minPoseHeight": 23.200000000000003,
+      "maxPoseHeight": 24
+    }
+  ],
+  "desktopTouchDurableParity": true,
+  "errors": [],
+  "external": [],
+  "transport": "restricted loopback HTTP; offline after bootstrap; seeded and paused captures, touch viewport emulation, not native file:// or physical mobile",
+  "nativeGR09": "unverified"
+}

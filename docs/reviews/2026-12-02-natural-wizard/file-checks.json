@@ -1,0 +1,411 @@
+{
+  "syntax": [
+    "js/art-runtime.js",
+    "js/sprites.js",
+    "js/game.js",
+    "tests/game.test.cjs",
+    "docs/reviews/2026-12-02-natural-wizard/check-sword.cjs",
+    "docs/reviews/2026-12-02-natural-wizard/check-browser.cjs",
+    "docs/reviews/2026-12-02-natural-wizard/run-earned.cjs",
+    "docs/reviews/2026-12-02-natural-wizard/controller.js"
+  ],
+  "pythonSyntax": true,
+  "unchangedRuntime": [
+    {
+      "file": "index.html",
+      "sha256": "5174248226ee68de12f87349bcbb0fa6cf63359b27a0897738ffdd1f7d963b1d",
+      "unchanged": true
+    },
+    {
+      "file": "style.css",
+      "sha256": "cbf783c746123000e580ddfe23b613120322e8cdd5607b8243cd84e3c8e552e6",
+      "unchanged": true
+    },
+    {
+      "file": "js/art-runtime.js",
+      "sha256": "7b22dc5901378ced18c29474301647275e083359b336c3ef384627aaa75e28ef",
+      "unchanged": true
+    },
+    {
+      "file": "js/sprites.js",
+      "sha256": "023f543e4bdd8a849d25b7e0a83f3f34b87479be3566c6e67f7254f8114eac86",
+      "unchanged": true
+    },
+    {
+      "file": "js/game.js",
+      "sha256": "aa5f31f2065631f7b79e8b107ae52ae79df7582a8035a7a8755465755d1f6821",
+      "unchanged": true
+    }
+  ],
+  "testsAppendOnly": true,
+  "newGroups": 3,
+  "focusedGroups": 3,
+  "fullSuite": {
+    "tests": 372,
+    "pass": 372,
+    "fail": 0,
+    "output": "game-tests.txt"
+  },
+  "stagingUnchanged": true,
+  "gitDiffCheck": true,
+  "localLinkCount": 255,
+  "brokenLinks": [],
+  "controllerForbiddenInterventionsAbsent": [
+    "loadLevel(",
+    "enterFloor(",
+    "damageMonster(",
+    "applyMedusaContact(",
+    "carrierId",
+    "Math.random("
+  ],
+  "sourceProvenanceHashesMatch": true,
+  "fixtures": [
+    {
+      "file": "20261202-arrival-45.json.gz",
+      "bytes": 620279,
+      "sha256": "ee3d63b96ae6fc2c57cb7339af2ab7e21ee7fd26e415eebf0c4286059191a9fa"
+    },
+    {
+      "file": "20261202-arrival-49.json.gz",
+      "bytes": 678997,
+      "sha256": "558d01924188396e88403dda5b0b73b0904f3c1f050e429269cecc6fa4aaafd7"
+    },
+    {
+      "file": "20261202-arrival-50.json.gz",
+      "bytes": 694325,
+      "sha256": "22767b0142ecd993f26314d2a99b430b86597c9d6bd5c5bd37e14806163c7ed1"
+    },
+    {
+      "file": "20261202-risk-aware-arrival-50.json.gz",
+      "bytes": 694325,
+      "sha256": "22767b0142ecd993f26314d2a99b430b86597c9d6bd5c5bd37e14806163c7ed1"
+    },
+    {
+      "file": "20261202-risk-aware-arrival-51.json.gz",
+      "bytes": 709916,
+      "sha256": "c906fe0175b223e1b490bd63e9616387c96b7be6fd7baa9858327491262183ac"
+    },
+    {
+      "file": "20261202-risk-aware-arrival-59.json.gz",
+      "bytes": 829801,
+      "sha256": "af627f0e017096d1be543d0701f3174c93e75ef3362fb94d0f84abd0d809b84e"
+    },
+    {
+      "file": "20261202-risk-aware-arrival-60.json.gz",
+      "bytes": 845366,
+      "sha256": "b783d9e4c0f7feb3850015ed88ff15c3ff900b45639cfc185825cf803b908057"
+    },
+    {
+      "file": "20261202-risk-aware-before-depth60.json.gz",
+      "bytes": 840556,
+      "sha256": "40757651a5d132a31444ab2c8454adfa945afa9b4d4200cca36ce38b02eba359"
+    },
+    {
+      "file": "20261202-risk-aware-final.json.gz",
+      "bytes": 849858,
+      "sha256": "71783b2fe5773df467c708d1b200b55f74b2f6cbd9689ba01dc2a64cf87757b5"
+    },
+    {
+      "file": "20261202-risk-aware-king-first-sight.json.gz",
+      "bytes": 697075,
+      "sha256": "2b7ac25697d489e81f2e64a2e886601f93df8d64516dcbdf6606756b6fee4877"
+    },
+    {
+      "file": "20261202-risk-aware-start.json.gz",
+      "bytes": 694325,
+      "sha256": "22767b0142ecd993f26314d2a99b430b86597c9d6bd5c5bd37e14806163c7ed1"
+    },
+    {
+      "file": "20261202-risk-aware-wizard-defeated.json.gz",
+      "bytes": 849858,
+      "sha256": "71783b2fe5773df467c708d1b200b55f74b2f6cbd9689ba01dc2a64cf87757b5"
+    },
+    {
+      "file": "20261202-risk-aware-wizard-first-sight.json.gz",
+      "bytes": 849881,
+      "sha256": "66458582dc652b137007d3d7e15868a4d077cf462916617b057e5253396a0cc6"
+    },
+    {
+      "file": "20261202-start.json.gz",
+      "bytes": 549836,
+      "sha256": "b42137e715c25a17d80aced5207fce26c24295d5030ac442346f0d81d23958dd"
+    },
+    {
+      "file": "42-arrival-45.json.gz",
+      "bytes": 620329,
+      "sha256": "8f8e0623825ddcfd813de15d73fd4a65ebda88942c444e51d1875fbf78a58468"
+    },
+    {
+      "file": "42-arrival-49.json.gz",
+      "bytes": 678742,
+      "sha256": "6d8306ed5e81febb9e137e704f2a6fc3ab1c9f01a313be056d43c4c71f4efa0e"
+    },
+    {
+      "file": "42-arrival-50.json.gz",
+      "bytes": 694224,
+      "sha256": "470125cdf279e1ef77829a2643469cdd37a09992b2176037b9f55ba66d4aa517"
+    },
+    {
+      "file": "42-arrival-51.json.gz",
+      "bytes": 709643,
+      "sha256": "8eb819a1bece83e36f46c44a966f0bc4eb502a052cf76fba1fc0900f5b58a83a"
+    },
+    {
+      "file": "42-arrival-59.json.gz",
+      "bytes": 830383,
+      "sha256": "dde343e120a7ec91fd3a4a8377ca38e5a31542f9142d9a1f12bc5f415aca42b2"
+    },
+    {
+      "file": "42-arrival-60.json.gz",
+      "bytes": 846011,
+      "sha256": "9844137db5dc87e46152bec90fd66c1fac802ae403429d7b18577fd55f8a4613"
+    },
+    {
+      "file": "42-before-depth60.json.gz",
+      "bytes": 841220,
+      "sha256": "ec037eac5594b76f746b5a1791b0f05f2a77516b6ff0ddb5159a90cb668d8dd1"
+    },
+    {
+      "file": "42-browser-after.json.gz",
+      "bytes": 849268,
+      "sha256": "5b7b9eb44e6a0579224e07ff0034f1da9328ef67fb0aa6caf4b63b5d296e9eab"
+    },
+    {
+      "file": "42-final.json.gz",
+      "bytes": 849363,
+      "sha256": "551eb58c6dfc06bc77780091ec1d827c7d83b0b97f03ba31d5d7e30beba428fc"
+    },
+    {
+      "file": "42-key-first-arrival-45.json.gz",
+      "bytes": 451587,
+      "sha256": "c42382c9954d838b075d48ac6b48a986eddb425e6c78d57950ac22b48bb72055"
+    },
+    {
+      "file": "42-key-first-arrival-49.json.gz",
+      "bytes": 498653,
+      "sha256": "1a6548f9289cae8d7441bb9f4914d75c8a9387ef6fcea88ce0a04e5695b1e4fa"
+    },
+    {
+      "file": "42-key-first-arrival-50.json.gz",
+      "bytes": 513036,
+      "sha256": "fca891d98fa356d4bb1deafa5849fcb8c837c6f2ff8dc9fa91c81ed3ac83a953"
+    },
+    {
+      "file": "42-key-first-risk-aware-arrival-50.json.gz",
+      "bytes": 513036,
+      "sha256": "fca891d98fa356d4bb1deafa5849fcb8c837c6f2ff8dc9fa91c81ed3ac83a953"
+    },
+    {
+      "file": "42-key-first-risk-aware-arrival-51.json.gz",
+      "bytes": 521722,
+      "sha256": "aed3fda6fcc9731b15c036e16d53b071d3cd36cbf810e8f9157dd737d1209f30"
+    },
+    {
+      "file": "42-key-first-risk-aware-arrival-59.json.gz",
+      "bytes": 630066,
+      "sha256": "f301d6ebb003c6a35f6aeca6aa653de83c85297492cbec1832ee67895b1659b7"
+    },
+    {
+      "file": "42-key-first-risk-aware-arrival-60.json.gz",
+      "bytes": 639936,
+      "sha256": "9e5d153173677459a68550e975de9a37d16bf8feb7930a827b064f06ee3801a8"
+    },
+    {
+      "file": "42-key-first-risk-aware-before-depth60.json.gz",
+      "bytes": 635277,
+      "sha256": "10fb09f72d933225b625bbe10eabcddfe9dadc97fb9ebd5aae6fef5b11036b7e"
+    },
+    {
+      "file": "42-key-first-risk-aware-final.json.gz",
+      "bytes": 642364,
+      "sha256": "5afaf039eef2ed9d175dce32741d2aae8cdadd4b26b58233afa17bebcc615521"
+    },
+    {
+      "file": "42-key-first-risk-aware-king-first-sight.json.gz",
+      "bytes": 516484,
+      "sha256": "01e42acbfda1e2bf7a484bb02b2f911bb9c7842ed98b55aaeab33acba0570583"
+    },
+    {
+      "file": "42-key-first-risk-aware-start.json.gz",
+      "bytes": 513036,
+      "sha256": "fca891d98fa356d4bb1deafa5849fcb8c837c6f2ff8dc9fa91c81ed3ac83a953"
+    },
+    {
+      "file": "42-key-first-risk-aware-wizard-defeated.json.gz",
+      "bytes": 642364,
+      "sha256": "5afaf039eef2ed9d175dce32741d2aae8cdadd4b26b58233afa17bebcc615521"
+    },
+    {
+      "file": "42-key-first-risk-aware-wizard-first-sight.json.gz",
+      "bytes": 642339,
+      "sha256": "9962056faf07a5967b813b0d13ec8a15fdaf49ea2f374672be0913c50138c7de"
+    },
+    {
+      "file": "42-key-first-start.json.gz",
+      "bytes": 404600,
+      "sha256": "34348a10919592de30641ecfb0604634800ca3f7d4de7207d7232e8ba1468cfd"
+    },
+    {
+      "file": "42-king-first-sight.json.gz",
+      "bytes": 698289,
+      "sha256": "15a56fc6c79103c80e69ad689363ccf5732f5d2cc9c9d4dca7dbc0c11fd33bb1"
+    },
+    {
+      "file": "42-start.json.gz",
+      "bytes": 547721,
+      "sha256": "3c948fbd8d59ec99d164e738cb7a849dd5c524cb00d9d85bd5b1e04196feea9d"
+    },
+    {
+      "file": "42-sword-after.json.gz",
+      "bytes": 849576,
+      "sha256": "2379e2d321924db6722a9b5497e30c5519d02ed9148cee26685c3333c9e145c9"
+    },
+    {
+      "file": "42-wizard-defeated.json.gz",
+      "bytes": 849363,
+      "sha256": "551eb58c6dfc06bc77780091ec1d827c7d83b0b97f03ba31d5d7e30beba428fc"
+    },
+    {
+      "file": "42-wizard-first-sight.json.gz",
+      "bytes": 849241,
+      "sha256": "2ef985f7e096eb88d6c658c974844ffff1bf5f4cdab124f896f807406d5d9945"
+    },
+    {
+      "file": "713-arrival-45.json.gz",
+      "bytes": 625753,
+      "sha256": "3ed704dac45366f5ed701cbf4488413d69a07d7e91adb67d27e5a6dd24344b68"
+    },
+    {
+      "file": "713-arrival-49.json.gz",
+      "bytes": 684806,
+      "sha256": "2481a41e2722b517c47da2afbba79bbdcda82ebf2e0b475b9f3e01040099df59"
+    },
+    {
+      "file": "713-arrival-50.json.gz",
+      "bytes": 698941,
+      "sha256": "aa7ad4e7edcf70fecffebd16e350eb8bc533be6fb15ced0f51bd1bfacf5ec9af"
+    },
+    {
+      "file": "713-key-first-arrival-45.json.gz",
+      "bytes": 469961,
+      "sha256": "d36e443abd668374241b7e9168d6eaedccea9173b5348e79e585942c272cfd5f"
+    },
+    {
+      "file": "713-key-first-arrival-49.json.gz",
+      "bytes": 515944,
+      "sha256": "c04b1338beb0442837f3c21dbd1619b797e3df76686c1356ac9450fbafdb6ee5"
+    },
+    {
+      "file": "713-key-first-arrival-50.json.gz",
+      "bytes": 524874,
+      "sha256": "14004efdc0b84eb09dd300668e918482945a7bf45cecc6ba0e5c48e7f699588c"
+    },
+    {
+      "file": "713-key-first-arrival-51.json.gz",
+      "bytes": 532617,
+      "sha256": "f4daef65a4a591cf15b7b93aff538e6664141387e7b4b0e306bca249c4f036a6"
+    },
+    {
+      "file": "713-key-first-arrival-59.json.gz",
+      "bytes": 621441,
+      "sha256": "d08c319004220d47be59786adda0193655296e80e5c4c78c2be5764fce7b8ed8"
+    },
+    {
+      "file": "713-key-first-arrival-60.json.gz",
+      "bytes": 633777,
+      "sha256": "2098fef2e510bd23a96c5dddebcde42452edb258bb508fa7488a7f6989c36ee1"
+    },
+    {
+      "file": "713-key-first-before-depth60.json.gz",
+      "bytes": 628989,
+      "sha256": "27a886dfc50e886be8f9be4413765032b91562019527bfcdfac17cb78f4544aa"
+    },
+    {
+      "file": "713-key-first-browser-after.json.gz",
+      "bytes": 636130,
+      "sha256": "70a7122f32ec1505701553e1649cb092a43ecab66cccb7908924ccb05ddc9f64"
+    },
+    {
+      "file": "713-key-first-final.json.gz",
+      "bytes": 636107,
+      "sha256": "f08e4f66144946fd3baeeccd623ee00caa30d0cdd5c2e3164859784980bd5aa4"
+    },
+    {
+      "file": "713-key-first-king-first-sight.json.gz",
+      "bytes": 527232,
+      "sha256": "bc0e12072671c4317df883379461cc8a0a7cd89d750db715dec1fac425c59c5d"
+    },
+    {
+      "file": "713-key-first-start.json.gz",
+      "bytes": 420059,
+      "sha256": "c2a225b086e294d49020461677a67edb7c2e6c51025230584ea2ae94af612145"
+    },
+    {
+      "file": "713-key-first-wizard-defeated.json.gz",
+      "bytes": 636107,
+      "sha256": "f08e4f66144946fd3baeeccd623ee00caa30d0cdd5c2e3164859784980bd5aa4"
+    },
+    {
+      "file": "713-key-first-wizard-first-sight.json.gz",
+      "bytes": 636075,
+      "sha256": "ae2a6ee5e5dff893409df85cda4be4e1525030a583c80aeade91bc14d264e4ee"
+    },
+    {
+      "file": "713-risk-aware-arrival-50.json.gz",
+      "bytes": 698941,
+      "sha256": "aa7ad4e7edcf70fecffebd16e350eb8bc533be6fb15ced0f51bd1bfacf5ec9af"
+    },
+    {
+      "file": "713-risk-aware-arrival-51.json.gz",
+      "bytes": 714542,
+      "sha256": "00f9436a2aaaeca305c3e1ad78aef80d268887b05d4c14cbcba6fef4019f158c"
+    },
+    {
+      "file": "713-risk-aware-arrival-59.json.gz",
+      "bytes": 831233,
+      "sha256": "181f809235141f9d1832fd402953207667f13be453b7f51c97b8f0d7069aa011"
+    },
+    {
+      "file": "713-risk-aware-arrival-60.json.gz",
+      "bytes": 846058,
+      "sha256": "9110cb31d07b1a7d192aeb6b32a2a502d6f78547e028d9497dd22c3f4479ca70"
+    },
+    {
+      "file": "713-risk-aware-before-depth60.json.gz",
+      "bytes": 841295,
+      "sha256": "f356b7ffe6f868c3ca0c15801fabdf0134f50646b48597f4aec0247718f467a6"
+    },
+    {
+      "file": "713-risk-aware-final.json.gz",
+      "bytes": 850232,
+      "sha256": "730e9a5c0dbe86d6a16274737c82ce93e20c96edc53b2337e4e7996979c476cc"
+    },
+    {
+      "file": "713-risk-aware-king-first-sight.json.gz",
+      "bytes": 704056,
+      "sha256": "fc79c1476cf78ad8580613a4690009d615d90e66e5fdf976dbe60481c5dbdd9f"
+    },
+    {
+      "file": "713-risk-aware-start.json.gz",
+      "bytes": 698941,
+      "sha256": "aa7ad4e7edcf70fecffebd16e350eb8bc533be6fb15ced0f51bd1bfacf5ec9af"
+    },
+    {
+      "file": "713-risk-aware-wizard-defeated.json.gz",
+      "bytes": 850232,
+      "sha256": "730e9a5c0dbe86d6a16274737c82ce93e20c96edc53b2337e4e7996979c476cc"
+    },
+    {
+      "file": "713-risk-aware-wizard-first-sight.json.gz",
+      "bytes": 850004,
+      "sha256": "bddc0da5efc88f0d98bae6a010a747ad4d3f43d22f5359dd43a072cd51045a03"
+    },
+    {
+      "file": "713-start.json.gz",
+      "bytes": 551813,
+      "sha256": "30ee4a81fdd42729501e146e63fa620499c9790f415391f817909c38089b3054"
+    }
+  ],
+  "nativeGR09": "unverified",
+  "commitsOrPublishing": false
+}

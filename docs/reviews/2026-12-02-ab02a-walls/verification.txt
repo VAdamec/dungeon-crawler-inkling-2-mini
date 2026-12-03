@@ -1,0 +1,1 @@
+AB02A_PREVIEW_OK 21 same-scene comparisons; 470 bounded/opaque tile cases

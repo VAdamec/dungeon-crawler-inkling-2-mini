@@ -1,0 +1,78 @@
+{
+  "rows": [
+    {
+      "seed": 20261202,
+      "mobile": true,
+      "start": {
+        "hp": 179,
+        "mp": 100,
+        "potions": 313,
+        "scrolls": 5,
+        "level": 21,
+        "depth": 40,
+        "area": "dungeon",
+        "gold": 66648,
+        "kills": 1368,
+        "activeTime": 11212.07999999411,
+        "bossHp": 653,
+        "bossDefeated": false,
+        "gameOver": false,
+        "position": [
+          68,
+          47
+        ],
+        "pause": null,
+        "help": false,
+        "focus": "game",
+        "messages": [
+          "You shoot Healer with your Bow.",
+          "You shoot Healer with your Bow.",
+          "Healer slain! +513 XP +73 gold",
+          "You shoot Healer with your Bow.",
+          "You dodge Medusa's spell!"
+        ]
+      },
+      "final": {
+        "hp": 246,
+        "mp": 38,
+        "potions": 309,
+        "scrolls": 5,
+        "level": 21,
+        "depth": 40,
+        "area": "dungeon",
+        "gold": 68157,
+        "kills": 1372,
+        "activeTime": 11223.165999994088,
+        "bossHp": -2,
+        "bossDefeated": true,
+        "gameOver": false,
+        "position": [
+          59,
+          49
+        ],
+        "pause": null,
+        "help": false,
+        "focus": "game",
+        "messages": [
+          "Medusa is now available at the companion board.",
+          "Medusa agrees to join you as a tiny, reluctant companion.",
+          "Medusa: “Technically, I still haunt this floor. Rent free.”",
+          "Medusa slain! +1881 XP +1290 gold. Medusa is defeated! The stairs are unlocked!",
+          "You cast Fireball at 1 monster."
+        ]
+      },
+      "actions": 56,
+      "outcome": "win",
+      "wallSeconds": 12.155,
+      "download": "20261202-browser-after.json.gz",
+      "actualInterval220ms": true,
+      "clockOrRafOverrides": false
+    }
+  ],
+  "errors": [],
+  "external": [],
+  "browser": "158.0.8127.91",
+  "sourceFingerprint": "27dda3039420948157d534705436a2ed263604db8f550c91002db60ed80e5e7b",
+  "nativeGR09": "unverified",
+  "scope": "Real-time keyboard/health dialogs and native220ms game timer/rAF from earned first-sight public imports; ordinary damage/costs, no god mode/position/stat edits. Restricted relocated five-file loopback, offline after bootstrap, storage disabled. Desktop/touch-emulated viewports; not a replay of all40 floors, native file URL/OS chooser/physical mobile, or human balance acceptance."
+}

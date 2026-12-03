@@ -1,0 +1,37 @@
+{
+  "results": [
+    {
+      "mobile": false,
+      "realMilestoneDefault": true,
+      "v1PreviewCancelAndConfirmedLegacyExact": true,
+      "legacyUnseen80AndPhysicalRules": true,
+      "legacyPortalRetainsProfile": true,
+      "milestonePreviewCancelAndConfirmedExact": true,
+      "frozenDeadlinesHpMpExact": true,
+      "portableDownloadedGolemFreshContext": true,
+      "unknownMixedAndForgedRejected": true,
+      "restartUsesMilestones": true,
+      "storageDisabled": true
+    },
+    {
+      "mobile": true,
+      "realMilestoneDefault": true,
+      "v1PreviewCancelAndConfirmedLegacyExact": true,
+      "legacyUnseen80AndPhysicalRules": true,
+      "legacyPortalRetainsProfile": true,
+      "milestonePreviewCancelAndConfirmedExact": true,
+      "frozenDeadlinesHpMpExact": true,
+      "portableDownloadedGolemFreshContext": true,
+      "unknownMixedAndForgedRejected": true,
+      "restartUsesMilestones": true,
+      "storageDisabled": true
+    }
+  ],
+  "errors": [],
+  "external": [],
+  "browser": "158.0.8127.91",
+  "sourceFingerprint": "1330fd59de440fc4d55d7e20e7691f6ba1797791c25369260a4db345bd13ce4d",
+  "nativeGR09": "unverified",
+  "transport": "restricted clean/relocated five-file loopback whitelist, offline after bootstrap; actual automated input/FileReader/Blob; desktop/touch emulation, not native file URL/OS chooser/physical mobile",
+  "profileRuleOverrides": false
+}

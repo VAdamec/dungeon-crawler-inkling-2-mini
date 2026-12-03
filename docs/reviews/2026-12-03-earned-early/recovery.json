@@ -1,0 +1,298 @@
+{
+  "rows": [
+    {
+      "kind": "hydra",
+      "start": {
+        "depth": 10,
+        "area": "dungeon",
+        "hp": 165,
+        "maxHp": 200,
+        "mp": 68,
+        "maxMp": 68,
+        "potions": 48,
+        "scrolls": 2,
+        "gold": 3303,
+        "kills": 200,
+        "activeTime": 2415.5999999998867,
+        "position": [
+          85,
+          39
+        ]
+      },
+      "townArrival": {
+        "depth": 10,
+        "area": "town",
+        "hp": 165,
+        "maxHp": 200,
+        "mp": 58,
+        "maxMp": 68,
+        "potions": 48,
+        "scrolls": 1,
+        "gold": 3303,
+        "kills": 200,
+        "activeTime": 2415.5999999998867,
+        "position": [
+          38,
+          26
+        ]
+      },
+      "rested": {
+        "depth": 10,
+        "area": "town",
+        "hp": 200,
+        "maxHp": 200,
+        "mp": 68,
+        "maxMp": 68,
+        "potions": 48,
+        "scrolls": 1,
+        "gold": 3303,
+        "kills": 200,
+        "activeTime": 2415.5999999998867,
+        "position": [
+          30,
+          26
+        ]
+      },
+      "returned": {
+        "depth": 10,
+        "area": "dungeon",
+        "hp": 200,
+        "maxHp": 200,
+        "mp": 68,
+        "maxMp": 68,
+        "potions": 48,
+        "scrolls": 1,
+        "gold": 3303,
+        "kills": 200,
+        "activeTime": 2415.5999999998867,
+        "position": [
+          85,
+          39
+        ]
+      },
+      "actions": 12,
+      "file": "42-hydra-scroll-returned.json.gz"
+    },
+    {
+      "kind": "cook",
+      "start": {
+        "depth": 15,
+        "area": "dungeon",
+        "hp": 193,
+        "maxHp": 230,
+        "mp": 80,
+        "maxMp": 80,
+        "potions": 85,
+        "scrolls": 2,
+        "gold": 9111,
+        "kills": 391,
+        "activeTime": 3805.2799999986228,
+        "position": [
+          77,
+          18
+        ]
+      },
+      "townArrival": {
+        "depth": 15,
+        "area": "town",
+        "hp": 193,
+        "maxHp": 230,
+        "mp": 70,
+        "maxMp": 80,
+        "potions": 85,
+        "scrolls": 1,
+        "gold": 9111,
+        "kills": 391,
+        "activeTime": 3805.2799999986228,
+        "position": [
+          38,
+          26
+        ]
+      },
+      "rested": {
+        "depth": 15,
+        "area": "town",
+        "hp": 230,
+        "maxHp": 230,
+        "mp": 80,
+        "maxMp": 80,
+        "potions": 85,
+        "scrolls": 1,
+        "gold": 9111,
+        "kills": 391,
+        "activeTime": 3805.2799999986228,
+        "position": [
+          30,
+          26
+        ]
+      },
+      "returned": {
+        "depth": 15,
+        "area": "dungeon",
+        "hp": 230,
+        "maxHp": 230,
+        "mp": 80,
+        "maxMp": 80,
+        "potions": 85,
+        "scrolls": 1,
+        "gold": 9111,
+        "kills": 391,
+        "activeTime": 3805.2799999986228,
+        "position": [
+          77,
+          18
+        ]
+      },
+      "actions": 12,
+      "file": "42-cook-scroll-returned.json.gz"
+    },
+    {
+      "kind": "mimic",
+      "start": {
+        "depth": 20,
+        "area": "dungeon",
+        "hp": 216,
+        "maxHp": 240,
+        "mp": 84,
+        "maxMp": 84,
+        "potions": 119,
+        "scrolls": 3,
+        "gold": 16877,
+        "kills": 584,
+        "activeTime": 5212.679999999651,
+        "position": [
+          86,
+          42
+        ]
+      },
+      "townArrival": {
+        "depth": 20,
+        "area": "town",
+        "hp": 216,
+        "maxHp": 240,
+        "mp": 74,
+        "maxMp": 84,
+        "potions": 119,
+        "scrolls": 2,
+        "gold": 16877,
+        "kills": 584,
+        "activeTime": 5212.679999999651,
+        "position": [
+          38,
+          26
+        ]
+      },
+      "rested": {
+        "depth": 20,
+        "area": "town",
+        "hp": 240,
+        "maxHp": 240,
+        "mp": 84,
+        "maxMp": 84,
+        "potions": 119,
+        "scrolls": 2,
+        "gold": 16877,
+        "kills": 584,
+        "activeTime": 5212.679999999651,
+        "position": [
+          30,
+          26
+        ]
+      },
+      "returned": {
+        "depth": 20,
+        "area": "dungeon",
+        "hp": 240,
+        "maxHp": 240,
+        "mp": 84,
+        "maxMp": 84,
+        "potions": 119,
+        "scrolls": 2,
+        "gold": 16877,
+        "kills": 584,
+        "activeTime": 5212.679999999651,
+        "position": [
+          86,
+          42
+        ]
+      },
+      "actions": 12,
+      "file": "42-mimic-scroll-returned.json.gz"
+    },
+    {
+      "kind": "bartender",
+      "start": {
+        "depth": 25,
+        "area": "dungeon",
+        "hp": 236,
+        "maxHp": 260,
+        "mp": 92,
+        "maxMp": 92,
+        "potions": 165,
+        "scrolls": 3,
+        "gold": 26087,
+        "kills": 775,
+        "activeTime": 6628.36000000129,
+        "position": [
+          85,
+          42
+        ]
+      },
+      "townArrival": {
+        "depth": 25,
+        "area": "town",
+        "hp": 236,
+        "maxHp": 260,
+        "mp": 82,
+        "maxMp": 92,
+        "potions": 165,
+        "scrolls": 2,
+        "gold": 26087,
+        "kills": 775,
+        "activeTime": 6628.36000000129,
+        "position": [
+          38,
+          26
+        ]
+      },
+      "rested": {
+        "depth": 25,
+        "area": "town",
+        "hp": 260,
+        "maxHp": 260,
+        "mp": 92,
+        "maxMp": 92,
+        "potions": 165,
+        "scrolls": 2,
+        "gold": 26087,
+        "kills": 775,
+        "activeTime": 6628.36000000129,
+        "position": [
+          30,
+          26
+        ]
+      },
+      "returned": {
+        "depth": 25,
+        "area": "dungeon",
+        "hp": 260,
+        "maxHp": 260,
+        "mp": 92,
+        "maxMp": 92,
+        "potions": 165,
+        "scrolls": 2,
+        "gold": 26087,
+        "kills": 775,
+        "activeTime": 6628.36000000129,
+        "position": [
+          85,
+          42
+        ]
+      },
+      "actions": 12,
+      "file": "42-bartender-scroll-returned.json.gz"
+    }
+  ],
+  "nativeGR09": "unverified",
+  "scope": "Branches from genuinely earned revised files, paid Frostbolt/Scroll, normal known-town walking and Inn/portal inputs with all220ms ticks. No resource/position/stat/profile grants. Import receiver has fresh RNG; not isolated same-RNG causality or human scarcity acceptance."
+}

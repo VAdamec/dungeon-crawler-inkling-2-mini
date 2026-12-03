@@ -1,0 +1,7 @@
+page.evaluate: Error: throne no visible revision
+    at eval (eval at evaluate (:370:30), <anonymous>:14:104)
+    at UtilityScript.evaluate (<anonymous>:372:16)
+    at UtilityScript.<anonymous> (<anonymous>:1:44)
+    at /Users/vadamec/workspace/ai_tmp/opencode_testing/docs/reviews/2026-12-02-ab02a-walls/check-preview.cjs:13:27 {
+  log: []
+}

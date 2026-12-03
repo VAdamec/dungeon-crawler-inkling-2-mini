@@ -1,0 +1,238 @@
+--- before/js/game.js
++++ after/js/game.js
+@@ -458,7 +458,7 @@
+ // Display-only sizing: saved legacy scale fields remain compatible with v1 saves.
+ // A role's union includes every direction/pose, so walking never changes scale.
+ function companionVisual(companion) {
+-  const sprite = companion.kind==='boss' && companion.name==='Cook' ? 'cook' : companion.kind==='boss' && companion.name==='Bartender' ? 'bartender' : companion.sprite;
++  const sprite = bossArtRole( companion.kind==='boss' && companion.name==='Cook' ? 'cook' : companion.kind==='boss' && companion.name==='Bartender' ? 'bartender' : companion.sprite);
+   const size = spriteDimensions(sprite);
+   const height = spriteDimensions('knight').height; // hero scale 2 × target fraction 0.5
+   return { sprite, scale: height / Math.max(1, size.height), size };
+@@ -2337,7 +2337,9 @@
+ function motionNeeded() {
+   if (state.area === 'town' && state.townPortalOpen && state.townGate && inArtCamera('townPortal',state.townGate.x,state.townGate.y)) return true;
+   if (state.motion.projectiles.some(projectileVisible)) return true;
+-  if (actorIsMoving(state.player)) return true;
++  if (actorIsMoving(state.player) || isPetrified()) return true;
++  if (state.monsters.some(m=>m.hp>0 && state.motion.actions?.[actorMotionKey(m)]?.until>state.motion.time &&
++      fogLevel(m.x,m.y)<3 && inArtCamera(monsterVisual(m).sprite,m.x,m.y,monsterVisual(m).scale))) return true;
+   if(state.area==='town' && state.town && [...state.town.npcs,...state.town.animals].some(a=>!a.hidden&&actorIsMoving(a)&&inArtCamera(a.sprite,a.x,a.y,townActorScale(a))))return true;
+   const companion = state.companion;
+   if (companion && Number.isInteger(companion.x) && Number.isInteger(companion.y) && fogLevel(companion.x, companion.y) < 3) {
+@@ -2368,6 +2370,7 @@
+   for (const [key, move] of Object.entries(state.motion.moves)) {
+     if (motionProgress(move) >= 1) delete state.motion.moves[key];
+   }
++  for (const [key,action] of Object.entries(state.motion.actions || {})) if (state.motion.time>=action.until) delete state.motion.actions[key];
+   for (const projectile of state.motion.projectiles) projectile.elapsed += Math.max(0, elapsed);
+   state.motion.projectiles = state.motion.projectiles.filter(projectile => projectile.elapsed < projectile.duration);
+   if (!state.motion.moves.player) state.motion.camera = null;
+@@ -2521,6 +2524,12 @@
+   return !(kind === 'medusa' && physical || kind === 'wizard' && magic);
+ }
+ 
++function dissipateSpell(monster) {
++  const projectile=state.motion.projectiles[state.motion.projectiles.length-1];
++  if (projectile && projectile.toX===(monster.x+.5)*TILE && projectile.toY===(monster.y+.5)*TILE &&
++      ['fireball','frost','bolt'].includes(projectile.kind)) projectile.dissipates=true;
++}
++
+ function resistedBossAttack(monster) {
+   if (simulationBlocked() || state.activeTime < (state.motion.resistanceReadyAt || 0)) return;
+   state.motion.resistanceReadyAt = state.activeTime + 1;
+@@ -2559,7 +2568,10 @@
+ 
+ function damageMonster(m, dmg, source = 'physical') {
+   if (state.gameOver || m.hp <= 0) return false;
+-  if (!bossDamageAllowed(m, source)) { resistedBossAttack(m); return false; }
++  if (!bossDamageAllowed(m, source)) {
++    if (['fireball','frostbolt','barrier'].includes(source)) dissipateSpell(m);
++    resistedBossAttack(m); return false;
++  }
+   m.hp -= dmg;
+   if (m.hp <= 0) {
+     state.kills++;
+@@ -2737,6 +2749,7 @@
+       spawnProjectile('bolt', p, target, 0.3);
+       const barrier = state.motion.projectiles[state.motion.projectiles.length - 1];
+       if (!bossDamageAllowed(target, 'barrier')) {
++        dissipateSpell(target);
+         resistedBossAttack(target);
+         enemyAttack(target);
+       } else {
+@@ -2790,6 +2803,7 @@
+   const distance = Math.max(Math.abs(m.x - state.player.x), Math.abs(m.y - state.player.y));
+   const inLine = hasLineOfSight(m.x, m.y, state.player.x, state.player.y);
+   const contactStrike = contact && medusaContact(m);
++  showBossAction(m);
+   if (!contactStrike && m.ranged && distance <= m.range && inLine) {
+     const projectile = m.projectile === 'bone' ? 'bone' : m.projectile === 'beer' ? 'beer' : 'stinger';
+     spawnProjectile(projectile, m, state.player);
+@@ -2873,13 +2887,25 @@
+     tipY: Math.max(viewportTop + 3, Math.min(viewportTop + VIEW_H * TILE - 3, below ? visual.bottom + 3 : visual.top - 3)) };
+ }
+ 
++// Render-only mapping: wire identities and released campaign art remain unchanged.
++function bossArtRole(sprite) {
++  if (!candidateCombat()) return sprite;
++  return {medusa:'bossMedusa',darkWizard:'bossDarkWizard'}[sprite] || sprite;
++}
++
++function showBossAction(monster) {
++  if (authoredBossFrame(bossArtRole(monster.sprite),'cast') === null) return;
++  const actions = state.motion.actions || (state.motion.actions={});
++  actions[actorMotionKey(monster)]={until:state.motion.time+.35};
++}
++
+ function actorDrawScale(name, fallback=2) {
+   const rt = typeof artRuntime === 'function' ? artRuntime() : null;
+   if (rt && rt.characters && rt.characters[name] && rt.characters[name].worldScale) return rt.characters[name].worldScale;
+   return fallback;
+ }
+ function monsterVisual(monster) {
+-  const sprite = monster.isDragon ? 'dragonBoss' : monster.isThemed ? (monster.themedType === 'kitchen' ? 'cook' : 'bartender') : monster.sprite;
++  const sprite = bossArtRole(monster.isDragon ? 'dragonBoss' : monster.isThemed ? (monster.themedType === 'kitchen' ? 'cook' : 'bartender') : monster.sprite);
+   const scale = monster.isBoss ? (actorDrawScale(sprite, 3)) : 2;
+   const size = spriteDimensions(sprite);
+   const position = actorRenderPosition(monster);
+@@ -3032,6 +3058,7 @@
+ function startBossIntro(m) {
+   if (!m || !m.isBoss || m.hp <= 0 || !state.started || state.gameOver || state.helpOpen || state.pause || bossCinematicActive()) return;
+   const kind = bossKind(m), meta = BOSS_ANIMATIONS[kind], visual = monsterVisual(m);
++  const direction = state.motion.directions[actorMotionKey(m)] || 'front';
+   state.bossIntroSeen = true;
+   clearMovementAnimation();
+   clearMonsterSpeech();
+@@ -3039,7 +3066,8 @@
+     kind, label: m.name, accent: meta.accent, elapsed: 0, phase: 'reveal', completed: false,
+     duration: meta.intro, hpRatio: Math.max(0, m.hp / m.maxHp), frameId: null,
+     lastTimestamp: null, events: new Set(),
+-    visual: { sprite: visual.sprite, scale: visual.scale, width: visual.width, height: visual.height },
++    visual: { sprite: visual.sprite, scale: visual.scale, width: visual.width, height: visual.height,
++      direction },
+   };
+   playBossIntroSound(kind);
+   draw();
+@@ -3099,7 +3127,8 @@
+   return {
+     kind: anim.kind, label: anim.label, phase: anim.phase, accent: anim.accent,
+     sprite: anim.visual.sprite, scale: anim.visual.scale,
+-    t, progress, hpRatio: anim.hpRatio,
++    t, progress, hpRatio: anim.hpRatio, direction:anim.visual.direction,
++    frame:authoredBossFrame(anim.visual.sprite,'cast')===null ? Math.floor(t*8)%4 : t<.45?0:authoredBossFrame(anim.visual.sprite,'cast'),
+     alpha: reveal * (1 - fade), bannerAlpha: reveal * (1 - fade),
+     shake: Math.sin(t * 70) * 4 * (1 - roar) + Math.sin(t * 22) * 2 * roar,
+     zoom: 1 + roar * 0.16,
+@@ -3243,8 +3272,10 @@
+       return { x: Math.cos(angle) * (8 + travel * 46), y: -72 + Math.sin(angle) * 18 - travel * 16 + travel * travel * 22,
+         alpha: 1 - defeatClamp(travel / 1.2), size: 4 + i % 3, spin: travel * (i % 2 ? 5 : -5) };
+     }) : [];
++    const authored = authoredBossFrame(anim.visual.sprite,'defeat') !== null;
+     return { kind: anim.kind, phase: anim.phase, t, progress, accent: meta.accent, motif: meta.motif,
+-      shake: Math.sin(t * 78) * 4 * (1 - drop), squash: drop * 0.45, rise: drop * 12,
++      authored, frame:authored ? authoredBossFrame(anim.visual.sprite,t<.5?'cast':'defeat') : anim.visual.frame,
++      shake: Math.sin(t * 78) * 4 * (1 - drop), squash: authored ? 0 : drop * 0.45, rise: authored ? 0 : drop * 12,
+       alpha: 1 - fade, particles, crownShards, guards: anim.guards || [],
+       bannerAlpha: reveal * (1 - defeatClamp((t - anim.duration + 0.3) / 0.3)), bannerRise: reveal * 10 };
+   }
+@@ -4612,13 +4643,16 @@
+   ctx.globalAlpha = scene.alpha;
+   ctx.translate(visual.footX + scene.shake, visual.footY + scene.rise);
+   ctx.scale(1 + scene.squash * 0.22, 1 - scene.squash);
+-  drawSpriteAnchored(visual.sprite, 0, 0, visual.scale, visual.frame, visual.direction);
++  drawSpriteAnchored(visual.sprite, 0, 0, visual.scale, scene.frame, visual.direction);
+   ctx.restore();
+   ctx.save();
+   ctx.globalAlpha = scene.alpha;
+   ctx.translate(visual.x, visual.y);
+   ctx.strokeStyle = scene.accent; ctx.fillStyle = scene.accent; ctx.lineWidth = 3;
+-  if (scene.motif === 'heads') {
++  if (scene.motif === 'stone') {
++    // Existing deterministic particles are dust, not a blocking rubble hazard.
++    ctx.fillStyle = '#b4a58c';
++  } else if (scene.motif === 'heads') {
+     for (let i = 0; i < 3; i++) {
+       const swing = Math.sin(scene.t * 6 + i * 2) * 10;
+       ctx.beginPath(); ctx.arc((i - 1) * 26 + swing, -54 - i * 8, 9, 0, Math.PI * 2); ctx.fill();
+@@ -4710,7 +4744,7 @@
+   ctx.scale(scene.zoom, scene.zoom);
+   const portrait = spriteDimensions(scene.sprite);
+   const portraitScale = 260 / Math.max(portrait.width, portrait.height);
+-  drawCinematicActor(scene.sprite, 0, 0, portraitScale, Math.floor(scene.t * 8 || 0) % 4);
++  drawCinematicActor(scene.sprite, 0, 0, portraitScale, scene.frame, scene.direction || 'front');
+   ctx.restore();
+   ctx.globalAlpha = scene.bannerAlpha;
+   ctx.fillStyle = '#0a0c13'; ctx.fillRect(176, 600, 800, 112);
+@@ -4731,18 +4765,20 @@
+ function drawProjectiles() {
+   for (const projectile of state.motion.projectiles) {
+     if (!projectileVisible(projectile)) continue;
+-    const point = projectilePoint(projectile);
++    const point = projectile.dissipates && projectile.elapsed/projectile.duration>=.5
++      ? {x:projectile.toX,y:projectile.toY,t:Math.min(1,(projectile.elapsed/projectile.duration-.5)*2)} : projectilePoint(projectile);
+     if (fogLevel(Math.floor(point.x / TILE), Math.floor(point.y / TILE)) >= 3) continue;
+     const angle = Math.atan2(projectile.toY - projectile.fromY, projectile.toX - projectile.fromX);
+     ctx.save();
+     ctx.translate(point.x, point.y);
+-    const effect={arrow:'arrowFX',stinger:'stingerFX',bone:'boneFX',beer:'beerFX',fireball:'fireballFX',frost:'frostboltFX',heal:'healFX',greaterHeal:'greaterHealFX',bolt:'magicBarrierFX'}[projectile.kind]||'magicBarrierFX';
++    const dissipation = projectile.dissipates && projectile.elapsed/projectile.duration>=.5;
++    const effect=dissipation ? 'magicDissipation' : {arrow:'arrowFX',stinger:'stingerFX',bone:'boneFX',beer:'beerFX',fireball:'fireballFX',frost:'frostboltFX',heal:'healFX',greaterHeal:'greaterHealFX',bolt:'magicBarrierFX'}[projectile.kind]||'magicBarrierFX';
+     const phase = Math.min(3, Math.floor(point.t * 4));
+     let frame = ['fireball','frost','heal','greaterHeal','bolt'].includes(projectile.kind) ? phase : 0;
+     if (projectile.kind === 'bolt' && !projectile.impact && frame === 2) frame = 1;
+-    if (['arrow','stinger','bone','beer','fireball','frost','bolt'].includes(projectile.kind)) ctx.rotate(angle);
++    if (!dissipation && ['arrow','stinger','bone','beer','fireball','frost','bolt'].includes(projectile.kind)) ctx.rotate(angle);
+     if (projectile.kind === 'heal' || projectile.kind === 'greaterHeal') ctx.translate(0,-point.t*18);
+-    drawSprite(effect,0,-4,1,frame);
++    drawSprite(effect,0,-4,dissipation?2:1,dissipation?phase:frame);
+     ctx.restore();
+   }
+ }
+@@ -4839,10 +4875,11 @@
+     ctx.fillText(text, px, py - 13);
+   }
+   const position = actorRenderPosition(p);
+-  const px = position.x * TILE + TILE / 2, py = worldSpriteCenterY('knight',position.y,2);
++  const heroSprite = isPetrified() ? 'petrifiedHero' : 'knight';
++  const px = position.x * TILE + TILE / 2, py = worldSpriteCenterY(heroSprite,position.y,2);
++  if (isPetrified()) drawSpriteAnchored('freezeAura',px,(position.y+1)*TILE-7,1.25,Math.floor(state.motion.time*6)%4);
+   ctx.save(); ctx.translate(px, py);
+-  if (isPetrified()) ctx.filter = 'grayscale(1)';
+-  drawActorSprite('knight', 0, 0, 2, p);
++  drawActorSprite(heroSprite, 0, 0, 2, p);
+   ctx.restore();
+   if (isPetrified()) {
+     ctx.save();
+--- before/js/sprites.js
++++ after/js/sprites.js
+@@ -36,7 +36,7 @@
+     const targetKind = sem.kind;
+     if (targetKind === 'character') {
+       const id = String(sem.id || '');
+-      const out = artNormalizeRole(id, sem.fixed ? 0 : frame + (sem.frame || 0), sem.dir || direction, seen);
++      const out = artNormalizeRole(id, sem.fixed ? (sem.frame || 0) : frame + (sem.frame || 0), sem.dir || direction, seen);
+       if (!out.covered) out.covered = !!(rt.coverage || []).some(c => c && c.runtime === raw);
+       if (out.kind === 'missing') { out.error = out.error || `alias ${raw} -> missing character ${id}`; }
+       return out;
+@@ -649,9 +649,19 @@
+   else paintLegacySprite(target, name, (32 - size.width * ratio) / 2, (32 - size.height * ratio) / 2, ratio / ART_DENSITY);
+ }
+ 
++function authoredBossFrame(name, pose) {
++  const character = artRuntime()?.characters[name];
++  return character?.poses && Object.prototype.hasOwnProperty.call(character.poses,pose) ? character.poses[pose] : null;
++}
++
+ function actorAnimationPose(name, actor) {
+   const pose = { frame: 0, sx: 1, sy: 1, rise: 0, facing: 1 };
+-  if (!actor || typeof window.requestAnimationFrame !== 'function') return pose;
++  if (!actor) return pose;
++  const action = state.motion.actions && state.motion.actions[actorMotionKey(actor)];
++  if (action && state.motion.time < action.until && authoredBossFrame(name,'cast') !== null) {
++    pose.frame = authoredBossFrame(name,'cast'); return pose;
++  }
++  if (name==='petrifiedHero' || typeof window.requestAnimationFrame !== 'function') return pose;
+   const moving = actorIsMoving(actor), key = actorMotionKey(actor), time = state.motion.time;
+   pose.facing = state.motion.facing[key] || 1;
+   const phase = Number.isFinite(actor.id) ? actor.id % 4 : 0;

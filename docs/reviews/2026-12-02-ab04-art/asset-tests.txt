@@ -1,0 +1,14 @@
+✔ AB-04 manifest is preview-only with exactly three bosses and three status families (0.485833ms)
+✔ AB-04 sources and sheets have verified hashes and real empty alpha margins (89.376917ms)
+✔ AB-04 boss direction/pose matrix has unique walk, cast and defeat artwork (0.195916ms)
+✔ AB-04 export preserves one proportional scale and fixed feet rather than fitting each pose (0.118375ms)
+✔ AB-04 Golem fits the current dragon envelope and the statue fits hero height (0.080042ms)
+✔ AB-04 effect sequences change over four frames and do not include hidden gameplay state (0.320208ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 6
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 200.381125

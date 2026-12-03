@@ -1,0 +1,920 @@
+{
+  "kills": [
+    {
+      "depth": 3,
+      "exactDtoAfterKill": true
+    },
+    {
+      "depth": 5,
+      "exactDtoAfterKill": true
+    },
+    {
+      "depth": 7,
+      "exactDtoAfterKill": true
+    },
+    {
+      "depth": 10,
+      "exactDtoAfterKill": true
+    },
+    {
+      "depth": 20,
+      "exactDtoAfterKill": true
+    },
+    {
+      "depth": 30,
+      "exactDtoAfterKill": true
+    },
+    {
+      "depth": 40,
+      "exactDtoAfterKill": true
+    },
+    {
+      "depth": 50,
+      "exactDtoAfterKill": true
+    },
+    {
+      "depth": 60,
+      "exactDtoAfterKill": true
+    },
+    {
+      "depth": 70,
+      "exactDtoAfterKill": true
+    },
+    {
+      "depth": 80,
+      "exactDtoAfterKill": true
+    },
+    {
+      "depth": 90,
+      "exactDtoAfterKill": true
+    },
+    {
+      "depth": 100,
+      "exactDtoAfterKill": true
+    }
+  ],
+  "generation": {
+    "seed": 20261202,
+    "rows": [
+      {
+        "depth": 1,
+        "exactFloorEncounterNextRng": true,
+        "sha256": "69634bcbddad7cfee8a72e2d013e92c11284dc53a21a853dc53c439a7143c318"
+      },
+      {
+        "depth": 2,
+        "exactFloorEncounterNextRng": true,
+        "sha256": "aaab13acd1e821656b5ed4b7f62391d162e96bb944d3973632a5d38ea807b2b1"
+      },
+      {
+        "depth": 3,
+        "exactFloorEncounterNextRng": true,
+        "sha256": "745218d704f65104d03e89e9bf68e89851d9508996162a8d9a39bba164c7aca8"
+      },
+      {
+        "depth": 4,
+        "exactFloorEncounterNextRng": true,
+        "sha256": "2bf69db39c5983d439951fd26ee09dcc265aac3c5e0ce3bb70a75ac51edb91c3"
+      },
+      {
+        "depth": 5,
+        "exactFloorEncounterNextRng": true,
+        "sha256": "2c0affeafa4806cf5dc6edfbf90206798b5f7e1f531601ee39777ff8cb1c4011"
+      },
+      {
+        "depth": 6,
+        "exactFloorEncounterNextRng": true,
+        "sha256": "21630349519253924042da372fb538d8f2a2a28673d94277f2f9293110b39918"
+      },
+      {
+        "depth": 7,
+        "exactFloorEncounterNextRng": true,
+        "sha256": "730944767108e484adf885789585e5f1a024216c72ab5f82f1cd05fd1934d619"
+      },
+      {
+        "depth": 8,
+        "exactFloorEncounterNextRng": true,
+        "sha256": "370bac9cf5404cd97b412ed3d8d5921138f550edf741f69e3d95236fa5321396"
+      },
+      {
+        "depth": 9,
+        "exactFloorEncounterNextRng": true,
+        "sha256": "48278b6b63ecda265570aafa4c9ca69613b3d9ceb27f781867d9516040ba45c6"
+      },
+      {
+        "depth": 10,
+        "exactFloorEncounterNextRng": true,
+        "sha256": "c0e55ae71207f1bf05afb8efeb632361e4a83118700b341dd5526d5b5e38250a"
+      },
+      {
+        "depth": 11,
+        "exactFloorEncounterNextRng": true,
+        "sha256": "af18bc26fcaa934f7945c66d42034c2d0b11cfd923f0685518bc241e7e66602c"
+      },
+      {
+        "depth": 12,
+        "exactFloorEncounterNextRng": true,
+        "sha256": "926523c28bc44b9cfa033f1e25843071a8adfdafb4f6dcd6c6937ac9ab938e1b"
+      },
+      {
+        "depth": 13,
+        "exactFloorEncounterNextRng": true,
+        "sha256": "66b500e56a960931a20a38454dd505519331e1058270bfd22e3e5288eb10eefa"
+      },
+      {
+        "depth": 14,
+        "exactFloorEncounterNextRng": true,
+        "sha256": "3052cb27c3149562df7ab14119e6b827d392cd59a03c6e9d6b9d6504732a3abb"
+      },
+      {
+        "depth": 15,
+        "exactFloorEncounterNextRng": true,
+        "sha256": "7af1660456f03249b68b5afe78e8039d7149f1712b9e7605ed33dd5a6beaccf8"
+      },
+      {
+        "depth": 16,
+        "exactFloorEncounterNextRng": true,
+        "sha256": "87a506d7312c1ef88096779781a84617c2e3253f6d087e55c6a4773f8ce6776c"
+      },
+      {
+        "depth": 17,
+        "exactFloorEncounterNextRng": true,
+        "sha256": "9828043e190c2a1f68d168eb9e23676a95dbf6a0132ecd718c841ac4b49b757f"
+      },
+      {
+        "depth": 18,
+        "exactFloorEncounterNextRng": true,
+        "sha256": "3df47dd226833118af17d3d8dcc27a04c52efc0ac7877b5901296ff7b8d6f593"
+      },
+      {
+        "depth": 19,
+        "exactFloorEncounterNextRng": true,
+        "sha256": "27108206c8d6ee1ab4a5ebfc3969bbcad3449aea018e7a6ee0204205432af3b7"
+      },
+      {
+        "depth": 20,
+        "exactFloorEncounterNextRng": true,
+        "sha256": "9e68c5962abdafdbfd704fd92e6e69a50a2d95978a9151c9f1162d3c9082fab3"
+      },
+      {
+        "depth": 21,
+        "exactFloorEncounterNextRng": true,
+        "sha256": "9bbf12f5bb0ddf255ffcb8a5b4d87ba758d651f33c4da067e7bc7c66f2a0fee6"
+      },
+      {
+        "depth": 22,
+        "exactFloorEncounterNextRng": true,
+        "sha256": "da293eb33f6b8ae9ed77a37e1888d7ce4778648bd89ef6398cbd30f363b74c10"
+      },
+      {
+        "depth": 23,
+        "exactFloorEncounterNextRng": true,
+        "sha256": "2fce7552624721d09cde4bd4a8ceb190684d2238eab287f9ba265a7fc4d3929c"
+      },
+      {
+        "depth": 24,
+        "exactFloorEncounterNextRng": true,
+        "sha256": "135fd18cf3cc68fbf8b584548d65ee5260f7bd3b7f8a6d49fd11e87a09c75cc5"
+      },
+      {
+        "depth": 25,
+        "exactFloorEncounterNextRng": true,
+        "sha256": "76abd0c6b35218f256334f66b3f0d9d4649e134aa05cef83ce1ebe4d77840c14"
+      },
+      {
+        "depth": 26,
+        "exactFloorEncounterNextRng": true,
+        "sha256": "8b344317b5346dc2cf11064409d90d1b479bc9404a559fb9cf4b428c1d792dad"
+      },
+      {
+        "depth": 27,
+        "exactFloorEncounterNextRng": true,
+        "sha256": "c649f303e73c9b1ebbd60300e2d50656d1f63a43ab7d67ddf3a762758fb62d33"
+      },
+      {
+        "depth": 28,
+        "exactFloorEncounterNextRng": true,
+        "sha256": "6d7e8850e6c29065ac0877246d3ff5c6b8c250276ea6b922b3ac03f93b3dc0cd"
+      },
+      {
+        "depth": 29,
+        "exactFloorEncounterNextRng": true,
+        "sha256": "78cab2bbc528c4aa17abfa1e23105d7fd14fb8673be5456b2563506d8da65582"
+      },
+      {
+        "depth": 30,
+        "exactFloorEncounterNextRng": true,
+        "sha256": "9f0ec0fbecef205a348e739d7ed661d3f9e27e28297012b40502a5f412c93dab"
+      },
+      {
+        "depth": 31,
+        "exactFloorEncounterNextRng": true,
+        "sha256": "daa896fbd5fd798058be9b3fa2d3219b746b3165dc4d587aa3650b76399c6b5b"
+      },
+      {
+        "depth": 32,
+        "exactFloorEncounterNextRng": true,
+        "sha256": "a2523efd17a4178bf390e3c37cc8a623f26036487e1f09a93966c319aeea81cf"
+      },
+      {
+        "depth": 33,
+        "exactFloorEncounterNextRng": true,
+        "sha256": "110534ea55dda0922e37dce4e2a13fcb2dc2b88abe97f729460cfaf3d1f317b2"
+      },
+      {
+        "depth": 34,
+        "exactFloorEncounterNextRng": true,
+        "sha256": "cbabbb6d8eea1736dca427a96fb7cf128f9a3d0b7ef07d1f89ec1c0b3595af2a"
+      },
+      {
+        "depth": 35,
+        "exactFloorEncounterNextRng": true,
+        "sha256": "f599468d33fb4d9612d580bc809ea8f70399ac7e7a69fe6d52188d5053b875c6"
+      },
+      {
+        "depth": 36,
+        "exactFloorEncounterNextRng": true,
+        "sha256": "03c1dc6d64a1008b220ceaca88cb001a067b2590715b886c7145d4135afac58e"
+      },
+      {
+        "depth": 37,
+        "exactFloorEncounterNextRng": true,
+        "sha256": "33ff219cbe256c5a9e4485da8feeb68fae91787f93263ac562499a89281976a3"
+      },
+      {
+        "depth": 38,
+        "exactFloorEncounterNextRng": true,
+        "sha256": "71476a27e4f3effc9b02bc1c08b85c46cef72a09162767ad03ea4166b0c26792"
+      },
+      {
+        "depth": 39,
+        "exactFloorEncounterNextRng": true,
+        "sha256": "c5782f22eb5a5430949effae9e5b27cd3684887573c2d3a5979f08fb1564e57f"
+      },
+      {
+        "depth": 40,
+        "exactFloorEncounterNextRng": true,
+        "sha256": "186916d9f2b69306ab16223c7d81df747b31f7f81a50f044957455e8e3932314"
+      },
+      {
+        "depth": 41,
+        "exactFloorEncounterNextRng": true,
+        "sha256": "dbfeda1a305723336277a270d40e4eefe2a69a260f08f40837bf3756ceda9965"
+      },
+      {
+        "depth": 42,
+        "exactFloorEncounterNextRng": true,
+        "sha256": "1ff89342f441f559f5888ea7b7b8368f3f7868441e4cc350d6291720447ef4e3"
+      },
+      {
+        "depth": 43,
+        "exactFloorEncounterNextRng": true,
+        "sha256": "5b5a6e4ab68f3bae4f495d341e1c7987da5e85c6c936878e0cd73a43d59697bc"
+      },
+      {
+        "depth": 44,
+        "exactFloorEncounterNextRng": true,
+        "sha256": "512309bd16a2edc537f795df6e254ddf195de0edd334cd83cf36e067ea60c507"
+      },
+      {
+        "depth": 45,
+        "exactFloorEncounterNextRng": true,
+        "sha256": "709b6fde7e05d2931068f339b7fac282b264041afc5b37e39f2e8e06d6da46d2"
+      },
+      {
+        "depth": 46,
+        "exactFloorEncounterNextRng": true,
+        "sha256": "8ce0ecce751f8020ec84bbf3690cb5f5650d6e2989fb427f521cbaae0582a7cf"
+      },
+      {
+        "depth": 47,
+        "exactFloorEncounterNextRng": true,
+        "sha256": "cf58e18fec049a4572a37b2bb14c164b6d5365feddd6a28a51cea11623d7eaeb"
+      },
+      {
+        "depth": 48,
+        "exactFloorEncounterNextRng": true,
+        "sha256": "6b8a2724884c8ee61ed50848edc67f80a83a3b2a72372ee906b928cd392aa7d9"
+      },
+      {
+        "depth": 49,
+        "exactFloorEncounterNextRng": true,
+        "sha256": "44f05d1449fddfda28018060fe4eb4818b677cd7b6ef34129778e74aad44bfea"
+      },
+      {
+        "depth": 50,
+        "exactFloorEncounterNextRng": true,
+        "sha256": "367c6b62fc6002d17a06f34e4edcd47345651e9d40ea3dfc595471d11310c6fe"
+      },
+      {
+        "depth": 51,
+        "exactFloorEncounterNextRng": true,
+        "sha256": "d30da6fc81227fab0826f6705247ca32ff74e99cf87d2b30ee09fcb976bb06c8"
+      },
+      {
+        "depth": 52,
+        "exactFloorEncounterNextRng": true,
+        "sha256": "e8a55b0f3bee808d042c9ca9f49fb68bd19555e7cc7d6a692b28001e0a68735b"
+      },
+      {
+        "depth": 53,
+        "exactFloorEncounterNextRng": true,
+        "sha256": "74235a0d17d3712e899b53d5b435080156a8d9c4ccbe8c5b7dc164fa3b96797b"
+      },
+      {
+        "depth": 54,
+        "exactFloorEncounterNextRng": true,
+        "sha256": "bb6b066d1c49546196e553868dfca65f193fca13947b942de2cd02e288b2b299"
+      },
+      {
+        "depth": 55,
+        "exactFloorEncounterNextRng": true,
+        "sha256": "ccbd4c44fb6398c54a35677355437eb29e96b24ca5c65e494df6a7fc3a8c082a"
+      },
+      {
+        "depth": 56,
+        "exactFloorEncounterNextRng": true,
+        "sha256": "594853d8688c848ab3f10be066e14fbe286ff8bf4a1c2dc653df6b8069bd7123"
+      },
+      {
+        "depth": 57,
+        "exactFloorEncounterNextRng": true,
+        "sha256": "1e969392a958970f50d042b85dc5ade5c2d78bede279798c7ff33915334927d1"
+      },
+      {
+        "depth": 58,
+        "exactFloorEncounterNextRng": true,
+        "sha256": "438a581d0f543063ae0cab9cfae96681f0c18032d14739338246afb2d4f9adac"
+      },
+      {
+        "depth": 59,
+        "exactFloorEncounterNextRng": true,
+        "sha256": "7d8b1a75afce376be2a7e69bd248340a9669ca60d245c4af96ca696a47ecb400"
+      },
+      {
+        "depth": 60,
+        "exactFloorEncounterNextRng": true,
+        "sha256": "f046733309e69ccb26b54b280726ad34e0d7abf230dc588689dba4a0dd4cc732"
+      },
+      {
+        "depth": 61,
+        "exactFloorEncounterNextRng": true,
+        "sha256": "c13522a715c43a7ce86454f3d04fc92745fdb5cf2eb699bcb199396d5afb967f"
+      },
+      {
+        "depth": 62,
+        "exactFloorEncounterNextRng": true,
+        "sha256": "df197e1006e4144265d678869eee674bc5d444cb4a8ee8b180fbcfa01c427268"
+      },
+      {
+        "depth": 63,
+        "exactFloorEncounterNextRng": true,
+        "sha256": "af1ea4d86c28498bb7e5872c03e8d3d2ec0fbd09a9e05dca3047461b5ca2fe07"
+      },
+      {
+        "depth": 64,
+        "exactFloorEncounterNextRng": true,
+        "sha256": "23da172422f916e36de1d749f7730822c4db3449e01bc24dda008f67f5e07d39"
+      },
+      {
+        "depth": 65,
+        "exactFloorEncounterNextRng": true,
+        "sha256": "1fb446ae4e7c0d946c73dbebebeaad148daedfb60fb749383228ed5f04b7e70c"
+      },
+      {
+        "depth": 66,
+        "exactFloorEncounterNextRng": true,
+        "sha256": "c48d2c7c2a6e6fb42cc3478d75c7b7d3b413eae0175ceafeff924d460bf22512"
+      },
+      {
+        "depth": 67,
+        "exactFloorEncounterNextRng": true,
+        "sha256": "5492cfe02ec5656ab89d2be48fba6321dca58244fda8972a1006251689571cce"
+      },
+      {
+        "depth": 68,
+        "exactFloorEncounterNextRng": true,
+        "sha256": "d375a2b19219c9be67817c0ca822e6b0a8d21bb72c75b8ee362648d2d0debcfd"
+      },
+      {
+        "depth": 69,
+        "exactFloorEncounterNextRng": true,
+        "sha256": "5721d48af2a9226ac005489d3ab248203c7dc08ec29aacd73b06a02350513aea"
+      },
+      {
+        "depth": 70,
+        "exactFloorEncounterNextRng": true,
+        "sha256": "112027658d8acce18bc0650cdba477c146507f156d203587e67d92be9f1868f3"
+      },
+      {
+        "depth": 71,
+        "exactFloorEncounterNextRng": true,
+        "sha256": "d4a46a04971d88db43f06ff3300de5dd5ddf0e18ef5582937e79b8615966b8bd"
+      },
+      {
+        "depth": 72,
+        "exactFloorEncounterNextRng": true,
+        "sha256": "707dc50c7b4e884271d902f6deeb5174313e2a5e0bdb1d2b4f8aa751c12b2647"
+      },
+      {
+        "depth": 73,
+        "exactFloorEncounterNextRng": true,
+        "sha256": "f49535d982d9344c37c20dce2638046f32697f2fde280b849f0f7c1e274d46d2"
+      },
+      {
+        "depth": 74,
+        "exactFloorEncounterNextRng": true,
+        "sha256": "392c56905d6c1b73d739bfbdc9734ea7271e2912e5969d6f33b98297ab5bfc68"
+      },
+      {
+        "depth": 75,
+        "exactFloorEncounterNextRng": true,
+        "sha256": "c85605d2a6d92b5b585b6faee59d68c8711dc0cc4784537c8c2837ad08860cd2"
+      },
+      {
+        "depth": 76,
+        "exactFloorEncounterNextRng": true,
+        "sha256": "3b324296ed583c4dce3686749fd0b47e346fd2ed1ec1950038c2d96a1d52f9bd"
+      },
+      {
+        "depth": 77,
+        "exactFloorEncounterNextRng": true,
+        "sha256": "71ffc2e7508910ca68ec9a2ff580640bbbb314ef47a69c46ecd57289cd3a3c6e"
+      },
+      {
+        "depth": 78,
+        "exactFloorEncounterNextRng": true,
+        "sha256": "2e32bdbee2d856bd2feaf08585aa89595312ef44578b9cd6f5be2d0d82925763"
+      },
+      {
+        "depth": 79,
+        "exactFloorEncounterNextRng": true,
+        "sha256": "f974a7d1985d56e34d1d70635c767d0e5043b6212e851ad0ee78f72c0e418329"
+      },
+      {
+        "depth": 80,
+        "exactFloorEncounterNextRng": true,
+        "sha256": "e9647ddbdff69ef088a626c2b394b73e221874ebf95bf2738a8de8d936841578"
+      },
+      {
+        "depth": 81,
+        "exactFloorEncounterNextRng": true,
+        "sha256": "51dff592b020686cffc9622af2588f0bb179e6a2429172b843a9a60d56069c97"
+      },
+      {
+        "depth": 82,
+        "exactFloorEncounterNextRng": true,
+        "sha256": "b4af523cd53e1a2e94fd498a1d730474f0acccf7a27cd56a402ebc354bd7124c"
+      },
+      {
+        "depth": 83,
+        "exactFloorEncounterNextRng": true,
+        "sha256": "b6c1f78be553c3652d1a5e45a482db7f53c31d95e66d1927fae71e1450594cfe"
+      },
+      {
+        "depth": 84,
+        "exactFloorEncounterNextRng": true,
+        "sha256": "9dd4e77a1a3be654369a2ec7d53f988f8956ab84fdd35dfea71912334f9dfe1a"
+      },
+      {
+        "depth": 85,
+        "exactFloorEncounterNextRng": true,
+        "sha256": "8cd9284bc4b57d747230cd242414c0703adbeddfc9b8820d687485f624ea4ae2"
+      },
+      {
+        "depth": 86,
+        "exactFloorEncounterNextRng": true,
+        "sha256": "2f18d06f9345cc9965ebbf2a391fd3c7236074735996ac1f66e2ee4b4fb06cee"
+      },
+      {
+        "depth": 87,
+        "exactFloorEncounterNextRng": true,
+        "sha256": "8c5f8ef46031198c46cb1f1739a86ad30beebed22660c45e08976e314c4b4bff"
+      },
+      {
+        "depth": 88,
+        "exactFloorEncounterNextRng": true,
+        "sha256": "3d5b40f2923017d4d3b28d75ef4aefe07663ba2348f2cf1a2efa448bb10c761d"
+      },
+      {
+        "depth": 89,
+        "exactFloorEncounterNextRng": true,
+        "sha256": "63927af07c8ff038958a8a07b01f25d3b7e7130fd0886d097b1864cb4e5b6689"
+      },
+      {
+        "depth": 90,
+        "exactFloorEncounterNextRng": true,
+        "sha256": "2662fe52a53224e609680dd8ecd587ccce577514f454d2c89a855abd65e43318"
+      },
+      {
+        "depth": 91,
+        "exactFloorEncounterNextRng": true,
+        "sha256": "25fc828367a3331fc0f7852ff8209a04047dc79b0fb3cabf296284d00d3dc4ce"
+      },
+      {
+        "depth": 92,
+        "exactFloorEncounterNextRng": true,
+        "sha256": "9e34e093bb0dda9228680fe2c70efead6c4e1292a9f12090a6934b66b2fd392f"
+      },
+      {
+        "depth": 93,
+        "exactFloorEncounterNextRng": true,
+        "sha256": "6d37c8b54e3f801433da8e9a41652e45e38fb14a1593a5b874b4cf2bb6c56d1a"
+      },
+      {
+        "depth": 94,
+        "exactFloorEncounterNextRng": true,
+        "sha256": "fa7c5540539b788eee52074b2c98d69d79c14974bcc58330beb8c6e270b3f279"
+      },
+      {
+        "depth": 95,
+        "exactFloorEncounterNextRng": true,
+        "sha256": "77ac202a7f34679b12881084f9648e114ab265ea10dfef60946a76db201f6439"
+      },
+      {
+        "depth": 96,
+        "exactFloorEncounterNextRng": true,
+        "sha256": "845234694db5af835a6a23067c1af70585d148bfca7e5667e3d3542e676e4cab"
+      },
+      {
+        "depth": 97,
+        "exactFloorEncounterNextRng": true,
+        "sha256": "8973b0e3e07b8f4123d0c890a1c44a945565ae3d58e1e3486ab7f349337b85ae"
+      },
+      {
+        "depth": 98,
+        "exactFloorEncounterNextRng": true,
+        "sha256": "7488a655ecf742618a6835c6528cc6f48265c54d13b1b56efc3f34ed4be768f9"
+      },
+      {
+        "depth": 99,
+        "exactFloorEncounterNextRng": true,
+        "sha256": "783b57f1583aaf2de63bc7701430f465080f80c9ec0fe3f9678ffc71d9b5ff4d"
+      },
+      {
+        "depth": 100,
+        "exactFloorEncounterNextRng": true,
+        "sha256": "aceee95fa1713c1cdd0894d37ae79501df59476537fec57d31c2054760150eb2"
+      }
+    ],
+    "scope": "same supplied RNG stream, rendering stubbed; no RNG persistence promise"
+  },
+  "migrated": [
+    {
+      "id": "d3-alive",
+      "v1ToV2ExactDurable": true,
+      "v2ReloadExact": true
+    },
+    {
+      "id": "d3-damaged",
+      "v1ToV2ExactDurable": true,
+      "v2ReloadExact": true
+    },
+    {
+      "id": "d3-defeated-corpse",
+      "v1ToV2ExactDurable": true,
+      "v2ReloadExact": true
+    },
+    {
+      "id": "d3-defeated-revisit",
+      "v1ToV2ExactDurable": true,
+      "v2ReloadExact": true
+    },
+    {
+      "id": "d5-alive",
+      "v1ToV2ExactDurable": true,
+      "v2ReloadExact": true
+    },
+    {
+      "id": "d5-damaged",
+      "v1ToV2ExactDurable": true,
+      "v2ReloadExact": true
+    },
+    {
+      "id": "d5-defeated-corpse",
+      "v1ToV2ExactDurable": true,
+      "v2ReloadExact": true
+    },
+    {
+      "id": "d5-defeated-revisit",
+      "v1ToV2ExactDurable": true,
+      "v2ReloadExact": true
+    },
+    {
+      "id": "d7-alive",
+      "v1ToV2ExactDurable": true,
+      "v2ReloadExact": true
+    },
+    {
+      "id": "d7-damaged",
+      "v1ToV2ExactDurable": true,
+      "v2ReloadExact": true
+    },
+    {
+      "id": "d7-defeated-corpse",
+      "v1ToV2ExactDurable": true,
+      "v2ReloadExact": true
+    },
+    {
+      "id": "d7-defeated-revisit",
+      "v1ToV2ExactDurable": true,
+      "v2ReloadExact": true
+    },
+    {
+      "id": "d10-alive",
+      "v1ToV2ExactDurable": true,
+      "v2ReloadExact": true
+    },
+    {
+      "id": "d10-damaged",
+      "v1ToV2ExactDurable": true,
+      "v2ReloadExact": true
+    },
+    {
+      "id": "d10-defeated-corpse",
+      "v1ToV2ExactDurable": true,
+      "v2ReloadExact": true
+    },
+    {
+      "id": "d10-defeated-revisit",
+      "v1ToV2ExactDurable": true,
+      "v2ReloadExact": true
+    },
+    {
+      "id": "d20-alive",
+      "v1ToV2ExactDurable": true,
+      "v2ReloadExact": true
+    },
+    {
+      "id": "d20-damaged",
+      "v1ToV2ExactDurable": true,
+      "v2ReloadExact": true
+    },
+    {
+      "id": "d20-defeated-corpse",
+      "v1ToV2ExactDurable": true,
+      "v2ReloadExact": true
+    },
+    {
+      "id": "d20-defeated-revisit",
+      "v1ToV2ExactDurable": true,
+      "v2ReloadExact": true
+    },
+    {
+      "id": "d30-alive",
+      "v1ToV2ExactDurable": true,
+      "v2ReloadExact": true
+    },
+    {
+      "id": "d30-damaged",
+      "v1ToV2ExactDurable": true,
+      "v2ReloadExact": true
+    },
+    {
+      "id": "d30-defeated-corpse",
+      "v1ToV2ExactDurable": true,
+      "v2ReloadExact": true
+    },
+    {
+      "id": "d30-defeated-revisit",
+      "v1ToV2ExactDurable": true,
+      "v2ReloadExact": true
+    },
+    {
+      "id": "d40-alive",
+      "v1ToV2ExactDurable": true,
+      "v2ReloadExact": true
+    },
+    {
+      "id": "d40-damaged",
+      "v1ToV2ExactDurable": true,
+      "v2ReloadExact": true
+    },
+    {
+      "id": "d40-defeated-corpse",
+      "v1ToV2ExactDurable": true,
+      "v2ReloadExact": true
+    },
+    {
+      "id": "d40-defeated-revisit",
+      "v1ToV2ExactDurable": true,
+      "v2ReloadExact": true
+    },
+    {
+      "id": "d50-alive",
+      "v1ToV2ExactDurable": true,
+      "v2ReloadExact": true
+    },
+    {
+      "id": "d50-damaged",
+      "v1ToV2ExactDurable": true,
+      "v2ReloadExact": true
+    },
+    {
+      "id": "d50-defeated-corpse",
+      "v1ToV2ExactDurable": true,
+      "v2ReloadExact": true
+    },
+    {
+      "id": "d50-defeated-revisit",
+      "v1ToV2ExactDurable": true,
+      "v2ReloadExact": true
+    },
+    {
+      "id": "d60-alive",
+      "v1ToV2ExactDurable": true,
+      "v2ReloadExact": true
+    },
+    {
+      "id": "d60-damaged",
+      "v1ToV2ExactDurable": true,
+      "v2ReloadExact": true
+    },
+    {
+      "id": "d60-defeated-corpse",
+      "v1ToV2ExactDurable": true,
+      "v2ReloadExact": true
+    },
+    {
+      "id": "d60-defeated-revisit",
+      "v1ToV2ExactDurable": true,
+      "v2ReloadExact": true
+    },
+    {
+      "id": "d70-alive",
+      "v1ToV2ExactDurable": true,
+      "v2ReloadExact": true
+    },
+    {
+      "id": "d70-damaged",
+      "v1ToV2ExactDurable": true,
+      "v2ReloadExact": true
+    },
+    {
+      "id": "d70-defeated-corpse",
+      "v1ToV2ExactDurable": true,
+      "v2ReloadExact": true
+    },
+    {
+      "id": "d70-defeated-revisit",
+      "v1ToV2ExactDurable": true,
+      "v2ReloadExact": true
+    },
+    {
+      "id": "d80-alive",
+      "v1ToV2ExactDurable": true,
+      "v2ReloadExact": true
+    },
+    {
+      "id": "d80-damaged",
+      "v1ToV2ExactDurable": true,
+      "v2ReloadExact": true
+    },
+    {
+      "id": "d80-defeated-corpse",
+      "v1ToV2ExactDurable": true,
+      "v2ReloadExact": true
+    },
+    {
+      "id": "d80-defeated-revisit",
+      "v1ToV2ExactDurable": true,
+      "v2ReloadExact": true
+    },
+    {
+      "id": "d90-alive",
+      "v1ToV2ExactDurable": true,
+      "v2ReloadExact": true
+    },
+    {
+      "id": "d90-damaged",
+      "v1ToV2ExactDurable": true,
+      "v2ReloadExact": true
+    },
+    {
+      "id": "d90-defeated-corpse",
+      "v1ToV2ExactDurable": true,
+      "v2ReloadExact": true
+    },
+    {
+      "id": "d90-defeated-revisit",
+      "v1ToV2ExactDurable": true,
+      "v2ReloadExact": true
+    },
+    {
+      "id": "d100-alive",
+      "v1ToV2ExactDurable": true,
+      "v2ReloadExact": true
+    },
+    {
+      "id": "d100-damaged",
+      "v1ToV2ExactDurable": true,
+      "v2ReloadExact": true
+    },
+    {
+      "id": "d100-defeated-corpse",
+      "v1ToV2ExactDurable": true,
+      "v2ReloadExact": true
+    },
+    {
+      "id": "d100-defeated-revisit",
+      "v1ToV2ExactDurable": true,
+      "v2ReloadExact": true
+    },
+    {
+      "id": "town-scroll",
+      "v1ToV2ExactDurable": true,
+      "v2ReloadExact": true
+    },
+    {
+      "id": "town-retreat",
+      "v1ToV2ExactDurable": true,
+      "v2ReloadExact": true
+    },
+    {
+      "id": "town-cheat",
+      "v1ToV2ExactDurable": true,
+      "v2ReloadExact": true
+    },
+    {
+      "id": "xp-83",
+      "v1ToV2ExactDurable": true,
+      "v2ReloadExact": true
+    },
+    {
+      "id": "xp-99",
+      "v1ToV2ExactDurable": true,
+      "v2ReloadExact": true
+    },
+    {
+      "id": "xp-100",
+      "v1ToV2ExactDurable": true,
+      "v2ReloadExact": true
+    },
+    {
+      "id": "companion-marmalade",
+      "v1ToV2ExactDurable": true,
+      "v2ReloadExact": true
+    },
+    {
+      "id": "companion-pip",
+      "v1ToV2ExactDurable": true,
+      "v2ReloadExact": true
+    },
+    {
+      "id": "companion-mimic",
+      "v1ToV2ExactDurable": true,
+      "v2ReloadExact": true
+    },
+    {
+      "id": "companion-hydra",
+      "v1ToV2ExactDurable": true,
+      "v2ReloadExact": true
+    },
+    {
+      "id": "companion-boar",
+      "v1ToV2ExactDurable": true,
+      "v2ReloadExact": true
+    },
+    {
+      "id": "companion-medusa",
+      "v1ToV2ExactDurable": true,
+      "v2ReloadExact": true
+    },
+    {
+      "id": "companion-wizard",
+      "v1ToV2ExactDurable": true,
+      "v2ReloadExact": true
+    },
+    {
+      "id": "companion-skeletonKing",
+      "v1ToV2ExactDurable": true,
+      "v2ReloadExact": true
+    },
+    {
+      "id": "companion-dragon",
+      "v1ToV2ExactDurable": true,
+      "v2ReloadExact": true
+    },
+    {
+      "id": "companion-cook",
+      "v1ToV2ExactDurable": true,
+      "v2ReloadExact": true
+    },
+    {
+      "id": "companion-bartender",
+      "v1ToV2ExactDurable": true,
+      "v2ReloadExact": true
+    },
+    {
+      "id": "king-guard-history",
+      "v1ToV2ExactDurable": true,
+      "v2ReloadExact": true
+    },
+    {
+      "id": "multi-floor-legacy-town",
+      "v1ToV2ExactDurable": true,
+      "v2ReloadExact": true
+    }
+  ],
+  "nativeGR09": "unverified"
+}

@@ -1,0 +1,46 @@
+{
+  "fixtureCount": 71,
+  "allExactDtoRoundTrips": true,
+  "probes": [
+    {
+      "id": "delete-depth5-boss-breaks-old-arena",
+      "rejected": true,
+      "message": "Invalid save: arena/depth"
+    },
+    {
+      "id": "move-mimic-to20-breaks-wild-boar-definition",
+      "rejected": true,
+      "message": "Invalid save: monster definition: name"
+    },
+    {
+      "id": "released-v1-reader-refuses-v2",
+      "rejected": true,
+      "message": "Invalid save: unsupported format version"
+    },
+    {
+      "id": "v1-cannot-hide-campaign-id",
+      "rejected": true,
+      "message": "Invalid save: unknown record field"
+    },
+    {
+      "id": "v1-refuses-status-fields",
+      "rejected": true,
+      "message": "Invalid save: unknown record field"
+    },
+    {
+      "id": "golem-needs-explicit-companion-registry",
+      "rejected": true,
+      "message": "Invalid save: unknown identity"
+    },
+    {
+      "id": "dead-boss-without-defeat-flag-is-invalid",
+      "rejected": true,
+      "message": "Invalid save: missing living boss"
+    },
+    {
+      "id": "gameVersion-is-metadata-not-rules-selector",
+      "accepted": true
+    }
+  ],
+  "nativeGR09": "unverified"
+}

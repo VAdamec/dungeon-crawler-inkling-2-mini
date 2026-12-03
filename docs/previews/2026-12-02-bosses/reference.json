@@ -1,0 +1,24 @@
+{
+  "originalFilename": "Gemini_Generated_Image_ei79yjei79yjei79.jpeg",
+  "reference": "user-boss-reference.jpeg",
+  "sha256": "ee18f14a6dfa546db05ea0fba75c80a4668f0d277f8224fa78948a23da55c9c3",
+  "bytes": 917292,
+  "dimensions": [
+    1376,
+    768
+  ],
+  "format": "JPEG; opaque labelled reference sheet",
+  "status": "user-provided reference for planning; no production sprites prepared",
+  "requestedSubjects": [
+    "Medusa",
+    "Dark Wizard",
+    "Golem"
+  ],
+  "notImplicitRequirements": [
+    "new playable wizard or archer classes",
+    "golem physical-only damage rule",
+    "new environmental hazard system",
+    "in-game grid or text labels"
+  ],
+  "runtimeDependency": false
+}

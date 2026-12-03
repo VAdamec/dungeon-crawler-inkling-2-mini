@@ -1,0 +1,4 @@
+const fs=require('node:fs'),path=require('node:path'),vm=require('node:vm');
+const root=path.resolve(__dirname,'../../..'),text=fs.readFileSync(path.join(root,'tests/game.test.cjs'),'utf8'),prefix=text.split("\ntest('floors preserve layout",1)[0],make=vm.runInThisContext('(function(require,__dirname){'+prefix+';return game;})')(require,path.join(root,'tests')),g=make(42,true,'town',false,null,null);
+g.run('render=()=>{};draw=()=>{};playSound=()=>{}');const rows=[];for(const depth of [3,7,10,20,30,40,50,60,80,100]){g.run(`enterFloor(${depth},false,true);clearBossIntro()`);rows.push(g.json('({depth:state.depth,main:bossGateAt(state.depth),name:state.boss.name,hp:state.boss.maxHp,atk:state.boss.atk,def:state.boss.def,xp:state.boss.xp,gold:state.boss.gold})'));}
+fs.writeFileSync(path.join(__dirname,'milestone-rules.json'),JSON.stringify(rows,null,2)+'\n');console.log(JSON.stringify(rows));

@@ -1,0 +1,20 @@
+{
+  "rows": [
+    {
+      "path": "/var/folders/lp/737kz569419gglsqmvs0x0200000gn/T/dungeon-ab08-review-pzx8d5ym/clean runtime package",
+      "plainScriptFilesystemLoad": true,
+      "portalAndHealthMana": true,
+      "atomicV1Import": true,
+      "milestoneRefused": true
+    },
+    {
+      "path": "/var/folders/lp/737kz569419gglsqmvs0x0200000gn/T/dungeon-ab08-review-pzx8d5ym/relocated unzipped game",
+      "plainScriptFilesystemLoad": true,
+      "portalAndHealthMana": true,
+      "atomicV1Import": true,
+      "milestoneRefused": true
+    }
+  ],
+  "nativeGR09": "unverified",
+  "scope": "VM filesystem script loading with DOM/canvas stubs, not native file URL/browser observation"
+}

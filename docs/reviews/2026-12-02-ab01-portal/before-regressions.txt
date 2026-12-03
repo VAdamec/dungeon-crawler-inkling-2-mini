@@ -1,0 +1,118 @@
+✖ AB-01 scroll and debug portals advertise their destination and usable arrival shortcut (442.915875ms)
+✖ AB-01 retreat exposes a destination and Space gate return without promising a scroll portal (324.419209ms)
+✖ AB-01 town chart marks the gate and portal state without exposing dungeon secrets (165.928875ms)
+✖ AB-01 portal art remains drawn when its gate tile is outside but its artwork overlaps the viewport (317.5585ms)
+✖ AB-01 saved return cues survive load, Help and cancelled shopping without changing the saved journey (470.385167ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 0
+ℹ fail 5
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1839.848625
+
+✖ failing tests:
+
+test at ../../../../../private/tmp/dungeon-ab01-before/tests/game.test.cjs:5488:1
+✖ AB-01 scroll and debug portals advertise their destination and usable arrival shortcut (442.915875ms)
+  AssertionError [ERR_ASSERTION]: The input did not match the regular expression /depth 2/. Input:
+  
+  'A Town Scroll portal waits at the gate. Press J there for a one-way return.'
+  
+      at TestContext.<anonymous> (/private/tmp/dungeon-ab01-before/tests/game.test.cjs:5494:12)
+      at Test.runInAsyncScope (node:async_hooks:226:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.start (node:internal/test_runner/test:1262:17)
+      at startSubtestAfterBootstrap (node:internal/test_runner/harness:387:17) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 'A Town Scroll portal waits at the gate. Press J there for a one-way return.',
+    expected: /depth 2/,
+    operator: 'match',
+    diff: 'simple'
+  }
+
+test at ../../../../../private/tmp/dungeon-ab01-before/tests/game.test.cjs:5504:1
+✖ AB-01 retreat exposes a destination and Space gate return without promising a scroll portal (324.419209ms)
+  AssertionError [ERR_ASSERTION]: The input did not match the regular expression /Return to depth 2/. Input:
+  
+  'Rest at the Inn, trade at the Store, use the companion board, or return to the dungeon at the gate.'
+  
+      at TestContext.<anonymous> (/private/tmp/dungeon-ab01-before/tests/game.test.cjs:5506:10)
+      at Test.runInAsyncScope (node:async_hooks:226:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async startSubtestAfterBootstrap (node:internal/test_runner/harness:387:3) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 'Rest at the Inn, trade at the Store, use the companion board, or return to the dungeon at the gate.',
+    expected: /Return to depth 2/,
+    operator: 'match',
+    diff: 'simple'
+  }
+
+test at ../../../../../private/tmp/dungeon-ab01-before/tests/game.test.cjs:5516:1
+✖ AB-01 town chart marks the gate and portal state without exposing dungeon secrets (165.928875ms)
+  AssertionError [ERR_ASSERTION]: fresh town still identifies its permanent dungeon gate
+  
+  false !== true
+  
+      at TestContext.<anonymous> (/private/tmp/dungeon-ab01-before/tests/game.test.cjs:5519:59)
+      at Test.runInAsyncScope (node:async_hooks:226:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at ../../../../../private/tmp/dungeon-ab01-before/tests/game.test.cjs:5530:1
+✖ AB-01 portal art remains drawn when its gate tile is outside but its artwork overlaps the viewport (317.5585ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  0 !== 1
+  
+      at TestContext.<anonymous> (/private/tmp/dungeon-ab01-before/tests/game.test.cjs:5535:38)
+      at Test.runInAsyncScope (node:async_hooks:226:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 0,
+    expected: 1,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at ../../../../../private/tmp/dungeon-ab01-before/tests/game.test.cjs:5542:1
+✖ AB-01 saved return cues survive load, Help and cancelled shopping without changing the saved journey (470.385167ms)
+  AssertionError [ERR_ASSERTION]: The input did not match the regular expression /depth 2/. Input:
+  
+  'A Town Scroll portal waits at the gate. Press J there for a one-way return.'
+  
+      at TestContext.<anonymous> (/private/tmp/dungeon-ab01-before/tests/game.test.cjs:5547:12)
+      at Test.runInAsyncScope (node:async_hooks:226:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 'A Town Scroll portal waits at the gate. Press J there for a one-way return.',
+    expected: /depth 2/,
+    operator: 'match',
+    diff: 'simple'
+  }

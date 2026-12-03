@@ -1,0 +1,42 @@
+{
+  "files": [
+    {
+      "file": "index.html",
+      "before": "bc99dea59842b4f89ce5cf4fa243f62bf005427fac96188b0054ad8db24b84e4",
+      "after": "bc99dea59842b4f89ce5cf4fa243f62bf005427fac96188b0054ad8db24b84e4",
+      "changed": false
+    },
+    {
+      "file": "style.css",
+      "before": "cbf783c746123000e580ddfe23b613120322e8cdd5607b8243cd84e3c8e552e6",
+      "after": "cbf783c746123000e580ddfe23b613120322e8cdd5607b8243cd84e3c8e552e6",
+      "changed": false
+    },
+    {
+      "file": "js/art-runtime.js",
+      "before": "ac12a9d1d03226eb16473922efc189ed0b601a784d5051be9d9587c9621d0ae9",
+      "after": "ac12a9d1d03226eb16473922efc189ed0b601a784d5051be9d9587c9621d0ae9",
+      "changed": false
+    },
+    {
+      "file": "js/sprites.js",
+      "before": "0f9a18356afa369a1b2912caf80e589109a379fc3e019e32ee214e4b002301d2",
+      "after": "4b5ada2976d591ae0221342c8e8630d5272644e5e7253a42e802d0cb832d3660",
+      "changed": true
+    },
+    {
+      "file": "js/game.js",
+      "before": "1f5d9f7373154100910f7ae13d25712338a2c59bd344588e1027183a076d1f54",
+      "after": "1f5d9f7373154100910f7ae13d25712338a2c59bd344588e1027183a076d1f54",
+      "changed": false
+    },
+    {
+      "file": "tests/game.test.cjs",
+      "before": "94c84c1c873e4ac65173fce5741635f8dfddb9ce89cd36512bcb8755c16aec18",
+      "after": "f3b83da231e436ee1e94dc01ef9c5966f40b0e8b6ded06d98451b7dc92a42a78",
+      "changed": true
+    }
+  ],
+  "stagingUnchanged": true,
+  "nativeGR09": "unverified"
+}

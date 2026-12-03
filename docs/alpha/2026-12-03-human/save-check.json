@@ -1,0 +1,96 @@
+{
+  "rows": [
+    {
+      "id": "M40",
+      "strictPublicParse": true,
+      "publicCommit": true,
+      "exactRoundTrip": true,
+      "depth": 40,
+      "hp": 186,
+      "mp": 100,
+      "potions": 313
+    },
+    {
+      "id": "K50A",
+      "strictPublicParse": true,
+      "publicCommit": true,
+      "exactRoundTrip": true,
+      "depth": 50,
+      "hp": 249,
+      "mp": 104,
+      "potions": 425
+    },
+    {
+      "id": "K50B",
+      "strictPublicParse": true,
+      "publicCommit": true,
+      "exactRoundTrip": true,
+      "depth": 50,
+      "hp": 290,
+      "mp": 104,
+      "potions": 415
+    },
+    {
+      "id": "W60",
+      "strictPublicParse": true,
+      "publicCommit": true,
+      "exactRoundTrip": true,
+      "depth": 60,
+      "hp": 257,
+      "mp": 108,
+      "potions": 477
+    },
+    {
+      "id": "G80A",
+      "strictPublicParse": true,
+      "publicCommit": true,
+      "exactRoundTrip": true,
+      "depth": 80,
+      "hp": 310,
+      "mp": 112,
+      "potions": 451
+    },
+    {
+      "id": "G80B",
+      "strictPublicParse": true,
+      "publicCommit": true,
+      "exactRoundTrip": true,
+      "depth": 80,
+      "hp": 310,
+      "mp": 112,
+      "potions": 417
+    },
+    {
+      "id": "D100A",
+      "strictPublicParse": true,
+      "publicCommit": true,
+      "exactRoundTrip": true,
+      "depth": 100,
+      "hp": 320,
+      "mp": 116,
+      "potions": 14
+    },
+    {
+      "id": "D100B",
+      "strictPublicParse": true,
+      "publicCommit": true,
+      "exactRoundTrip": true,
+      "depth": 100,
+      "hp": 294,
+      "mp": 116,
+      "potions": 12
+    },
+    {
+      "id": "E100",
+      "strictPublicParse": true,
+      "publicCommit": true,
+      "exactRoundTrip": true,
+      "depth": 100,
+      "hp": 320,
+      "mp": 83,
+      "potions": 10
+    }
+  ],
+  "scope": "Extracted five-file plain scripts in dependency-free VM; real public parsing/atomic hydration/roundtrip of each untouched file; no browser/file URL/human acceptance claim",
+  "nativeGR09": "unverified"
+}

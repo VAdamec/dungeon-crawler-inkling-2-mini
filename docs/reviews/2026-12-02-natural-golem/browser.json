@@ -1,0 +1,163 @@
+{
+  "rows": [
+    {
+      "seed": "42-key-first",
+      "mobile": false,
+      "spacing": true,
+      "keyCounts": {
+        "h": 41,
+        "Escape": 1,
+        "ArrowDown": 67,
+        "ArrowLeft": 90,
+        "e": 79,
+        "z": 8,
+        "ArrowRight": 85,
+        "ArrowUp": 59,
+        "c": 3
+      },
+      "start": {
+        "hp": 244,
+        "mp": 112,
+        "potions": 192,
+        "scrolls": 20,
+        "level": 24,
+        "depth": 80,
+        "area": "dungeon",
+        "gold": 201145,
+        "kills": 2297,
+        "activeTime": 14743.499999983616,
+        "bossHp": 1886,
+        "bossDefeated": false,
+        "gameOver": false,
+        "position": [
+          83,
+          41
+        ],
+        "pause": null,
+        "help": false,
+        "focus": "game",
+        "messages": [
+          "You shoot Healer with your Bow.",
+          "Potion stored! Press H to drink.",
+          "Hidden spikes pierce your boots!",
+          "Dark Wizard: “The floor warned you. I admired your commitment.”",
+          "You drink a potion. +159 HP"
+        ]
+      },
+      "final": {
+        "hp": 310,
+        "mp": 0,
+        "potions": 151,
+        "scrolls": 20,
+        "level": 24,
+        "depth": 80,
+        "area": "dungeon",
+        "gold": 201574,
+        "kills": 2300,
+        "activeTime": 14831.278999983422,
+        "bossHp": 1808,
+        "bossDefeated": false,
+        "gameOver": false,
+        "position": [
+          78,
+          49
+        ],
+        "pause": null,
+        "help": false,
+        "focus": "game",
+        "messages": [
+          "Healer casts a healing spell on themselves for 76 HP!",
+          "Healer casts a healing spell on Healer for 76 HP!",
+          "Mage casts a spell and hits you for 89!",
+          "You drink a potion. +89 HP",
+          "You dodge Mage's spell!"
+        ]
+      },
+      "actions": 433,
+      "outcome": "controller-timeout",
+      "wallSeconds": 90.197,
+      "actualInterval220ms": true,
+      "clockOrRafOverrides": false
+    },
+    {
+      "seed": "20261202",
+      "mobile": true,
+      "spacing": false,
+      "keyCounts": {
+        "e": 33,
+        "h": 6,
+        "c": 2
+      },
+      "start": {
+        "hp": 310,
+        "mp": 112,
+        "potions": 417,
+        "scrolls": 27,
+        "level": 24,
+        "depth": 80,
+        "area": "dungeon",
+        "gold": 259800,
+        "kills": 2938,
+        "activeTime": 24878.546000023664,
+        "bossHp": 1886,
+        "bossDefeated": false,
+        "gameOver": false,
+        "position": [
+          81,
+          50
+        ],
+        "pause": null,
+        "help": false,
+        "focus": "game",
+        "messages": [
+          "Potion stored! Press H to drink.",
+          "Potion stored! Press H to drink.",
+          "Potion stored! Press H to drink.",
+          "Wasp: “Run away!”",
+          "Wasp's stinger misses!"
+        ]
+      },
+      "final": {
+        "hp": 310,
+        "mp": 112,
+        "potions": 411,
+        "scrolls": 27,
+        "level": 24,
+        "depth": 80,
+        "area": "dungeon",
+        "gold": 263574,
+        "kills": 2940,
+        "activeTime": 24885.147000023688,
+        "bossHp": -33,
+        "bossDefeated": true,
+        "gameOver": false,
+        "position": [
+          81,
+          50
+        ],
+        "pause": null,
+        "help": false,
+        "focus": "game",
+        "messages": [
+          "Golem is now available at the companion board.",
+          "Golem agrees to join you as a tiny, reluctant companion.",
+          "Golem: “Congratulations. I now yearn for a smaller office.”",
+          "Golem slain! +4773 XP +3631 gold. Golem is defeated! The stairs are unlocked!",
+          "You shoot Golem with your Bow."
+        ]
+      },
+      "actions": 41,
+      "outcome": "win",
+      "wallSeconds": 9.477,
+      "download": "20261202-browser-after.json.gz",
+      "actualInterval220ms": true,
+      "clockOrRafOverrides": false
+    }
+  ],
+  "errors": [],
+  "external": [],
+  "browser": "158.0.8127.91",
+  "sourceFingerprint": "27dda3039420948157d534705436a2ed263604db8f550c91002db60ed80e5e7b",
+  "nativeGR09": "unverified",
+  "scope": "Real-time keyboard/health dialogs and native220ms game timer/rAF from earned Golem80 public imports; risk-aware controller, spacing/Barrier enabled in one case, no numerical/RNG/clock changes; ordinary damage/costs, no god mode/position/stat edits. Restricted relocated five-file loopback, offline after bootstrap, storage disabled. Desktop/touch-emulated viewports; not a replay of all80 floors, native file URL/OS chooser/physical mobile, or human balance acceptance."
+}

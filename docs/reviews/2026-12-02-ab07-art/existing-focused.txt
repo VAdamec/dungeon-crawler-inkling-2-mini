@@ -1,0 +1,43 @@
+✔ GR-03 visual contract: manifest-derived bounds/anchors, boss scales, cache keys, and draw semantics (506.514958ms)
+✔ GR-07 hazards select only phase-correct prepared states without advancing the world (202.868958ms)
+✔ GR-07 prepared gait has no duplicate distortion and actor feet stay fixed across poses (224.255208ms)
+✔ GR-07 open portal requests frames while closed portals and hidden traps remain empty (247.663541ms)
+✔ GR-07 Greater Heal and barrier impact retain distinct animated effects and combat rules (280.274ms)
+✔ GR-07 projectile source faces flight vector, uses animation phases and respects fog (193.4155ms)
+✔ GR-07 every prepared actor draws authored directions with stable union feet (359.639584ms)
+✔ GR-07 effect and portal clocks freeze for every simulation pause and stale callbacks are harmless (218.193542ms)
+✔ GR-08 in-world defeats pivot around original feet and retain authored facing for every boss (1115.933209ms)
+✔ GR-08 portrait centering ignores transparent padding and dragon defeat cycles authored wings (420.90775ms)
+✔ GR-08 throne guards collapse using skeleton art and cannot attack or award extra rewards afterward (383.236875ms)
+✔ GR-08 ending runs princess toward dragon with authored poses then walks hero toward sunset (365.969334ms)
+✔ GR-08 every boss cinematic freezes and rejects stale callbacks after skip, travel and restart (6425.222917ms)
+✔ GR-08 ending milestones stay once-only with muted skip and no catch-up or stale resurrection (416.63975ms)
+✔ GR-08 large defeat art remains visible when the boss tile is just outside the camera (282.543042ms)
+✔ GR-08 intro portraits fill their card consistently and companion speech waits until the flourish ends (1104.338458ms)
+✔ AB-05B2 exact immutable milestone roster and gates retain frozen legacy definitions (198.628ms)
+✔ AB-05B2 pins Golem stats without inherited powers and keeps moved species scaling exact (199.927958ms)
+✔ AB-05B2 candidate floors have correct arenas NPCs throne keys and reachability (1733.195125ms)
+✔ AB-05B2 optional alive plus real key permits descent while main and missing keys block (3249.534583ms)
+✔ AB-05B2 candidate deaths rewards companions and defeated revisits stay once-only (2760.756208ms)
+✔ AB-05B2 candidate run model validates both contexts without granting save admission (2462.407542ms)
+✔ AB-05B2 candidate finale still requires dragon plus princess and never creates depth101 (298.987375ms)
+✔ AB-06 source policy covers every source, candidate boss and legacy immunity compatibility (1613.96625ms)
+✔ AB-06 actual sword, arrow and companion routes remain physical; resistance is throttled (408.792459ms)
+✔ AB-06 mixed Fireball and nearest Frostbolt/Barrier preserve targeting costs and cooldowns (406.452125ms)
+✔ AB-06 contact uses four logical walkable sides, never diagonal walls ranged or inactive actors (2856.435959ms)
+✔ AB-06 fractional deadlines do not stack, thaw at two and protect until four active seconds (197.327375ms)
+✔ AB-06 frozen direct helpers/input block physical turns but allow magic potion and active enemies (198.031292ms)
+✔ AB-06 ordinary pauses freeze deadlines; low-mana escape and natural recovery remain available (203.390708ms)
+✔ AB-06 status resets only on true travel death finale and restart, not Help or canceled load (989.068208ms)
+✔ AB-06 candidate status validator and detached hydration preserve exact clocks; public gate stays shut (361.866542ms)
+✔ AB-06 timed AI chooses actual contact and hazards continue without extending stone (797.781084ms)
+✔ AB-06 candidate atomic load preserves status, resources and rollback; Cancel and stale token cannot refresh (293.464542ms)
+✔ AB-06 draw gives a read-only stone countdown and god mode ignores physical/status restrictions (541.816042ms)
+ℹ tests 35
+ℹ suites 0
+ℹ pass 35
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 32640.496833

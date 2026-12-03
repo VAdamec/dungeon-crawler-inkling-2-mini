@@ -1,0 +1,146 @@
+{
+  "rows": [
+    {
+      "seed": "42",
+      "mobile": false,
+      "start": {
+        "hp": 257,
+        "mp": 108,
+        "potions": 477,
+        "scrolls": 17,
+        "level": 23,
+        "depth": 60,
+        "area": "dungeon",
+        "gold": 152970,
+        "kills": 2179,
+        "activeTime": 17633.049999985345,
+        "bossHp": 970,
+        "bossDefeated": false,
+        "gameOver": false,
+        "position": [
+          72,
+          53
+        ],
+        "pause": null,
+        "help": false,
+        "focus": "game",
+        "messages": [
+          "You shoot Skeleton with your Bow.",
+          "Skeleton slain! +693 XP +108 gold",
+          "You shoot Skeleton with your Bow.",
+          "Potion stored! Press H to drink.",
+          "You dodge Dark Wizard's spell!"
+        ]
+      },
+      "final": {
+        "hp": 300,
+        "mp": 108,
+        "potions": 469,
+        "scrolls": 17,
+        "level": 23,
+        "depth": 60,
+        "area": "dungeon",
+        "gold": 155018,
+        "kills": 2180,
+        "activeTime": 17636.20499998536,
+        "bossHp": -31,
+        "bossDefeated": true,
+        "gameOver": false,
+        "position": [
+          72,
+          53
+        ],
+        "pause": null,
+        "help": false,
+        "focus": "game",
+        "messages": [
+          "Dark Wizard is now available at the companion board.",
+          "Dark Wizard agrees to join you as a tiny, reluctant companion.",
+          "Dark Wizard: “I was much taller before our little arrangement.”",
+          "Dark Wizard slain! +2914 XP +2048 gold. Dark Wizard is defeated! The stairs are unlocked!",
+          "You shoot Dark Wizard with your Bow."
+        ]
+      },
+      "actions": 23,
+      "outcome": "win",
+      "wallSeconds": 5.398,
+      "download": "42-browser-after.json.gz",
+      "actualInterval220ms": true,
+      "clockOrRafOverrides": false
+    },
+    {
+      "seed": "713-key-first",
+      "mobile": true,
+      "start": {
+        "hp": 188,
+        "mp": 104,
+        "potions": 256,
+        "scrolls": 7,
+        "level": 22,
+        "depth": 60,
+        "area": "dungeon",
+        "gold": 113003,
+        "kills": 1707,
+        "activeTime": 9324.579999999733,
+        "bossHp": 970,
+        "bossDefeated": false,
+        "gameOver": false,
+        "position": [
+          84,
+          33
+        ],
+        "pause": null,
+        "help": false,
+        "focus": "game",
+        "messages": [
+          "You shoot Healer with your Bow.",
+          "Hidden spikes pierce your boots!",
+          "Skeleton King: “I died to one of those once. You are doing fine.”",
+          "Dark Wizard: “Run away!”",
+          "Dark Wizard's spell fizzles!"
+        ]
+      },
+      "final": {
+        "hp": 290,
+        "mp": 104,
+        "potions": 255,
+        "scrolls": 7,
+        "level": 22,
+        "depth": 60,
+        "area": "dungeon",
+        "gold": 115051,
+        "kills": 1708,
+        "activeTime": 9327.449999999724,
+        "bossHp": -66,
+        "bossDefeated": true,
+        "gameOver": false,
+        "position": [
+          84,
+          33
+        ],
+        "pause": null,
+        "help": false,
+        "focus": "game",
+        "messages": [
+          "Dark Wizard is now available at the companion board.",
+          "Dark Wizard agrees to join you as a tiny, reluctant companion.",
+          "Dark Wizard: “I was much taller before our little arrangement.”",
+          "Dark Wizard slain! +2914 XP +2048 gold. Dark Wizard is defeated! The stairs are unlocked!",
+          "You shoot Dark Wizard with your Bow."
+        ]
+      },
+      "actions": 15,
+      "outcome": "win",
+      "wallSeconds": 3.48,
+      "download": "713-key-first-browser-after.json.gz",
+      "actualInterval220ms": true,
+      "clockOrRafOverrides": false
+    }
+  ],
+  "errors": [],
+  "external": [],
+  "browser": "158.0.8127.91",
+  "sourceFingerprint": "27dda3039420948157d534705436a2ed263604db8f550c91002db60ed80e5e7b",
+  "nativeGR09": "unverified",
+  "scope": "Real-time keyboard/health dialogs and native220ms game timer/rAF from earned Wizard60 public imports; risk-aware physical-only controller, no numerical/RNG/clock changes; ordinary damage/costs, no god mode/position/stat edits. Restricted relocated five-file loopback, offline after bootstrap, storage disabled. Desktop/touch-emulated viewports; not a replay of all60 floors, native file URL/OS chooser/physical mobile, or human balance acceptance."
+}

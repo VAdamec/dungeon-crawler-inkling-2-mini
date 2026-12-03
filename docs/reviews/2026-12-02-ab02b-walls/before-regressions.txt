@@ -1,0 +1,67 @@
+✖ AB-02B all prepared wall patterns match the approved preview with opaque bounded pixels (299.315292ms)
+✖ AB-02B front faces and side caps join at the approved lip and concave corners are stepped (193.843125ms)
+✖ AB-02B wall cache rejects legacy surfaces and separates biome and diagonal topology (193.835916ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 0
+ℹ fail 3
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 812.591708
+
+✖ failing tests:
+
+test at ../../../../../private/tmp/dungeon-ab02b-before/tests/game.test.cjs:5579:1
+✖ AB-02B all prepared wall patterns match the approved preview with opaque bounded pixels (299.315292ms)
+  Error: ENOENT: no such file or directory, open '/private/tmp/dungeon-ab02b-before/docs/previews/2026-12-02-walls/revised-wall.js'
+      at Object.readFileSync (node:fs:624:20)
+      at TestContext.<anonymous> (/private/tmp/dungeon-ab02b-before/tests/game.test.cjs:5581:12)
+      at Test.runInAsyncScope (node:async_hooks:226:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.start (node:internal/test_runner/test:1262:17)
+      at startSubtestAfterBootstrap (node:internal/test_runner/harness:387:17) {
+    errno: -2,
+    code: 'ENOENT',
+    syscall: 'open',
+    path: '/private/tmp/dungeon-ab02b-before/docs/previews/2026-12-02-walls/revised-wall.js'
+  }
+
+test at ../../../../../private/tmp/dungeon-ab02b-before/tests/game.test.cjs:5596:1
+✖ AB-02B front faces and side caps join at the approved lip and concave corners are stepped (193.843125ms)
+  AssertionError [ERR_ASSERTION]: front face preserves native 18-row crop
+      at TestContext.<anonymous> (/private/tmp/dungeon-ab02b-before/tests/game.test.cjs:5602:10)
+      at Test.runInAsyncScope (node:async_hooks:226:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async startSubtestAfterBootstrap (node:internal/test_runner/harness:387:3) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at ../../../../../private/tmp/dungeon-ab02b-before/tests/game.test.cjs:5611:1
+✖ AB-02B wall cache rejects legacy surfaces and separates biome and diagonal topology (193.835916ms)
+  AssertionError [ERR_ASSERTION]: legacy cache cannot bypass the revised painter; repeat drawing is cached
+  
+  0 !== 1
+  
+      at TestContext.<anonymous> (/private/tmp/dungeon-ab02b-before/tests/game.test.cjs:5618:10)
+      at Test.runInAsyncScope (node:async_hooks:226:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: 0,
+    expected: 1,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }

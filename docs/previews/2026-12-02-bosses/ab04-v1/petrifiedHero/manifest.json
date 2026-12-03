@@ -1,0 +1,211 @@
+{
+  "id": "petrifiedHero",
+  "kind": "status",
+  "cols": 2,
+  "rows": 2,
+  "size": 64,
+  "w": 46,
+  "h": 48,
+  "anchor": [
+    32,
+    56
+  ],
+  "worldScale": 2,
+  "scope": "preview-only candidate; awaiting visual review",
+  "density": 2,
+  "generator": "built-in image_gen",
+  "promptFile": "prompt.md",
+  "references": [
+    {
+      "file": "../../2026-11-25-0x72/knight-reference-v1/walk-sheet.png",
+      "sha256": "2c2eaed10dfda13fd485e6f24185a7bd1cc60dc9e72650d3d2f7c7efa95e1764"
+    }
+  ],
+  "sourceFile": "generated-source.png",
+  "sourceSHA256": "8e957e2218012d5b863d826de4858a199bfd91da0b6eac074b0b6f504d4a4b1a",
+  "sourceSize": [
+    1254,
+    1254
+  ],
+  "sheet": "petrifiedHero/sheet.png",
+  "sheetSHA256": "4658c7397450d30e65c2080048834f89ece6a11ede341fe8f799b12c1bb159e8",
+  "cellSize": [
+    64,
+    64
+  ],
+  "sheetSize": [
+    128,
+    128
+  ],
+  "alphaCutoff": 64,
+  "sharedScale": 0.10786516853932585,
+  "union": {
+    "x": 16,
+    "y": 8,
+    "width": 32,
+    "height": 48
+  },
+  "frames": [
+    {
+      "direction": "front",
+      "pose": "frozen",
+      "frame": 0,
+      "crop": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "anchor": [
+        32,
+        56
+      ],
+      "bounds": {
+        "x": 19,
+        "y": 8,
+        "width": 28,
+        "height": 48
+      },
+      "file": "frames/front-frozen.png",
+      "rgbaSHA256": "5f97d4b02d494704165ea8a4c186f23077d7343ad68758a2e45bf05a0a629be5",
+      "sourceCell": [
+        0,
+        0,
+        627,
+        627
+      ],
+      "sourceBounds": {
+        "x": 190,
+        "y": 90,
+        "width": 261,
+        "height": 445
+      },
+      "sourceAnchor": [
+        313.5,
+        535
+      ]
+    },
+    {
+      "direction": "back",
+      "pose": "frozen",
+      "frame": 0,
+      "crop": [
+        64,
+        0,
+        64,
+        64
+      ],
+      "anchor": [
+        32,
+        56
+      ],
+      "bounds": {
+        "x": 16,
+        "y": 8,
+        "width": 27,
+        "height": 48
+      },
+      "file": "frames/back-frozen.png",
+      "rgbaSHA256": "bc41ba0373a1ab8005b3ca71eafbb70336cec73d8ceb9ae31ee8c6850e2bc19f",
+      "sourceCell": [
+        627,
+        0,
+        627,
+        627
+      ],
+      "sourceBounds": {
+        "x": 167,
+        "y": 91,
+        "width": 253,
+        "height": 444
+      },
+      "sourceAnchor": [
+        313.5,
+        535
+      ]
+    },
+    {
+      "direction": "left",
+      "pose": "frozen",
+      "frame": 0,
+      "crop": [
+        0,
+        64,
+        64,
+        64
+      ],
+      "anchor": [
+        32,
+        56
+      ],
+      "bounds": {
+        "x": 16,
+        "y": 11,
+        "width": 28,
+        "height": 45
+      },
+      "file": "frames/left-frozen.png",
+      "rgbaSHA256": "de673149ae2d2466518ce224b45bbb8fc7ebaa8bcbb974f6b9e274bcb793afa7",
+      "sourceCell": [
+        0,
+        627,
+        627,
+        627
+      ],
+      "sourceBounds": {
+        "x": 167,
+        "y": 96,
+        "width": 261,
+        "height": 417
+      },
+      "sourceAnchor": [
+        313.5,
+        513
+      ]
+    },
+    {
+      "direction": "right",
+      "pose": "frozen",
+      "frame": 0,
+      "crop": [
+        64,
+        64,
+        64,
+        64
+      ],
+      "anchor": [
+        32,
+        56
+      ],
+      "bounds": {
+        "x": 19,
+        "y": 11,
+        "width": 29,
+        "height": 45
+      },
+      "file": "frames/right-frozen.png",
+      "rgbaSHA256": "705ff3f6fb053566d845cbea5fde48aed6c8629b9391e6000af848b8767c491e",
+      "sourceCell": [
+        627,
+        627,
+        627,
+        627
+      ],
+      "sourceBounds": {
+        "x": 192,
+        "y": 93,
+        "width": 268,
+        "height": 418
+      },
+      "sourceAnchor": [
+        313.5,
+        511
+      ]
+    }
+  ],
+  "sequences": {
+    "frozen": [
+      0
+    ]
+  }
+}

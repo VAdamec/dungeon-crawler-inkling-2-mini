@@ -1,0 +1,20 @@
+✔ AB-06 source policy covers every source, candidate boss and legacy immunity compatibility (1844.994875ms)
+✔ AB-06 actual sword, arrow and companion routes remain physical; resistance is throttled (416.684583ms)
+✔ AB-06 mixed Fireball and nearest Frostbolt/Barrier preserve targeting costs and cooldowns (398.917291ms)
+✔ AB-06 contact uses four logical walkable sides, never diagonal walls ranged or inactive actors (2878.804292ms)
+✔ AB-06 fractional deadlines do not stack, thaw at two and protect until four active seconds (195.458625ms)
+✔ AB-06 frozen direct helpers/input block physical turns but allow magic potion and active enemies (196.314667ms)
+✔ AB-06 ordinary pauses freeze deadlines; low-mana escape and natural recovery remain available (195.593375ms)
+✔ AB-06 status resets only on true travel death finale and restart, not Help or canceled load (1004.037417ms)
+✔ AB-06 candidate status validator and detached hydration preserve exact clocks; public gate stays shut (372.993041ms)
+✔ AB-06 timed AI chooses actual contact and hazards continue without extending stone (796.361416ms)
+✔ AB-06 candidate atomic load preserves status, resources and rollback; Cancel and stale token cannot refresh (286.39875ms)
+✔ AB-06 draw gives a read-only stone countdown and god mode ignores physical/status restrictions (550.640458ms)
+ℹ tests 12
+ℹ suites 0
+ℹ pass 12
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 9274.402667

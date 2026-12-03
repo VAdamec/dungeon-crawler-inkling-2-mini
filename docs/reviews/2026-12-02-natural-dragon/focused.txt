@@ -1,0 +1,11 @@
+✔ Earned dragon100 files preserve all ninety-nine keyed descents and the public pre-rescue boundary (9546.744541ms)
+✔ Earned princess interaction awards once and actual finale frames heal fly and finish without world catch-up (1467.806458ms)
+✔ Earned finale Help Skip mute and restart preserve rewards and reject stale callbacks across a new finale (2959.77375ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 14100.239625

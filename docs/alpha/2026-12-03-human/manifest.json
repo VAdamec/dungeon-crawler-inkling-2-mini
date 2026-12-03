@@ -1,0 +1,346 @@
+{
+  "buildId": "human-alpha-2026-12-03-cb35b3894ed2",
+  "status": "local unreleased human test pack; not a release/publication",
+  "gameLabel": "2.1.0",
+  "createdDate": "2026-12-03",
+  "runtimeFingerprint": "cb35b3894ed2bf0a76d1ad932c8b598fafd8eb3808d20e13f4e3f40d25578611",
+  "runtime": [
+    {
+      "file": "index.html",
+      "bytes": 15028,
+      "sha256": "5174248226ee68de12f87349bcbb0fa6cf63359b27a0897738ffdd1f7d963b1d"
+    },
+    {
+      "file": "style.css",
+      "bytes": 19269,
+      "sha256": "cbf783c746123000e580ddfe23b613120322e8cdd5607b8243cd84e3c8e552e6"
+    },
+    {
+      "file": "js/art-runtime.js",
+      "bytes": 16539405,
+      "sha256": "7b22dc5901378ced18c29474301647275e083359b336c3ef384627aaa75e28ef"
+    },
+    {
+      "file": "js/sprites.js",
+      "bytes": 347919,
+      "sha256": "023f543e4bdd8a849d25b7e0a83f3f34b87479be3566c6e67f7254f8114eac86"
+    },
+    {
+      "file": "js/game.js",
+      "bytes": 291359,
+      "sha256": "aa5f31f2065631f7b79e8b107ae52ae79df7582a8035a7a8755465755d1f6821"
+    }
+  ],
+  "saves": [
+    {
+      "id": "M40",
+      "file": "saves/M40-medusa.json",
+      "note": "Active Medusa encounter",
+      "source": "docs/reviews/2026-12-02-natural-medusa/42-medusa-first-sight.json.gz",
+      "sourceGzipSha256": "1ac401e6bf7b98c90470d4ca6e98c75dceb835b6c868882580c3f63fa060e25e",
+      "sha256": "0345fb9cf54c6f7b42eb8784892f75ffc2cb1f39434af030e3cb1e057be8a674",
+      "bytes": 2534211,
+      "formatVersion": 2,
+      "campaignId": "milestones-20-v1",
+      "depth": 40,
+      "level": 21,
+      "hp": 186,
+      "maxHp": 280,
+      "mp": 100,
+      "maxMp": 100,
+      "potions": 313,
+      "scrolls": 11,
+      "weapon": "Bow",
+      "bossDefeated": false,
+      "princessRescued": null
+    },
+    {
+      "id": "K50A",
+      "file": "saves/K50A-approach.json",
+      "note": "King approach; unexplored floor",
+      "source": "docs/reviews/2026-12-02-natural-wizard/713-arrival-50.json.gz",
+      "sourceGzipSha256": "aa7ad4e7edcf70fecffebd16e350eb8bc533be6fb15ced0f51bd1bfacf5ec9af",
+      "sha256": "3e374f8acf683bf8ec5e55b618934068b3fe4f18d0d62a093918fa7a31b993d7",
+      "bytes": 3247514,
+      "formatVersion": 2,
+      "campaignId": "milestones-20-v1",
+      "depth": 50,
+      "level": 22,
+      "hp": 249,
+      "maxHp": 290,
+      "mp": 104,
+      "maxMp": 104,
+      "potions": 425,
+      "scrolls": 6,
+      "weapon": "Bow",
+      "bossDefeated": false,
+      "princessRescued": null
+    },
+    {
+      "id": "K50B",
+      "file": "saves/K50B-king.json",
+      "note": "Active King encounter",
+      "source": "docs/reviews/2026-12-02-natural-wizard/713-risk-aware-king-first-sight.json.gz",
+      "sourceGzipSha256": "fc79c1476cf78ad8580613a4690009d615d90e66e5fdf976dbe60481c5dbdd9f",
+      "sha256": "1e8f0aed7bbfd215aad0e204d696a6e717e37e588bfed467286a32fd79bb4863",
+      "bytes": 3263460,
+      "formatVersion": 2,
+      "campaignId": "milestones-20-v1",
+      "depth": 50,
+      "level": 22,
+      "hp": 290,
+      "maxHp": 290,
+      "mp": 104,
+      "maxMp": 104,
+      "potions": 415,
+      "scrolls": 6,
+      "weapon": "Bow",
+      "bossDefeated": false,
+      "princessRescued": null
+    },
+    {
+      "id": "W60",
+      "file": "saves/W60-wizard.json",
+      "note": "Active Dark Wizard encounter",
+      "source": "docs/reviews/2026-12-02-natural-wizard/42-wizard-first-sight.json.gz",
+      "sourceGzipSha256": "2ef985f7e096eb88d6c658c974844ffff1bf5f4cdab124f896f807406d5d9945",
+      "sha256": "a61874b5b936dbc630724526d48162afa1254ad6ce57c1fe77b618689df52fac",
+      "bytes": 3943731,
+      "formatVersion": 2,
+      "campaignId": "milestones-20-v1",
+      "depth": 60,
+      "level": 23,
+      "hp": 257,
+      "maxHp": 300,
+      "mp": 108,
+      "maxMp": 108,
+      "potions": 477,
+      "scrolls": 17,
+      "weapon": "Bow",
+      "bossDefeated": false,
+      "princessRescued": null
+    },
+    {
+      "id": "G80A",
+      "file": "saves/G80A-approach.json",
+      "note": "Golem approach; unexplored floor",
+      "source": "docs/reviews/2026-12-02-natural-golem/20261202-arrival-80.json.gz",
+      "sourceGzipSha256": "ff163536efc51108f49ebf59c81b8e05495309dbb4fe866e0e011fd1062b9cbf",
+      "sha256": "0ebb9b32e6dd3fe3653bbe0ffe2cc414218c7e7c70b52d13e6e592c8e36d30bd",
+      "bytes": 5383756,
+      "formatVersion": 2,
+      "campaignId": "milestones-20-v1",
+      "depth": 80,
+      "level": 24,
+      "hp": 310,
+      "maxHp": 310,
+      "mp": 112,
+      "maxMp": 112,
+      "potions": 451,
+      "scrolls": 26,
+      "weapon": "Bow",
+      "bossDefeated": false,
+      "princessRescued": null
+    },
+    {
+      "id": "G80B",
+      "file": "saves/G80B-golem.json",
+      "note": "Active Golem encounter",
+      "source": "docs/reviews/2026-12-02-natural-golem/20261202-golem-first-sight.json.gz",
+      "sourceGzipSha256": "9c80f3550cf0394d9d4d8b3a9c4f35d953e49960e5966ad6691054ff5adf5747",
+      "sha256": "c418d40c4032f2d9c568126d3be515a70127ca09692d597010bc2b130e71a8be",
+      "bytes": 5392845,
+      "formatVersion": 2,
+      "campaignId": "milestones-20-v1",
+      "depth": 80,
+      "level": 24,
+      "hp": 310,
+      "maxHp": 310,
+      "mp": 112,
+      "maxMp": 112,
+      "potions": 417,
+      "scrolls": 27,
+      "weapon": "Bow",
+      "bossDefeated": false,
+      "princessRescued": null
+    },
+    {
+      "id": "D100A",
+      "file": "saves/D100A-approach.json",
+      "note": "Dragon approach/return; explored terrain",
+      "source": "docs/reviews/2026-12-02-natural-dragon/42-key-first-rapid-arrival-100.json.gz",
+      "sourceGzipSha256": "04426f7fadc67b4e9b814520ea83ad481dc1ccdae11771d97c6434e728346852",
+      "sha256": "c016edf0efaf5e40897c8caf2e413c1ff9f5b3c9c60950753b2810d2ef92eeee",
+      "bytes": 5899988,
+      "formatVersion": 2,
+      "campaignId": "milestones-20-v1",
+      "depth": 100,
+      "level": 25,
+      "hp": 320,
+      "maxHp": 320,
+      "mp": 116,
+      "maxMp": 116,
+      "potions": 14,
+      "scrolls": 2,
+      "weapon": "Bow",
+      "bossDefeated": false,
+      "princessRescued": false
+    },
+    {
+      "id": "D100B",
+      "file": "saves/D100B-dragon.json",
+      "note": "Active dragon encounter; twelve potions",
+      "source": "docs/reviews/2026-12-02-natural-dragon/42-key-first-rapid-dragon-first-sight.json.gz",
+      "sourceGzipSha256": "a15f83ea088f90b3e137de0442a66ded2e619ce722e514dd5c3ca8a2e7899ef1",
+      "sha256": "efeedeb8e0c480e5633684b5a500e9ed94a9c79bc00c2a8efddd349e500635a4",
+      "bytes": 5901969,
+      "formatVersion": 2,
+      "campaignId": "milestones-20-v1",
+      "depth": 100,
+      "level": 25,
+      "hp": 294,
+      "maxHp": 320,
+      "mp": 116,
+      "maxMp": 116,
+      "potions": 12,
+      "scrolls": 2,
+      "weapon": "Bow",
+      "bossDefeated": false,
+      "princessRescued": false
+    },
+    {
+      "id": "E100",
+      "file": "saves/E100-princess.json",
+      "note": "Dragon defeated; hero on princess tile before rescue",
+      "source": "docs/reviews/2026-12-02-natural-dragon/42-key-first-rapid-before-rescue.json.gz",
+      "sourceGzipSha256": "49e3b7b1cf3e7b9b492f749c4861c7234a1b8db642aa736dd5384cab0f81f159",
+      "sha256": "a63b675c676ab0ab6e5cb5de88f9dfffea49ebca24b28268f71d9fcb587da944",
+      "bytes": 5902995,
+      "formatVersion": 2,
+      "campaignId": "milestones-20-v1",
+      "depth": 100,
+      "level": 25,
+      "hp": 320,
+      "maxHp": 320,
+      "mp": 83,
+      "maxMp": 116,
+      "potions": 10,
+      "scrolls": 2,
+      "weapon": "Bow",
+      "bossDefeated": true,
+      "princessRescued": false
+    }
+  ],
+  "saveTransformation": "gzip decompression only; exact original JSON bytes, no field/value edits",
+  "archive": "docs/alpha/2026-12-03-human/downloads/dungeon-crawler-human-alpha-2026-12-03.zip",
+  "archiveBytes": 15379908,
+  "archiveSha256": "42c5f2fd5902552210f09e6e0659ba0b9065fb1307607787667e343163e7a6ae",
+  "entries": [
+    {
+      "file": "BUILD-ID.txt",
+      "bytes": 133,
+      "sha256": "b2bb6938722ca0ffd4210c81fb5b2f4fc971f519b3518e1d5954835661d3bc2e"
+    },
+    {
+      "file": "CREDITS.md",
+      "bytes": 6053,
+      "sha256": "49ec1b97424a824bdaa45212f811aa032fe25559350d7096ba498131e5550ea8"
+    },
+    {
+      "file": "HINTS.md",
+      "bytes": 1725,
+      "sha256": "304488ad7fa335b065da994f19b3845b9d66965d61d3cb54aba8e72fde92ce86"
+    },
+    {
+      "file": "RESULTS.md",
+      "bytes": 1411,
+      "sha256": "beea2200a4daf3827bf8c39ed4a0dca0a6f0e8588fc84f242e46961dbb97882d"
+    },
+    {
+      "file": "SAVE-CARDS.md",
+      "bytes": 1693,
+      "sha256": "aa9968486c536a6f231fb3bbbca30b8681b98b254da06682d4c053a07d5a6770"
+    },
+    {
+      "file": "SCENARIOS.md",
+      "bytes": 6308,
+      "sha256": "04d8d0cb706284be83485a32e5c5086581dc9c94f4ec873421017079ba7d980c"
+    },
+    {
+      "file": "START-HERE.md",
+      "bytes": 2485,
+      "sha256": "fb6514fcc97fb2a965ce34cd8d2debd95211c43222d43db0188e36c1b22851b4"
+    },
+    {
+      "file": "game/index.html",
+      "bytes": 15028,
+      "sha256": "5174248226ee68de12f87349bcbb0fa6cf63359b27a0897738ffdd1f7d963b1d"
+    },
+    {
+      "file": "game/js/art-runtime.js",
+      "bytes": 16539405,
+      "sha256": "7b22dc5901378ced18c29474301647275e083359b336c3ef384627aaa75e28ef"
+    },
+    {
+      "file": "game/js/game.js",
+      "bytes": 291359,
+      "sha256": "aa5f31f2065631f7b79e8b107ae52ae79df7582a8035a7a8755465755d1f6821"
+    },
+    {
+      "file": "game/js/sprites.js",
+      "bytes": 347919,
+      "sha256": "023f543e4bdd8a849d25b7e0a83f3f34b87479be3566c6e67f7254f8114eac86"
+    },
+    {
+      "file": "game/style.css",
+      "bytes": 19269,
+      "sha256": "cbf783c746123000e580ddfe23b613120322e8cdd5607b8243cd84e3c8e552e6"
+    },
+    {
+      "file": "saves/D100A-approach.json",
+      "bytes": 5899988,
+      "sha256": "c016edf0efaf5e40897c8caf2e413c1ff9f5b3c9c60950753b2810d2ef92eeee"
+    },
+    {
+      "file": "saves/D100B-dragon.json",
+      "bytes": 5901969,
+      "sha256": "efeedeb8e0c480e5633684b5a500e9ed94a9c79bc00c2a8efddd349e500635a4"
+    },
+    {
+      "file": "saves/E100-princess.json",
+      "bytes": 5902995,
+      "sha256": "a63b675c676ab0ab6e5cb5de88f9dfffea49ebca24b28268f71d9fcb587da944"
+    },
+    {
+      "file": "saves/G80A-approach.json",
+      "bytes": 5383756,
+      "sha256": "0ebb9b32e6dd3fe3653bbe0ffe2cc414218c7e7c70b52d13e6e592c8e36d30bd"
+    },
+    {
+      "file": "saves/G80B-golem.json",
+      "bytes": 5392845,
+      "sha256": "c418d40c4032f2d9c568126d3be515a70127ca09692d597010bc2b130e71a8be"
+    },
+    {
+      "file": "saves/K50A-approach.json",
+      "bytes": 3247514,
+      "sha256": "3e374f8acf683bf8ec5e55b618934068b3fe4f18d0d62a093918fa7a31b993d7"
+    },
+    {
+      "file": "saves/K50B-king.json",
+      "bytes": 3263460,
+      "sha256": "1e8f0aed7bbfd215aad0e204d696a6e717e37e588bfed467286a32fd79bb4863"
+    },
+    {
+      "file": "saves/M40-medusa.json",
+      "bytes": 2534211,
+      "sha256": "0345fb9cf54c6f7b42eb8784892f75ffc2cb1f39434af030e3cb1e057be8a674"
+    },
+    {
+      "file": "saves/W60-wizard.json",
+      "bytes": 3943731,
+      "sha256": "a61874b5b936dbc630724526d48162afa1254ad6ce57c1fe77b618689df52fac"
+    }
+  ],
+  "nativeGR09": "unverified"
+}

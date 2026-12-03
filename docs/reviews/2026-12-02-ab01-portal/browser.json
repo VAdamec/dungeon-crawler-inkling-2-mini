@@ -1,0 +1,282 @@
+{
+  "browser": "158.0.8127.91",
+  "transport": "Restricted loopback HTTP serves only five public runtime files; network set offline after load. Not file:// acceptance.",
+  "results": [
+    {
+      "stage": "before",
+      "mobile": false,
+      "landscape": false,
+      "kind": "scroll",
+      "gateInView": false,
+      "exit": {
+        "depth": 2,
+        "x": 6,
+        "y": 5,
+        "reason": "scroll"
+      },
+      "open": true,
+      "objective": "A Town Scroll portal waits at the gate. Press J there for a one-way return.",
+      "hp": 37,
+      "mp": 7,
+      "scrolls": 1,
+      "cooldown": 0,
+      "companion": "marmalade",
+      "marker": null,
+      "overflow": false,
+      "edge": {
+        "tileVisible": false,
+        "artVisible": true,
+        "draws": 0
+      }
+    },
+    {
+      "stage": "before",
+      "mobile": true,
+      "landscape": false,
+      "kind": "scroll",
+      "gateInView": false,
+      "exit": {
+        "depth": 2,
+        "x": 6,
+        "y": 5,
+        "reason": "scroll"
+      },
+      "open": true,
+      "objective": "A Town Scroll portal waits at the gate. Press J there for a one-way return.",
+      "hp": 37,
+      "mp": 7,
+      "scrolls": 1,
+      "cooldown": 0,
+      "companion": "marmalade",
+      "marker": null,
+      "overflow": false,
+      "edge": {
+        "tileVisible": false,
+        "artVisible": true,
+        "draws": 0
+      }
+    },
+    {
+      "stage": "after",
+      "mobile": false,
+      "landscape": false,
+      "kind": "fresh",
+      "gateInView": false,
+      "exit": null,
+      "open": false,
+      "objective": "A huge cat waits by the gate. Press Space beside it to recruit it.",
+      "hp": 60,
+      "mp": 20,
+      "scrolls": 0,
+      "cooldown": 0,
+      "companion": null,
+      "marker": "◇ Gate",
+      "overflow": false
+    },
+    {
+      "stage": "after",
+      "mobile": false,
+      "landscape": false,
+      "kind": "scroll",
+      "gateInView": false,
+      "exit": {
+        "depth": 2,
+        "x": 6,
+        "y": 5,
+        "reason": "scroll"
+      },
+      "open": true,
+      "objective": "Portal to depth 2 ready. Press J to return now, or Space at the ◇ gate.",
+      "hp": 37,
+      "mp": 7,
+      "scrolls": 1,
+      "cooldown": 0,
+      "companion": "marmalade",
+      "marker": "◇ Gate",
+      "overflow": false,
+      "edge": {
+        "tileVisible": false,
+        "artVisible": true,
+        "draws": 1
+      },
+      "nativeFileInputRoundTrip": true,
+      "returnedOnce": true
+    },
+    {
+      "stage": "after",
+      "mobile": false,
+      "landscape": false,
+      "kind": "cheat",
+      "gateInView": false,
+      "exit": {
+        "depth": 2,
+        "x": 6,
+        "y": 5,
+        "reason": "cheat"
+      },
+      "open": true,
+      "objective": "Portal to depth 2 ready. Press J to return now, or Space at the ◇ gate.",
+      "hp": 37,
+      "mp": 7,
+      "scrolls": 2,
+      "cooldown": 0,
+      "companion": "marmalade",
+      "marker": "◇ Gate",
+      "overflow": false,
+      "nativeFileInputRoundTrip": true,
+      "returnedOnce": true
+    },
+    {
+      "stage": "after",
+      "mobile": false,
+      "landscape": false,
+      "kind": "retreat",
+      "gateInView": false,
+      "exit": {
+        "depth": 2,
+        "x": 6,
+        "y": 5,
+        "reason": "retreat"
+      },
+      "open": false,
+      "objective": "Return to depth 2: press Space beside the ◇ gate.",
+      "hp": 60,
+      "mp": 7,
+      "scrolls": 2,
+      "cooldown": 160,
+      "companion": "marmalade",
+      "marker": "◇ Gate",
+      "overflow": false,
+      "nativeFileInputRoundTrip": true,
+      "returnedOnce": true
+    },
+    {
+      "stage": "after",
+      "mobile": true,
+      "landscape": false,
+      "kind": "fresh",
+      "gateInView": false,
+      "exit": null,
+      "open": false,
+      "objective": "A huge cat waits by the gate. Press Space beside it to recruit it.",
+      "hp": 60,
+      "mp": 20,
+      "scrolls": 0,
+      "cooldown": 0,
+      "companion": null,
+      "marker": "◇ Gate",
+      "overflow": false
+    },
+    {
+      "stage": "after",
+      "mobile": true,
+      "landscape": false,
+      "kind": "scroll",
+      "gateInView": false,
+      "exit": {
+        "depth": 2,
+        "x": 6,
+        "y": 5,
+        "reason": "scroll"
+      },
+      "open": true,
+      "objective": "Portal to depth 2 ready. Press J to return now, or Space at the ◇ gate.",
+      "hp": 37,
+      "mp": 7,
+      "scrolls": 1,
+      "cooldown": 0,
+      "companion": "marmalade",
+      "marker": "◇ Gate",
+      "overflow": false,
+      "edge": {
+        "tileVisible": false,
+        "artVisible": true,
+        "draws": 1
+      },
+      "nativeFileInputRoundTrip": true,
+      "returnedOnce": true
+    },
+    {
+      "stage": "after",
+      "mobile": true,
+      "landscape": false,
+      "kind": "cheat",
+      "gateInView": false,
+      "exit": {
+        "depth": 2,
+        "x": 6,
+        "y": 5,
+        "reason": "cheat"
+      },
+      "open": true,
+      "objective": "Portal to depth 2 ready. Press J to return now, or Space at the ◇ gate.",
+      "hp": 37,
+      "mp": 7,
+      "scrolls": 2,
+      "cooldown": 0,
+      "companion": "marmalade",
+      "marker": "◇ Gate",
+      "overflow": false,
+      "nativeFileInputRoundTrip": true,
+      "returnedOnce": true
+    },
+    {
+      "stage": "after",
+      "mobile": true,
+      "landscape": false,
+      "kind": "retreat",
+      "gateInView": false,
+      "exit": {
+        "depth": 2,
+        "x": 6,
+        "y": 5,
+        "reason": "retreat"
+      },
+      "open": false,
+      "objective": "Return to depth 2: press Space beside the ◇ gate.",
+      "hp": 60,
+      "mp": 7,
+      "scrolls": 2,
+      "cooldown": 160,
+      "companion": "marmalade",
+      "marker": "◇ Gate",
+      "overflow": false,
+      "nativeFileInputRoundTrip": true,
+      "returnedOnce": true
+    },
+    {
+      "stage": "after",
+      "mobile": true,
+      "landscape": true,
+      "kind": "scroll",
+      "gateInView": false,
+      "exit": {
+        "depth": 2,
+        "x": 6,
+        "y": 5,
+        "reason": "scroll"
+      },
+      "open": true,
+      "objective": "Portal to depth 2 ready. Press J to return now, or Space at the ◇ gate.",
+      "hp": 37,
+      "mp": 7,
+      "scrolls": 1,
+      "cooldown": 0,
+      "companion": "marmalade",
+      "marker": "◇ Gate",
+      "overflow": false,
+      "edge": {
+        "tileVisible": false,
+        "artVisible": true,
+        "draws": 1
+      },
+      "nativeFileInputRoundTrip": true,
+      "returnedOnce": true
+    }
+  ],
+  "errors": [],
+  "external": [],
+  "failedRequests": [],
+  "nativeGR09": "unverified",
+  "setup": "Seed42; positions/resources staged, normal intervals stopped. Native keyboard/click events and Blob/FileReader transport; not native chooser Cancel/minimize, physical mobile or natural play."
+}

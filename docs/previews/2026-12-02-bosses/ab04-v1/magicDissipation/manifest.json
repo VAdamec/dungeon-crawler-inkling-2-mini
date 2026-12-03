@@ -1,0 +1,209 @@
+{
+  "id": "magicDissipation",
+  "kind": "effect",
+  "cols": 2,
+  "rows": 2,
+  "size": 64,
+  "w": 48,
+  "h": 48,
+  "anchor": [
+    32,
+    32
+  ],
+  "worldScale": 1,
+  "scope": "preview-only candidate; awaiting visual review",
+  "density": 2,
+  "generator": "built-in image_gen",
+  "promptFile": "prompt.md",
+  "references": [],
+  "sourceFile": "generated-source.png",
+  "sourceSHA256": "4fd693984ce34fe81272dafaa305de0dff55df5ffabf705ee91e9f0190b17f5e",
+  "sourceSize": [
+    1254,
+    1254
+  ],
+  "sheet": "magicDissipation/sheet.png",
+  "sheetSHA256": "202c09299a7aaffe11f1cfa4a48286bb9e5d4eba0aa44fcbd27be0f0ba6eca37",
+  "cellSize": [
+    64,
+    64
+  ],
+  "sheetSize": [
+    128,
+    128
+  ],
+  "alphaCutoff": 64,
+  "sharedScale": 0.21145374449339208,
+  "union": {
+    "x": 8,
+    "y": 11,
+    "width": 48,
+    "height": 43
+  },
+  "frames": [
+    {
+      "direction": "none",
+      "pose": "effect-0",
+      "frame": 0,
+      "crop": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "anchor": [
+        32,
+        32
+      ],
+      "bounds": {
+        "x": 8,
+        "y": 20,
+        "width": 48,
+        "height": 28
+      },
+      "file": "frames/none-effect-0.png",
+      "rgbaSHA256": "a2dbc6bd7264a27b91dc3fa9cfbde671f6751b45522f8ad9951519f895b1664a",
+      "sourceCell": [
+        0,
+        0,
+        627,
+        627
+      ],
+      "sourceBounds": {
+        "x": 198,
+        "y": 255,
+        "width": 227,
+        "height": 134
+      },
+      "sourceAnchor": [
+        313.5,
+        313.5
+      ]
+    },
+    {
+      "direction": "none",
+      "pose": "effect-1",
+      "frame": 1,
+      "crop": [
+        64,
+        0,
+        64,
+        64
+      ],
+      "anchor": [
+        32,
+        32
+      ],
+      "bounds": {
+        "x": 11,
+        "y": 11,
+        "width": 41,
+        "height": 43
+      },
+      "file": "frames/none-effect-1.png",
+      "rgbaSHA256": "4c45452889651795c661fc00b31338f51cd9aa1a8c2844a41a19b39047e6b5ac",
+      "sourceCell": [
+        627,
+        0,
+        627,
+        627
+      ],
+      "sourceBounds": {
+        "x": 213,
+        "y": 214,
+        "width": 196,
+        "height": 202
+      },
+      "sourceAnchor": [
+        313.5,
+        313.5
+      ]
+    },
+    {
+      "direction": "none",
+      "pose": "effect-2",
+      "frame": 2,
+      "crop": [
+        0,
+        64,
+        64,
+        64
+      ],
+      "anchor": [
+        32,
+        32
+      ],
+      "bounds": {
+        "x": 14,
+        "y": 12,
+        "width": 38,
+        "height": 41
+      },
+      "file": "frames/none-effect-2.png",
+      "rgbaSHA256": "d1b352ab15b842cd9865f36c1d0dd9ae60e4e866a1d9f4d8e29b575c4e3d5b75",
+      "sourceCell": [
+        0,
+        627,
+        627,
+        627
+      ],
+      "sourceBounds": {
+        "x": 227,
+        "y": 219,
+        "width": 182,
+        "height": 196
+      },
+      "sourceAnchor": [
+        313.5,
+        313.5
+      ]
+    },
+    {
+      "direction": "none",
+      "pose": "effect-3",
+      "frame": 3,
+      "crop": [
+        64,
+        64,
+        64,
+        64
+      ],
+      "anchor": [
+        32,
+        32
+      ],
+      "bounds": {
+        "x": 16,
+        "y": 17,
+        "width": 31,
+        "height": 28
+      },
+      "file": "frames/none-effect-3.png",
+      "rgbaSHA256": "816dd1307ceefd8dfb0a4b70b39b8ab0a1de54911fb7386c5b39ffb142cd6843",
+      "sourceCell": [
+        627,
+        627,
+        627,
+        627
+      ],
+      "sourceBounds": {
+        "x": 240,
+        "y": 242,
+        "width": 143,
+        "height": 135
+      },
+      "sourceAnchor": [
+        313.5,
+        313.5
+      ]
+    }
+  ],
+  "sequences": {
+    "effect": [
+      0,
+      1,
+      2,
+      3
+    ]
+  }
+}

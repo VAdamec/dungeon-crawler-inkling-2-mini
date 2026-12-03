@@ -299,6 +299,39 @@ function validatePayload(payload, coverage) {
   if (errors.length) throw new Error('ART_RUNTIME validation failed:\n' + errors.join('\n'));
 }
 
+// Approved AB-04 inputs stay immutable. Distinct render roles preserve legacy art.
+function addApprovedBossArt(payload) {
+  const base = '../2026-12-02-bosses/ab04-v1/';
+  const bytes = fs.readFileSync(path.join(ROOT,base,'manifest.json'));
+  const approval = readJSON(base+'approval.json');
+  assert(sha256(bytes)===approval.manifestSHA256,'AB-04 approved manifest changed');
+  const manifest = JSON.parse(bytes);
+  const roles = {medusa:'bossMedusa',darkWizard:'bossDarkWizard',golem:'golem',petrifiedHero:'petrifiedHero',freezeAura:'freezeAura',magicDissipation:'magicDissipation'};
+  for (const asset of manifest.assets) {
+    const approved=approval.assets.find(a=>a.id===asset.id),role=roles[asset.id];
+    assert(role && approved && approved.sheetSHA256===asset.sheetSHA256,'unapproved AB-04 asset');
+    assert(sha256(fs.readFileSync(path.join(ROOT,base,asset.sheet)))===approved.sheetSHA256,'AB-04 sheet hash '+asset.id);
+    const sheet=base+asset.sheet,world=[asset.union.width/2,asset.union.height/2];
+    const screen=world.map(n=>n*asset.worldScale);
+    if(asset.kind==='effect') {
+      payload.items[role]={kind:'effect',cell:asset.cellSize,anchor:asset.anchor,worldScale:asset.worldScale,
+        frames:encodeSheetFrames(sheet,asset.frames),source:sheet,sha:approved.sheetSHA256,world,screen};
+    } else {
+      const dirs={};
+      for(const dir of ['front','back','left','right']) {
+        const frames=asset.frames.filter(f=>f.direction===dir).sort((a,b)=>a.frame-b.frame);
+        assert(frames.length===(asset.kind==='boss'?6:1),'AB-04 directional pose count');
+        assert(frames.map(f=>f.pose).join(',')===(asset.kind==='boss'?'idle,walk-a,walk-pass,walk-b,cast,defeat':'frozen'),'AB-04 named poses');
+        dirs[dir]=encodeSheetFrames(sheet,frames);
+      }
+      payload.characters[role]={kind:asset.kind,cell:asset.cellSize,dirs,worldScale:asset.worldScale,world,screen,
+        source:sheet,sha:approved.sheetSHA256,poses:asset.kind==='boss'?{idle:0,cast:4,defeat:5}:{frozen:0},sequences:asset.sequences};
+    }
+    payload.coverage.push({runtime:role,kind:asset.kind,selectedId:asset.id,source:sheet,world,screen});
+  }
+  payload.aliases.golemRubble={kind:'character',id:'golem',frame:5,fixed:true};
+}
+
 function buildPayload() {
   const { coverage, map: covMap } = coverageMap();
   const characters = buildCharacters(covMap);
@@ -328,6 +361,7 @@ function buildPayload() {
     coverage: coverage.sources.map(s => ({ runtime:s.runtime, kind:s.kind, selectedId:s.selectedId, source:s.source, alias:s.alias||null, world:s.baselineWorld||null, screen:s.baselineScreen||null })),
     characters, items: items.items, itemAliases: items.aliases, environment
   };
+  addApprovedBossArt(payload);
   validatePayload(payload, coverage);
   return payload;
 }

@@ -1,0 +1,202 @@
+{
+  "root": "/Users/vadamec/workspace/ai_tmp/opencode_testing",
+  "rows": [
+    {
+      "kind": "fresh",
+      "arrival": {
+        "area": "town",
+        "player": {
+          "x": 38,
+          "y": 26
+        },
+        "camera": {
+          "x": 29,
+          "y": 20
+        },
+        "gate": {
+          "x": 55,
+          "y": 29,
+          "sprite": "townGate"
+        },
+        "gateInView": false,
+        "townExit": null,
+        "open": false,
+        "objective": "A huge cat waits by the gate. Press Space beside it to recruit it.",
+        "portalSprites": 0,
+        "scrolls": 0
+      },
+      "atGate": {
+        "gateInView": true,
+        "portalSprites": 0,
+        "role": {
+          "name": "townPortal",
+          "frame": 1,
+          "direction": "front",
+          "kind": "item",
+          "target": "townPortal",
+          "covered": true,
+          "missing": false,
+          "fixed": false
+        },
+        "visibleFramePixels": {
+          "x": 47,
+          "y": 46,
+          "width": 37,
+          "height": 39
+        }
+      }
+    },
+    {
+      "kind": "scroll",
+      "arrival": {
+        "area": "town",
+        "player": {
+          "x": 38,
+          "y": 26
+        },
+        "camera": {
+          "x": 29,
+          "y": 20
+        },
+        "gate": {
+          "x": 55,
+          "y": 29,
+          "sprite": "townGate"
+        },
+        "gateInView": false,
+        "townExit": {
+          "depth": 2,
+          "x": 6,
+          "y": 5,
+          "reason": "scroll"
+        },
+        "open": true,
+        "objective": "Portal to depth 2 ready. Press J to return now, or Space at the ◇ gate.",
+        "portalSprites": 0,
+        "scrolls": 1
+      },
+      "atGate": {
+        "gateInView": true,
+        "portalSprites": 1,
+        "role": {
+          "name": "townPortal",
+          "frame": 1,
+          "direction": "front",
+          "kind": "item",
+          "target": "townPortal",
+          "covered": true,
+          "missing": false,
+          "fixed": false
+        },
+        "visibleFramePixels": {
+          "x": 47,
+          "y": 46,
+          "width": 37,
+          "height": 39
+        }
+      }
+    },
+    {
+      "kind": "cheat",
+      "arrival": {
+        "area": "town",
+        "player": {
+          "x": 38,
+          "y": 26
+        },
+        "camera": {
+          "x": 29,
+          "y": 20
+        },
+        "gate": {
+          "x": 55,
+          "y": 29,
+          "sprite": "townGate"
+        },
+        "gateInView": false,
+        "townExit": {
+          "depth": 2,
+          "x": 6,
+          "y": 5,
+          "reason": "cheat"
+        },
+        "open": true,
+        "objective": "Portal to depth 2 ready. Press J to return now, or Space at the ◇ gate.",
+        "portalSprites": 0,
+        "scrolls": 2
+      },
+      "atGate": {
+        "gateInView": true,
+        "portalSprites": 1,
+        "role": {
+          "name": "townPortal",
+          "frame": 1,
+          "direction": "front",
+          "kind": "item",
+          "target": "townPortal",
+          "covered": true,
+          "missing": false,
+          "fixed": false
+        },
+        "visibleFramePixels": {
+          "x": 47,
+          "y": 46,
+          "width": 37,
+          "height": 39
+        }
+      }
+    },
+    {
+      "kind": "retreat",
+      "arrival": {
+        "area": "town",
+        "player": {
+          "x": 38,
+          "y": 26
+        },
+        "camera": {
+          "x": 29,
+          "y": 20
+        },
+        "gate": {
+          "x": 55,
+          "y": 29,
+          "sprite": "townGate"
+        },
+        "gateInView": false,
+        "townExit": {
+          "depth": 2,
+          "x": 6,
+          "y": 5,
+          "reason": "retreat"
+        },
+        "open": false,
+        "objective": "Return to depth 2: press Space beside the ◇ gate.",
+        "portalSprites": 0,
+        "scrolls": 2
+      },
+      "atGate": {
+        "gateInView": true,
+        "portalSprites": 0,
+        "role": {
+          "name": "townPortal",
+          "frame": 1,
+          "direction": "front",
+          "kind": "item",
+          "target": "townPortal",
+          "covered": true,
+          "missing": false,
+          "fixed": false
+        },
+        "visibleFramePixels": {
+          "x": 47,
+          "y": 46,
+          "width": 37,
+          "height": 39
+        }
+      }
+    }
+  ],
+  "nativeGR09": "unverified",
+  "scope": "VM source/viewport/draw-route reproduction; no native browser or subjective visual claim."
+}

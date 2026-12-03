@@ -1,0 +1,15 @@
+✔ Activation new games launch and restart with the complete milestone campaign (1272.940916ms)
+✔ Activation valid v1 and both v2 profiles load bidirectionally with exact durable values and resources (987.205625ms)
+✔ Activation legacy imports retain unseen encounters travel and combat while new games use new rules (1096.439625ms)
+✔ Activation public save/load preserves active protected expired and post-kill petrification deadlines (706.715583ms)
+✔ Activation strict readers reject unknown mixed-profile malformed status and forged Golem saves atomically (1303.586042ms)
+✔ Activation cooperative file previews commit only on confirmation and label incoming profiles (764.558583ms)
+✔ Activation cross-profile presentation rollback cancel and stale callbacks preserve the receiver (754.273333ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 6997.685667

@@ -1,0 +1,21 @@
+{
+  "scope": "Controller development only; discarded prototype runs are not acceptance evidence",
+  "findings": [
+    {
+      "seed": 42,
+      "depth": 25,
+      "finding": "Controller needed to patrol explored rooms for a mobile key carrier; reachable map/key, no runtime defect"
+    },
+    {
+      "seed": 713,
+      "depth": 40,
+      "finding": "Controller tried stairs while Medusa was offscreen but alive; added room patrol while main gate locked, no runtime defect"
+    },
+    {
+      "finding": "Final VM adapter preserves render checkHealth/freezePlayerStats/renderPause side effects while omitting pixel drawing"
+    },
+    {
+      "finding": "Initial real-time desktop controller wandered after losing sight and reached its150s bound; replay instrumentation added. Subsequent desktop wins; touch-emulated run dies to combined Orc75 + Medusa152 damage. A focused last-seen-boss pursuit option is development-only; retain initial failure evidence."
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "scope": "Isolated real Golem arena; starter hero and fixture bow/learned Barrier; no god mode. These demonstrate range behavior, not natural depth80 progression.",
+  "rows": [
+    {
+      "action": "bow",
+      "before": [
+        60,
+        85,
+        52,
+        82,
+        52
+      ],
+      "after": [
+        0,
+        85,
+        52,
+        82,
+        52
+      ],
+      "gameOver": true,
+      "messages": [
+        "You arrive in the village. Rest at the Inn, visit the Store, or enter the dungeon.",
+        "Marmalade hops in before you can leave. \"Someone has to buy the meat.\"",
+        "Golem: “Ni!”",
+        "Golem hits you for 336!",
+        "You shoot Golem with your Bow."
+      ]
+    },
+    {
+      "action": "barrier",
+      "before": [
+        60,
+        83,
+        52,
+        82,
+        52
+      ],
+      "after": [
+        0,
+        83,
+        52,
+        79,
+        52
+      ],
+      "gameOver": true,
+      "messages": [
+        "You arrive in the village. Rest at the Inn, visit the Store, or enter the dungeon.",
+        "Marmalade hops in before you can leave. \"Someone has to buy the meat.\"",
+        "Magic Barrier shoves Golem 3 tiles away.",
+        "Golem hits you for 336!"
+      ]
+    },
+    {
+      "action": "fireball",
+      "before": [
+        60,
+        85,
+        52,
+        82,
+        52
+      ],
+      "after": [
+        0,
+        85,
+        52,
+        82,
+        52
+      ],
+      "gameOver": true,
+      "messages": [
+        "You arrive in the village. Rest at the Inn, visit the Store, or enter the dungeon.",
+        "Marmalade hops in before you can leave. \"Someone has to buy the meat.\"",
+        "Golem: “Ni!”",
+        "Golem hits you for 336!",
+        "You cast Fireball at 1 monster."
+      ]
+    }
+  ]
+}

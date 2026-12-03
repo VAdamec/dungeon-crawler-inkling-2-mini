@@ -1,0 +1,164 @@
+{
+  "rows": [
+    {
+      "mobile": false,
+      "label": "before",
+      "action": "bow",
+      "before": [
+        310,
+        1886
+      ],
+      "after": {
+        "hp": 9,
+        "bossHp": 1816,
+        "distance": 3,
+        "gameOver": false
+      }
+    },
+    {
+      "mobile": false,
+      "label": "before",
+      "action": "barrier",
+      "before": [
+        310,
+        1886
+      ],
+      "after": {
+        "hp": 9,
+        "bossHp": 1886,
+        "distance": 4,
+        "gameOver": false
+      }
+    },
+    {
+      "mobile": false,
+      "label": "after",
+      "action": "bow",
+      "before": [
+        310,
+        1886
+      ],
+      "after": {
+        "hp": 310,
+        "bossHp": 1816,
+        "distance": 3,
+        "gameOver": false
+      }
+    },
+    {
+      "mobile": false,
+      "label": "after",
+      "action": "barrier",
+      "before": [
+        310,
+        1886
+      ],
+      "after": {
+        "hp": 310,
+        "bossHp": 1886,
+        "distance": 4,
+        "gameOver": false
+      }
+    },
+    {
+      "mobile": false,
+      "label": "after",
+      "recovery": {
+        "frozenPotionAndMovement": true,
+        "actualDownloadAndFileReader": true,
+        "cancelPreservesFreeze": true,
+        "retreatInnReturn": true,
+        "cooldown60": true,
+        "activeAITickObservation": {
+          "hp": 280,
+          "mp": 0,
+          "activeTime": 1.54,
+          "gameOver": false
+        }
+      }
+    },
+    {
+      "mobile": true,
+      "label": "before",
+      "action": "bow",
+      "before": [
+        310,
+        1886
+      ],
+      "after": {
+        "hp": 9,
+        "bossHp": 1816,
+        "distance": 3,
+        "gameOver": false
+      }
+    },
+    {
+      "mobile": true,
+      "label": "before",
+      "action": "barrier",
+      "before": [
+        310,
+        1886
+      ],
+      "after": {
+        "hp": 9,
+        "bossHp": 1886,
+        "distance": 4,
+        "gameOver": false
+      }
+    },
+    {
+      "mobile": true,
+      "label": "after",
+      "action": "bow",
+      "before": [
+        310,
+        1886
+      ],
+      "after": {
+        "hp": 310,
+        "bossHp": 1816,
+        "distance": 3,
+        "gameOver": false
+      }
+    },
+    {
+      "mobile": true,
+      "label": "after",
+      "action": "barrier",
+      "before": [
+        310,
+        1886
+      ],
+      "after": {
+        "hp": 310,
+        "bossHp": 1886,
+        "distance": 4,
+        "gameOver": false
+      }
+    },
+    {
+      "mobile": true,
+      "label": "after",
+      "recovery": {
+        "frozenPotionAndMovement": true,
+        "actualDownloadAndFileReader": true,
+        "cancelPreservesFreeze": true,
+        "retreatInnReturn": true,
+        "cooldown60": true,
+        "activeAITickObservation": {
+          "hp": 280,
+          "mp": 0,
+          "activeTime": 1.32,
+          "gameOver": false
+        }
+      }
+    }
+  ],
+  "errors": [],
+  "external": [],
+  "browser": "158.0.8127.91",
+  "sourceFingerprint": "27dda3039420948157d534705436a2ed263604db8f550c91002db60ed80e5e7b",
+  "nativeGR09": "unverified",
+  "scope": "before/current restricted five-file loopback, offline after bootstrap; actual keyboard/modal/Blob/FileReader, earned fixtures with staged positions; desktop and touch emulation, no native file URL/OS chooser/physical mobile or natural balance claim"
+}

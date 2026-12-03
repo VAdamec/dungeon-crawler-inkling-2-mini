@@ -1,0 +1,1460 @@
+{
+  "seed": 20261202,
+  "reports": [
+    {
+      "profile": "public legacy",
+      "rows": [
+        {
+          "depth": 1,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 2,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 3,
+          "boss": "Cook",
+          "mainGate": false,
+          "realKeyCollected": true,
+          "onceOnlyRewards": true
+        },
+        {
+          "depth": 4,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 5,
+          "boss": "Mimic",
+          "mainGate": true,
+          "realKeyCollected": true,
+          "onceOnlyRewards": true
+        },
+        {
+          "depth": 6,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 7,
+          "boss": "Bartender",
+          "mainGate": false,
+          "realKeyCollected": true,
+          "onceOnlyRewards": true
+        },
+        {
+          "depth": 8,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 9,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 10,
+          "boss": "Hydra",
+          "mainGate": true,
+          "realKeyCollected": true,
+          "onceOnlyRewards": true
+        },
+        {
+          "depth": 11,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 12,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 13,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 14,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 15,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 16,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 17,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 18,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 19,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 20,
+          "boss": "Wild Boar",
+          "mainGate": true,
+          "realKeyCollected": true,
+          "onceOnlyRewards": true
+        },
+        {
+          "depth": 21,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 22,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 23,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 24,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 25,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 26,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 27,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 28,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 29,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 30,
+          "boss": "Medusa",
+          "mainGate": true,
+          "realKeyCollected": true,
+          "onceOnlyRewards": true
+        },
+        {
+          "depth": 31,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 32,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 33,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 34,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 35,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 36,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 37,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 38,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 39,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 40,
+          "boss": "Dark Wizard",
+          "mainGate": true,
+          "realKeyCollected": true,
+          "onceOnlyRewards": true
+        },
+        {
+          "depth": 41,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 42,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 43,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 44,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 45,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 46,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 47,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 48,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 49,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 50,
+          "boss": "Skeleton King",
+          "mainGate": true,
+          "realKeyCollected": true,
+          "onceOnlyRewards": true
+        },
+        {
+          "depth": 51,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 52,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 53,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 54,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 55,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 56,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 57,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 58,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 59,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 60,
+          "boss": "Hydra",
+          "mainGate": true,
+          "realKeyCollected": true,
+          "onceOnlyRewards": true
+        },
+        {
+          "depth": 61,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 62,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 63,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 64,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 65,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 66,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 67,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 68,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 69,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 70,
+          "boss": "Wild Boar",
+          "mainGate": true,
+          "realKeyCollected": true,
+          "onceOnlyRewards": true
+        },
+        {
+          "depth": 71,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 72,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 73,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 74,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 75,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 76,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 77,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 78,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 79,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 80,
+          "boss": "Medusa",
+          "mainGate": true,
+          "realKeyCollected": true,
+          "onceOnlyRewards": true
+        },
+        {
+          "depth": 81,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 82,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 83,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 84,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 85,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 86,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 87,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 88,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 89,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 90,
+          "boss": "Dark Wizard",
+          "mainGate": true,
+          "realKeyCollected": true,
+          "onceOnlyRewards": true
+        },
+        {
+          "depth": 91,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 92,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 93,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 94,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 95,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 96,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 97,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 98,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 99,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 100,
+          "boss": "Dragon",
+          "mainGate": true,
+          "onceOnlyRewards": true
+        }
+      ],
+      "checkpoints": [
+        {
+          "label": "depth 1",
+          "depth": 1,
+          "exactDurableHydration": true,
+          "floors": 1,
+          "deadlines": {
+            "frozenUntil": 0,
+            "protectedUntil": 0
+          }
+        },
+        {
+          "label": "depth 20",
+          "depth": 20,
+          "exactDurableHydration": true,
+          "floors": 20,
+          "deadlines": {
+            "frozenUntil": 0,
+            "protectedUntil": 0
+          }
+        },
+        {
+          "label": "depth 40",
+          "depth": 40,
+          "exactDurableHydration": true,
+          "floors": 40,
+          "deadlines": {
+            "frozenUntil": 0,
+            "protectedUntil": 0
+          }
+        },
+        {
+          "label": "depth 50",
+          "depth": 50,
+          "exactDurableHydration": true,
+          "floors": 50,
+          "deadlines": {
+            "frozenUntil": 0,
+            "protectedUntil": 0
+          }
+        },
+        {
+          "label": "depth 60",
+          "depth": 60,
+          "exactDurableHydration": true,
+          "floors": 60,
+          "deadlines": {
+            "frozenUntil": 0,
+            "protectedUntil": 0
+          }
+        },
+        {
+          "label": "depth 80",
+          "depth": 80,
+          "exactDurableHydration": true,
+          "floors": 80,
+          "deadlines": {
+            "frozenUntil": 0,
+            "protectedUntil": 0
+          }
+        },
+        {
+          "label": "depth 100",
+          "depth": 100,
+          "exactDurableHydration": true,
+          "floors": 100,
+          "deadlines": {
+            "frozenUntil": 0,
+            "protectedUntil": 0
+          }
+        }
+      ],
+      "ending": [
+        {
+          "elapsed": 0,
+          "phase": "reveal",
+          "dragonHp": 0
+        },
+        {
+          "elapsed": 2.2,
+          "phase": "heal",
+          "dragonHp": 0
+        },
+        {
+          "elapsed": 4,
+          "phase": "heal",
+          "dragonHp": 589
+        },
+        {
+          "elapsed": 6,
+          "phase": "escape",
+          "dragonHp": 2061
+        },
+        {
+          "elapsed": 9,
+          "phase": "sunset",
+          "dragonHp": 2061
+        },
+        {
+          "elapsed": 14,
+          "phase": "done",
+          "dragonHp": 2061
+        }
+      ],
+      "no101": true,
+      "restartLegacy": true
+    },
+    {
+      "profile": "isolated candidate model",
+      "rows": [
+        {
+          "depth": 1,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 2,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 3,
+          "boss": "Cook",
+          "mainGate": false,
+          "realKeyCollected": true,
+          "onceOnlyRewards": true
+        },
+        {
+          "depth": 4,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 5,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 6,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 7,
+          "boss": "Bartender",
+          "mainGate": false,
+          "realKeyCollected": true,
+          "onceOnlyRewards": true
+        },
+        {
+          "depth": 8,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 9,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 10,
+          "boss": "Hydra",
+          "mainGate": false,
+          "realKeyCollected": true,
+          "onceOnlyRewards": true
+        },
+        {
+          "depth": 11,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 12,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 13,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 14,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 15,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 16,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 17,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 18,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 19,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 20,
+          "boss": "Mimic",
+          "mainGate": true,
+          "realKeyCollected": true,
+          "onceOnlyRewards": true
+        },
+        {
+          "depth": 21,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 22,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 23,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 24,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 25,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 26,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 27,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 28,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 29,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 30,
+          "boss": "Wild Boar",
+          "mainGate": false,
+          "realKeyCollected": true,
+          "onceOnlyRewards": true
+        },
+        {
+          "depth": 31,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 32,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 33,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 34,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 35,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 36,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 37,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 38,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 39,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 40,
+          "boss": "Medusa",
+          "mainGate": true,
+          "realKeyCollected": true,
+          "onceOnlyRewards": true
+        },
+        {
+          "depth": 41,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 42,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 43,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 44,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 45,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 46,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 47,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 48,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 49,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 50,
+          "boss": "Skeleton King",
+          "mainGate": false,
+          "realKeyCollected": true,
+          "onceOnlyRewards": true
+        },
+        {
+          "depth": 51,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 52,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 53,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 54,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 55,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 56,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 57,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 58,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 59,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 60,
+          "boss": "Dark Wizard",
+          "mainGate": true,
+          "realKeyCollected": true,
+          "onceOnlyRewards": true
+        },
+        {
+          "depth": 61,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 62,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 63,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 64,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 65,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 66,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 67,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 68,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 69,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 70,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 71,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 72,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 73,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 74,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 75,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 76,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 77,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 78,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 79,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 80,
+          "boss": "Golem",
+          "mainGate": true,
+          "realKeyCollected": true,
+          "onceOnlyRewards": true
+        },
+        {
+          "depth": 81,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 82,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 83,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 84,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 85,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 86,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 87,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 88,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 89,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 90,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 91,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 92,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 93,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 94,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 95,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 96,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 97,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 98,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 99,
+          "boss": null,
+          "mainGate": false,
+          "realKeyCollected": true
+        },
+        {
+          "depth": 100,
+          "boss": "Dragon",
+          "mainGate": true,
+          "onceOnlyRewards": true
+        }
+      ],
+      "checkpoints": [
+        {
+          "label": "depth 1",
+          "depth": 1,
+          "exactDurableHydration": true,
+          "floors": 1,
+          "deadlines": {
+            "frozenUntil": 0,
+            "protectedUntil": 0
+          }
+        },
+        {
+          "label": "depth 20",
+          "depth": 20,
+          "exactDurableHydration": true,
+          "floors": 20,
+          "deadlines": {
+            "frozenUntil": 0,
+            "protectedUntil": 0
+          }
+        },
+        {
+          "label": "living Medusa contact",
+          "depth": 40,
+          "exactDurableHydration": true,
+          "floors": 40,
+          "deadlines": {
+            "frozenUntil": 12.25,
+            "protectedUntil": 14.25
+          }
+        },
+        {
+          "label": "depth 40",
+          "depth": 40,
+          "exactDurableHydration": true,
+          "floors": 40,
+          "deadlines": {
+            "frozenUntil": 12.25,
+            "protectedUntil": 14.25
+          }
+        },
+        {
+          "label": "depth 50",
+          "depth": 50,
+          "exactDurableHydration": true,
+          "floors": 50,
+          "deadlines": {
+            "frozenUntil": 0,
+            "protectedUntil": 0
+          }
+        },
+        {
+          "label": "depth 60",
+          "depth": 60,
+          "exactDurableHydration": true,
+          "floors": 60,
+          "deadlines": {
+            "frozenUntil": 0,
+            "protectedUntil": 0
+          }
+        },
+        {
+          "label": "depth 80",
+          "depth": 80,
+          "exactDurableHydration": true,
+          "floors": 80,
+          "deadlines": {
+            "frozenUntil": 0,
+            "protectedUntil": 0
+          }
+        },
+        {
+          "label": "depth 100",
+          "depth": 100,
+          "exactDurableHydration": true,
+          "floors": 100,
+          "deadlines": {
+            "frozenUntil": 0,
+            "protectedUntil": 0
+          }
+        }
+      ],
+      "ending": [
+        {
+          "elapsed": 0,
+          "phase": "reveal",
+          "dragonHp": 0
+        },
+        {
+          "elapsed": 2.2,
+          "phase": "heal",
+          "dragonHp": 0
+        },
+        {
+          "elapsed": 4,
+          "phase": "heal",
+          "dragonHp": 589
+        },
+        {
+          "elapsed": 6,
+          "phase": "escape",
+          "dragonHp": 2061
+        },
+        {
+          "elapsed": 9,
+          "phase": "sunset",
+          "dragonHp": 2061
+        },
+        {
+          "elapsed": 14,
+          "phase": "done",
+          "dragonHp": 2061
+        }
+      ],
+      "no101": true,
+      "restartLegacy": true
+    }
+  ],
+  "nativeGR09": "unverified",
+  "scope": "Positions and lethal damage staged; render/audio disabled. Candidate rules injected only in VM; no natural gameplay/balance/visual/native acceptance."
+}

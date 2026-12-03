@@ -1,0 +1,1 @@
+AB05A_FIXTURE_REPLAY_OK 71 wire-v1 files; hashes/full DTO/no hydration RNG/actions; no v2 migration implemented

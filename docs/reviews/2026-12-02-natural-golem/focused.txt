@@ -1,0 +1,11 @@
+✔ Earned Golem80 saves preserve seventy-nine keyed descents previous milestones and exact public state (11352.634458ms)
+✔ Earned Golem80 bow and Barrier preserve spacing and paid cooldowns without remote melee damage (6785.443458ms)
+✔ Earned Golem80 defeat and companion unlock survive travel without granting a missing floor key or rewards (5143.249583ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 23451.258375

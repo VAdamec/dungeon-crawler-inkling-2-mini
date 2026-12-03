@@ -1,0 +1,29 @@
+{
+  "retainedRun": "42-key-first",
+  "depth": 4,
+  "oldAction": {
+    "kind": "buy",
+    "rowId": "stock:1"
+  },
+  "row": {
+    "rowId": "stock:1",
+    "item": {
+      "name": "Greater Heal Tome",
+      "sprite": "greaterHealTome",
+      "gold": 85,
+      "kind": "spellbook",
+      "spell": "greaterHeal",
+      "minDepth": 4,
+      "id": 101
+    }
+  },
+  "reason": "Already learned",
+  "liveLearnedBefore": false,
+  "stagedLearnedBefore": true,
+  "correctedAction": {
+    "kind": "confirmTrade"
+  },
+  "confirmedNormally": true,
+  "scope": "Replay exact ordinary input trace. Cart already knew spell while live hero did not until Confirm. Controller used live preview inputs; valid UI correctly refused repeated learned-book buys. Development controller corrected; no runtime issue/change.",
+  "nativeGR09": "unverified"
+}

@@ -1,0 +1,179 @@
+--- before/tests/game.test.cjs
++++ after/tests/game.test.cjs
+@@ -5717,7 +5717,7 @@
+ 
+ test('AB-05B1 v2 schema stays strict and unknown campaigns never fall back to legacy', () => {
+   const g=game(),dto=saveFixture(g);assert.equal(dto.formatVersion,2);
+-  const invalid=[d=>delete d.run.campaignId,d=>delete d.run.petrification,d=>d.formatVersion=3,d=>d.formatVersion='2',d=>d.run.campaignId='unknown',d=>d.run.campaignId='milestones-20-v2',
++  const invalid=[d=>delete d.run.campaignId,d=>delete d.run.petrification,d=>d.formatVersion=3,d=>d.formatVersion='2',d=>d.run.campaignId='unknown',d=>d.run.campaignId='milestones-20-v999',
+     d=>d.run.petrification={frozenUntil:0},d=>d.run.petrification.extra=true,d=>d.run.petrification.frozenUntil=1,d=>d.run.petrification.protectedUntil=-1,d=>d.run.petrification.protectedUntil=Infinity,
+     d=>d.run.unlockedCompanions.push('golem'),d=>d.formatVersion=1];
+   for(const mutate of invalid){const copy=structuredClone(dto);mutate(copy);s2InstallDto(g,copy);const before=s2Snapshot(g);assert.throws(()=>g.run('validateSaveData(window.s2Dto)'),/Invalid save:/);assert.equal(s2Snapshot(g),before);}
+@@ -5761,13 +5761,13 @@
+     const before=s2Snapshot(g);g.run('openLoadGame()');s3Ready(g,data);assert.match(g.elements.saveLoadPreview.textContent,/Legacy campaign/);assert.match(g.elements.saveLoadPreview.textContent,new RegExp('Save format '+data.formatVersion));
+     g.run('cancelSaveLoad()');assert.equal(s2Snapshot(g),before);
+   }
+-  const unavailable=structuredClone(dto);unavailable.run.campaignId='milestones-20-v2';const before=s2Snapshot(g);g.run('openLoadGame()');s3Ready(g,unavailable);assert.match(g.elements.saveLoadStatus.textContent,/not a supported saved adventure/i);assert.equal(g.elements.confirmSaveLoad.disabled,true);g.run('cancelSaveLoad()');assert.equal(s2Snapshot(g),before);
+-});
+-
+-// Milestone fixture uses the real production default/resolver. Drawing and
+-// cinematic stubs isolate the generation/combat tests; artwork has separate coverage.
++  const unavailable=structuredClone(dto);unavailable.run.campaignId='milestones-20-v999';const before=s2Snapshot(g);g.run('openLoadGame()');s3Ready(g,unavailable);assert.match(g.elements.saveLoadStatus.textContent,/not a supported saved adventure/i);assert.equal(g.elements.confirmSaveLoad.disabled,true);g.run('cancelSaveLoad()');assert.equal(s2Snapshot(g),before);
++});
++
++// Original milestone fixture pins the saved v1 profile through the real resolver.
++// Production-default coverage lives in activationGame and Schedule regressions.
+ function b2Candidate(seed=20261202) {
+-  const g=game(seed,true,'dungeon',false,null,null);
++  const g=game(seed,true,'dungeon',false,null,'milestones-20-v1');
+   g.run(`render=()=>{};draw=()=>{};playSound=()=>{};startBossIntro=()=>{};startBossDefeat=()=>{};`);
+   return g;
+ }
+@@ -5846,7 +5846,7 @@
+   }
+   g.run('enterFloor(80,false,true);unlockCompanion("golem");activateCompanion("golem")');const run=b2RunDto(g);s2InstallDto(g,{run});assert.doesNotThrow(()=>g.run('drainSaveSteps(saveCampaignRunSteps(window.s2Dto.run,MILESTONE_CAMPAIGN,2))'));
+   g.run('window.s2Dto.run.encounter.monsters.find(m=>m.isBoss).atk++');assert.throws(()=>g.run('drainSaveSteps(saveCampaignRunSteps(window.s2Dto.run,MILESTONE_CAMPAIGN,2))'),/monster definition/);
+-  const live=game();assert.equal(live.run('state.campaignId'),'legacy-2.1');assert.equal(live.run('companionDef("golem")'),null);assert.equal(live.run('unlockCompanion("golem")'),false);assert.equal(live.run('campaignRules(MILESTONE_CAMPAIGN_ID).id'),'milestones-20-v1');live.key('r');assert.equal(live.run('state.campaignId'),'milestones-20-v1');
++  const live=game();assert.equal(live.run('state.campaignId'),'legacy-2.1');assert.equal(live.run('companionDef("golem")'),null);assert.equal(live.run('unlockCompanion("golem")'),false);assert.equal(live.run('campaignRules(MILESTONE_CAMPAIGN_ID).id'),'milestones-20-v1');live.key('r');assert.equal(live.run('state.campaignId'),'milestones-20-v2');
+ });
+ 
+ test('AB-05B2 candidate finale still requires dragon plus princess and never creates depth101', () => {
+@@ -6043,7 +6043,7 @@
+   for(const depth of [40,60,80]){
+     const g=b7Candidate(depth);g.run('startBossIntro(state.boss);window.b7OldIntro=state.bossIntro;document.hidden=true;bossIntroFrame(1000,window.b7OldIntro);advanceBossIntro(30)');assert.equal(g.run('state.bossIntro.elapsed'),0);g.run('document.hidden=false;state.helpOpen=true;advanceBossIntro(30)');assert.equal(g.run('state.bossIntro.elapsed'),0);g.run('state.helpOpen=false;skipBossIntro();damageMonster(state.boss,state.boss.hp,"scripted");window.b7OldDefeat=state.bossDefeat');
+     const once=g.json('[state.gold,state.kills,state.player.xp,state.unlockedCompanions]');g.run('document.hidden=true;bossDefeatFrame(1000,window.b7OldDefeat);advanceBossDefeat(30)');assert.equal(g.run('state.bossDefeat.elapsed'),0);g.run('document.hidden=false;skipBossDefeat();bossDefeatFrame(9000,window.b7OldDefeat);bossIntroFrame(9000,window.b7OldIntro)');assert.deepEqual(g.json('[state.gold,state.kills,state.player.xp,state.unlockedCompanions]'),once);
+-    g.run(`enterFloor(1,false);enterFloor(${depth},false)`);assert.equal(g.run('state.boss'),null);g.run('newGame();bossDefeatFrame(99999,window.b7OldDefeat);bossIntroFrame(99999,window.b7OldIntro)');assert.equal(g.run('state.campaignId'),'milestones-20-v1');assert.equal(g.run('state.bossDefeat'),null);
++    g.run(`enterFloor(1,false);enterFloor(${depth},false)`);assert.equal(g.run('state.boss'),null);g.run('newGame();bossDefeatFrame(99999,window.b7OldDefeat);bossIntroFrame(99999,window.b7OldIntro)');assert.equal(g.run('state.campaignId'),'milestones-20-v2');assert.equal(g.run('state.bossDefeat'),null);
+   }
+ });
+ 
+@@ -6082,17 +6082,17 @@
+   return game(seed,start,area,withDom,null,null);
+ }
+ function activationSave(depth=80) {
+-  const g=activationGame();assert.equal(g.run('state.campaignId'),'milestones-20-v1','real production default');g.run(`enterFloor(${depth},false,true);clearBossIntro();clearBossDefeat()`);
++  const g=activationGame();assert.equal(g.run('state.campaignId'),'milestones-20-v2','real production default');g.run(`enterFloor(${depth},false,true);clearBossIntro();clearBossDefeat()`);
+   return saveFixture(g);
+ }
+ 
+ test('Activation new games launch and restart with the complete milestone campaign',()=>{
+-  const g=activationGame(42,false);assert.equal(g.run('state.started'),false);assert.equal(g.run('state.campaignId'),'milestones-20-v1');assert.equal(g.run('state.area'),'town');g.key('Enter');
+-  g.run('document.getElementById("consoleInput").value="loadLevel 5";submitConsole()');assert.equal(g.run('state.boss'),null);assert.equal(g.run('state.campaignId'),'milestones-20-v1');
++  const g=activationGame(42,false);assert.equal(g.run('state.started'),false);assert.equal(g.run('state.campaignId'),'milestones-20-v2');assert.equal(g.run('state.area'),'town');g.key('Enter');
++  g.run('document.getElementById("consoleInput").value="loadLevel 5";submitConsole()');assert.equal(g.run('state.boss'),null);assert.equal(g.run('state.campaignId'),'milestones-20-v2');
+   const encounters=[];for(const depth of [20,40,60,80,100]){g.run(`loadLevel('${depth}');clearBossIntro()`);encounters.push(g.run('state.boss.name'));}
+   assert.deepEqual(encounters,['Mimic','Medusa','Dark Wizard','Golem','Dragon']);assert.equal(g.run('monsterVisual(state.boss).sprite'),'dragonBoss');
+-  for(const restart of ['newGame()','gameOver(false);newGame()']){g.run(restart);assert.equal(g.run('state.campaignId'),'milestones-20-v1');assert.deepEqual(g.json('state.petrification'),{frozenUntil:0,protectedUntil:0});assert.equal(g.run('state.area'),'town');}
+-  const legacy=saveFixture(game());s2Load(g,legacy);assert.equal(g.run('state.campaignId'),'legacy-2.1');g.key('r');assert.equal(g.run('state.campaignId'),'milestones-20-v1','R starts a new campaign rather than converting the old run');
++  for(const restart of ['newGame()','gameOver(false);newGame()']){g.run(restart);assert.equal(g.run('state.campaignId'),'milestones-20-v2');assert.deepEqual(g.json('state.petrification'),{frozenUntil:0,protectedUntil:0});assert.equal(g.run('state.area'),'town');}
++  const legacy=saveFixture(game());s2Load(g,legacy);assert.equal(g.run('state.campaignId'),'legacy-2.1');g.key('r');assert.equal(g.run('state.campaignId'),'milestones-20-v2','R starts a new campaign rather than converting the old run');
+ });
+ 
+ test('Activation valid v1 and both v2 profiles load bidirectionally with exact durable values and resources',()=>{
+@@ -6112,7 +6112,7 @@
+   for(const [dto,expectedBoss]of [[legacy,'Medusa'],[milestone,'Golem']]){
+     assert.equal(s2Load(g,dto),true);g.run('loadLevel("80");clearBossIntro()');assert.equal(g.run('state.boss.name'),expectedBoss);
+     const profile=g.run('state.campaignId');g.run('state.townScrolls=1;useTownScroll();returnThroughTownPortal();enterFloor(40,false,true);clearBossIntro()');assert.equal(g.run('state.campaignId'),profile);assert.equal(g.run('state.boss.name'),profile==='legacy-2.1'?'Dark Wizard':'Medusa');
+-    g.run('damageMonster(state.boss,7,"melee")');assert.equal(g.run('state.boss.hp===state.boss.maxHp'),profile==='milestones-20-v1');
++    g.run('damageMonster(state.boss,7,"melee")');assert.equal(g.run('state.boss.hp===state.boss.maxHp'),profile==='milestones-20-v2');
+     const dto2=saveFixture(g);assert.equal(dto2.run.campaignId,profile);assert.equal(s2Load(g,dto2),true);g.run('enterTown();enterFloor(60,false,true);clearBossIntro()');assert.equal(g.run('state.boss.name'),profile==='legacy-2.1'?'Hydra':'Dark Wizard');
+   }
+ });
+@@ -6129,7 +6129,7 @@
+ test('Activation strict readers reject unknown mixed-profile malformed status and forged Golem saves atomically',()=>{
+   const milestone=activationSave(),legacySource=game();legacySource.run('enterFloor(5,false,true);clearBossIntro()');const legacy=saveFixture(legacySource),g=activationGame();
+   const invalid=[];const add=(base,change)=>{const copy=structuredClone(base);change(copy);invalid.push(copy);};
+-  add(milestone,d=>d.run.campaignId='milestones-20-v2');add(milestone,d=>delete d.run.campaignId);add(milestone,d=>d.run.encounter.monsters.find(m=>m.isBoss).atk++);add(milestone,d=>d.run.floors[80].monsterSpawns.find(m=>m.isBoss).sprite='dragonBoss');add(milestone,d=>d.run.petrification={frozenUntil:0,protectedUntil:1});add(milestone,d=>d.run.petrification={frozenUntil:3,protectedUntil:4});add(legacy,d=>d.run.campaignId='milestones-20-v1');add(milestone,d=>d.run.campaignId='legacy-2.1');add(legacy,d=>d.run.unlockedCompanions.push('golem'));
++  add(milestone,d=>d.run.campaignId='milestones-20-v999');add(milestone,d=>delete d.run.campaignId);add(milestone,d=>d.run.encounter.monsters.find(m=>m.isBoss).atk++);add(milestone,d=>d.run.floors[80].monsterSpawns.find(m=>m.isBoss).sprite='dragonBoss');add(milestone,d=>d.run.petrification={frozenUntil:0,protectedUntil:1});add(milestone,d=>d.run.petrification={frozenUntil:3,protectedUntil:4});add(legacy,d=>d.run.campaignId='milestones-20-v1');add(milestone,d=>d.run.campaignId='legacy-2.1');add(legacy,d=>d.run.unlockedCompanions.push('golem'));
+   for(const dto of invalid){const before=saveFixture(g);s2InstallDto(g,dto);assert.throws(()=>g.run('parseSaveData(JSON.stringify(window.s2Dto))'),/Invalid save:/);assert.throws(()=>g.run('commitSaveLoad(beginSaveLoad(),window.s2Dto)'),/Invalid save:/);g.run('cancelSaveLoad()');assert.deepEqual(saveFixture(g),before);}
+ });
+ 
+@@ -6147,7 +6147,7 @@
+     s2InstallDto(g,dto);const before=saveFixture(g);g.run('window.activationOld=state;window.activationRender=render;window.activationSession=beginSaveLoad();cancelSaveLoad()');assert.equal(g.run('commitSaveLoad(window.activationSession,window.s2Dto)'),false);assert.deepEqual(saveFixture(g),before);
+     g.run('window.activationSession=beginSaveLoad();render=()=>{throw Error("activation paint failed")}');assert.throws(()=>g.run('commitSaveLoad(window.activationSession,window.s2Dto)'),/activation paint failed/);assert.equal(g.run('state===window.activationOld'),true);assert.deepEqual(saveFixture(g),before);g.run('render=window.activationRender');assert.equal(s2Load(g,dto),true);assert.deepEqual(saveFixture(g),dto);
+   }
+-  g.key('r');assert.equal(g.run('state.campaignId'),'milestones-20-v1');assert.deepEqual(g.json('state.petrification'),{frozenUntil:0,protectedUntil:0});
++  g.key('r');assert.equal(g.run('state.campaignId'),'milestones-20-v2');assert.deepEqual(g.json('state.petrification'),{frozenUntil:0,protectedUntil:0});
+ });
+ 
+ test('Balance milestone melee retaliation cannot reach a distant bow or Fireball attacker',()=>{
+@@ -6184,7 +6184,7 @@
+     g.run('openHelp();advanceActiveTime(10);closeHelp();retreat();cancelRetreat()');assert.equal(g.run('state.activeTime'),0);assert.equal(g.run('isPetrified()'),true);assert.equal(g.run('state.area'),'dungeon');const dto=saveFixture(g);assert.equal(s2Load(g,dto),true);assert.deepEqual(saveFixture(g),dto);
+     if(escape==='scroll')g.run('useTownScroll()');else g.run('retreat();confirmRetreat()');assert.equal(g.run('state.area'),'town');assert.equal(g.run('state.player.mp'),0);assert.equal(g.run('isPetrified()'),false);assert.equal(g.run('state.townPortalOpen'),escape==='scroll');assert.equal(g.run('state.townScrolls'),escape==='scroll'?0:1);
+     g.run('state.player.x=state.inn.x;state.player.y=state.inn.y;townInteract()');assert.equal(g.run('state.player.hp'),g.run('state.player.maxHp'));assert.equal(g.run('state.player.mp'),g.run('state.player.maxMp'));
+-    if(escape==='scroll')g.run('returnThroughTownPortal()');else g.run('enterDungeonFromTown()');g.run('clearBossIntro()');assert.equal(g.run('state.depth'),40);assert.equal(g.run('state.boss.hp'),boss);assert.equal(g.run('state.gold'),gold);assert.equal(g.run('state.kills'),kills);assert.equal(g.run('state.campaignId'),'milestones-20-v1');if(escape==='retreat'){assert.equal(g.run('Math.ceil(retreatRemaining())'),60);g.run('retreat()');assert.equal(g.run('state.pause'),null);}
++    if(escape==='scroll')g.run('returnThroughTownPortal()');else g.run('enterDungeonFromTown()');g.run('clearBossIntro()');assert.equal(g.run('state.depth'),40);assert.equal(g.run('state.boss.hp'),boss);assert.equal(g.run('state.gold'),gold);assert.equal(g.run('state.kills'),kills);assert.equal(g.run('state.campaignId'),'milestones-20-v2');if(escape==='retreat'){assert.equal(g.run('Math.ceil(retreatRemaining())'),60);g.run('retreat()');assert.equal(g.run('state.pause'),null);}
+   }
+ });
+ 
+@@ -6313,7 +6313,69 @@
+ 
+ test('Earned finale Help Skip mute and restart preserve rewards and reject stale callbacks across a new finale',()=>{
+   const g=earnedFinaleGame(),dto=earnedDragonSave();g.key(' ');g.run('finaleStep(0);finaleStep(50);window.oldEarnedEnding=state.ending');const gold=g.run('state.gold');g.key('?');const frozen=g.json('[state.ending.elapsed,state.gold,state.activeTime]');g.run('finaleStep(10000);enemyTick()');assert.deepEqual(g.json('[state.ending.elapsed,state.gold,state.activeTime]'),frozen);
+-  g.key('Escape');assert.equal(g.run('state.helpOpen'),false);assert.equal(g.run('state.ending.completed'),false);g.key('Escape');assert.equal(g.run('state.ending.completed'),true);assert.equal(g.run('state.gold'),gold);g.key('m');const audio=g.run('state.audio.enabled');g.key('r');assert.equal(g.run('state.area'),'town');assert.equal(g.run('state.depth'),1);assert.equal(g.run('state.ending'),null);assert.equal(g.run('state.campaignId'),'milestones-20-v1');assert.equal(g.run('state.audio.enabled'),audio);
++  g.key('Escape');assert.equal(g.run('state.helpOpen'),false);assert.equal(g.run('state.ending.completed'),false);g.key('Escape');assert.equal(g.run('state.ending.completed'),true);assert.equal(g.run('state.gold'),gold);g.key('m');const audio=g.run('state.audio.enabled');g.key('r');assert.equal(g.run('state.area'),'town');assert.equal(g.run('state.depth'),1);assert.equal(g.run('state.ending'),null);assert.equal(g.run('state.campaignId'),'milestones-20-v2');assert.equal(g.run('state.audio.enabled'),audio);
+   const fresh=g.json('[state.player,state.gold,state.kills,state.depth,state.messages]');g.run('endingFrame(999999,window.oldEarnedEnding)');assert.deepEqual(g.json('[state.player,state.gold,state.kills,state.depth,state.messages]'),fresh);
+   assert.equal(s2Load(g,dto),true);g.run('canvas.focus()');g.key(' ');const current=g.json('[state.ending.elapsed,state.gold,state.activeTime]');g.run('endingFrame(9999999,window.oldEarnedEnding)');assert.deepEqual(g.json('[state.ending.elapsed,state.gold,state.activeTime]'),current,'old finale cannot advance a newly loaded earned finale');
+ });
++
++// Revised schedule is a new profile; imported milestone-v1 remains immutable.
++test('Schedule fresh games and restart have no boss or boss arena before Hydra10',()=>{
++  const expected=[[10,'Hydra',false],[15,'Cook',false],[20,'Mimic',true],[25,'Bartender',false],[30,'Wild Boar',false],[40,'Medusa',true],[50,'Skeleton King',false],[60,'Dark Wizard',true],[80,'Golem',true],[100,'Dragon',true]];
++  for(const seed of [42,713]){
++    const g=activationGame(seed);assert.equal(g.run('state.campaignId'),'milestones-20-v2');
++    assert.deepEqual(g.json('Array.from({length:100},(_,i)=>{const d=i+1,e=campaignEncounter(d);return e?[d,e.boss?e.boss.name:e.themed.name,e.mainGate]:null;}).filter(Boolean)'),expected);
++    g.run('render=()=>{};draw=()=>{};playSound=()=>{}');
++    for(let depth=1;depth<=10;depth++){
++      g.run(`enterFloor(${depth},false,true)`);
++      assert.equal(g.run('!!state.boss'),depth===10,seed+':'+depth);
++      assert.equal(g.run('state.monsters.some(m=>m.isBoss||m.isThemed)'),depth===10);
++      assert.equal(g.run('state.rooms.some(r=>r.isArena)'),depth===10);
++      assert.equal(g.run('!!campaignEncounter(state.depth)'),depth===10);
++      assert.equal(g.run('bossGateAt(state.depth)'),false);
++      assert.equal(g.run('state.monsterSpawns.some(m=>m.id===state.floorKey.carrierId&&!m.isBoss)'),true);
++      assert.doesNotThrow(()=>saveFixture(g));
++    }
++    assert.equal(g.run('state.boss.name'),'Hydra');assert.equal(g.run('state.unlockedCompanions.includes("cook")||state.unlockedCompanions.includes("bartender")'),false);
++    g.key('r');assert.equal(g.run('state.campaignId'),'milestones-20-v2');assert.equal(g.run('state.area'),'town');
++  }
++});
++
++test('Schedule relocated Cook15 and Bartender25 preserve optional keys arenas rewards companions and reloads',()=>{
++  for(const [depth,name,hp,atk,def,xp,gold]of [[15,'Cook',380,62,9,885,590],[25,'Bartender',580,92,11,1410,940]]){
++    const g=activationGame(713);g.run(`render=()=>{};draw=()=>{};playSound=()=>{};enterFloor(${depth},false,true);clearBossIntro()`);
++    assert.deepEqual(g.json('[state.boss.name,state.boss.maxHp,state.boss.atk,state.boss.def,state.boss.xp,state.boss.gold]'),[name,hp,atk,def,xp,gold]);
++    assert.deepEqual(g.json('(()=>{const a=state.rooms.find(r=>r.isArena);return [a.w,a.h];})()'),[18,14]);
++    assert.equal(g.run('(()=>{const reachable=floorDistances(state.map,state.upstairs);return state.map.every((r,y)=>r.every((v,x)=>v!==0||reachable.has(x+","+y)));})()'),true);
++    assert.equal(g.run('state.hazards.some(h=>bossArenaContains(h.x,h.y))||state.obstacles.some(o=>bossArenaContains(o.x,o.y))'),false);
++    assert.equal(g.run('bossGateAt(state.depth)'),false);const alive=saveFixture(g);assert.equal(s2Load(g,alive),true);assert.deepEqual(saveFixture(g),alive);
++    g.run('state.player.x=state.stairs.x;state.player.y=state.stairs.y;descendStairs()');assert.equal(g.run('state.depth'),depth);
++    g.run('const carrier=state.monsters.find(m=>m.id===state.floorKey.carrierId);damageMonster(carrier,carrier.hp,"scripted");state.player.x=state.floorKey.drop.x;state.player.y=state.floorKey.drop.y;pickup();state.player.x=state.stairs.x;state.player.y=state.stairs.y;descendStairs()');assert.equal(g.run('state.depth'),depth+1);
++    g.run(`enterFloor(${depth},false);clearBossIntro();damageMonster(state.boss,state.boss.hp,"scripted");clearBossDefeat()`);assert.equal(g.run('state.companion.id'),name.toLowerCase());assert.equal(g.run('state.bossDefeated'),true);
++    const once=g.json('[state.gold,state.kills,state.unlockedCompanions]'),dead=saveFixture(g);assert.equal(s2Load(g,dead),true);assert.deepEqual(saveFixture(g),dead);
++    g.run(`enterFloor(1,false);enterFloor(${depth},false);clearBossIntro()`);assert.equal(g.run('state.boss'),null);assert.deepEqual(g.json('[state.gold,state.kills,state.unlockedCompanions]'),once);
++  }
++});
++
++test('Schedule original milestone files keep exact DTOs portals defeated bosses and future encounters',()=>{
++  const dir=path.join(__dirname,'../docs/reviews/2026-12-03-boss-schedule'),manifest=JSON.parse(fs.readFileSync(path.join(dir,'fixture-manifest.json'))),g=activationGame();
++  for(const row of manifest.rows){
++    const dto=JSON.parse(require('node:zlib').gunzipSync(fs.readFileSync(path.join(dir,row.file)))),original=structuredClone(dto);s2InstallDto(g,dto);
++    assert.deepEqual(g.json('parseSaveData(JSON.stringify(window.s2Dto))'),dto);assert.equal(g.run('commitSaveLoad(beginSaveLoad(),window.s2Dto)'),true);
++    assert.deepEqual(g.json('captureSaveData(state,'+JSON.stringify(manifest.context)+')'),dto,row.id);assert.deepEqual(dto,original);
++    assert.equal(g.run('state.campaignId'),'milestones-20-v1');
++    g.run('render=()=>{};draw=()=>{};playSound=()=>{}');
++    if(row.id==='bartender-portal'){g.run('returnThroughTownPortal();clearBossIntro()');assert.equal(g.run('state.depth'),7);assert.equal(g.run('state.boss.name'),'Bartender');}
++    if(row.id==='cook-defeated'){g.run('enterFloor(1,false);enterFloor(3,false)');assert.equal(g.run('state.boss'),null);}
++    for(const [depth,name]of [[3,'Cook'],[7,'Bartender'],[15,null],[25,null]]){g.run(`enterFloor(${depth},false,true);clearBossIntro()`);assert.equal(g.run('state.boss&&state.boss.name'),name,row.id+':'+depth);}
++    assert.equal(g.run('state.campaignId'),'milestones-20-v1');g.key('r');assert.equal(g.run('state.campaignId'),'milestones-20-v2');
++  }
++});
++
++test('Schedule strict imports reject relabelled early bosses and preserve profile on preview cancel and confirm',()=>{
++  const dir=path.join(__dirname,'../docs/reviews/2026-12-03-boss-schedule'),old=JSON.parse(require('node:zlib').gunzipSync(fs.readFileSync(path.join(dir,'fixtures/cook-alive.json.gz')))),g=activationGame(42,true,'town',true);s3Files(g);s4Pacing(g);
++  const current=saveFixture(g),forged=structuredClone(old);forged.run.campaignId='milestones-20-v2';s2InstallDto(g,forged);assert.throws(()=>g.run('parseSaveData(JSON.stringify(window.s2Dto))'),/Invalid save:/);assert.deepEqual(saveFixture(g),current);
++  for(const [dto,label]of [[old,/100-depth milestones \(original schedule\)/],[current,/100-depth milestones \(first boss at 10\)/]]){
++    const before=saveFixture(g);g.run('openHelp();openLoadGame()');s3Ready(g,dto);g.run('s4Drain()');assert.match(g.elements.saveLoadPreview.textContent,label);g.run('cancelSaveLoad()');assert.deepEqual(saveFixture(g),before);
++    g.run('openLoadGame()');s3Ready(g,dto);g.run('s4Drain();confirmSaveGameLoad(state.loadSession);s4Drain()');assert.deepEqual(saveFixture(g),{...dto,createdAt:SAVE_TEST_CONTEXT.createdAt});assert.equal(g.run('state.campaignId'),dto.run.campaignId);
++  }
++});

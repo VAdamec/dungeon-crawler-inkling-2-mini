@@ -18,7 +18,7 @@ A fantasy dungeon adventure with a talking cat, dangerous monsters and 100 floor
 | H | Drink a stored potion |
 | E | Shoot an equipped bow |
 | F / G / V / B / Z | Fireball / Heal / Frostbolt / Greater Heal / Magic Barrier |
-| J | Use a Town Scroll or return through its portal |
+| J | Use a Town Scroll; return through an open portal from anywhere in town |
 | Enter | Request retreat; Y confirms, Esc cancels |
 | X | Open a shop’s Sell list |
 | ? | Help, music and sound settings |
@@ -29,9 +29,11 @@ A fantasy dungeon adventure with a talking cat, dangerous monsters and 100 floor
 
 - Rest at the Inn to restore health and mana; visit the Store for supplies. Choose purchases and sales, then Confirm; Cancel discards the cart.
 - A monster carries each floor's key. Defeat it, collect the key, then use ▼ to descend.
+- New adventures have no bosses before depth 10, with main bosses every 20 floors and optional minibosses. Older saved adventures retain their original encounters.
 - Potions stay in your inventory until you drink them. Low health pauses the action so you can decide what to do.
 - Watch for fire and falling rocks. Some traps stay hidden until stepped on.
 - Save your adventure from **? → Save game**. Keep the downloaded `.json` file; use **Load game** in Help or **Load adventure** on the start/death screen to continue. Review the file, then confirm Load.
+- Older saves still load here. New saves cannot be opened by the original 2.1 alpha build; keep your original files.
 - There is no autosave. Restarting or reloading clears unsaved progress; Cancel keeps your current adventure.
 
 ![Prepared dungeon encounter showing monsters, equipment and spells](docs/screenshots/2026-11-25-integrated/dungeon.png)

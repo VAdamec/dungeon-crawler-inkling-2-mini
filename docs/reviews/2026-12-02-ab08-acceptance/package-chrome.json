@@ -1,0 +1,51 @@
+{
+  "sourceFingerprint": "36bf31b863158ab3c134c16b71025225bb4d82b52a5eb7a895a7f9a8f962cff4",
+  "results": [
+    {
+      "mobile": false,
+      "root": "/var/folders/lp/737kz569419gglsqmvs0x0200000gn/T/dungeon-ab08-review-pzx8d5ym/clean runtime package",
+      "offline": true,
+      "storageDisabled": true,
+      "loadedOnlyWhitelist": true,
+      "uniqueFiles": [
+        "index.html",
+        "style.css",
+        "js/art-runtime.js",
+        "js/sprites.js",
+        "js/game.js"
+      ],
+      "launchCompanionStairs": true,
+      "marketCancelAndConfirm": true,
+      "blobDownloadReloadFileReaderImportExact": true,
+      "portalReturnOnce": true,
+      "wallCollision": true,
+      "receivingAudioPreference": true,
+      "saveFile": "/var/folders/lp/737kz569419gglsqmvs0x0200000gn/T/dungeon-ab08-review-pzx8d5ym/package-desktop-save.json"
+    },
+    {
+      "mobile": true,
+      "root": "/var/folders/lp/737kz569419gglsqmvs0x0200000gn/T/dungeon-ab08-review-pzx8d5ym/relocated unzipped game",
+      "offline": true,
+      "storageDisabled": true,
+      "loadedOnlyWhitelist": true,
+      "uniqueFiles": [
+        "index.html",
+        "style.css",
+        "js/art-runtime.js",
+        "js/sprites.js",
+        "js/game.js"
+      ],
+      "launchCompanionStairs": true,
+      "marketCancelAndConfirm": true,
+      "blobDownloadReloadFileReaderImportExact": true,
+      "portalReturnOnce": true,
+      "wallCollision": true,
+      "receivingAudioPreference": true,
+      "saveFile": "/var/folders/lp/737kz569419gglsqmvs0x0200000gn/T/dungeon-ab08-review-pzx8d5ym/package-touch-save.json"
+    }
+  ],
+  "errors": [],
+  "remote": [],
+  "nativeGR09": "unverified",
+  "note": "Restricted loopback Chrome serving ONLY the actual clean directory or relocated ZIP extraction; offline after each bootstrap. Not native file:// or OS file chooser. Desktop/touch emulation with staged positions/resources and actual carrier/key collection; no full human campaign, native visibility or physical-mobile claim."
+}

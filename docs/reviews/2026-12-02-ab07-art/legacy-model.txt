@@ -1,0 +1,1 @@
+AB07_LEGACY_OK 100 before/after fresh floors+next-RNG; 71 v1→v2→v2 exact durable round trips

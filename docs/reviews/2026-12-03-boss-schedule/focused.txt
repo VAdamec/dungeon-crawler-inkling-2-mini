@@ -1,0 +1,54 @@
+✔ AB-05B1 v2 schema stays strict and unknown campaigns never fall back to legacy (878.006125ms)
+✔ AB-05B2 exact immutable milestone roster and gates retain frozen legacy definitions (299.745209ms)
+✔ AB-05B2 pins Golem stats without inherited powers and keeps moved species scaling exact (297.440416ms)
+✔ AB-05B2 candidate floors have correct arenas NPCs throne keys and reachability (2571.664958ms)
+✔ AB-05B2 optional alive plus real key permits descent while main and missing keys block (4776.104375ms)
+✔ AB-05B2 candidate deaths rewards companions and defeated revisits stay once-only (4098.283042ms)
+✔ AB-05B2 milestone run model and public saves validate both contexts without profile mixing (4195.43075ms)
+✔ AB-05B2 candidate finale still requires dragon plus princess and never creates depth101 (453.477334ms)
+✔ Activation new games launch and restart with the complete milestone campaign (1827.6625ms)
+✔ Activation valid v1 and both v2 profiles load bidirectionally with exact durable values and resources (1556.229333ms)
+✔ Activation legacy imports retain unseen encounters travel and combat while new games use new rules (1700.158ms)
+✔ Activation public save/load preserves active protected expired and post-kill petrification deadlines (1104.318625ms)
+✔ Activation strict readers reject unknown mixed-profile malformed status and forged Golem saves atomically (1995.216ms)
+✔ Activation cooperative file previews commit only on confirmation and label incoming profiles (1188.506875ms)
+✔ Activation cross-profile presentation rollback cancel and stale callbacks preserve the receiver (1170.018458ms)
+✔ Balance milestone melee retaliation cannot reach a distant bow or Fireball attacker (1061.618792ms)
+✔ Balance successful Barrier spacing prevents remote melee retaliation without preventing contact hits (356.775042ms)
+✔ Balance out-of-range attacks consume no monster cooldown RNG speech or recovery clocks (346.726792ms)
+✔ Balance caster retaliation requires its own range and sight while valid ranged attacks retain costs and cooldown (346.142958ms)
+✔ Balance legacy retaliation behavior and serialized boss definitions remain unchanged (954.69675ms)
+✔ Balance zero-MP petrification keeps potion help save and confirmed town recovery usable (885.991ms)
+✔ Balance active ticks regenerate spent mana only after disengagement and keep paused time frozen (303.862167ms)
+✔ Schedule fresh games and restart have no boss or boss arena before Hydra10 (2415.406459ms)
+✔ Schedule relocated Cook15 and Bartender25 preserve optional keys arenas rewards companions and reloads (1225.623917ms)
+✔ Schedule original milestone files keep exact DTOs portals defeated bosses and future encounters (1662.702333ms)
+✖ Schedule strict imports reject relabelled early bosses and preserve profile on preview cancel and confirm (162.064666ms)
+ℹ tests 26
+ℹ suites 0
+ℹ pass 25
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 37998.807
+
+✖ failing tests:
+
+test at tests/game.test.cjs:6374:1
+✖ Schedule strict imports reject relabelled early bosses and preserve profile on preview cancel and confirm (162.064666ms)
+  evalmachine.<anonymous>:520
+    if (!condition) throw new Error(`Invalid save: ${message}`);
+                    ^
+  
+  Error: Invalid save: snapshot context is not stable living play
+      at saveRequire (evalmachine.<anonymous>:520:25)
+      at projectSaveData (evalmachine.<anonymous>:940:3)
+      at captureSaveData (evalmachine.<anonymous>:974:68)
+      at evalmachine.<anonymous>:1:16
+      at Script.runInContext (node:vm:150:12)
+      at Object.runInContext (node:vm:302:6)
+      at Object.json (/Users/vadamec/workspace/ai_tmp/opencode_testing/tests/game.test.cjs:150:33)
+      at saveFixture (/Users/vadamec/workspace/ai_tmp/opencode_testing/tests/game.test.cjs:4245:36)
+      at TestContext.<anonymous> (/Users/vadamec/workspace/ai_tmp/opencode_testing/tests/game.test.cjs:6378:53)
+      at Test.runInAsyncScope (node:async_hooks:226:14)

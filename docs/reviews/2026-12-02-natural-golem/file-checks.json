@@ -1,0 +1,205 @@
+{
+  "syntax": [
+    "js/art-runtime.js",
+    "js/sprites.js",
+    "js/game.js",
+    "tests/game.test.cjs",
+    "docs/reviews/2026-12-02-natural-golem/check-browser.cjs",
+    "docs/reviews/2026-12-02-natural-golem/run-earned.cjs",
+    "docs/reviews/2026-12-02-natural-golem/controller.js"
+  ],
+  "pythonSyntax": true,
+  "unchangedRuntime": [
+    {
+      "file": "index.html",
+      "sha256": "5174248226ee68de12f87349bcbb0fa6cf63359b27a0897738ffdd1f7d963b1d",
+      "unchanged": true
+    },
+    {
+      "file": "style.css",
+      "sha256": "cbf783c746123000e580ddfe23b613120322e8cdd5607b8243cd84e3c8e552e6",
+      "unchanged": true
+    },
+    {
+      "file": "js/art-runtime.js",
+      "sha256": "7b22dc5901378ced18c29474301647275e083359b336c3ef384627aaa75e28ef",
+      "unchanged": true
+    },
+    {
+      "file": "js/sprites.js",
+      "sha256": "023f543e4bdd8a849d25b7e0a83f3f34b87479be3566c6e67f7254f8114eac86",
+      "unchanged": true
+    },
+    {
+      "file": "js/game.js",
+      "sha256": "aa5f31f2065631f7b79e8b107ae52ae79df7582a8035a7a8755465755d1f6821",
+      "unchanged": true
+    }
+  ],
+  "testsAppendOnly": true,
+  "newGroups": 3,
+  "focusedGroups": 3,
+  "fullSuite": {
+    "tests": 375,
+    "pass": 375,
+    "fail": 0,
+    "output": "game-tests.txt"
+  },
+  "stagingUnchanged": true,
+  "gitDiffCheck": true,
+  "localLinkCount": 255,
+  "brokenLinks": [],
+  "controllerForbiddenInterventionsAbsent": [
+    "loadLevel(",
+    "enterFloor(",
+    "damageMonster(",
+    "applyMedusaContact(",
+    "carrierId",
+    "Math.random("
+  ],
+  "sourceProvenanceHashesMatch": true,
+  "fixtures": [
+    {
+      "file": "20261202-arrival-61.json.gz",
+      "bytes": 860429,
+      "sha256": "5bc78b18135d73cb3bcb83d72229911573e879bfdc01a0060f477558e976c953"
+    },
+    {
+      "file": "20261202-arrival-70.json.gz",
+      "bytes": 995411,
+      "sha256": "58a3f56601c454f6c00408c68b24ae90a5beac59524cde8386c528e7e6a11842"
+    },
+    {
+      "file": "20261202-arrival-79.json.gz",
+      "bytes": 1135023,
+      "sha256": "3365c23483ad4413f474e57a28c0f92ab221fe0b20b4fd311be3cff9d8dc9591"
+    },
+    {
+      "file": "20261202-arrival-80.json.gz",
+      "bytes": 1150400,
+      "sha256": "ff163536efc51108f49ebf59c81b8e05495309dbb4fe866e0e011fd1062b9cbf"
+    },
+    {
+      "file": "20261202-before-depth80.json.gz",
+      "bytes": 1145085,
+      "sha256": "55075ceae6558f691baa17d1d22f088082d8a8cfd724cc7bbe35eca4c104478c"
+    },
+    {
+      "file": "20261202-browser-after.json.gz",
+      "bytes": 1153984,
+      "sha256": "53793ce8b7de7a1a940122a86833b8081cfcb0cecd8622edec43f93b971bfbde"
+    },
+    {
+      "file": "20261202-golem-defeated.json.gz",
+      "bytes": 1153981,
+      "sha256": "46e1512dcde42fd78ff01102827e1a7ebbd539acee75f62c4a2c89b2eb3698b7"
+    },
+    {
+      "file": "20261202-golem-first-sight.json.gz",
+      "bytes": 1153995,
+      "sha256": "9c80f3550cf0394d9d4d8b3a9c4f35d953e49960e5966ad6691054ff5adf5747"
+    },
+    {
+      "file": "42-arrival-61.json.gz",
+      "bytes": 861772,
+      "sha256": "215bdd77fdebd1bf5900258fb1441497730b29f9962556d5146b24e65a728284"
+    },
+    {
+      "file": "42-arrival-70.json.gz",
+      "bytes": 1001879,
+      "sha256": "a2d69eb64f3c4f6e622a782c6a3b8055fca1625f7708ca97bea19a12896f24fc"
+    },
+    {
+      "file": "42-arrival-79.json.gz",
+      "bytes": 1141149,
+      "sha256": "58374dabf6acc4853a2e629fdb5580e8845d1cc4658aec9b552e99a5c8cdad64"
+    },
+    {
+      "file": "42-key-first-arrival-61.json.gz",
+      "bytes": 647566,
+      "sha256": "85125aa3f5b367d719aa8ef0fdb5d34bb7c0689497d40c2f8a2a9ef9e563ba61"
+    },
+    {
+      "file": "42-key-first-arrival-70.json.gz",
+      "bytes": 754485,
+      "sha256": "1c92aac8c4937e91c314ddaf8fab3e5bcdcd0daa201af86985bfd34a9cc65e76"
+    },
+    {
+      "file": "42-key-first-arrival-79.json.gz",
+      "bytes": 873267,
+      "sha256": "433a0ee327535fcd5a4f83acd596418506b33d1efae956e86c6f1bebf815709d"
+    },
+    {
+      "file": "42-key-first-arrival-80.json.gz",
+      "bytes": 886745,
+      "sha256": "d5d63952e47f539f5bfc5930db606d9c0633526ce7e40dd9e1a09e342dc63064"
+    },
+    {
+      "file": "42-key-first-before-depth80.json.gz",
+      "bytes": 881385,
+      "sha256": "d4b781d0aca5d2c349a42caa729738772a488abf2e679daad8f326d8b53a27f9"
+    },
+    {
+      "file": "42-key-first-golem-defeated.json.gz",
+      "bytes": 889218,
+      "sha256": "19cba5dcbe56699d6585133a412f8dff1e0c63332fb1033a3b5d4695bb3a52dd"
+    },
+    {
+      "file": "42-key-first-golem-first-sight.json.gz",
+      "bytes": 889183,
+      "sha256": "64daaa4e9d6e1495b0876ef7cae6139eaf1fc8f75c07cc9cc68d12d526acb7b4"
+    },
+    {
+      "file": "42-spacing-arrival-79.json.gz",
+      "bytes": 1141149,
+      "sha256": "58374dabf6acc4853a2e629fdb5580e8845d1cc4658aec9b552e99a5c8cdad64"
+    },
+    {
+      "file": "42-spacing-arrival-80.json.gz",
+      "bytes": 1157071,
+      "sha256": "20318c8e3f47a87e1d9fad6fc8dd881c4af5f6ec0b2273c29470e64b1d7f0f81"
+    },
+    {
+      "file": "42-spacing-before-depth80.json.gz",
+      "bytes": 1151663,
+      "sha256": "93098feecbf056043a6dedbf086823198de8b6e3e60611fa021bf4ba280186a4"
+    },
+    {
+      "file": "713-arrival-61.json.gz",
+      "bytes": 861093,
+      "sha256": "144608f16802da06c3c57d17df06175f8939a274add06c90dd842d61f57f1540"
+    },
+    {
+      "file": "713-arrival-70.json.gz",
+      "bytes": 999270,
+      "sha256": "f5cca5ab48bf48b1c4cb8c4e5b590f4e83e4fc4ec43cddead6755f402961b6a6"
+    },
+    {
+      "file": "713-key-first-arrival-61.json.gz",
+      "bytes": 641128,
+      "sha256": "c26a6be553310862c5a4f7d5f55f94eea76069e71d9584c844595cb733d17397"
+    },
+    {
+      "file": "713-key-first-arrival-70.json.gz",
+      "bytes": 759234,
+      "sha256": "24058d2636e848515dcc3de81f9da165e5c7e9fb2c2fa79fbc1b3ad1745ddbf9"
+    },
+    {
+      "file": "713-key-first-spacing-arrival-70.json.gz",
+      "bytes": 759234,
+      "sha256": "24058d2636e848515dcc3de81f9da165e5c7e9fb2c2fa79fbc1b3ad1745ddbf9"
+    },
+    {
+      "file": "713-spacing-arrival-70.json.gz",
+      "bytes": 999270,
+      "sha256": "f5cca5ab48bf48b1c4cb8c4e5b590f4e83e4fc4ec43cddead6755f402961b6a6"
+    },
+    {
+      "file": "713-spacing-final.json.gz",
+      "bytes": 1023002,
+      "sha256": "16e24a7269c23e4eb240ae9bdf3b6e13e04b347aea7dae638aef17ebbe41294b"
+    }
+  ],
+  "nativeGR09": "unverified",
+  "commitsOrPublishing": false
+}

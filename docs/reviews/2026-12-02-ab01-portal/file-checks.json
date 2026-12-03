@@ -1,0 +1,91 @@
+{
+  "date": "2026-12-02",
+  "files": [
+    {
+      "file": "index.html",
+      "sha256": "5e8564a4454c94e211ad6ac729d5393be7d584a168623eec16bf72d365966649",
+      "after": "bc99dea59842b4f89ce5cf4fa243f62bf005427fac96188b0054ad8db24b84e4",
+      "unchanged": false
+    },
+    {
+      "file": "style.css",
+      "sha256": "295668ca48e608c71dee020030e3d2bedc3bc11b45c86de995a4af351ace2acb",
+      "after": "cbf783c746123000e580ddfe23b613120322e8cdd5607b8243cd84e3c8e552e6",
+      "unchanged": false
+    },
+    {
+      "file": "js/art-runtime.js",
+      "sha256": "ac12a9d1d03226eb16473922efc189ed0b601a784d5051be9d9587c9621d0ae9",
+      "after": "ac12a9d1d03226eb16473922efc189ed0b601a784d5051be9d9587c9621d0ae9",
+      "unchanged": true
+    },
+    {
+      "file": "js/sprites.js",
+      "sha256": "0f9a18356afa369a1b2912caf80e589109a379fc3e019e32ee214e4b002301d2",
+      "after": "0f9a18356afa369a1b2912caf80e589109a379fc3e019e32ee214e4b002301d2",
+      "unchanged": true
+    },
+    {
+      "file": "js/game.js",
+      "sha256": "9532ea2a46d49f0aecbccb089693b6ae3e049ecb1a63db9bfb99d893354e5ebc",
+      "after": "1f5d9f7373154100910f7ae13d25712338a2c59bd344588e1027183a076d1f54",
+      "unchanged": false
+    },
+    {
+      "file": "tests/game.test.cjs",
+      "sha256": "f2c6956a672d04060f822a0ad4d6ac4a3b62b450968bf250c5d146a4b68b988e",
+      "after": "94c84c1c873e4ac65173fce5741635f8dfddb9ce89cd36512bcb8755c16aec18",
+      "unchanged": false
+    }
+  ],
+  "syntax": [
+    {
+      "file": "js/art-runtime.js",
+      "exit": 0
+    },
+    {
+      "file": "js/sprites.js",
+      "exit": 0
+    },
+    {
+      "file": "js/game.js",
+      "exit": 0
+    },
+    {
+      "file": "tests/game.test.cjs",
+      "exit": 0
+    },
+    {
+      "file": "docs/reviews/2026-12-02-ab01-portal/check-state.cjs",
+      "exit": 0
+    },
+    {
+      "file": "docs/reviews/2026-12-02-ab01-portal/check-browser.cjs",
+      "exit": 0
+    },
+    {
+      "file": "docs/reviews/2026-12-02-ab01-portal/check-reproduction.cjs",
+      "exit": 0
+    }
+  ],
+  "fullGame": "312/312",
+  "focused": "22/22",
+  "preview": "27/27",
+  "preFixNewRegressions": "5/5 fail on original runtime",
+  "semanticRngComparisons": 9,
+  "normalRenderingInSemanticComparisons": true,
+  "browserScenarios": 11,
+  "browserTransport": "restricted loopback HTTP; network offline after bootstrap; not file:// acceptance",
+  "legacyExternalSmoke": "unavailable, documented temp file missing",
+  "replacementOfflineVmSmoke": "pass; different from original legacy smoke",
+  "artBake": "non-writing pass",
+  "localLinksChecked": 217,
+  "localLinksMissing": [],
+  "stagingUnchanged": true,
+  "diffWhitespace": "pass",
+  "gameVersion": "2.1.0 unchanged",
+  "saveFormatVersion": 1,
+  "nativeGR09": "unverified",
+  "commitsOrPublishing": "none",
+  "earlierPlanningFiles": "preserved; status updated only in task/handover/AB-01 plan"
+}

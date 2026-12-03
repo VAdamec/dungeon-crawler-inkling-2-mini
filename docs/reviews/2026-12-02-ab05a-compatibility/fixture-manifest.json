@@ -1,0 +1,1402 @@
+{
+  "version": 1,
+  "scope": "audit-only genuine legacy v1 fixtures; no v2 implementation",
+  "context": {
+    "createdAt": "2026-12-02T18:00:00.000Z",
+    "hidden": false,
+    "tradeOpen": false,
+    "companionOpen": false
+  },
+  "fixtures": [
+    {
+      "id": "d3-alive",
+      "file": "fixtures/d3-alive.json.gz",
+      "origin": "released 2.1.0 runtime; seeded/helper-staged, not a human playthrough",
+      "tags": [
+        "boss",
+        "alive"
+      ],
+      "formatVersion": 1,
+      "depth": 3,
+      "area": "dungeon",
+      "bytes": 68017,
+      "gzipBytes": 6856,
+      "jsonSHA256": "020b43f3cb44465ea1d9ec54fc41e83b7d181bd9678b131287d0b3666710dfef",
+      "gzipSHA256": "6c410ca97330a670a8f37826c483457ed6315009b9de3ebdd5e46e3428f9f25e",
+      "exactDtoRoundTrip": true,
+      "aliases": true
+    },
+    {
+      "id": "d3-damaged",
+      "file": "fixtures/d3-damaged.json.gz",
+      "origin": "released 2.1.0 runtime; seeded/helper-staged, not a human playthrough",
+      "tags": [
+        "boss",
+        "damaged",
+        "deadline"
+      ],
+      "formatVersion": 1,
+      "depth": 3,
+      "area": "dungeon",
+      "bytes": 68021,
+      "gzipBytes": 6864,
+      "jsonSHA256": "1af307eab91d5830a08531e5c7d0b3e35b6fb5b07c2a3ed6690a3fd052baa58d",
+      "gzipSHA256": "0d7e1a8c2f88d2768ae850d6c0f7bcc7e4bd142dbbb7c51ed79de3ef251db557",
+      "exactDtoRoundTrip": true,
+      "aliases": true
+    },
+    {
+      "id": "d3-defeated-corpse",
+      "file": "fixtures/d3-defeated-corpse.json.gz",
+      "origin": "released 2.1.0 runtime; seeded/helper-staged, not a human playthrough",
+      "tags": [
+        "boss",
+        "dead-negative-hp",
+        "defeated",
+        "rewards-committed"
+      ],
+      "formatVersion": 1,
+      "depth": 3,
+      "area": "dungeon",
+      "bytes": 68476,
+      "gzipBytes": 7111,
+      "jsonSHA256": "aa23a2fb2ee964598e3fdf77460bf8c67bb5460c2b5e9261a09f55466013fbd8",
+      "gzipSHA256": "8769ffd5118211f2e17ccd7c2bc05d5414508563fe2ea7655e04a1d2f4ece826",
+      "exactDtoRoundTrip": true,
+      "aliases": true
+    },
+    {
+      "id": "d3-defeated-revisit",
+      "file": "fixtures/d3-defeated-revisit.json.gz",
+      "origin": "released 2.1.0 runtime; seeded/helper-staged, not a human playthrough",
+      "tags": [
+        "boss",
+        "defeated",
+        "no-respawn",
+        "template-retained"
+      ],
+      "formatVersion": 1,
+      "depth": 3,
+      "area": "dungeon",
+      "bytes": 68247,
+      "gzipBytes": 7100,
+      "jsonSHA256": "7a6ad9319a6e4f35078d3ddf4e1f172387241826ff38a3ca7c7ed22d72333656",
+      "gzipSHA256": "c5d85f67358963cce92fa81d167f86b860cf92a1b6fc1e51e795e97855821c1d",
+      "exactDtoRoundTrip": true,
+      "aliases": true
+    },
+    {
+      "id": "d5-alive",
+      "file": "fixtures/d5-alive.json.gz",
+      "origin": "released 2.1.0 runtime; seeded/helper-staged, not a human playthrough",
+      "tags": [
+        "boss",
+        "alive"
+      ],
+      "formatVersion": 1,
+      "depth": 5,
+      "area": "dungeon",
+      "bytes": 69635,
+      "gzipBytes": 7045,
+      "jsonSHA256": "5bc8058be7a76d225be3f608989af93587eaf504b84d713fe78e4ba1f0505cc4",
+      "gzipSHA256": "60e11e8376a24958f540b414e1f928a59e899332555e7ace01513c5eca8c47a0",
+      "exactDtoRoundTrip": true,
+      "aliases": true
+    },
+    {
+      "id": "d5-damaged",
+      "file": "fixtures/d5-damaged.json.gz",
+      "origin": "released 2.1.0 runtime; seeded/helper-staged, not a human playthrough",
+      "tags": [
+        "boss",
+        "damaged",
+        "deadline"
+      ],
+      "formatVersion": 1,
+      "depth": 5,
+      "area": "dungeon",
+      "bytes": 69639,
+      "gzipBytes": 7051,
+      "jsonSHA256": "a8ad8d602a64089f6a3e9cab7dd2ea76c3bbf6597ed5adf43253a1f1d54ad066",
+      "gzipSHA256": "ca9afed32208f3048eb2aab74fe46cb7ee77c848fdb5d6cc86a412e7abe0bd78",
+      "exactDtoRoundTrip": true,
+      "aliases": true
+    },
+    {
+      "id": "d5-defeated-corpse",
+      "file": "fixtures/d5-defeated-corpse.json.gz",
+      "origin": "released 2.1.0 runtime; seeded/helper-staged, not a human playthrough",
+      "tags": [
+        "boss",
+        "dead-negative-hp",
+        "defeated",
+        "rewards-committed"
+      ],
+      "formatVersion": 1,
+      "depth": 5,
+      "area": "dungeon",
+      "bytes": 70097,
+      "gzipBytes": 7309,
+      "jsonSHA256": "837e977ded130a4e83f1e4cc7fabde7f889464e180925792e1ebc081abc67d83",
+      "gzipSHA256": "eb7468d353707ac73590913813f4593d941994b664084bd197a0f6d47b9a09da",
+      "exactDtoRoundTrip": true,
+      "aliases": true
+    },
+    {
+      "id": "d5-defeated-revisit",
+      "file": "fixtures/d5-defeated-revisit.json.gz",
+      "origin": "released 2.1.0 runtime; seeded/helper-staged, not a human playthrough",
+      "tags": [
+        "boss",
+        "defeated",
+        "no-respawn",
+        "template-retained"
+      ],
+      "formatVersion": 1,
+      "depth": 5,
+      "area": "dungeon",
+      "bytes": 69823,
+      "gzipBytes": 7299,
+      "jsonSHA256": "5369645697f13e235ab1b2e410ed17ea64d69c3ff2d9e4bc0d0983854a10a06b",
+      "gzipSHA256": "6a1c635e9b9a34f7f077358fe6e30e88ac9fa1fe9f45d5cd4e113568c19d9828",
+      "exactDtoRoundTrip": true,
+      "aliases": true
+    },
+    {
+      "id": "d7-alive",
+      "file": "fixtures/d7-alive.json.gz",
+      "origin": "released 2.1.0 runtime; seeded/helper-staged, not a human playthrough",
+      "tags": [
+        "boss",
+        "alive"
+      ],
+      "formatVersion": 1,
+      "depth": 7,
+      "area": "dungeon",
+      "bytes": 72315,
+      "gzipBytes": 7307,
+      "jsonSHA256": "d34902e94c3cde87c9aa241b2a45b1bbe4676a168de0037d30b5c3edb74fe276",
+      "gzipSHA256": "8c2f1f7134e1630f9b5bf5db654cfae2d0e55326d1537305c501e3814dc505b2",
+      "exactDtoRoundTrip": true,
+      "aliases": true
+    },
+    {
+      "id": "d7-damaged",
+      "file": "fixtures/d7-damaged.json.gz",
+      "origin": "released 2.1.0 runtime; seeded/helper-staged, not a human playthrough",
+      "tags": [
+        "boss",
+        "damaged",
+        "deadline"
+      ],
+      "formatVersion": 1,
+      "depth": 7,
+      "area": "dungeon",
+      "bytes": 72319,
+      "gzipBytes": 7316,
+      "jsonSHA256": "7326c1fe6219c897166c4c421e74e1cdb14efb931a9f6fd3807106fbb5916d8b",
+      "gzipSHA256": "2379e929a68e6af7f1900739936bb0760c264f76c8ea629333dc5baa38b9e92e",
+      "exactDtoRoundTrip": true,
+      "aliases": true
+    },
+    {
+      "id": "d7-defeated-corpse",
+      "file": "fixtures/d7-defeated-corpse.json.gz",
+      "origin": "released 2.1.0 runtime; seeded/helper-staged, not a human playthrough",
+      "tags": [
+        "boss",
+        "dead-negative-hp",
+        "defeated",
+        "rewards-committed"
+      ],
+      "formatVersion": 1,
+      "depth": 7,
+      "area": "dungeon",
+      "bytes": 72851,
+      "gzipBytes": 7567,
+      "jsonSHA256": "6013624bf5f362bdf353e989d7196373f0523c06bfe573b559ed00aff7fefc37",
+      "gzipSHA256": "33551cb46640d30e7b8c445c934e7bd9a2a15ad2eb190269ca0cfd5f41e41616",
+      "exactDtoRoundTrip": true,
+      "aliases": true
+    },
+    {
+      "id": "d7-defeated-revisit",
+      "file": "fixtures/d7-defeated-revisit.json.gz",
+      "origin": "released 2.1.0 runtime; seeded/helper-staged, not a human playthrough",
+      "tags": [
+        "boss",
+        "defeated",
+        "no-respawn",
+        "template-retained"
+      ],
+      "formatVersion": 1,
+      "depth": 7,
+      "area": "dungeon",
+      "bytes": 72617,
+      "gzipBytes": 7556,
+      "jsonSHA256": "b594bfb69b0c5c5f7b9885aa4c99ff569e3a2f5be1b8e81d5a682b2442f254b5",
+      "gzipSHA256": "bf16aa851d774334d2bd3f9bfcda892721e3047c38e943ce6ad368b07408579d",
+      "exactDtoRoundTrip": true,
+      "aliases": true
+    },
+    {
+      "id": "d10-alive",
+      "file": "fixtures/d10-alive.json.gz",
+      "origin": "released 2.1.0 runtime; seeded/helper-staged, not a human playthrough",
+      "tags": [
+        "boss",
+        "alive"
+      ],
+      "formatVersion": 1,
+      "depth": 10,
+      "area": "dungeon",
+      "bytes": 74275,
+      "gzipBytes": 7566,
+      "jsonSHA256": "c972cdc761c360db6838029821d5e6bd5184d609ac478c82eae0fb144df00383",
+      "gzipSHA256": "026d24729576a8e3f063d60feb77ec138c3976d2774899ec10436601ce9ea5cb",
+      "exactDtoRoundTrip": true,
+      "aliases": true
+    },
+    {
+      "id": "d10-damaged",
+      "file": "fixtures/d10-damaged.json.gz",
+      "origin": "released 2.1.0 runtime; seeded/helper-staged, not a human playthrough",
+      "tags": [
+        "boss",
+        "damaged",
+        "deadline"
+      ],
+      "formatVersion": 1,
+      "depth": 10,
+      "area": "dungeon",
+      "bytes": 74279,
+      "gzipBytes": 7573,
+      "jsonSHA256": "cfeab41237d42849c523df622a64a0abf8efa5bb5716ed523e3423a3ea9d569c",
+      "gzipSHA256": "55da29d6bd3106931d2aecfc0edb0314d9d2c8deeeaeb7045e4063564e9a5c00",
+      "exactDtoRoundTrip": true,
+      "aliases": true
+    },
+    {
+      "id": "d10-defeated-corpse",
+      "file": "fixtures/d10-defeated-corpse.json.gz",
+      "origin": "released 2.1.0 runtime; seeded/helper-staged, not a human playthrough",
+      "tags": [
+        "boss",
+        "dead-negative-hp",
+        "defeated",
+        "rewards-committed"
+      ],
+      "formatVersion": 1,
+      "depth": 10,
+      "area": "dungeon",
+      "bytes": 74773,
+      "gzipBytes": 7826,
+      "jsonSHA256": "bd07a9e4fca2eb019aff7bed91a21ff5c7e67134daf6d9d0acb583bc910631c8",
+      "gzipSHA256": "1735f0f67932d8b2c550f48faf636d5d8ed54f25530d9b3bbaf160a447ff793c",
+      "exactDtoRoundTrip": true,
+      "aliases": true
+    },
+    {
+      "id": "d10-defeated-revisit",
+      "file": "fixtures/d10-defeated-revisit.json.gz",
+      "origin": "released 2.1.0 runtime; seeded/helper-staged, not a human playthrough",
+      "tags": [
+        "boss",
+        "defeated",
+        "no-respawn",
+        "template-retained"
+      ],
+      "formatVersion": 1,
+      "depth": 10,
+      "area": "dungeon",
+      "bytes": 74498,
+      "gzipBytes": 7815,
+      "jsonSHA256": "e505dbd446ee425eb237302ee6dca66825682aef23b4ec603aa5b0949b1104fc",
+      "gzipSHA256": "d09eaf0e4538d0ed9bcc319a929a9a72a4005dae166d59dbf3ef51baed3b0cbf",
+      "exactDtoRoundTrip": true,
+      "aliases": true
+    },
+    {
+      "id": "d20-alive",
+      "file": "fixtures/d20-alive.json.gz",
+      "origin": "released 2.1.0 runtime; seeded/helper-staged, not a human playthrough",
+      "tags": [
+        "boss",
+        "alive"
+      ],
+      "formatVersion": 1,
+      "depth": 20,
+      "area": "dungeon",
+      "bytes": 78969,
+      "gzipBytes": 8261,
+      "jsonSHA256": "10450b200a6890f9d721c50a6bd2c06ccfc3251031c4cc88e5a1218a18626ae4",
+      "gzipSHA256": "749a13191e703b1e0bb0d7a67a3ae5e66d2bf88badb320c8a2f86a3997946c64",
+      "exactDtoRoundTrip": true,
+      "aliases": true
+    },
+    {
+      "id": "d20-damaged",
+      "file": "fixtures/d20-damaged.json.gz",
+      "origin": "released 2.1.0 runtime; seeded/helper-staged, not a human playthrough",
+      "tags": [
+        "boss",
+        "damaged",
+        "deadline"
+      ],
+      "formatVersion": 1,
+      "depth": 20,
+      "area": "dungeon",
+      "bytes": 78973,
+      "gzipBytes": 8264,
+      "jsonSHA256": "a689415d4f1de50e33373eb825738208706e2b25c5f558f3af8348e0d75d139f",
+      "gzipSHA256": "38f31378f8505fa672f7ebc103d1a8b3881edfae7fc577436096661aaeb6776e",
+      "exactDtoRoundTrip": true,
+      "aliases": true
+    },
+    {
+      "id": "d20-defeated-corpse",
+      "file": "fixtures/d20-defeated-corpse.json.gz",
+      "origin": "released 2.1.0 runtime; seeded/helper-staged, not a human playthrough",
+      "tags": [
+        "boss",
+        "dead-negative-hp",
+        "defeated",
+        "rewards-committed"
+      ],
+      "formatVersion": 1,
+      "depth": 20,
+      "area": "dungeon",
+      "bytes": 79554,
+      "gzipBytes": 8531,
+      "jsonSHA256": "3046e5d277c59e278f5ded75ece7cfb623cd3d46f06970a14427196c43795c6c",
+      "gzipSHA256": "b2ca3aadf329b73f6d4074a7620e5f07ad8927ad56aa5d3743b969cf7968f532",
+      "exactDtoRoundTrip": true,
+      "aliases": true
+    },
+    {
+      "id": "d20-defeated-revisit",
+      "file": "fixtures/d20-defeated-revisit.json.gz",
+      "origin": "released 2.1.0 runtime; seeded/helper-staged, not a human playthrough",
+      "tags": [
+        "boss",
+        "defeated",
+        "no-respawn",
+        "template-retained"
+      ],
+      "formatVersion": 1,
+      "depth": 20,
+      "area": "dungeon",
+      "bytes": 79276,
+      "gzipBytes": 8442,
+      "jsonSHA256": "4f6ac3ea080ad3126b326e0af6aad1a4f712c868664aaa3e99df48d75bb97bd4",
+      "gzipSHA256": "87fc963a1592866409148dbce003dcbaab9ce0f6323e96f901ba964a74d8d09b",
+      "exactDtoRoundTrip": true,
+      "aliases": true
+    },
+    {
+      "id": "d30-alive",
+      "file": "fixtures/d30-alive.json.gz",
+      "origin": "released 2.1.0 runtime; seeded/helper-staged, not a human playthrough",
+      "tags": [
+        "boss",
+        "alive"
+      ],
+      "formatVersion": 1,
+      "depth": 30,
+      "area": "dungeon",
+      "bytes": 80613,
+      "gzipBytes": 8683,
+      "jsonSHA256": "82e8a2a24ed0a2a95869c9b7a09d8936dbdd7280bd7dafe909fa261a231904fd",
+      "gzipSHA256": "288aa1da56f3039f41400a7d0da5b76132d905ccf6f3b8dac53361e550884fff",
+      "exactDtoRoundTrip": true,
+      "aliases": true
+    },
+    {
+      "id": "d30-damaged",
+      "file": "fixtures/d30-damaged.json.gz",
+      "origin": "released 2.1.0 runtime; seeded/helper-staged, not a human playthrough",
+      "tags": [
+        "boss",
+        "damaged",
+        "deadline"
+      ],
+      "formatVersion": 1,
+      "depth": 30,
+      "area": "dungeon",
+      "bytes": 80617,
+      "gzipBytes": 8685,
+      "jsonSHA256": "ebe36683b24b2b407583dba67cf2c5829bd06699191a439908ae087b4aefc176",
+      "gzipSHA256": "c153bac279b94b9db4e807eee8a2eaf23f82e8678e4ca2a394d34da39be4f9e9",
+      "exactDtoRoundTrip": true,
+      "aliases": true
+    },
+    {
+      "id": "d30-defeated-corpse",
+      "file": "fixtures/d30-defeated-corpse.json.gz",
+      "origin": "released 2.1.0 runtime; seeded/helper-staged, not a human playthrough",
+      "tags": [
+        "boss",
+        "dead-negative-hp",
+        "defeated",
+        "rewards-committed"
+      ],
+      "formatVersion": 1,
+      "depth": 30,
+      "area": "dungeon",
+      "bytes": 81222,
+      "gzipBytes": 8956,
+      "jsonSHA256": "bd836cb9ed9682723a52c547feb8b8db19878a5d1ed1951c8c68e8bd39815f88",
+      "gzipSHA256": "a461fee7f7ed6443dfabb91988a8a7ef7aadd8668f09170aa38949fd6301d25b",
+      "exactDtoRoundTrip": true,
+      "aliases": true
+    },
+    {
+      "id": "d30-defeated-revisit",
+      "file": "fixtures/d30-defeated-revisit.json.gz",
+      "origin": "released 2.1.0 runtime; seeded/helper-staged, not a human playthrough",
+      "tags": [
+        "boss",
+        "defeated",
+        "no-respawn",
+        "template-retained"
+      ],
+      "formatVersion": 1,
+      "depth": 30,
+      "area": "dungeon",
+      "bytes": 80908,
+      "gzipBytes": 8864,
+      "jsonSHA256": "db4fdd0956ff4a531e3767739a43fa0a98df7b3005455b5819ab424b365fbe23",
+      "gzipSHA256": "454b065dc2ca3085f72c540a655af27dc18eb9759e428853e3a1036f21bf9ae4",
+      "exactDtoRoundTrip": true,
+      "aliases": true
+    },
+    {
+      "id": "d40-alive",
+      "file": "fixtures/d40-alive.json.gz",
+      "origin": "released 2.1.0 runtime; seeded/helper-staged, not a human playthrough",
+      "tags": [
+        "boss",
+        "alive"
+      ],
+      "formatVersion": 1,
+      "depth": 40,
+      "area": "dungeon",
+      "bytes": 82913,
+      "gzipBytes": 9056,
+      "jsonSHA256": "a979d7eef7541109aab19b7a9a045be4bfd20d0f26beaeaad21f5fb674058cc7",
+      "gzipSHA256": "8584c82e4bf46b3cb0d0429641d293fda9c3a0c3cefa0124aeed095edc65dd40",
+      "exactDtoRoundTrip": true,
+      "aliases": true
+    },
+    {
+      "id": "d40-damaged",
+      "file": "fixtures/d40-damaged.json.gz",
+      "origin": "released 2.1.0 runtime; seeded/helper-staged, not a human playthrough",
+      "tags": [
+        "boss",
+        "damaged",
+        "deadline"
+      ],
+      "formatVersion": 1,
+      "depth": 40,
+      "area": "dungeon",
+      "bytes": 82917,
+      "gzipBytes": 9058,
+      "jsonSHA256": "0ffaa81c762a2ea05b6fb8e1e9e4787d952f939ba9240dfb0c7838d79f033b1f",
+      "gzipSHA256": "bd7b0627e3126b75c2a4aa8b63796e8a1e85fe13da21d2c12a6325125acf95af",
+      "exactDtoRoundTrip": true,
+      "aliases": true
+    },
+    {
+      "id": "d40-defeated-corpse",
+      "file": "fixtures/d40-defeated-corpse.json.gz",
+      "origin": "released 2.1.0 runtime; seeded/helper-staged, not a human playthrough",
+      "tags": [
+        "boss",
+        "dead-negative-hp",
+        "defeated",
+        "rewards-committed"
+      ],
+      "formatVersion": 1,
+      "depth": 40,
+      "area": "dungeon",
+      "bytes": 83588,
+      "gzipBytes": 9328,
+      "jsonSHA256": "42240c4c37c6ef6d4a39a83890134faab2e838164ddb4304f69fdb25db5bf7b7",
+      "gzipSHA256": "92289bcd0b0e705449090df6ec62f4f5d6990ab217118fe115af4dc99b306874",
+      "exactDtoRoundTrip": true,
+      "aliases": true
+    },
+    {
+      "id": "d40-defeated-revisit",
+      "file": "fixtures/d40-defeated-revisit.json.gz",
+      "origin": "released 2.1.0 runtime; seeded/helper-staged, not a human playthrough",
+      "tags": [
+        "boss",
+        "defeated",
+        "no-respawn",
+        "template-retained"
+      ],
+      "formatVersion": 1,
+      "depth": 40,
+      "area": "dungeon",
+      "bytes": 83263,
+      "gzipBytes": 9230,
+      "jsonSHA256": "a8aeb4418ad23adb0c12869209995fbf053b080a8ad998f9e6dea33712e1ef9a",
+      "gzipSHA256": "4dd3d5656eacedbd449eebbbf7d346e43954e40904e1f40819c0762e009c37d8",
+      "exactDtoRoundTrip": true,
+      "aliases": true
+    },
+    {
+      "id": "d50-alive",
+      "file": "fixtures/d50-alive.json.gz",
+      "origin": "released 2.1.0 runtime; seeded/helper-staged, not a human playthrough",
+      "tags": [
+        "boss",
+        "alive"
+      ],
+      "formatVersion": 1,
+      "depth": 50,
+      "area": "dungeon",
+      "bytes": 85014,
+      "gzipBytes": 9657,
+      "jsonSHA256": "b0b2577e74e0335fb44a7a9719de8016152c809688c0b400a90b2b5893d42728",
+      "gzipSHA256": "11a92f8aeb4e16f2b466ece11afde22d1d4cc2b1c8cc741494ac2eb5f3ec5109",
+      "exactDtoRoundTrip": true,
+      "aliases": true
+    },
+    {
+      "id": "d50-damaged",
+      "file": "fixtures/d50-damaged.json.gz",
+      "origin": "released 2.1.0 runtime; seeded/helper-staged, not a human playthrough",
+      "tags": [
+        "boss",
+        "damaged",
+        "deadline"
+      ],
+      "formatVersion": 1,
+      "depth": 50,
+      "area": "dungeon",
+      "bytes": 85018,
+      "gzipBytes": 9660,
+      "jsonSHA256": "75e3b310bf41fe9d4b2e96834daffddf264db827c912daf15af45c207cb67b02",
+      "gzipSHA256": "0139f5e0b986519381b926a4b0679f00948d9ca76eed8b97158f195f59cb0238",
+      "exactDtoRoundTrip": true,
+      "aliases": true
+    },
+    {
+      "id": "d50-defeated-corpse",
+      "file": "fixtures/d50-defeated-corpse.json.gz",
+      "origin": "released 2.1.0 runtime; seeded/helper-staged, not a human playthrough",
+      "tags": [
+        "boss",
+        "dead-negative-hp",
+        "defeated",
+        "rewards-committed"
+      ],
+      "formatVersion": 1,
+      "depth": 50,
+      "area": "dungeon",
+      "bytes": 85776,
+      "gzipBytes": 9964,
+      "jsonSHA256": "4ec49f79c46b54979d3a70f4a14267578b20b5953f0a610ef988320e17e8679a",
+      "gzipSHA256": "a64a228720bb4deaaf116294b8f4f1dabdf7e237254900209b77d0dabad1ec0e",
+      "exactDtoRoundTrip": true,
+      "aliases": true
+    },
+    {
+      "id": "d50-defeated-revisit",
+      "file": "fixtures/d50-defeated-revisit.json.gz",
+      "origin": "released 2.1.0 runtime; seeded/helper-staged, not a human playthrough",
+      "tags": [
+        "boss",
+        "defeated",
+        "no-respawn",
+        "template-retained"
+      ],
+      "formatVersion": 1,
+      "depth": 50,
+      "area": "dungeon",
+      "bytes": 85455,
+      "gzipBytes": 9873,
+      "jsonSHA256": "1bb0a6ed18cbc317f93a362c45d58a2a309a87106ae25acab92bfd11aeb6da7c",
+      "gzipSHA256": "347b3e0b02fb5285707ced13e7937c30ba0c1915b58ea3b1eebc0683f3e1ddf6",
+      "exactDtoRoundTrip": true,
+      "aliases": true
+    },
+    {
+      "id": "d60-alive",
+      "file": "fixtures/d60-alive.json.gz",
+      "origin": "released 2.1.0 runtime; seeded/helper-staged, not a human playthrough",
+      "tags": [
+        "boss",
+        "alive"
+      ],
+      "formatVersion": 1,
+      "depth": 60,
+      "area": "dungeon",
+      "bytes": 86500,
+      "gzipBytes": 9832,
+      "jsonSHA256": "1d93790b0537159d42008283f7dd1581392648e60aa07f3bd4af86532bd055c5",
+      "gzipSHA256": "2f158cc3c22317528fd5e304894041eb1bb5c06cf56c3b7014d7bb6b7e0a4eb2",
+      "exactDtoRoundTrip": true,
+      "aliases": true
+    },
+    {
+      "id": "d60-damaged",
+      "file": "fixtures/d60-damaged.json.gz",
+      "origin": "released 2.1.0 runtime; seeded/helper-staged, not a human playthrough",
+      "tags": [
+        "boss",
+        "damaged",
+        "deadline"
+      ],
+      "formatVersion": 1,
+      "depth": 60,
+      "area": "dungeon",
+      "bytes": 86504,
+      "gzipBytes": 9834,
+      "jsonSHA256": "6721438c825148facfce439db71f51683a889a1084d18b52a2444495a423574d",
+      "gzipSHA256": "99e33b5fb9930ada9ae143a4e4e853fb59f99f44bad83ac8f380e97b9a540fdd",
+      "exactDtoRoundTrip": true,
+      "aliases": true
+    },
+    {
+      "id": "d60-defeated-corpse",
+      "file": "fixtures/d60-defeated-corpse.json.gz",
+      "origin": "released 2.1.0 runtime; seeded/helper-staged, not a human playthrough",
+      "tags": [
+        "boss",
+        "dead-negative-hp",
+        "defeated",
+        "rewards-committed"
+      ],
+      "formatVersion": 1,
+      "depth": 60,
+      "area": "dungeon",
+      "bytes": 87171,
+      "gzipBytes": 10111,
+      "jsonSHA256": "e03d9f513f4b075ea11319e6e0d2fe7904c492a216ff9de29520bc8000579607",
+      "gzipSHA256": "2208b242555248df13f40adda17f6bd602a1db09c24ebfe0bf10e6bcdceea53b",
+      "exactDtoRoundTrip": true,
+      "aliases": true
+    },
+    {
+      "id": "d60-defeated-revisit",
+      "file": "fixtures/d60-defeated-revisit.json.gz",
+      "origin": "released 2.1.0 runtime; seeded/helper-staged, not a human playthrough",
+      "tags": [
+        "boss",
+        "defeated",
+        "no-respawn",
+        "template-retained"
+      ],
+      "formatVersion": 1,
+      "depth": 60,
+      "area": "dungeon",
+      "bytes": 86892,
+      "gzipBytes": 10021,
+      "jsonSHA256": "8a8315f309e585847d949ca25afc7ba496da27b8fdbf88f2f0961d5aa6b6f146",
+      "gzipSHA256": "f4902c7e54bc5a596272c8a0f739c2ffdf0c7edf741aa85983811af2a9cf81d3",
+      "exactDtoRoundTrip": true,
+      "aliases": true
+    },
+    {
+      "id": "d70-alive",
+      "file": "fixtures/d70-alive.json.gz",
+      "origin": "released 2.1.0 runtime; seeded/helper-staged, not a human playthrough",
+      "tags": [
+        "boss",
+        "alive"
+      ],
+      "formatVersion": 1,
+      "depth": 70,
+      "area": "dungeon",
+      "bytes": 87816,
+      "gzipBytes": 9965,
+      "jsonSHA256": "ec4a802a3027683a41ae2e086d11b9814f4c354befceafb6134a6b748bdb231f",
+      "gzipSHA256": "d9d8c4b9a6e2f2b537224b331856a7d877488a71164253cb201272e2dc02ebf8",
+      "exactDtoRoundTrip": true,
+      "aliases": true
+    },
+    {
+      "id": "d70-damaged",
+      "file": "fixtures/d70-damaged.json.gz",
+      "origin": "released 2.1.0 runtime; seeded/helper-staged, not a human playthrough",
+      "tags": [
+        "boss",
+        "damaged",
+        "deadline"
+      ],
+      "formatVersion": 1,
+      "depth": 70,
+      "area": "dungeon",
+      "bytes": 87820,
+      "gzipBytes": 9966,
+      "jsonSHA256": "d3c43a04142d5a024160236604b1c4365601a76104f14cfbe468c14bcb662321",
+      "gzipSHA256": "2fc45111d293264cb59e037f209760fa0d29c0575219bb899e70b820bdc3f98f",
+      "exactDtoRoundTrip": true,
+      "aliases": true
+    },
+    {
+      "id": "d70-defeated-corpse",
+      "file": "fixtures/d70-defeated-corpse.json.gz",
+      "origin": "released 2.1.0 runtime; seeded/helper-staged, not a human playthrough",
+      "tags": [
+        "boss",
+        "dead-negative-hp",
+        "defeated",
+        "rewards-committed"
+      ],
+      "formatVersion": 1,
+      "depth": 70,
+      "area": "dungeon",
+      "bytes": 88508,
+      "gzipBytes": 10242,
+      "jsonSHA256": "83f83e701434dd19303d0aa1f1acfd6bd5fda9f636858a958587e8137cce17be",
+      "gzipSHA256": "95c2f7b78f0587fa42407a7df229873c04d4e74500a7e8d2f86e01cca8d2c218",
+      "exactDtoRoundTrip": true,
+      "aliases": true
+    },
+    {
+      "id": "d70-defeated-revisit",
+      "file": "fixtures/d70-defeated-revisit.json.gz",
+      "origin": "released 2.1.0 runtime; seeded/helper-staged, not a human playthrough",
+      "tags": [
+        "boss",
+        "defeated",
+        "no-respawn",
+        "template-retained"
+      ],
+      "formatVersion": 1,
+      "depth": 70,
+      "area": "dungeon",
+      "bytes": 88225,
+      "gzipBytes": 10150,
+      "jsonSHA256": "02c557d903a007de1c71b285da1146c943dbd7122a190eb3c67a2b9679d7679c",
+      "gzipSHA256": "7569a3c7fd851328935e30dda1c9436fd320749ec0367d733b476d2cce515902",
+      "exactDtoRoundTrip": true,
+      "aliases": true
+    },
+    {
+      "id": "d80-alive",
+      "file": "fixtures/d80-alive.json.gz",
+      "origin": "released 2.1.0 runtime; seeded/helper-staged, not a human playthrough",
+      "tags": [
+        "boss",
+        "alive"
+      ],
+      "formatVersion": 1,
+      "depth": 80,
+      "area": "dungeon",
+      "bytes": 90950,
+      "gzipBytes": 10382,
+      "jsonSHA256": "3d9553ce2e9e5d27ca7630e3a17412a2b0672d17286f6e87603dba495366dcc0",
+      "gzipSHA256": "2f10edf0bccd01e303b44794398b3d7a3b7c5928839215919d280bc5e4c4fd24",
+      "exactDtoRoundTrip": true,
+      "aliases": true
+    },
+    {
+      "id": "d80-damaged",
+      "file": "fixtures/d80-damaged.json.gz",
+      "origin": "released 2.1.0 runtime; seeded/helper-staged, not a human playthrough",
+      "tags": [
+        "boss",
+        "damaged",
+        "deadline"
+      ],
+      "formatVersion": 1,
+      "depth": 80,
+      "area": "dungeon",
+      "bytes": 90954,
+      "gzipBytes": 10385,
+      "jsonSHA256": "22efa5d8adbfa725232c3fb1d6b43065766c85f856d7929077690da16127a0b4",
+      "gzipSHA256": "d772a0b2c5e4ba1f2141667612631696cfc4280e71abea3a95ab11e8c781898e",
+      "exactDtoRoundTrip": true,
+      "aliases": true
+    },
+    {
+      "id": "d80-defeated-corpse",
+      "file": "fixtures/d80-defeated-corpse.json.gz",
+      "origin": "released 2.1.0 runtime; seeded/helper-staged, not a human playthrough",
+      "tags": [
+        "boss",
+        "dead-negative-hp",
+        "defeated",
+        "rewards-committed"
+      ],
+      "formatVersion": 1,
+      "depth": 80,
+      "area": "dungeon",
+      "bytes": 91662,
+      "gzipBytes": 10666,
+      "jsonSHA256": "39502183de16fa5bbb779ef4fea77f9bd689684050b95ec95e1bec8eba912543",
+      "gzipSHA256": "796a00639743fff30da9ccc97380e0ce5524f5231e4beb73549ca2326505a052",
+      "exactDtoRoundTrip": true,
+      "aliases": true
+    },
+    {
+      "id": "d80-defeated-revisit",
+      "file": "fixtures/d80-defeated-revisit.json.gz",
+      "origin": "released 2.1.0 runtime; seeded/helper-staged, not a human playthrough",
+      "tags": [
+        "boss",
+        "defeated",
+        "no-respawn",
+        "template-retained"
+      ],
+      "formatVersion": 1,
+      "depth": 80,
+      "area": "dungeon",
+      "bytes": 91345,
+      "gzipBytes": 10572,
+      "jsonSHA256": "bce1884a39ab5dfd11c063fe96fce482cdd2c3b475013c875fffa8189a8fad18",
+      "gzipSHA256": "42a8fb9337ad95d3402991d2cecec72e089f9df729ee6765a8db1c153b3d35b3",
+      "exactDtoRoundTrip": true,
+      "aliases": true
+    },
+    {
+      "id": "d90-alive",
+      "file": "fixtures/d90-alive.json.gz",
+      "origin": "released 2.1.0 runtime; seeded/helper-staged, not a human playthrough",
+      "tags": [
+        "boss",
+        "alive"
+      ],
+      "formatVersion": 1,
+      "depth": 90,
+      "area": "dungeon",
+      "bytes": 92672,
+      "gzipBytes": 10747,
+      "jsonSHA256": "7c8a535352e6929530d75da945434977684c17eb55c8cbf569c27813c832e65a",
+      "gzipSHA256": "b99e21d9224490cd249953a7da92c01602b15cc68d569c7e44fdb932ac388147",
+      "exactDtoRoundTrip": true,
+      "aliases": true
+    },
+    {
+      "id": "d90-damaged",
+      "file": "fixtures/d90-damaged.json.gz",
+      "origin": "released 2.1.0 runtime; seeded/helper-staged, not a human playthrough",
+      "tags": [
+        "boss",
+        "damaged",
+        "deadline"
+      ],
+      "formatVersion": 1,
+      "depth": 90,
+      "area": "dungeon",
+      "bytes": 92676,
+      "gzipBytes": 10750,
+      "jsonSHA256": "69bbc6f21ac1181a582d0eba4ba782604a186c8739f3134b283270851538a673",
+      "gzipSHA256": "62d851b0a46482e4ba5e55cb836c022bf33209e901347cb3955e1cd4b0a3337e",
+      "exactDtoRoundTrip": true,
+      "aliases": true
+    },
+    {
+      "id": "d90-defeated-corpse",
+      "file": "fixtures/d90-defeated-corpse.json.gz",
+      "origin": "released 2.1.0 runtime; seeded/helper-staged, not a human playthrough",
+      "tags": [
+        "boss",
+        "dead-negative-hp",
+        "defeated",
+        "rewards-committed"
+      ],
+      "formatVersion": 1,
+      "depth": 90,
+      "area": "dungeon",
+      "bytes": 93416,
+      "gzipBytes": 11026,
+      "jsonSHA256": "76c25c1b1abf3c54dbea06dec00e7299da0e58c111c0598cf23c6fca2153a813",
+      "gzipSHA256": "06aef2ffa3e5ed493d61cae15a3cbdeb3cafe5ec320df02feda734d3b1f5db00",
+      "exactDtoRoundTrip": true,
+      "aliases": true
+    },
+    {
+      "id": "d90-defeated-revisit",
+      "file": "fixtures/d90-defeated-revisit.json.gz",
+      "origin": "released 2.1.0 runtime; seeded/helper-staged, not a human playthrough",
+      "tags": [
+        "boss",
+        "defeated",
+        "no-respawn",
+        "template-retained"
+      ],
+      "formatVersion": 1,
+      "depth": 90,
+      "area": "dungeon",
+      "bytes": 93090,
+      "gzipBytes": 10927,
+      "jsonSHA256": "e705330a10f5245da58bce4989d65f8c11a2a9666d17a4bcc77f0afb34259cfb",
+      "gzipSHA256": "a608df93f4527860ec427231505eac9331667bfc06b0c7c7ca1754af25d917dc",
+      "exactDtoRoundTrip": true,
+      "aliases": true
+    },
+    {
+      "id": "d100-alive",
+      "file": "fixtures/d100-alive.json.gz",
+      "origin": "released 2.1.0 runtime; seeded/helper-staged, not a human playthrough",
+      "tags": [
+        "boss",
+        "alive"
+      ],
+      "formatVersion": 1,
+      "depth": 100,
+      "area": "dungeon",
+      "bytes": 95435,
+      "gzipBytes": 10948,
+      "jsonSHA256": "674fe94c7b06783ada6c07944dac01da5729e46aaf2c4bc1f4de60e27576217b",
+      "gzipSHA256": "ef5515565ad33912d568742f2e9f372e92a19311d3c0a3fd81c63fab6a53cf7b",
+      "exactDtoRoundTrip": true,
+      "aliases": true
+    },
+    {
+      "id": "d100-damaged",
+      "file": "fixtures/d100-damaged.json.gz",
+      "origin": "released 2.1.0 runtime; seeded/helper-staged, not a human playthrough",
+      "tags": [
+        "boss",
+        "damaged",
+        "deadline"
+      ],
+      "formatVersion": 1,
+      "depth": 100,
+      "area": "dungeon",
+      "bytes": 95439,
+      "gzipBytes": 10950,
+      "jsonSHA256": "8d85446ab10c8d8f3bf164fdfdcf3165721e365c7adc97c60b6f2cbb3165a33f",
+      "gzipSHA256": "864b7cd00a67be3703d2e3b1f42e80a3d483b3367b0425175f33cb75dcf3487e",
+      "exactDtoRoundTrip": true,
+      "aliases": true
+    },
+    {
+      "id": "d100-defeated-corpse",
+      "file": "fixtures/d100-defeated-corpse.json.gz",
+      "origin": "released 2.1.0 runtime; seeded/helper-staged, not a human playthrough",
+      "tags": [
+        "boss",
+        "dead-negative-hp",
+        "defeated",
+        "rewards-committed"
+      ],
+      "formatVersion": 1,
+      "depth": 100,
+      "area": "dungeon",
+      "bytes": 96152,
+      "gzipBytes": 11226,
+      "jsonSHA256": "3757d23bf36262cae138f1bbf2ba8125bc79ae9b4e2e95819f1c8fe5550f6970",
+      "gzipSHA256": "042468b4fd3b6d2f5152655cd2e74ac0a9eb9ab163a952b39c1ed858def94347",
+      "exactDtoRoundTrip": true,
+      "aliases": true
+    },
+    {
+      "id": "d100-defeated-revisit",
+      "file": "fixtures/d100-defeated-revisit.json.gz",
+      "origin": "released 2.1.0 runtime; seeded/helper-staged, not a human playthrough",
+      "tags": [
+        "boss",
+        "defeated",
+        "no-respawn",
+        "template-retained"
+      ],
+      "formatVersion": 1,
+      "depth": 100,
+      "area": "dungeon",
+      "bytes": 95871,
+      "gzipBytes": 11135,
+      "jsonSHA256": "4fe9b1161f51b129ea5d78fa7e1e3b9f0b535f42f430685d7bdbcb82e20a564e",
+      "gzipSHA256": "55c17ad0df3743ab4f9dd212eb8baa129f25080a2f90b8d68097dfaf0653e596",
+      "exactDtoRoundTrip": true,
+      "aliases": true
+    },
+    {
+      "id": "town-scroll",
+      "file": "fixtures/town-scroll.json.gz",
+      "origin": "released 2.1.0 runtime; seeded/helper-staged, not a human playthrough",
+      "tags": [
+        "portal",
+        "scroll",
+        "collected-key-loot",
+        "rescued",
+        "shop-stock",
+        "ring",
+        "hp-mp",
+        "inventory"
+      ],
+      "formatVersion": 1,
+      "depth": 2,
+      "area": "town",
+      "bytes": 65021,
+      "gzipBytes": 6760,
+      "jsonSHA256": "21d9eb3036f33a35f4e98b239e83c01c7652f9c6b63336db512db39da08392c8",
+      "gzipSHA256": "059eae38435fb3b0fabe5e6af9b94c607b293bdab6d40b695973f601b231781f",
+      "exactDtoRoundTrip": true,
+      "aliases": true
+    },
+    {
+      "id": "town-retreat",
+      "file": "fixtures/town-retreat.json.gz",
+      "origin": "released 2.1.0 runtime; seeded/helper-staged, not a human playthrough",
+      "tags": [
+        "portal",
+        "retreat",
+        "collected-key-loot",
+        "rescued",
+        "shop-stock",
+        "ring",
+        "hp-mp",
+        "inventory"
+      ],
+      "formatVersion": 1,
+      "depth": 2,
+      "area": "town",
+      "bytes": 65079,
+      "gzipBytes": 6810,
+      "jsonSHA256": "0ff7bbf5fb454fe24c49815da9ebf24aa1c60496418b3d1f756b3182e93f2c32",
+      "gzipSHA256": "6992088802961c6e6c3e8c5b9d2b519f513c18ef31b991ef1f0e16f4bf8b48c8",
+      "exactDtoRoundTrip": true,
+      "aliases": true
+    },
+    {
+      "id": "town-cheat",
+      "file": "fixtures/town-cheat.json.gz",
+      "origin": "released 2.1.0 runtime; seeded/helper-staged, not a human playthrough",
+      "tags": [
+        "portal",
+        "cheat",
+        "collected-key-loot",
+        "rescued",
+        "shop-stock",
+        "ring",
+        "hp-mp",
+        "inventory"
+      ],
+      "formatVersion": 1,
+      "depth": 2,
+      "area": "town",
+      "bytes": 65008,
+      "gzipBytes": 6758,
+      "jsonSHA256": "ea29d31a80f95d2df5f66cc76a89e6e80308157a7767e99d58eca2088e393e27",
+      "gzipSHA256": "02083049e7af3951534d1b3514bfcc61ae12b0edbfa39deb07c1b733c978d967",
+      "exactDtoRoundTrip": true,
+      "aliases": true
+    },
+    {
+      "id": "xp-83",
+      "file": "fixtures/xp-83.json.gz",
+      "origin": "released 2.1.0 runtime; seeded/helper-staged, not a human playthrough",
+      "tags": [
+        "high-xp",
+        "level-83"
+      ],
+      "formatVersion": 1,
+      "depth": 1,
+      "area": "dungeon",
+      "bytes": 43750,
+      "gzipBytes": 4664,
+      "jsonSHA256": "7f9e3916121a6a92b20f87b67a97b5ccdbe20abd63bdc446a087b312dde1b36c",
+      "gzipSHA256": "fb78bd0817a66751fab825cb0159663310696433865fb937714059c24e9ab83e",
+      "exactDtoRoundTrip": true,
+      "aliases": true
+    },
+    {
+      "id": "xp-99",
+      "file": "fixtures/xp-99.json.gz",
+      "origin": "released 2.1.0 runtime; seeded/helper-staged, not a human playthrough",
+      "tags": [
+        "high-xp",
+        "level-99"
+      ],
+      "formatVersion": 1,
+      "depth": 1,
+      "area": "dungeon",
+      "bytes": 43754,
+      "gzipBytes": 4666,
+      "jsonSHA256": "c0204323e5e047715bab0b358819e111f3d10128ce4417dbc376394894621458",
+      "gzipSHA256": "52e51385f9d659f80df6480dcb6ddbc424d557af9bd65fb11ca80af58036ff25",
+      "exactDtoRoundTrip": true,
+      "aliases": true
+    },
+    {
+      "id": "xp-100",
+      "file": "fixtures/xp-100.json.gz",
+      "origin": "released 2.1.0 runtime; seeded/helper-staged, not a human playthrough",
+      "tags": [
+        "high-xp",
+        "level-100"
+      ],
+      "formatVersion": 1,
+      "depth": 1,
+      "area": "dungeon",
+      "bytes": 43719,
+      "gzipBytes": 4651,
+      "jsonSHA256": "946f3296055dd8c283f9728d81294f5c67aec19ea69a01c715b0c36be8dd04e5",
+      "gzipSHA256": "10fcd2148d8111ab2ed05764ca8e2c50e1fb4645543d00765ed1bdba77f6c0ed",
+      "exactDtoRoundTrip": true,
+      "aliases": true
+    },
+    {
+      "id": "companion-marmalade",
+      "file": "fixtures/companion-marmalade.json.gz",
+      "origin": "released 2.1.0 runtime; seeded/helper-staged, not a human playthrough",
+      "tags": [
+        "all-unlocks",
+        "selected-companion",
+        "marmalade",
+        "deadline"
+      ],
+      "formatVersion": 1,
+      "depth": 1,
+      "area": "dungeon",
+      "bytes": 44276,
+      "gzipBytes": 4792,
+      "jsonSHA256": "47f03e763d17b094c21bee23146447cb7439b9473dc88660b40a9edd80ec8917",
+      "gzipSHA256": "73805603f86fe044e4bdca084c8a0eebcdde434f90b9bb1dd4e749b4b785521b",
+      "exactDtoRoundTrip": true,
+      "aliases": true
+    },
+    {
+      "id": "companion-pip",
+      "file": "fixtures/companion-pip.json.gz",
+      "origin": "released 2.1.0 runtime; seeded/helper-staged, not a human playthrough",
+      "tags": [
+        "all-unlocks",
+        "selected-companion",
+        "pip",
+        "deadline"
+      ],
+      "formatVersion": 1,
+      "depth": 1,
+      "area": "dungeon",
+      "bytes": 44264,
+      "gzipBytes": 4795,
+      "jsonSHA256": "f425989ae899b5fcc0092b89ba6cdf8a94a4a2c440fc2ea504dc92640a34c7fa",
+      "gzipSHA256": "8b90eed9c9a4f549af76864a243e683f46369526b53786ceb9cc2f486d1b307e",
+      "exactDtoRoundTrip": true,
+      "aliases": true
+    },
+    {
+      "id": "companion-mimic",
+      "file": "fixtures/companion-mimic.json.gz",
+      "origin": "released 2.1.0 runtime; seeded/helper-staged, not a human playthrough",
+      "tags": [
+        "all-unlocks",
+        "selected-companion",
+        "mimic",
+        "deadline"
+      ],
+      "formatVersion": 1,
+      "depth": 1,
+      "area": "dungeon",
+      "bytes": 44269,
+      "gzipBytes": 4794,
+      "jsonSHA256": "27a524a72d0b96071d7ab7471b0439590f5a3067f37c3d56bb859515cabeaf2b",
+      "gzipSHA256": "e82bc402251bf7b4f534acd8ca03ff8cf6347c05bef461e5ad32200d702c5c7b",
+      "exactDtoRoundTrip": true,
+      "aliases": true
+    },
+    {
+      "id": "companion-hydra",
+      "file": "fixtures/companion-hydra.json.gz",
+      "origin": "released 2.1.0 runtime; seeded/helper-staged, not a human playthrough",
+      "tags": [
+        "all-unlocks",
+        "selected-companion",
+        "hydra",
+        "deadline"
+      ],
+      "formatVersion": 1,
+      "depth": 1,
+      "area": "dungeon",
+      "bytes": 44269,
+      "gzipBytes": 4794,
+      "jsonSHA256": "41be69a9b9304f73f55fd0360f9f1d4251ee1ede396ac15ecaa3e532bf1ee986",
+      "gzipSHA256": "af5115b32d1d80224ce90594ad731ba78618a585f24352200c9dd4ec2c3b4ce2",
+      "exactDtoRoundTrip": true,
+      "aliases": true
+    },
+    {
+      "id": "companion-boar",
+      "file": "fixtures/companion-boar.json.gz",
+      "origin": "released 2.1.0 runtime; seeded/helper-staged, not a human playthrough",
+      "tags": [
+        "all-unlocks",
+        "selected-companion",
+        "boar",
+        "deadline"
+      ],
+      "formatVersion": 1,
+      "depth": 1,
+      "area": "dungeon",
+      "bytes": 44267,
+      "gzipBytes": 4795,
+      "jsonSHA256": "7557c644e1d43ee4866e21f66290f889894ac078a3e1f49ee79229b77ba815b2",
+      "gzipSHA256": "39c2fcd19d3222dd8aa5cc215c49e50272441ac448c8483901daaaffafd4754a",
+      "exactDtoRoundTrip": true,
+      "aliases": true
+    },
+    {
+      "id": "companion-medusa",
+      "file": "fixtures/companion-medusa.json.gz",
+      "origin": "released 2.1.0 runtime; seeded/helper-staged, not a human playthrough",
+      "tags": [
+        "all-unlocks",
+        "selected-companion",
+        "medusa",
+        "deadline"
+      ],
+      "formatVersion": 1,
+      "depth": 1,
+      "area": "dungeon",
+      "bytes": 44271,
+      "gzipBytes": 4795,
+      "jsonSHA256": "19b4ab0a90b0f494ca72ebdbce5a54ead2c1699a1a13982ed8719be10bd96614",
+      "gzipSHA256": "41ee2f3d87f8f8d048c982b107720ba7a582e6ab8119bcd741db66b7a63d7d06",
+      "exactDtoRoundTrip": true,
+      "aliases": true
+    },
+    {
+      "id": "companion-wizard",
+      "file": "fixtures/companion-wizard.json.gz",
+      "origin": "released 2.1.0 runtime; seeded/helper-staged, not a human playthrough",
+      "tags": [
+        "all-unlocks",
+        "selected-companion",
+        "wizard",
+        "deadline"
+      ],
+      "formatVersion": 1,
+      "depth": 1,
+      "area": "dungeon",
+      "bytes": 44271,
+      "gzipBytes": 4794,
+      "jsonSHA256": "7bcc21c0bd762b3fcaa0021aee5f9f394f66c5d7abfc5f26c82dfcc0f58c988b",
+      "gzipSHA256": "6957fcf3200744bda34cd0a1101ffd927c34772a6b0635a6c116dba744eb4525",
+      "exactDtoRoundTrip": true,
+      "aliases": true
+    },
+    {
+      "id": "companion-skeletonKing",
+      "file": "fixtures/companion-skeletonKing.json.gz",
+      "origin": "released 2.1.0 runtime; seeded/helper-staged, not a human playthrough",
+      "tags": [
+        "all-unlocks",
+        "selected-companion",
+        "skeletonKing",
+        "deadline"
+      ],
+      "formatVersion": 1,
+      "depth": 1,
+      "area": "dungeon",
+      "bytes": 44283,
+      "gzipBytes": 4794,
+      "jsonSHA256": "b7fb3cc388bed7e1dab63139f88de42113b488af33d981f7202ac43f9611cceb",
+      "gzipSHA256": "c89fc164d5d4a6b6eb7276688730625b2b7abf655e0e5e7d4c913efe7770f2c2",
+      "exactDtoRoundTrip": true,
+      "aliases": true
+    },
+    {
+      "id": "companion-dragon",
+      "file": "fixtures/companion-dragon.json.gz",
+      "origin": "released 2.1.0 runtime; seeded/helper-staged, not a human playthrough",
+      "tags": [
+        "all-unlocks",
+        "selected-companion",
+        "dragon",
+        "deadline"
+      ],
+      "formatVersion": 1,
+      "depth": 1,
+      "area": "dungeon",
+      "bytes": 44271,
+      "gzipBytes": 4793,
+      "jsonSHA256": "52ad9c1f8915a69a31ecad51ac039432bc9d9ce9ea8cf5bdff3bf191b596bf5a",
+      "gzipSHA256": "4e99b22c0731f292b7a65e66216a8866b806fa546e37e4fc182393ea6d479d63",
+      "exactDtoRoundTrip": true,
+      "aliases": true
+    },
+    {
+      "id": "companion-cook",
+      "file": "fixtures/companion-cook.json.gz",
+      "origin": "released 2.1.0 runtime; seeded/helper-staged, not a human playthrough",
+      "tags": [
+        "all-unlocks",
+        "selected-companion",
+        "cook",
+        "deadline"
+      ],
+      "formatVersion": 1,
+      "depth": 1,
+      "area": "dungeon",
+      "bytes": 44267,
+      "gzipBytes": 4794,
+      "jsonSHA256": "545d6348acdb0e349f15c401104abed474526c47597422e3c6305469a6399b24",
+      "gzipSHA256": "eab775f962c27ed9e0f9e1b6fa2894ec59a255b33f460e11bb211b61f0e10ca6",
+      "exactDtoRoundTrip": true,
+      "aliases": true
+    },
+    {
+      "id": "companion-bartender",
+      "file": "fixtures/companion-bartender.json.gz",
+      "origin": "released 2.1.0 runtime; seeded/helper-staged, not a human playthrough",
+      "tags": [
+        "all-unlocks",
+        "selected-companion",
+        "bartender",
+        "deadline"
+      ],
+      "formatVersion": 1,
+      "depth": 1,
+      "area": "dungeon",
+      "bytes": 44277,
+      "gzipBytes": 4796,
+      "jsonSHA256": "ba7d3bd1f5a3d2928f624de2e178381fb0cdcc7b719376bce41836f640584609",
+      "gzipSHA256": "09cac9332c1efb67dcb59cde5d6148aa113cefa0e2f7b31ee19f06fb49a05eb9",
+      "exactDtoRoundTrip": true,
+      "aliases": true
+    },
+    {
+      "id": "king-guard-history",
+      "file": "fixtures/king-guard-history.json.gz",
+      "origin": "released 2.1.0 runtime; seeded/helper-staged, not a human playthrough",
+      "tags": [
+        "guard-history",
+        "negative-corpses",
+        "summon-deadline"
+      ],
+      "formatVersion": 1,
+      "depth": 50,
+      "area": "dungeon",
+      "bytes": 119561,
+      "gzipBytes": 11145,
+      "jsonSHA256": "c3c7da28f4786c3b0cce1f20e394d932b3563c014b28bd5a17fa3937d9ec4c2e",
+      "gzipSHA256": "d09c9fe213dba10d93c9a08a465d63588cb59ec95b46469d124b841d0191a3f7",
+      "exactDtoRoundTrip": true,
+      "aliases": true
+    },
+    {
+      "id": "multi-floor-legacy-town",
+      "file": "fixtures/multi-floor-legacy-town.json.gz",
+      "origin": "released 2.1.0 runtime; seeded/helper-staged, not a human playthrough",
+      "tags": [
+        "15-generated-floors",
+        "mixed-boss-defeats",
+        "ordinary-negative-corpse",
+        "collected-loot-keys",
+        "rescued",
+        "shop-stock",
+        "portal",
+        "future-floors-absent"
+      ],
+      "formatVersion": 1,
+      "depth": 2,
+      "area": "town",
+      "bytes": 505401,
+      "gzipBytes": 56466,
+      "jsonSHA256": "33086e65af8c8788010d5d2ac8953e6a88399cc2c12e6860525e5e74ecf0f1f0",
+      "gzipSHA256": "d59bb407377ab2e6e935d3e30082b01452171160d6df65ba76a69f3fe9e915af",
+      "exactDtoRoundTrip": true,
+      "aliases": true
+    }
+  ]
+}

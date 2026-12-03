@@ -1,0 +1,104 @@
+{
+  "rows": [
+    {
+      "seed": 42,
+      "policy": "clear-and-loot",
+      "depth": 40,
+      "shots": 0,
+      "casts": 1,
+      "sword": 0,
+      "potions": 352,
+      "moves": 5898,
+      "pauses": 14,
+      "regen": 16,
+      "phase": "recover",
+      "rimIndex": 35,
+      "start": {
+        "hp": 280,
+        "mp": 0,
+        "potions": 432,
+        "activeTime": 0
+      },
+      "heroHp": 168,
+      "heroMp": 6,
+      "bossHp": 522,
+      "godMode": false,
+      "activeSeconds": 599.4499999999997,
+      "outcome": "controller-timeout",
+      "messages": [
+        "Medusa: “'Tis but a scratch.”",
+        "Medusa hits you for 116!",
+        "You drink a potion. +79 HP",
+        "Medusa hits you for 116!",
+        "You drink a potion. +93 HP"
+      ]
+    },
+    {
+      "seed": 713,
+      "policy": "clear-and-loot",
+      "depth": 40,
+      "shots": 0,
+      "casts": 4,
+      "sword": 0,
+      "potions": 245,
+      "moves": 5920,
+      "pauses": 33,
+      "regen": 47,
+      "phase": "recover",
+      "rimIndex": 7,
+      "start": {
+        "hp": 280,
+        "mp": 0,
+        "potions": 432,
+        "activeTime": 0
+      },
+      "heroHp": 257,
+      "heroMp": 7,
+      "bossHp": 121,
+      "godMode": false,
+      "activeSeconds": 598.7499999999997,
+      "outcome": "controller-timeout",
+      "messages": [
+        "Medusa resists that attack!",
+        "Medusa hits you for 117!",
+        "You drink a potion. +159 HP",
+        "You dodge the Medusa's strike!",
+        "Medusa resists that attack!"
+      ]
+    },
+    {
+      "seed": 20261202,
+      "policy": "clear-and-loot",
+      "depth": 40,
+      "shots": 0,
+      "casts": 5,
+      "sword": 0,
+      "potions": 43,
+      "moves": 2709,
+      "pauses": 24,
+      "regen": 54,
+      "phase": "escape",
+      "rimIndex": 21,
+      "start": {
+        "hp": 280,
+        "mp": 0,
+        "potions": 432,
+        "activeTime": 0
+      },
+      "heroHp": 280,
+      "heroMp": 4,
+      "bossHp": -2,
+      "godMode": false,
+      "activeSeconds": 271.74999999999625,
+      "outcome": "win",
+      "messages": [
+        "Medusa is now available at the companion board.",
+        "Medusa agrees to join you as a tiny, reluctant companion.",
+        "Medusa: “I was much taller before our little arrangement.”",
+        "Medusa slain! +1881 XP +1290 gold. Medusa is defeated! The stairs are unlocked!",
+        "You cast Frostbolt at Medusa."
+      ]
+    }
+  ],
+  "scope": "Zero-MP contact-frozen Medusa recovery trials. Deterministic AI-driven duels on generated arenas using checkpoint-earned XP/gear/supplies, real attacks/costs/ticks/potions; positions, route policy and prior rewards staged; no god mode, direct target damage or stat boosts within duels. Outcomes are controller-specific, not human completion rates."
+}

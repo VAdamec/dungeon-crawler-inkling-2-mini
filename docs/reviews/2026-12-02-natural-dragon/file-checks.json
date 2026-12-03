@@ -1,0 +1,183 @@
+{
+  "syntax": [
+    "js/art-runtime.js",
+    "js/sprites.js",
+    "js/game.js",
+    "tests/game.test.cjs",
+    "docs/reviews/2026-12-02-natural-dragon/check-browser-combat.cjs",
+    "docs/reviews/2026-12-02-natural-dragon/check-ending.cjs",
+    "docs/reviews/2026-12-02-natural-dragon/run-earned.cjs",
+    "docs/reviews/2026-12-02-natural-dragon/check-browser-ending.cjs",
+    "docs/reviews/2026-12-02-natural-dragon/controller.js",
+    "docs/reviews/2026-12-02-natural-dragon/controller-adaptive-initial.js"
+  ],
+  "pythonSyntax": true,
+  "unchangedRuntime": [
+    {
+      "file": "index.html",
+      "sha256": "5174248226ee68de12f87349bcbb0fa6cf63359b27a0897738ffdd1f7d963b1d",
+      "unchanged": true
+    },
+    {
+      "file": "style.css",
+      "sha256": "cbf783c746123000e580ddfe23b613120322e8cdd5607b8243cd84e3c8e552e6",
+      "unchanged": true
+    },
+    {
+      "file": "js/art-runtime.js",
+      "sha256": "7b22dc5901378ced18c29474301647275e083359b336c3ef384627aaa75e28ef",
+      "unchanged": true
+    },
+    {
+      "file": "js/sprites.js",
+      "sha256": "023f543e4bdd8a849d25b7e0a83f3f34b87479be3566c6e67f7254f8114eac86",
+      "unchanged": true
+    },
+    {
+      "file": "js/game.js",
+      "sha256": "aa5f31f2065631f7b79e8b107ae52ae79df7582a8035a7a8755465755d1f6821",
+      "unchanged": true
+    }
+  ],
+  "testsAppendOnly": true,
+  "newGroups": 3,
+  "focusedGroups": 3,
+  "fullSuite": {
+    "tests": 378,
+    "pass": 378,
+    "fail": 0,
+    "output": "game-tests.txt"
+  },
+  "stagingUnchanged": true,
+  "gitDiffCheck": true,
+  "localLinkCount": 268,
+  "brokenLinks": [],
+  "controllerForbiddenInterventionsAbsent": [
+    "loadLevel(",
+    "enterFloor(",
+    "damageMonster(",
+    "applyMedusaContact(",
+    "carrierId",
+    "Math.random("
+  ],
+  "sourceProvenanceHashesMatch": true,
+  "fixtures": [
+    {
+      "file": "20261202-adaptive-arrival-81.json.gz",
+      "bytes": 1167028,
+      "sha256": "23e670f247b48ac97920480ac8dc66a38f51cbd8aacdff2366ed9a494800f2e6"
+    },
+    {
+      "file": "20261202-arrival-81.json.gz",
+      "bytes": 1167028,
+      "sha256": "23e670f247b48ac97920480ac8dc66a38f51cbd8aacdff2366ed9a494800f2e6"
+    },
+    {
+      "file": "20261202-rapid-arrival-100.json.gz",
+      "bytes": 1476916,
+      "sha256": "22f7268f94d02c1bd02d0d727fec8c35f56313163ad46d268e24ba5eb6b9a60f"
+    },
+    {
+      "file": "20261202-rapid-arrival-81.json.gz",
+      "bytes": 1167028,
+      "sha256": "23e670f247b48ac97920480ac8dc66a38f51cbd8aacdff2366ed9a494800f2e6"
+    },
+    {
+      "file": "20261202-rapid-arrival-85.json.gz",
+      "bytes": 1231432,
+      "sha256": "c4f9943eaab74be98dd0ff877257b1b297bf18275e5dac54c544e4c65207f808"
+    },
+    {
+      "file": "20261202-rapid-arrival-90.json.gz",
+      "bytes": 1310326,
+      "sha256": "3ddd5a056132a770ceafce023423ac6d717ac3f4bf21a8c807b8e66a3af65520"
+    },
+    {
+      "file": "20261202-rapid-arrival-95.json.gz",
+      "bytes": 1389942,
+      "sha256": "ffc55df6bd6887fc2ab10a1fe84a8484b773af393650d73b63a3055e0e7ece70"
+    },
+    {
+      "file": "20261202-rapid-arrival-99.json.gz",
+      "bytes": 1456740,
+      "sha256": "e0ee1fed2029e49bedf51fcf0849d96a0999931d640e192d7e380e6b2e4c2e81"
+    },
+    {
+      "file": "20261202-rapid-before-depth100.json.gz",
+      "bytes": 1466732,
+      "sha256": "5691cf910e7887293c4d9c9488ddd767cf2a42b1d48aa676766b25c5ed4ce8c7"
+    },
+    {
+      "file": "20261202-rapid-before-rescue.json.gz",
+      "bytes": 1483725,
+      "sha256": "063ecbfa877f4d375e144f9fb345d63ebef478eaa4a2ea057e6fa3c21001164c"
+    },
+    {
+      "file": "20261202-rapid-dragon-defeated.json.gz",
+      "bytes": 1483701,
+      "sha256": "7194f55641bdef358372e7ef317c348893f924c3ee4201b70a06b318de5c366f"
+    },
+    {
+      "file": "20261202-rapid-dragon-first-sight.json.gz",
+      "bytes": 1481407,
+      "sha256": "db9caec4b21c9dc2421f0b7fac6caec98bd64de09e54d77bff052bd179be7fce"
+    },
+    {
+      "file": "42-key-first-arrival-81.json.gz",
+      "bytes": 896653,
+      "sha256": "f6545334c765a4222b58841ed26c7b4484357956e26ea0b8e70572026c11cf0e"
+    },
+    {
+      "file": "42-key-first-final.json.gz",
+      "bytes": 1010934,
+      "sha256": "326d07fcf6b7c3f52d4b1a3157622b1cab21ff9d5109712f1c0b4f72c7193761"
+    },
+    {
+      "file": "42-key-first-rapid-arrival-100.json.gz",
+      "bytes": 1158984,
+      "sha256": "04426f7fadc67b4e9b814520ea83ad481dc1ccdae11771d97c6434e728346852"
+    },
+    {
+      "file": "42-key-first-rapid-arrival-90.json.gz",
+      "bytes": 1022539,
+      "sha256": "cbb4f75eb117f4f2e32bdbd01f4d90e7054ded5a93d194ff4198d83a19cfc822"
+    },
+    {
+      "file": "42-key-first-rapid-arrival-95.json.gz",
+      "bytes": 1098223,
+      "sha256": "bac91ef788e58d23ad1de5a2079ff363eb1edfa1291c538582b6f448320d034c"
+    },
+    {
+      "file": "42-key-first-rapid-arrival-99.json.gz",
+      "bytes": 1140072,
+      "sha256": "ecd6757a7e5bd0e30f364cf4f5247b4c25b78aeaee3af087da299bd785c15803"
+    },
+    {
+      "file": "42-key-first-rapid-before-depth100.json.gz",
+      "bytes": 1145184,
+      "sha256": "e73f772d346f4665edfe2b48e63a617a3d4544a7abdd9028ad94c128dab9adb2"
+    },
+    {
+      "file": "42-key-first-rapid-before-rescue.json.gz",
+      "bytes": 1159914,
+      "sha256": "49e3b7b1cf3e7b9b492f749c4861c7234a1b8db642aa736dd5384cab0f81f159"
+    },
+    {
+      "file": "42-key-first-rapid-browser-after.json.gz",
+      "bytes": 1159570,
+      "sha256": "9fd6c2a309ad8cbd52ff1a395e04aba53b96ee1c0dc433cd9318c40168d1175b"
+    },
+    {
+      "file": "42-key-first-rapid-dragon-defeated.json.gz",
+      "bytes": 1159636,
+      "sha256": "17db8c19e5d9147f3f86b7e65fe37e5e7d27d7371a4fca1a7dd2aef55f991f04"
+    },
+    {
+      "file": "42-key-first-rapid-dragon-first-sight.json.gz",
+      "bytes": 1159509,
+      "sha256": "a15f83ea088f90b3e137de0442a66ded2e619ce722e514dd5c3ca8a2e7899ef1"
+    }
+  ],
+  "nativeGR09": "unverified",
+  "commitsOrPublishing": false
+}

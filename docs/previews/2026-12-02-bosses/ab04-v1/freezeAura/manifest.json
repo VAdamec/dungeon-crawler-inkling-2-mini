@@ -1,0 +1,210 @@
+{
+  "id": "freezeAura",
+  "kind": "effect",
+  "cols": 2,
+  "rows": 2,
+  "size": 128,
+  "w": 100,
+  "h": 64,
+  "anchor": [
+    64,
+    64
+  ],
+  "worldScale": 1,
+  "source": "revision-v2-source.png",
+  "scope": "preview-only candidate; awaiting visual review",
+  "density": 2,
+  "generator": "built-in image_gen",
+  "promptFile": "revision-v2-prompt.md",
+  "references": [],
+  "sourceFile": "revision-v2-source.png",
+  "sourceSHA256": "248e445af795d31a1b469d48e73f1070716fe9ca40acfee5603900c0d48a7fc4",
+  "sourceSize": [
+    1254,
+    1254
+  ],
+  "sheet": "freezeAura/sheet.png",
+  "sheetSHA256": "5037e05a00db91cf6f28ffc3586a2640942fc6d4f19e3992d9cfaf89f18d6142",
+  "cellSize": [
+    128,
+    128
+  ],
+  "sheetSize": [
+    256,
+    256
+  ],
+  "alphaCutoff": 64,
+  "sharedScale": 0.32786885245901637,
+  "union": {
+    "x": 12,
+    "y": 35,
+    "width": 102,
+    "height": 56
+  },
+  "frames": [
+    {
+      "direction": "none",
+      "pose": "effect-0",
+      "frame": 0,
+      "crop": [
+        0,
+        0,
+        128,
+        128
+      ],
+      "anchor": [
+        64,
+        64
+      ],
+      "bounds": {
+        "x": 30,
+        "y": 59,
+        "width": 68,
+        "height": 29
+      },
+      "file": "frames/none-effect-0.png",
+      "rgbaSHA256": "fdb77d3550159b9a9443a6a3a4b0632a7e25e7c7755085011e54f2161dcea725",
+      "sourceCell": [
+        0,
+        0,
+        627,
+        627
+      ],
+      "sourceBounds": {
+        "x": 210,
+        "y": 298,
+        "width": 207,
+        "height": 88
+      },
+      "sourceAnchor": [
+        313.5,
+        313.5
+      ]
+    },
+    {
+      "direction": "none",
+      "pose": "effect-1",
+      "frame": 1,
+      "crop": [
+        128,
+        0,
+        128,
+        128
+      ],
+      "anchor": [
+        64,
+        64
+      ],
+      "bounds": {
+        "x": 17,
+        "y": 49,
+        "width": 91,
+        "height": 42
+      },
+      "file": "frames/none-effect-1.png",
+      "rgbaSHA256": "5c1b20b846148c0dce8f446c71daaa3d1564ffa3e1dc6a80facbb417b1afcc1b",
+      "sourceCell": [
+        627,
+        0,
+        627,
+        627
+      ],
+      "sourceBounds": {
+        "x": 171,
+        "y": 269,
+        "width": 277,
+        "height": 128
+      },
+      "sourceAnchor": [
+        313.5,
+        313.5
+      ]
+    },
+    {
+      "direction": "none",
+      "pose": "effect-2",
+      "frame": 2,
+      "crop": [
+        0,
+        128,
+        128,
+        128
+      ],
+      "anchor": [
+        64,
+        64
+      ],
+      "bounds": {
+        "x": 14,
+        "y": 35,
+        "width": 100,
+        "height": 54
+      },
+      "file": "frames/none-effect-2.png",
+      "rgbaSHA256": "f0bc1da0ef0c08b600b4e06bf68c7ed4a1103f5b4f5b6d03f0bb8242d35e8115",
+      "sourceCell": [
+        0,
+        627,
+        627,
+        627
+      ],
+      "sourceBounds": {
+        "x": 160,
+        "y": 226,
+        "width": 305,
+        "height": 164
+      },
+      "sourceAnchor": [
+        313.5,
+        313.5
+      ]
+    },
+    {
+      "direction": "none",
+      "pose": "effect-3",
+      "frame": 3,
+      "crop": [
+        128,
+        128,
+        128,
+        128
+      ],
+      "anchor": [
+        64,
+        64
+      ],
+      "bounds": {
+        "x": 12,
+        "y": 41,
+        "width": 100,
+        "height": 46
+      },
+      "file": "frames/none-effect-3.png",
+      "rgbaSHA256": "ff514c472133bf5f13fe4e9da0e5ff257cd117b18d080a9d8193321a5ccfaf0c",
+      "sourceCell": [
+        627,
+        627,
+        627,
+        627
+      ],
+      "sourceBounds": {
+        "x": 156,
+        "y": 244,
+        "width": 305,
+        "height": 139
+      },
+      "sourceAnchor": [
+        313.5,
+        313.5
+      ]
+    }
+  ],
+  "sequences": {
+    "effect": [
+      0,
+      1,
+      2,
+      3
+    ]
+  }
+}

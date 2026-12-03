@@ -1,0 +1,11 @@
+✔ Earned revised25 files preserve twenty-four keys no early bosses and all four real victories (7366.990166ms)
+✔ Earned revised encounters remain playable through real keys and full ticking AI without resource grants (7188.915333ms)
+✔ Earned revised paid spell cooldown Scroll recovery and permanent defeats survive public reloading (9169.139916ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 23891.281125

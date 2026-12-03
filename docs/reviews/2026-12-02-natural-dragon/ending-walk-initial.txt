@@ -1,0 +1,26 @@
+ENDING_WALK_OBSERVATION {"p":{"x":36,"y":23,"hp":0,"maxHp":320,"mp":62,"maxMp":116,"str":84,"dex":34,"def":27,"lvl":25,"xp":415728,"xpNext":677768,"spells":{"fireball":true,"heal":true,"magicBarrier":true,"frostbolt":true,"greaterHeal":true}},"princess":{"x":82,"y":60,"rescued":false,"isPrincess":true},"known":null,"goal":"explore known frontier","gameOver":true,"pause":null,"mp":62,"messages":["You shoot Orc with your Bow.","You shoot Orc with your Bow.","You shoot Orc with your Bow.","You shoot Orc with your Bow.","You shoot Orc with your Bow.","You shoot Orc with your Bow.","You shoot Orc with your Bow.","You shoot Orc with your Bow.","You shoot Orc with your Bow.","Orc: “None shall pass!”","Orc hits you for 214!","You shoot Orc with your Bow."],"actions":0}
+node:internal/assert/utils:146
+  throw error;
+  ^
+
+AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+
+  assert.ok(before)
+
+    at Object.<anonymous> (/Users/vadamec/workspace/ai_tmp/opencode_testing/docs/reviews/2026-12-02-natural-dragon/check-ending.cjs:11:287)
+    at Module._compile (node:internal/modules/cjs/loader:1968:14)
+    at Object..js (node:internal/modules/cjs/loader:2108:10)
+    at Module.load (node:internal/modules/cjs/loader:1690:32)
+    at Module._load (node:internal/modules/cjs/loader:1480:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)
+    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:171:5)
+    at node:internal/main/run_main_module:33:47 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: null,
+  expected: true,
+  operator: '==',
+  diff: 'simple'
+}
+
+Node.js v26.12.1

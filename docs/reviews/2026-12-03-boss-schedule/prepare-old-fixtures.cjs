@@ -1,0 +1,10 @@
+// Development-only: capture the pre-fix working profile without editing its DTOs.
+const fs=require('node:fs'),path=require('node:path'),vm=require('node:vm'),zlib=require('node:zlib'),assert=require('node:assert/strict'),crypto=require('node:crypto');
+const root=path.resolve(__dirname,'../../..'),before='/tmp/dungeon-schedule-before',sha=b=>crypto.createHash('sha256').update(b).digest('hex');
+const hashes=JSON.parse(fs.readFileSync(path.join(__dirname,'before-hashes.json')));assert.equal(sha(fs.readFileSync(path.join(before,'js/game.js'))),hashes['js/game.js']);
+const prefix=fs.readFileSync(path.join(before,'tests/game.test.cjs'),'utf8').split("\ntest('floors preserve layout",1)[0],make=vm.runInThisContext('(function(require,__dirname){'+prefix+';return game;})')(require,path.join(before,'tests'));
+const context={createdAt:'2026-12-03T12:00:00.000Z',hidden:false,tradeOpen:false,companionOpen:false},rows=[];
+for(const [id,setup] of [['town',''],['cook-alive','enterFloor(3,false,true);clearBossIntro()'],['bartender-alive','enterFloor(7,false,true);clearBossIntro()'],['cook-defeated','enterFloor(3,false,true);clearBossIntro();damageMonster(state.boss,state.boss.hp,"scripted");clearBossDefeat()'],['bartender-portal','enterFloor(7,false,true);clearBossIntro();state.townScrolls=1;useTownScroll()']]){
+ const g=make(713,true,'town',false,null,null);g.run('render=()=>{};draw=()=>{};playSound=()=>{};'+setup);const dto=g.json('captureSaveData(state,'+JSON.stringify(context)+')');assert.equal(dto.run.campaignId,'milestones-20-v1');const bytes=Buffer.from(JSON.stringify(dto)),file='fixtures/'+id+'.json.gz';fs.writeFileSync(path.join(__dirname,file),zlib.gzipSync(bytes));rows.push({id,file,sha256:sha(bytes),campaignId:dto.run.campaignId,depth:dto.run.depth,area:dto.run.area});
+}
+fs.writeFileSync(path.join(__dirname,'fixture-manifest.json'),JSON.stringify({context,source:'pre-fix working runtime; generated compatibility fixtures, not earned play',rows},null,2)+'\n');console.log('OLD_SCHEDULE_FIXTURES_OK '+rows.length);

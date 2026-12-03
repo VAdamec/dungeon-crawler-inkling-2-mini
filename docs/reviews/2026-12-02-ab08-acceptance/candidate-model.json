@@ -1,0 +1,1957 @@
+{
+  "seed": 20261202,
+  "scope": "model-only VM default-rule injection; no public availability or art acceptance",
+  "rows": [
+    {
+      "depth": 1,
+      "name": null,
+      "main": false,
+      "arena": null,
+      "merchant": false,
+      "prisoner": false,
+      "key": true,
+      "princess": false,
+      "connected": true,
+      "clear": true
+    },
+    {
+      "depth": 2,
+      "name": null,
+      "main": false,
+      "arena": null,
+      "merchant": true,
+      "prisoner": true,
+      "key": true,
+      "princess": false,
+      "connected": true,
+      "clear": true
+    },
+    {
+      "depth": 3,
+      "name": "Cook",
+      "main": false,
+      "arena": [
+        18,
+        14,
+        false
+      ],
+      "merchant": false,
+      "prisoner": false,
+      "key": true,
+      "princess": false,
+      "connected": true,
+      "clear": true
+    },
+    {
+      "depth": 4,
+      "name": null,
+      "main": false,
+      "arena": null,
+      "merchant": true,
+      "prisoner": true,
+      "key": true,
+      "princess": false,
+      "connected": true,
+      "clear": true
+    },
+    {
+      "depth": 5,
+      "name": null,
+      "main": false,
+      "arena": null,
+      "merchant": false,
+      "prisoner": false,
+      "key": true,
+      "princess": false,
+      "connected": true,
+      "clear": true
+    },
+    {
+      "depth": 6,
+      "name": null,
+      "main": false,
+      "arena": null,
+      "merchant": true,
+      "prisoner": true,
+      "key": true,
+      "princess": false,
+      "connected": true,
+      "clear": true
+    },
+    {
+      "depth": 7,
+      "name": "Bartender",
+      "main": false,
+      "arena": [
+        18,
+        14,
+        false
+      ],
+      "merchant": false,
+      "prisoner": false,
+      "key": true,
+      "princess": false,
+      "connected": true,
+      "clear": true
+    },
+    {
+      "depth": 8,
+      "name": null,
+      "main": false,
+      "arena": null,
+      "merchant": true,
+      "prisoner": true,
+      "key": true,
+      "princess": false,
+      "connected": true,
+      "clear": true
+    },
+    {
+      "depth": 9,
+      "name": null,
+      "main": false,
+      "arena": null,
+      "merchant": false,
+      "prisoner": false,
+      "key": true,
+      "princess": false,
+      "connected": true,
+      "clear": true
+    },
+    {
+      "depth": 10,
+      "name": "Hydra",
+      "main": false,
+      "arena": [
+        18,
+        14,
+        false
+      ],
+      "merchant": false,
+      "prisoner": false,
+      "key": true,
+      "princess": false,
+      "connected": true,
+      "clear": true
+    },
+    {
+      "depth": 11,
+      "name": null,
+      "main": false,
+      "arena": null,
+      "merchant": false,
+      "prisoner": false,
+      "key": true,
+      "princess": false,
+      "connected": true,
+      "clear": true
+    },
+    {
+      "depth": 12,
+      "name": null,
+      "main": false,
+      "arena": null,
+      "merchant": true,
+      "prisoner": true,
+      "key": true,
+      "princess": false,
+      "connected": true,
+      "clear": true
+    },
+    {
+      "depth": 13,
+      "name": null,
+      "main": false,
+      "arena": null,
+      "merchant": false,
+      "prisoner": false,
+      "key": true,
+      "princess": false,
+      "connected": true,
+      "clear": true
+    },
+    {
+      "depth": 14,
+      "name": null,
+      "main": false,
+      "arena": null,
+      "merchant": true,
+      "prisoner": true,
+      "key": true,
+      "princess": false,
+      "connected": true,
+      "clear": true
+    },
+    {
+      "depth": 15,
+      "name": null,
+      "main": false,
+      "arena": null,
+      "merchant": false,
+      "prisoner": false,
+      "key": true,
+      "princess": false,
+      "connected": true,
+      "clear": true
+    },
+    {
+      "depth": 16,
+      "name": null,
+      "main": false,
+      "arena": null,
+      "merchant": true,
+      "prisoner": true,
+      "key": true,
+      "princess": false,
+      "connected": true,
+      "clear": true
+    },
+    {
+      "depth": 17,
+      "name": null,
+      "main": false,
+      "arena": null,
+      "merchant": false,
+      "prisoner": false,
+      "key": true,
+      "princess": false,
+      "connected": true,
+      "clear": true
+    },
+    {
+      "depth": 18,
+      "name": null,
+      "main": false,
+      "arena": null,
+      "merchant": true,
+      "prisoner": true,
+      "key": true,
+      "princess": false,
+      "connected": true,
+      "clear": true
+    },
+    {
+      "depth": 19,
+      "name": null,
+      "main": false,
+      "arena": null,
+      "merchant": false,
+      "prisoner": false,
+      "key": true,
+      "princess": false,
+      "connected": true,
+      "clear": true
+    },
+    {
+      "depth": 20,
+      "name": "Mimic",
+      "main": true,
+      "arena": [
+        18,
+        14,
+        false
+      ],
+      "merchant": false,
+      "prisoner": false,
+      "key": true,
+      "princess": false,
+      "connected": true,
+      "clear": true
+    },
+    {
+      "depth": 21,
+      "name": null,
+      "main": false,
+      "arena": null,
+      "merchant": false,
+      "prisoner": false,
+      "key": true,
+      "princess": false,
+      "connected": true,
+      "clear": true
+    },
+    {
+      "depth": 22,
+      "name": null,
+      "main": false,
+      "arena": null,
+      "merchant": true,
+      "prisoner": true,
+      "key": true,
+      "princess": false,
+      "connected": true,
+      "clear": true
+    },
+    {
+      "depth": 23,
+      "name": null,
+      "main": false,
+      "arena": null,
+      "merchant": false,
+      "prisoner": false,
+      "key": true,
+      "princess": false,
+      "connected": true,
+      "clear": true
+    },
+    {
+      "depth": 24,
+      "name": null,
+      "main": false,
+      "arena": null,
+      "merchant": true,
+      "prisoner": true,
+      "key": true,
+      "princess": false,
+      "connected": true,
+      "clear": true
+    },
+    {
+      "depth": 25,
+      "name": null,
+      "main": false,
+      "arena": null,
+      "merchant": false,
+      "prisoner": false,
+      "key": true,
+      "princess": false,
+      "connected": true,
+      "clear": true
+    },
+    {
+      "depth": 26,
+      "name": null,
+      "main": false,
+      "arena": null,
+      "merchant": true,
+      "prisoner": true,
+      "key": true,
+      "princess": false,
+      "connected": true,
+      "clear": true
+    },
+    {
+      "depth": 27,
+      "name": null,
+      "main": false,
+      "arena": null,
+      "merchant": false,
+      "prisoner": false,
+      "key": true,
+      "princess": false,
+      "connected": true,
+      "clear": true
+    },
+    {
+      "depth": 28,
+      "name": null,
+      "main": false,
+      "arena": null,
+      "merchant": true,
+      "prisoner": true,
+      "key": true,
+      "princess": false,
+      "connected": true,
+      "clear": true
+    },
+    {
+      "depth": 29,
+      "name": null,
+      "main": false,
+      "arena": null,
+      "merchant": false,
+      "prisoner": false,
+      "key": true,
+      "princess": false,
+      "connected": true,
+      "clear": true
+    },
+    {
+      "depth": 30,
+      "name": "Wild Boar",
+      "main": false,
+      "arena": [
+        18,
+        14,
+        false
+      ],
+      "merchant": false,
+      "prisoner": false,
+      "key": true,
+      "princess": false,
+      "connected": true,
+      "clear": true
+    },
+    {
+      "depth": 31,
+      "name": null,
+      "main": false,
+      "arena": null,
+      "merchant": false,
+      "prisoner": false,
+      "key": true,
+      "princess": false,
+      "connected": true,
+      "clear": true
+    },
+    {
+      "depth": 32,
+      "name": null,
+      "main": false,
+      "arena": null,
+      "merchant": true,
+      "prisoner": true,
+      "key": true,
+      "princess": false,
+      "connected": true,
+      "clear": true
+    },
+    {
+      "depth": 33,
+      "name": null,
+      "main": false,
+      "arena": null,
+      "merchant": false,
+      "prisoner": false,
+      "key": true,
+      "princess": false,
+      "connected": true,
+      "clear": true
+    },
+    {
+      "depth": 34,
+      "name": null,
+      "main": false,
+      "arena": null,
+      "merchant": true,
+      "prisoner": true,
+      "key": true,
+      "princess": false,
+      "connected": true,
+      "clear": true
+    },
+    {
+      "depth": 35,
+      "name": null,
+      "main": false,
+      "arena": null,
+      "merchant": false,
+      "prisoner": false,
+      "key": true,
+      "princess": false,
+      "connected": true,
+      "clear": true
+    },
+    {
+      "depth": 36,
+      "name": null,
+      "main": false,
+      "arena": null,
+      "merchant": true,
+      "prisoner": true,
+      "key": true,
+      "princess": false,
+      "connected": true,
+      "clear": true
+    },
+    {
+      "depth": 37,
+      "name": null,
+      "main": false,
+      "arena": null,
+      "merchant": false,
+      "prisoner": false,
+      "key": true,
+      "princess": false,
+      "connected": true,
+      "clear": true
+    },
+    {
+      "depth": 38,
+      "name": null,
+      "main": false,
+      "arena": null,
+      "merchant": true,
+      "prisoner": true,
+      "key": true,
+      "princess": false,
+      "connected": true,
+      "clear": true
+    },
+    {
+      "depth": 39,
+      "name": null,
+      "main": false,
+      "arena": null,
+      "merchant": false,
+      "prisoner": false,
+      "key": true,
+      "princess": false,
+      "connected": true,
+      "clear": true
+    },
+    {
+      "depth": 40,
+      "name": "Medusa",
+      "main": true,
+      "arena": [
+        18,
+        14,
+        false
+      ],
+      "merchant": false,
+      "prisoner": false,
+      "key": true,
+      "princess": false,
+      "connected": true,
+      "clear": true
+    },
+    {
+      "depth": 41,
+      "name": null,
+      "main": false,
+      "arena": null,
+      "merchant": false,
+      "prisoner": false,
+      "key": true,
+      "princess": false,
+      "connected": true,
+      "clear": true
+    },
+    {
+      "depth": 42,
+      "name": null,
+      "main": false,
+      "arena": null,
+      "merchant": true,
+      "prisoner": true,
+      "key": true,
+      "princess": false,
+      "connected": true,
+      "clear": true
+    },
+    {
+      "depth": 43,
+      "name": null,
+      "main": false,
+      "arena": null,
+      "merchant": false,
+      "prisoner": false,
+      "key": true,
+      "princess": false,
+      "connected": true,
+      "clear": true
+    },
+    {
+      "depth": 44,
+      "name": null,
+      "main": false,
+      "arena": null,
+      "merchant": true,
+      "prisoner": true,
+      "key": true,
+      "princess": false,
+      "connected": true,
+      "clear": true
+    },
+    {
+      "depth": 45,
+      "name": null,
+      "main": false,
+      "arena": null,
+      "merchant": false,
+      "prisoner": false,
+      "key": true,
+      "princess": false,
+      "connected": true,
+      "clear": true
+    },
+    {
+      "depth": 46,
+      "name": null,
+      "main": false,
+      "arena": null,
+      "merchant": true,
+      "prisoner": true,
+      "key": true,
+      "princess": false,
+      "connected": true,
+      "clear": true
+    },
+    {
+      "depth": 47,
+      "name": null,
+      "main": false,
+      "arena": null,
+      "merchant": false,
+      "prisoner": false,
+      "key": true,
+      "princess": false,
+      "connected": true,
+      "clear": true
+    },
+    {
+      "depth": 48,
+      "name": null,
+      "main": false,
+      "arena": null,
+      "merchant": true,
+      "prisoner": true,
+      "key": true,
+      "princess": false,
+      "connected": true,
+      "clear": true
+    },
+    {
+      "depth": 49,
+      "name": null,
+      "main": false,
+      "arena": null,
+      "merchant": false,
+      "prisoner": false,
+      "key": true,
+      "princess": false,
+      "connected": true,
+      "clear": true
+    },
+    {
+      "depth": 50,
+      "name": "Skeleton King",
+      "main": false,
+      "arena": [
+        24,
+        18,
+        true
+      ],
+      "merchant": false,
+      "prisoner": false,
+      "key": true,
+      "princess": false,
+      "connected": true,
+      "clear": true
+    },
+    {
+      "depth": 51,
+      "name": null,
+      "main": false,
+      "arena": null,
+      "merchant": false,
+      "prisoner": false,
+      "key": true,
+      "princess": false,
+      "connected": true,
+      "clear": true
+    },
+    {
+      "depth": 52,
+      "name": null,
+      "main": false,
+      "arena": null,
+      "merchant": true,
+      "prisoner": true,
+      "key": true,
+      "princess": false,
+      "connected": true,
+      "clear": true
+    },
+    {
+      "depth": 53,
+      "name": null,
+      "main": false,
+      "arena": null,
+      "merchant": false,
+      "prisoner": false,
+      "key": true,
+      "princess": false,
+      "connected": true,
+      "clear": true
+    },
+    {
+      "depth": 54,
+      "name": null,
+      "main": false,
+      "arena": null,
+      "merchant": true,
+      "prisoner": true,
+      "key": true,
+      "princess": false,
+      "connected": true,
+      "clear": true
+    },
+    {
+      "depth": 55,
+      "name": null,
+      "main": false,
+      "arena": null,
+      "merchant": false,
+      "prisoner": false,
+      "key": true,
+      "princess": false,
+      "connected": true,
+      "clear": true
+    },
+    {
+      "depth": 56,
+      "name": null,
+      "main": false,
+      "arena": null,
+      "merchant": true,
+      "prisoner": true,
+      "key": true,
+      "princess": false,
+      "connected": true,
+      "clear": true
+    },
+    {
+      "depth": 57,
+      "name": null,
+      "main": false,
+      "arena": null,
+      "merchant": false,
+      "prisoner": false,
+      "key": true,
+      "princess": false,
+      "connected": true,
+      "clear": true
+    },
+    {
+      "depth": 58,
+      "name": null,
+      "main": false,
+      "arena": null,
+      "merchant": true,
+      "prisoner": true,
+      "key": true,
+      "princess": false,
+      "connected": true,
+      "clear": true
+    },
+    {
+      "depth": 59,
+      "name": null,
+      "main": false,
+      "arena": null,
+      "merchant": false,
+      "prisoner": false,
+      "key": true,
+      "princess": false,
+      "connected": true,
+      "clear": true
+    },
+    {
+      "depth": 60,
+      "name": "Dark Wizard",
+      "main": true,
+      "arena": [
+        18,
+        14,
+        false
+      ],
+      "merchant": false,
+      "prisoner": false,
+      "key": true,
+      "princess": false,
+      "connected": true,
+      "clear": true
+    },
+    {
+      "depth": 61,
+      "name": null,
+      "main": false,
+      "arena": null,
+      "merchant": false,
+      "prisoner": false,
+      "key": true,
+      "princess": false,
+      "connected": true,
+      "clear": true
+    },
+    {
+      "depth": 62,
+      "name": null,
+      "main": false,
+      "arena": null,
+      "merchant": true,
+      "prisoner": true,
+      "key": true,
+      "princess": false,
+      "connected": true,
+      "clear": true
+    },
+    {
+      "depth": 63,
+      "name": null,
+      "main": false,
+      "arena": null,
+      "merchant": false,
+      "prisoner": false,
+      "key": true,
+      "princess": false,
+      "connected": true,
+      "clear": true
+    },
+    {
+      "depth": 64,
+      "name": null,
+      "main": false,
+      "arena": null,
+      "merchant": true,
+      "prisoner": true,
+      "key": true,
+      "princess": false,
+      "connected": true,
+      "clear": true
+    },
+    {
+      "depth": 65,
+      "name": null,
+      "main": false,
+      "arena": null,
+      "merchant": false,
+      "prisoner": false,
+      "key": true,
+      "princess": false,
+      "connected": true,
+      "clear": true
+    },
+    {
+      "depth": 66,
+      "name": null,
+      "main": false,
+      "arena": null,
+      "merchant": true,
+      "prisoner": true,
+      "key": true,
+      "princess": false,
+      "connected": true,
+      "clear": true
+    },
+    {
+      "depth": 67,
+      "name": null,
+      "main": false,
+      "arena": null,
+      "merchant": false,
+      "prisoner": false,
+      "key": true,
+      "princess": false,
+      "connected": true,
+      "clear": true
+    },
+    {
+      "depth": 68,
+      "name": null,
+      "main": false,
+      "arena": null,
+      "merchant": true,
+      "prisoner": true,
+      "key": true,
+      "princess": false,
+      "connected": true,
+      "clear": true
+    },
+    {
+      "depth": 69,
+      "name": null,
+      "main": false,
+      "arena": null,
+      "merchant": false,
+      "prisoner": false,
+      "key": true,
+      "princess": false,
+      "connected": true,
+      "clear": true
+    },
+    {
+      "depth": 70,
+      "name": null,
+      "main": false,
+      "arena": null,
+      "merchant": true,
+      "prisoner": true,
+      "key": true,
+      "princess": false,
+      "connected": true,
+      "clear": true
+    },
+    {
+      "depth": 71,
+      "name": null,
+      "main": false,
+      "arena": null,
+      "merchant": false,
+      "prisoner": false,
+      "key": true,
+      "princess": false,
+      "connected": true,
+      "clear": true
+    },
+    {
+      "depth": 72,
+      "name": null,
+      "main": false,
+      "arena": null,
+      "merchant": true,
+      "prisoner": true,
+      "key": true,
+      "princess": false,
+      "connected": true,
+      "clear": true
+    },
+    {
+      "depth": 73,
+      "name": null,
+      "main": false,
+      "arena": null,
+      "merchant": false,
+      "prisoner": false,
+      "key": true,
+      "princess": false,
+      "connected": true,
+      "clear": true
+    },
+    {
+      "depth": 74,
+      "name": null,
+      "main": false,
+      "arena": null,
+      "merchant": true,
+      "prisoner": true,
+      "key": true,
+      "princess": false,
+      "connected": true,
+      "clear": true
+    },
+    {
+      "depth": 75,
+      "name": null,
+      "main": false,
+      "arena": null,
+      "merchant": false,
+      "prisoner": false,
+      "key": true,
+      "princess": false,
+      "connected": true,
+      "clear": true
+    },
+    {
+      "depth": 76,
+      "name": null,
+      "main": false,
+      "arena": null,
+      "merchant": true,
+      "prisoner": true,
+      "key": true,
+      "princess": false,
+      "connected": true,
+      "clear": true
+    },
+    {
+      "depth": 77,
+      "name": null,
+      "main": false,
+      "arena": null,
+      "merchant": false,
+      "prisoner": false,
+      "key": true,
+      "princess": false,
+      "connected": true,
+      "clear": true
+    },
+    {
+      "depth": 78,
+      "name": null,
+      "main": false,
+      "arena": null,
+      "merchant": true,
+      "prisoner": true,
+      "key": true,
+      "princess": false,
+      "connected": true,
+      "clear": true
+    },
+    {
+      "depth": 79,
+      "name": null,
+      "main": false,
+      "arena": null,
+      "merchant": false,
+      "prisoner": false,
+      "key": true,
+      "princess": false,
+      "connected": true,
+      "clear": true
+    },
+    {
+      "depth": 80,
+      "name": "Golem",
+      "main": true,
+      "arena": [
+        22,
+        18,
+        false
+      ],
+      "merchant": false,
+      "prisoner": false,
+      "key": true,
+      "princess": false,
+      "connected": true,
+      "clear": true
+    },
+    {
+      "depth": 81,
+      "name": null,
+      "main": false,
+      "arena": null,
+      "merchant": false,
+      "prisoner": false,
+      "key": true,
+      "princess": false,
+      "connected": true,
+      "clear": true
+    },
+    {
+      "depth": 82,
+      "name": null,
+      "main": false,
+      "arena": null,
+      "merchant": true,
+      "prisoner": true,
+      "key": true,
+      "princess": false,
+      "connected": true,
+      "clear": true
+    },
+    {
+      "depth": 83,
+      "name": null,
+      "main": false,
+      "arena": null,
+      "merchant": false,
+      "prisoner": false,
+      "key": true,
+      "princess": false,
+      "connected": true,
+      "clear": true
+    },
+    {
+      "depth": 84,
+      "name": null,
+      "main": false,
+      "arena": null,
+      "merchant": true,
+      "prisoner": true,
+      "key": true,
+      "princess": false,
+      "connected": true,
+      "clear": true
+    },
+    {
+      "depth": 85,
+      "name": null,
+      "main": false,
+      "arena": null,
+      "merchant": false,
+      "prisoner": false,
+      "key": true,
+      "princess": false,
+      "connected": true,
+      "clear": true
+    },
+    {
+      "depth": 86,
+      "name": null,
+      "main": false,
+      "arena": null,
+      "merchant": true,
+      "prisoner": true,
+      "key": true,
+      "princess": false,
+      "connected": true,
+      "clear": true
+    },
+    {
+      "depth": 87,
+      "name": null,
+      "main": false,
+      "arena": null,
+      "merchant": false,
+      "prisoner": false,
+      "key": true,
+      "princess": false,
+      "connected": true,
+      "clear": true
+    },
+    {
+      "depth": 88,
+      "name": null,
+      "main": false,
+      "arena": null,
+      "merchant": true,
+      "prisoner": true,
+      "key": true,
+      "princess": false,
+      "connected": true,
+      "clear": true
+    },
+    {
+      "depth": 89,
+      "name": null,
+      "main": false,
+      "arena": null,
+      "merchant": false,
+      "prisoner": false,
+      "key": true,
+      "princess": false,
+      "connected": true,
+      "clear": true
+    },
+    {
+      "depth": 90,
+      "name": null,
+      "main": false,
+      "arena": null,
+      "merchant": true,
+      "prisoner": true,
+      "key": true,
+      "princess": false,
+      "connected": true,
+      "clear": true
+    },
+    {
+      "depth": 91,
+      "name": null,
+      "main": false,
+      "arena": null,
+      "merchant": false,
+      "prisoner": false,
+      "key": true,
+      "princess": false,
+      "connected": true,
+      "clear": true
+    },
+    {
+      "depth": 92,
+      "name": null,
+      "main": false,
+      "arena": null,
+      "merchant": true,
+      "prisoner": true,
+      "key": true,
+      "princess": false,
+      "connected": true,
+      "clear": true
+    },
+    {
+      "depth": 93,
+      "name": null,
+      "main": false,
+      "arena": null,
+      "merchant": false,
+      "prisoner": false,
+      "key": true,
+      "princess": false,
+      "connected": true,
+      "clear": true
+    },
+    {
+      "depth": 94,
+      "name": null,
+      "main": false,
+      "arena": null,
+      "merchant": true,
+      "prisoner": true,
+      "key": true,
+      "princess": false,
+      "connected": true,
+      "clear": true
+    },
+    {
+      "depth": 95,
+      "name": null,
+      "main": false,
+      "arena": null,
+      "merchant": false,
+      "prisoner": false,
+      "key": true,
+      "princess": false,
+      "connected": true,
+      "clear": true
+    },
+    {
+      "depth": 96,
+      "name": null,
+      "main": false,
+      "arena": null,
+      "merchant": true,
+      "prisoner": true,
+      "key": true,
+      "princess": false,
+      "connected": true,
+      "clear": true
+    },
+    {
+      "depth": 97,
+      "name": null,
+      "main": false,
+      "arena": null,
+      "merchant": false,
+      "prisoner": false,
+      "key": true,
+      "princess": false,
+      "connected": true,
+      "clear": true
+    },
+    {
+      "depth": 98,
+      "name": null,
+      "main": false,
+      "arena": null,
+      "merchant": true,
+      "prisoner": true,
+      "key": true,
+      "princess": false,
+      "connected": true,
+      "clear": true
+    },
+    {
+      "depth": 99,
+      "name": null,
+      "main": false,
+      "arena": null,
+      "merchant": false,
+      "prisoner": false,
+      "key": true,
+      "princess": false,
+      "connected": true,
+      "clear": true
+    },
+    {
+      "depth": 100,
+      "name": "Dragon",
+      "main": true,
+      "arena": [
+        22,
+        18,
+        false
+      ],
+      "merchant": false,
+      "prisoner": false,
+      "key": false,
+      "princess": true,
+      "connected": true,
+      "clear": true
+    }
+  ],
+  "negatives": [
+    "golem-wrong-stats",
+    "golem-sprite-alias",
+    "golem-wrong-minDepth",
+    "inactive-legacy20-in-milestone-run"
+  ],
+  "optionalKingGuardCollapse": true,
+  "guardRewardsNotDuplicated": true,
+  "vectors": [
+    {
+      "depth": 1,
+      "encounter": null,
+      "biome": "crypt"
+    },
+    {
+      "depth": 2,
+      "encounter": null,
+      "biome": "cavern"
+    },
+    {
+      "depth": 3,
+      "encounter": {
+        "boss": null,
+        "themed": {
+          "name": "Cook",
+          "sprite": "orc",
+          "kind": "kitchen",
+          "prop": "cookingPot"
+        },
+        "throne": false,
+        "final": false,
+        "mainGate": false,
+        "width": 18,
+        "height": 14
+      },
+      "biome": "kitchen"
+    },
+    {
+      "depth": 4,
+      "encounter": null,
+      "biome": "tavern"
+    },
+    {
+      "depth": 5,
+      "encounter": null,
+      "biome": "crypt"
+    },
+    {
+      "depth": 6,
+      "encounter": null,
+      "biome": "cavern"
+    },
+    {
+      "depth": 7,
+      "encounter": {
+        "boss": null,
+        "themed": {
+          "name": "Bartender",
+          "sprite": "skeleton",
+          "kind": "pub",
+          "prop": "barCounter"
+        },
+        "throne": false,
+        "final": false,
+        "mainGate": false,
+        "width": 18,
+        "height": 14
+      },
+      "biome": "tavern"
+    },
+    {
+      "depth": 8,
+      "encounter": null,
+      "biome": "tavern"
+    },
+    {
+      "depth": 9,
+      "encounter": null,
+      "biome": "crypt"
+    },
+    {
+      "depth": 10,
+      "encounter": {
+        "boss": {
+          "name": "Hydra",
+          "sprite": "hydra",
+          "minDepth": 10,
+          "hp": 229,
+          "atk": 49,
+          "def": 5,
+          "xp": 488,
+          "gold": 325,
+          "magic": false,
+          "ranged": false,
+          "throne": false,
+          "summons": false,
+          "dragon": false
+        },
+        "throne": false,
+        "final": false,
+        "mainGate": false,
+        "width": 18,
+        "height": 14
+      },
+      "biome": "cavern"
+    },
+    {
+      "depth": 11,
+      "encounter": null,
+      "biome": "kitchen"
+    },
+    {
+      "depth": 12,
+      "encounter": null,
+      "biome": "tavern"
+    },
+    {
+      "depth": 13,
+      "encounter": null,
+      "biome": "crypt"
+    },
+    {
+      "depth": 14,
+      "encounter": null,
+      "biome": "cavern"
+    },
+    {
+      "depth": 15,
+      "encounter": null,
+      "biome": "kitchen"
+    },
+    {
+      "depth": 16,
+      "encounter": null,
+      "biome": "tavern"
+    },
+    {
+      "depth": 17,
+      "encounter": null,
+      "biome": "crypt"
+    },
+    {
+      "depth": 18,
+      "encounter": null,
+      "biome": "cavern"
+    },
+    {
+      "depth": 19,
+      "encounter": null,
+      "biome": "kitchen"
+    },
+    {
+      "depth": 20,
+      "encounter": {
+        "boss": {
+          "name": "Mimic",
+          "sprite": "mimic",
+          "minDepth": 20,
+          "hp": 262,
+          "atk": 73,
+          "def": 6,
+          "xp": 690,
+          "gold": 460,
+          "magic": false,
+          "ranged": false,
+          "throne": false,
+          "summons": false,
+          "dragon": false
+        },
+        "throne": false,
+        "final": false,
+        "mainGate": true,
+        "width": 18,
+        "height": 14
+      },
+      "biome": "tavern"
+    },
+    {
+      "depth": 21,
+      "encounter": null,
+      "biome": "crypt"
+    },
+    {
+      "depth": 22,
+      "encounter": null,
+      "biome": "cavern"
+    },
+    {
+      "depth": 23,
+      "encounter": null,
+      "biome": "kitchen"
+    },
+    {
+      "depth": 24,
+      "encounter": null,
+      "biome": "tavern"
+    },
+    {
+      "depth": 25,
+      "encounter": null,
+      "biome": "crypt"
+    },
+    {
+      "depth": 26,
+      "encounter": null,
+      "biome": "cavern"
+    },
+    {
+      "depth": 27,
+      "encounter": null,
+      "biome": "kitchen"
+    },
+    {
+      "depth": 28,
+      "encounter": null,
+      "biome": "tavern"
+    },
+    {
+      "depth": 29,
+      "encounter": null,
+      "biome": "crypt"
+    },
+    {
+      "depth": 30,
+      "encounter": {
+        "boss": {
+          "name": "Wild Boar",
+          "sprite": "boar",
+          "minDepth": 30,
+          "hp": 582,
+          "atk": 124,
+          "def": 10,
+          "xp": 1403,
+          "gold": 949,
+          "magic": false,
+          "ranged": false,
+          "throne": false,
+          "summons": false,
+          "dragon": false
+        },
+        "throne": false,
+        "final": false,
+        "mainGate": false,
+        "width": 18,
+        "height": 14
+      },
+      "biome": "cavern"
+    },
+    {
+      "depth": 31,
+      "encounter": null,
+      "biome": "kitchen"
+    },
+    {
+      "depth": 32,
+      "encounter": null,
+      "biome": "tavern"
+    },
+    {
+      "depth": 33,
+      "encounter": null,
+      "biome": "crypt"
+    },
+    {
+      "depth": 34,
+      "encounter": null,
+      "biome": "cavern"
+    },
+    {
+      "depth": 35,
+      "encounter": null,
+      "biome": "kitchen"
+    },
+    {
+      "depth": 36,
+      "encounter": null,
+      "biome": "tavern"
+    },
+    {
+      "depth": 37,
+      "encounter": null,
+      "biome": "crypt"
+    },
+    {
+      "depth": 38,
+      "encounter": null,
+      "biome": "cavern"
+    },
+    {
+      "depth": 39,
+      "encounter": null,
+      "biome": "kitchen"
+    },
+    {
+      "depth": 40,
+      "encounter": {
+        "boss": {
+          "name": "Medusa",
+          "sprite": "medusa",
+          "minDepth": 40,
+          "hp": 653,
+          "atk": 152,
+          "def": 11,
+          "xp": 1881,
+          "gold": 1290,
+          "magic": true,
+          "magicType": "attack",
+          "magicRange": 4,
+          "ranged": false,
+          "throne": false,
+          "summons": false,
+          "dragon": false
+        },
+        "throne": false,
+        "final": false,
+        "mainGate": true,
+        "width": 18,
+        "height": 14
+      },
+      "biome": "tavern"
+    },
+    {
+      "depth": 41,
+      "encounter": null,
+      "biome": "crypt"
+    },
+    {
+      "depth": 42,
+      "encounter": null,
+      "biome": "cavern"
+    },
+    {
+      "depth": 43,
+      "encounter": null,
+      "biome": "kitchen"
+    },
+    {
+      "depth": 44,
+      "encounter": null,
+      "biome": "tavern"
+    },
+    {
+      "depth": 45,
+      "encounter": null,
+      "biome": "crypt"
+    },
+    {
+      "depth": 46,
+      "encounter": null,
+      "biome": "cavern"
+    },
+    {
+      "depth": 47,
+      "encounter": null,
+      "biome": "kitchen"
+    },
+    {
+      "depth": 48,
+      "encounter": null,
+      "biome": "tavern"
+    },
+    {
+      "depth": 49,
+      "encounter": null,
+      "biome": "crypt"
+    },
+    {
+      "depth": 50,
+      "encounter": {
+        "boss": {
+          "name": "Skeleton King",
+          "sprite": "skeletonKing",
+          "minDepth": 50,
+          "hp": 1032,
+          "atk": 212,
+          "def": 15,
+          "xp": 3339,
+          "gold": 2385,
+          "magic": false,
+          "ranged": true,
+          "range": 6,
+          "projectile": "bone",
+          "throne": true,
+          "summons": true,
+          "dragon": false
+        },
+        "throne": true,
+        "final": false,
+        "mainGate": false,
+        "width": 24,
+        "height": 18
+      },
+      "biome": "cavern"
+    },
+    {
+      "depth": 51,
+      "encounter": null,
+      "biome": "kitchen"
+    },
+    {
+      "depth": 52,
+      "encounter": null,
+      "biome": "tavern"
+    },
+    {
+      "depth": 53,
+      "encounter": null,
+      "biome": "crypt"
+    },
+    {
+      "depth": 54,
+      "encounter": null,
+      "biome": "cavern"
+    },
+    {
+      "depth": 55,
+      "encounter": null,
+      "biome": "kitchen"
+    },
+    {
+      "depth": 56,
+      "encounter": null,
+      "biome": "tavern"
+    },
+    {
+      "depth": 57,
+      "encounter": null,
+      "biome": "crypt"
+    },
+    {
+      "depth": 58,
+      "encounter": null,
+      "biome": "cavern"
+    },
+    {
+      "depth": 59,
+      "encounter": null,
+      "biome": "kitchen"
+    },
+    {
+      "depth": 60,
+      "encounter": {
+        "boss": {
+          "name": "Dark Wizard",
+          "sprite": "darkWizard",
+          "minDepth": 60,
+          "hp": 970,
+          "atk": 240,
+          "def": 15,
+          "xp": 2914,
+          "gold": 2048,
+          "magic": true,
+          "magicType": "attack",
+          "magicRange": 5,
+          "ranged": false,
+          "throne": false,
+          "summons": false,
+          "dragon": false
+        },
+        "throne": false,
+        "final": false,
+        "mainGate": true,
+        "width": 18,
+        "height": 14
+      },
+      "biome": "tavern"
+    },
+    {
+      "depth": 61,
+      "encounter": null,
+      "biome": "crypt"
+    },
+    {
+      "depth": 62,
+      "encounter": null,
+      "biome": "cavern"
+    },
+    {
+      "depth": 63,
+      "encounter": null,
+      "biome": "kitchen"
+    },
+    {
+      "depth": 64,
+      "encounter": null,
+      "biome": "tavern"
+    },
+    {
+      "depth": 65,
+      "encounter": null,
+      "biome": "crypt"
+    },
+    {
+      "depth": 66,
+      "encounter": null,
+      "biome": "cavern"
+    },
+    {
+      "depth": 67,
+      "encounter": null,
+      "biome": "kitchen"
+    },
+    {
+      "depth": 68,
+      "encounter": null,
+      "biome": "tavern"
+    },
+    {
+      "depth": 69,
+      "encounter": null,
+      "biome": "crypt"
+    },
+    {
+      "depth": 70,
+      "encounter": null,
+      "biome": "cavern"
+    },
+    {
+      "depth": 71,
+      "encounter": null,
+      "biome": "kitchen"
+    },
+    {
+      "depth": 72,
+      "encounter": null,
+      "biome": "tavern"
+    },
+    {
+      "depth": 73,
+      "encounter": null,
+      "biome": "crypt"
+    },
+    {
+      "depth": 74,
+      "encounter": null,
+      "biome": "cavern"
+    },
+    {
+      "depth": 75,
+      "encounter": null,
+      "biome": "kitchen"
+    },
+    {
+      "depth": 76,
+      "encounter": null,
+      "biome": "tavern"
+    },
+    {
+      "depth": 77,
+      "encounter": null,
+      "biome": "crypt"
+    },
+    {
+      "depth": 78,
+      "encounter": null,
+      "biome": "cavern"
+    },
+    {
+      "depth": 79,
+      "encounter": null,
+      "biome": "kitchen"
+    },
+    {
+      "depth": 80,
+      "encounter": {
+        "boss": {
+          "name": "Golem",
+          "sprite": "golem",
+          "minDepth": 80,
+          "hp": 1886,
+          "atk": 341,
+          "def": 24,
+          "xp": 4773,
+          "gold": 3631,
+          "magic": false,
+          "ranged": false,
+          "throne": false,
+          "summons": false,
+          "dragon": false
+        },
+        "throne": false,
+        "final": false,
+        "mainGate": true,
+        "width": 22,
+        "height": 18
+      },
+      "biome": "tavern"
+    },
+    {
+      "depth": 81,
+      "encounter": null,
+      "biome": "crypt"
+    },
+    {
+      "depth": 82,
+      "encounter": null,
+      "biome": "cavern"
+    },
+    {
+      "depth": 83,
+      "encounter": null,
+      "biome": "kitchen"
+    },
+    {
+      "depth": 84,
+      "encounter": null,
+      "biome": "tavern"
+    },
+    {
+      "depth": 85,
+      "encounter": null,
+      "biome": "crypt"
+    },
+    {
+      "depth": 86,
+      "encounter": null,
+      "biome": "cavern"
+    },
+    {
+      "depth": 87,
+      "encounter": null,
+      "biome": "kitchen"
+    },
+    {
+      "depth": 88,
+      "encounter": null,
+      "biome": "tavern"
+    },
+    {
+      "depth": 89,
+      "encounter": null,
+      "biome": "crypt"
+    },
+    {
+      "depth": 90,
+      "encounter": null,
+      "biome": "cavern"
+    },
+    {
+      "depth": 91,
+      "encounter": null,
+      "biome": "kitchen"
+    },
+    {
+      "depth": 92,
+      "encounter": null,
+      "biome": "tavern"
+    },
+    {
+      "depth": 93,
+      "encounter": null,
+      "biome": "crypt"
+    },
+    {
+      "depth": 94,
+      "encounter": null,
+      "biome": "cavern"
+    },
+    {
+      "depth": 95,
+      "encounter": null,
+      "biome": "kitchen"
+    },
+    {
+      "depth": 96,
+      "encounter": null,
+      "biome": "tavern"
+    },
+    {
+      "depth": 97,
+      "encounter": null,
+      "biome": "crypt"
+    },
+    {
+      "depth": 98,
+      "encounter": null,
+      "biome": "cavern"
+    },
+    {
+      "depth": 99,
+      "encounter": null,
+      "biome": "kitchen"
+    },
+    {
+      "depth": 100,
+      "encounter": {
+        "boss": {
+          "name": "Dragon",
+          "sprite": "dragon",
+          "minDepth": 100,
+          "hp": 2061,
+          "atk": 438,
+          "def": 24,
+          "xp": 6438,
+          "gold": 5150,
+          "magic": false,
+          "ranged": false,
+          "throne": false,
+          "summons": false,
+          "dragon": true
+        },
+        "throne": false,
+        "final": true,
+        "mainGate": true,
+        "width": 22,
+        "height": 18
+      },
+      "biome": "throne"
+    }
+  ],
+  "nativeGR09": "unverified"
+}

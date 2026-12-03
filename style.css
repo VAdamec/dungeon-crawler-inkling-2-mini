@@ -117,6 +117,7 @@ canvas:focus-visible { outline: 1px solid #a18c5b; outline-offset: 2px; }
 #minimap { width: 100%; height: auto; aspect-ratio: 3 / 2; border: 1px solid #39414d; border-radius: 3px; box-shadow: none; background: #070b10; }
 .minimap-legend { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px; margin-top: 8px; font-size: 9px; }
 .map-you { color: #86f2c3; } .map-up { color: #8ecaff; } .map-down { color: #f4cf78; } .map-view { color: #9aaac1; }
+.map-gate { color: #b799ff; }
 @media (max-width: 700px) { #rightSidebar { display: block; } #minimapPanel { max-width: 210px; margin-bottom: 10px; } }
 
 .stat.cheat { color: #ffcc66; font-weight: bold; letter-spacing: 1px; }

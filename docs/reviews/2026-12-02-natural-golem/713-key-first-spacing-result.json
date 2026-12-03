@@ -1,0 +1,4466 @@
+{
+  "seed": 713,
+  "tactic": "spacing",
+  "receiverSeed": 1513,
+  "tag": "713-key-first-spacing",
+  "policy": "key-first",
+  "source": {
+    "file": "docs/reviews/2026-12-02-natural-golem/713-key-first-arrival-70.json.gz",
+    "sha256": "24058d2636e848515dcc3de81f9da165e5c7e9fb2c2fa79fbc1b3ad1745ddbf9",
+    "startDepth": 70,
+    "startBossDefeated": false
+  },
+  "outcome": "death",
+  "actions": 11816,
+  "final": {
+    "depth": 73,
+    "area": "dungeon",
+    "hp": 0,
+    "maxHp": 300,
+    "mp": 78,
+    "maxMp": 108,
+    "level": 23,
+    "xp": 219391,
+    "atk": 92,
+    "def": 37,
+    "gold": 166514,
+    "potions": 0,
+    "scrolls": 0,
+    "kills": 2124,
+    "turn": 67207,
+    "activeTime": 13752.629999986557,
+    "position": [
+      58,
+      5
+    ],
+    "equipment": {
+      "weapon": {
+        "x": 20,
+        "y": 23,
+        "name": "Bow",
+        "sprite": "bow",
+        "gold": 50,
+        "kind": "weapon",
+        "atk": 8,
+        "str": 1,
+        "range": 3,
+        "id": 2
+      },
+      "armor": {
+        "x": 82,
+        "y": 28,
+        "name": "Armor",
+        "sprite": "armor",
+        "gold": 45,
+        "kind": "armor",
+        "def": 4,
+        "str": 1,
+        "id": 1
+      },
+      "ring": {
+        "x": 42,
+        "y": 13,
+        "name": "Ring",
+        "sprite": "ring",
+        "gold": 80,
+        "kind": "ring",
+        "maxHp": 20,
+        "atk": 3,
+        "def": 2,
+        "str": 1,
+        "dex": 2,
+        "id": 0
+      }
+    },
+    "spells": {
+      "fireball": true,
+      "heal": true,
+      "magicBarrier": true,
+      "greaterHeal": true,
+      "frostbolt": true
+    },
+    "retreatRemaining": 50.7600000000275,
+    "boss": null,
+    "bossDefeated": false,
+    "messages": [
+      "You dodge Mage's spell!",
+      "You dodge Mage's spell!",
+      "Mage casts a spell and hits you for 82!",
+      "Mage casts a spell and hits you for 82!",
+      "Mage casts a spell and hits you for 82!"
+    ],
+    "goal": "combat approach",
+    "stopped": null
+  },
+  "checkpoints": [
+    {
+      "label": "arrival-70",
+      "file": "713-key-first-spacing-arrival-70.json.gz",
+      "step": 0,
+      "depth": 70,
+      "area": "dungeon",
+      "hp": 245,
+      "maxHp": 300,
+      "mp": 108,
+      "maxMp": 108,
+      "level": 23,
+      "xp": 146804,
+      "atk": 92,
+      "def": 37,
+      "gold": 151610,
+      "potions": 277,
+      "scrolls": 10,
+      "kills": 2013,
+      "turn": 56046,
+      "activeTime": 11479.609999993323,
+      "position": [
+        6,
+        5
+      ],
+      "equipment": {
+        "weapon": {
+          "x": 20,
+          "y": 23,
+          "name": "Bow",
+          "sprite": "bow",
+          "gold": 50,
+          "kind": "weapon",
+          "atk": 8,
+          "str": 1,
+          "range": 3,
+          "id": 2
+        },
+        "armor": {
+          "x": 82,
+          "y": 28,
+          "name": "Armor",
+          "sprite": "armor",
+          "gold": 45,
+          "kind": "armor",
+          "def": 4,
+          "str": 1,
+          "id": 1
+        },
+        "ring": {
+          "x": 42,
+          "y": 13,
+          "name": "Ring",
+          "sprite": "ring",
+          "gold": 80,
+          "kind": "ring",
+          "maxHp": 20,
+          "atk": 3,
+          "def": 2,
+          "str": 1,
+          "dex": 2,
+          "id": 0
+        }
+      },
+      "spells": {
+        "fireball": true,
+        "heal": true,
+        "magicBarrier": true,
+        "greaterHeal": true,
+        "frostbolt": true
+      },
+      "retreatRemaining": 0,
+      "boss": null,
+      "bossDefeated": false,
+      "messages": [
+        "You shoot Skeleton with your Bow.",
+        "Skeleton slain! +794 XP +124 gold",
+        "You shoot Skeleton with your Bow.",
+        "Potion stored! Press H to drink.",
+        "You descend to depth 70. +3 gold"
+      ],
+      "goal": "",
+      "stopped": null
+    }
+  ],
+  "events": [
+    {
+      "kind": "transition",
+      "step": 0,
+      "depth": 70,
+      "area": "dungeon",
+      "hp": 245,
+      "maxHp": 300,
+      "mp": 108,
+      "maxMp": 108,
+      "level": 23,
+      "xp": 146804,
+      "atk": 92,
+      "def": 37,
+      "gold": 151610,
+      "potions": 277,
+      "scrolls": 10,
+      "kills": 2013,
+      "turn": 56046,
+      "activeTime": 11479.609999993323,
+      "position": [
+        6,
+        5
+      ],
+      "equipment": {
+        "weapon": {
+          "x": 20,
+          "y": 23,
+          "name": "Bow",
+          "sprite": "bow",
+          "gold": 50,
+          "kind": "weapon",
+          "atk": 8,
+          "str": 1,
+          "range": 3,
+          "id": 2
+        },
+        "armor": {
+          "x": 82,
+          "y": 28,
+          "name": "Armor",
+          "sprite": "armor",
+          "gold": 45,
+          "kind": "armor",
+          "def": 4,
+          "str": 1,
+          "id": 1
+        },
+        "ring": {
+          "x": 42,
+          "y": 13,
+          "name": "Ring",
+          "sprite": "ring",
+          "gold": 80,
+          "kind": "ring",
+          "maxHp": 20,
+          "atk": 3,
+          "def": 2,
+          "str": 1,
+          "dex": 2,
+          "id": 0
+        }
+      },
+      "spells": {
+        "fireball": true,
+        "heal": true,
+        "magicBarrier": true,
+        "greaterHeal": true,
+        "frostbolt": true
+      },
+      "retreatRemaining": 0,
+      "boss": null,
+      "bossDefeated": false,
+      "messages": [
+        "You shoot Skeleton with your Bow.",
+        "Skeleton slain! +794 XP +124 gold",
+        "You shoot Skeleton with your Bow.",
+        "Potion stored! Press H to drink.",
+        "You descend to depth 70. +3 gold"
+      ],
+      "goal": "",
+      "stopped": null
+    },
+    {
+      "kind": "kills",
+      "step": 0,
+      "depth": 70,
+      "hp": 245,
+      "mp": 108,
+      "kills": 2013,
+      "potions": 277,
+      "gold": 151610,
+      "messages": [
+        "You shoot Skeleton with your Bow.",
+        "Skeleton slain! +794 XP +124 gold",
+        "You shoot Skeleton with your Bow.",
+        "Potion stored! Press H to drink.",
+        "You descend to depth 70. +3 gold"
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 44,
+      "depth": 70,
+      "hp": 251,
+      "mp": 80,
+      "kills": 2014,
+      "potions": 277,
+      "gold": 151736,
+      "messages": [
+        "Dust and falling stones! Move off the cracked tile!",
+        "Dark Wizard: “You walked into that with such confidence.”",
+        "Magic Barrier slams Bat into the wall for 112 damage!",
+        "Bat slain! +352 XP +126 gold",
+        "You shoot Bat with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 82,
+      "depth": 70,
+      "hp": 251,
+      "mp": 66,
+      "kills": 2015,
+      "potions": 277,
+      "gold": 151862,
+      "messages": [
+        "Magic Barrier shoves Orc 3 tiles away.",
+        "You shoot Slime with your Bow.",
+        "You shoot Slime with your Bow.",
+        "Slime slain! +252 XP +126 gold",
+        "You shoot Slime with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 166,
+      "depth": 70,
+      "hp": 300,
+      "mp": 10,
+      "kills": 2016,
+      "potions": 274,
+      "gold": 151988,
+      "messages": [
+        "You shoot Orc with your Bow.",
+        "You dodge the Slime's strike!",
+        "You shoot Slime with your Bow.",
+        "Slime slain! +252 XP +126 gold",
+        "You shoot Slime with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 290,
+      "depth": 70,
+      "hp": 200,
+      "mp": 10,
+      "kills": 2017,
+      "potions": 271,
+      "gold": 152114,
+      "messages": [
+        "You shoot Skeleton with your Bow.",
+        "Skeleton: “Ni!”",
+        "You shoot Skeleton with your Bow.",
+        "Skeleton slain! +805 XP +126 gold",
+        "You shoot Skeleton with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 446,
+      "depth": 70,
+      "hp": 216,
+      "mp": 0,
+      "kills": 2018,
+      "potions": 271,
+      "gold": 152240,
+      "messages": [
+        "You shoot Healer with your Bow.",
+        "Healer casts a healing spell on Healer for 67 HP!",
+        "You shoot Healer with your Bow.",
+        "Healer slain! +880 XP +126 gold",
+        "You shoot Healer with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 459,
+      "depth": 70,
+      "hp": 276,
+      "mp": 0,
+      "kills": 2019,
+      "potions": 270,
+      "gold": 152366,
+      "messages": [
+        "You shoot Healer with your Bow.",
+        "Healer casts a healing spell on themselves for 67 HP!",
+        "You shoot Healer with your Bow.",
+        "Healer slain! +880 XP +126 gold",
+        "You shoot Healer with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 467,
+      "depth": 70,
+      "hp": 191,
+      "mp": 0,
+      "kills": 2020,
+      "potions": 270,
+      "gold": 152492,
+      "messages": [
+        "Slime hits you for 20!",
+        "You shoot Bat with your Bow.",
+        "Bat slain! +352 XP +126 gold",
+        "Dark Wizard: “A bat. Finally, payroll with wings.”",
+        "You shoot Bat with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 475,
+      "depth": 70,
+      "hp": 280,
+      "mp": 0,
+      "kills": 2021,
+      "potions": 269,
+      "gold": 152618,
+      "messages": [
+        "Healer casts a healing spell on Goblin for 49 HP!",
+        "You shoot Goblin with your Bow.",
+        "You shoot Goblin with your Bow.",
+        "Goblin slain! +553 XP +126 gold",
+        "You shoot Goblin with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 496,
+      "depth": 70,
+      "hp": 300,
+      "mp": 0,
+      "kills": 2022,
+      "potions": 268,
+      "gold": 152744,
+      "messages": [
+        "Healer casts a healing spell on Orc for 89 HP!",
+        "You dodge the Slime's strike!",
+        "You shoot Orc with your Bow.",
+        "Orc slain! +1258 XP +126 gold",
+        "You shoot Orc with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 516,
+      "depth": 70,
+      "hp": 226,
+      "mp": 0,
+      "kills": 2023,
+      "potions": 268,
+      "gold": 152870,
+      "messages": [
+        "You shoot Bat with your Bow.",
+        "Healer casts a healing spell on Bat for 22 HP!",
+        "Bat slain! +352 XP +126 gold",
+        "Dark Wizard: “I hate bats. They start rumors in the rafters.”",
+        "You shoot Bat with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 564,
+      "depth": 70,
+      "hp": 265,
+      "mp": 0,
+      "kills": 2024,
+      "potions": 267,
+      "gold": 152996,
+      "messages": [
+        "You shoot Slime with your Bow.",
+        "Slime: “None shall pass!”",
+        "You shoot Slime with your Bow.",
+        "Slime slain! +252 XP +126 gold",
+        "You shoot Slime with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 725,
+      "depth": 70,
+      "hp": 265,
+      "mp": 0,
+      "kills": 2025,
+      "potions": 267,
+      "gold": 153122,
+      "messages": [
+        "You shoot Orc with your Bow.",
+        "You shoot Orc with your Bow.",
+        "You shoot Orc with your Bow.",
+        "Orc slain! +1258 XP +126 gold",
+        "You shoot Orc with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 986,
+      "depth": 70,
+      "hp": 259,
+      "mp": 1,
+      "kills": 2026,
+      "potions": 265,
+      "gold": 153308,
+      "messages": [
+        "You shoot Wasp with your Bow.",
+        "You shoot Wasp with your Bow.",
+        "Wasp's stinger misses!",
+        "Wasp slain! +503 XP +126 gold",
+        "You shoot Wasp with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 1095,
+      "depth": 70,
+      "hp": 300,
+      "mp": 1,
+      "kills": 2027,
+      "potions": 261,
+      "gold": 153434,
+      "messages": [
+        "You drink a potion. +96 HP",
+        "You drink a potion. +91 HP",
+        "You shoot Healer with your Bow.",
+        "Healer slain! +880 XP +126 gold",
+        "You shoot Healer with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 1150,
+      "depth": 70,
+      "hp": 224,
+      "mp": 1,
+      "kills": 2028,
+      "potions": 257,
+      "gold": 153560,
+      "messages": [
+        "Goblin: “None shall pass!”",
+        "You shoot Goblin with your Bow.",
+        "You shoot Goblin with your Bow.",
+        "Goblin slain! +553 XP +126 gold",
+        "You shoot Goblin with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 1180,
+      "depth": 70,
+      "hp": 224,
+      "mp": 1,
+      "kills": 2029,
+      "potions": 257,
+      "gold": 153686,
+      "messages": [
+        "You shoot Orc with your Bow.",
+        "You shoot Slime with your Bow.",
+        "You dodge Mage's spell!",
+        "Slime slain! +252 XP +126 gold",
+        "You shoot Slime with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 1243,
+      "depth": 70,
+      "hp": 237,
+      "mp": 1,
+      "kills": 2030,
+      "potions": 246,
+      "gold": 153812,
+      "messages": [
+        "You shoot Bat with your Bow.",
+        "Mage's spell fizzles!",
+        "Bat slain! +352 XP +126 gold",
+        "Dark Wizard: “A bat. Finally, payroll with wings.”",
+        "You shoot Bat with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 1378,
+      "depth": 70,
+      "hp": 300,
+      "mp": 1,
+      "kills": 2031,
+      "potions": 241,
+      "gold": 153938,
+      "messages": [
+        "You shoot Orc with your Bow.",
+        "You shoot Orc with your Bow.",
+        "You shoot Orc with your Bow.",
+        "Orc slain! +1258 XP +126 gold",
+        "You shoot Orc with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 1385,
+      "depth": 70,
+      "hp": 300,
+      "mp": 1,
+      "kills": 2032,
+      "potions": 241,
+      "gold": 154064,
+      "messages": [
+        "You shoot Orc with your Bow.",
+        "Orc slain! +1258 XP +126 gold",
+        "You shoot Orc with your Bow.",
+        "Orc slain! +1258 XP +126 gold",
+        "You shoot Orc with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 1419,
+      "depth": 70,
+      "hp": 226,
+      "mp": 1,
+      "kills": 2033,
+      "potions": 241,
+      "gold": 154190,
+      "messages": [
+        "You shoot Goblin with your Bow.",
+        "You shoot Goblin with your Bow.",
+        "You shoot Goblin with your Bow.",
+        "Goblin slain! +553 XP +126 gold",
+        "You shoot Goblin with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 1465,
+      "depth": 70,
+      "hp": 243,
+      "mp": 1,
+      "kills": 2034,
+      "potions": 237,
+      "gold": 154316,
+      "messages": [
+        "You shoot Bat with your Bow.",
+        "Mage casts a spell and hits you for 79!",
+        "You drink a potion. +108 HP",
+        "Mage slain! +704 XP +126 gold",
+        "You shoot Mage with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 1476,
+      "depth": 70,
+      "hp": 243,
+      "mp": 1,
+      "kills": 2035,
+      "potions": 237,
+      "gold": 154442,
+      "messages": [
+        "You shoot Mage with your Bow.",
+        "You shoot Bat with your Bow.",
+        "Bat slain! +352 XP +126 gold",
+        "Dark Wizard: “A bat. Finally, payroll with wings.”",
+        "You shoot Bat with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 1527,
+      "depth": 70,
+      "hp": 201,
+      "mp": 1,
+      "kills": 2036,
+      "potions": 236,
+      "gold": 154568,
+      "messages": [
+        "You dodge the Skeleton's strike!",
+        "You shoot Skeleton with your Bow.",
+        "Skeleton hits you for 99!",
+        "Skeleton slain! +805 XP +126 gold",
+        "You shoot Skeleton with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 1564,
+      "depth": 70,
+      "hp": 299,
+      "mp": 1,
+      "kills": 2037,
+      "potions": 234,
+      "gold": 154694,
+      "messages": [
+        "You shoot Skeleton with your Bow.",
+        "You shoot Skeleton with your Bow.",
+        "You shoot Skeleton with your Bow.",
+        "Skeleton slain! +805 XP +126 gold",
+        "You shoot Skeleton with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 1608,
+      "depth": 70,
+      "hp": 209,
+      "mp": 1,
+      "kills": 2038,
+      "potions": 233,
+      "gold": 154820,
+      "messages": [
+        "Dark Wizard: “I died to one of those once. You are doing fine.”",
+        "Skeleton hits you for 99!",
+        "You drink a potion. +85 HP",
+        "Skeleton slain! +805 XP +126 gold",
+        "You shoot Skeleton with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 1693,
+      "depth": 70,
+      "hp": 248,
+      "mp": 5,
+      "kills": 2039,
+      "potions": 233,
+      "gold": 154946,
+      "messages": [
+        "You shoot Orc with your Bow.",
+        "The flames burn you!",
+        "You drink a potion. +84 HP",
+        "Orc slain! +1258 XP +126 gold",
+        "You shoot Orc with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 1902,
+      "depth": 70,
+      "hp": 221,
+      "mp": 11,
+      "kills": 2040,
+      "potions": 229,
+      "gold": 155502,
+      "messages": [
+        "Healer casts a healing spell on themselves for 67 HP!",
+        "Wasp's stinger misses!",
+        "Mage casts a spell and hits you for 79!",
+        "Wasp slain! +503 XP +126 gold",
+        "You shoot Wasp with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 2143,
+      "depth": 70,
+      "hp": 208,
+      "mp": 11,
+      "kills": 2041,
+      "potions": 207,
+      "gold": 155628,
+      "messages": [
+        "Healer casts a healing spell on themselves for 67 HP!",
+        "Mage casts a spell and hits you for 79!",
+        "You shoot Healer with your Bow.",
+        "Healer slain! +880 XP +126 gold",
+        "You shoot Healer with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 2194,
+      "depth": 70,
+      "hp": 226,
+      "mp": 11,
+      "kills": 2042,
+      "potions": 202,
+      "gold": 155754,
+      "messages": [
+        "Mage casts a spell and hits you for 79!",
+        "Mage casts a spell and hits you for 79!",
+        "You drink a potion. +102 HP",
+        "Mage slain! +704 XP +126 gold",
+        "You shoot Mage with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 2213,
+      "depth": 70,
+      "hp": 226,
+      "mp": 11,
+      "kills": 2043,
+      "potions": 202,
+      "gold": 155880,
+      "messages": [
+        "You dodge Mage's spell!",
+        "You shoot Mage with your Bow.",
+        "You dodge Mage's spell!",
+        "Mage slain! +704 XP +126 gold",
+        "You shoot Mage with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 2520,
+      "depth": 70,
+      "hp": 253,
+      "mp": 4,
+      "kills": 2044,
+      "potions": 202,
+      "gold": 156066,
+      "messages": [
+        "You shoot Orc with your Bow.",
+        "You shoot Orc with your Bow.",
+        "Orc slain! +1258 XP +126 gold",
+        "A golden floor key drops! Stand on it and press Space.",
+        "You shoot Orc with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 2542,
+      "depth": 70,
+      "hp": 218,
+      "mp": 4,
+      "kills": 2045,
+      "potions": 201,
+      "gold": 156192,
+      "messages": [
+        "You drink a potion. +113 HP",
+        "Bat: “Ni!”",
+        "You shoot Bat with your Bow.",
+        "Bat slain! +352 XP +126 gold",
+        "You shoot Bat with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 2908,
+      "depth": 70,
+      "hp": 171,
+      "mp": 9,
+      "kills": 2046,
+      "potions": 201,
+      "gold": 156318,
+      "messages": [
+        "You shoot Orc with your Bow.",
+        "You shoot Orc with your Bow.",
+        "You shoot Orc with your Bow.",
+        "Orc slain! +1258 XP +126 gold",
+        "You shoot Orc with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 2999,
+      "depth": 70,
+      "hp": 289,
+      "mp": 9,
+      "kills": 2047,
+      "potions": 198,
+      "gold": 156444,
+      "messages": [
+        "You shoot Orc with your Bow.",
+        "You shoot Orc with your Bow.",
+        "You shoot Orc with your Bow.",
+        "Orc slain! +1258 XP +126 gold",
+        "You shoot Orc with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 3323,
+      "depth": 70,
+      "hp": 216,
+      "mp": 10,
+      "kills": 2048,
+      "potions": 202,
+      "gold": 156570,
+      "messages": [
+        "Orc: “Ni!”",
+        "You shoot Orc with your Bow.",
+        "You shoot Bat with your Bow.",
+        "Orc slain! +1258 XP +126 gold",
+        "You shoot Orc with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 3334,
+      "depth": 70,
+      "hp": 216,
+      "mp": 10,
+      "kills": 2049,
+      "potions": 202,
+      "gold": 156696,
+      "messages": [
+        "You shoot Orc with your Bow.",
+        "You shoot Bat with your Bow.",
+        "Bat slain! +352 XP +126 gold",
+        "Dark Wizard: “I hate bats. They start rumors in the rafters.”",
+        "You shoot Bat with your Bow."
+      ]
+    },
+    {
+      "kind": "transition",
+      "step": 3443,
+      "depth": 71,
+      "area": "dungeon",
+      "hp": 269,
+      "maxHp": 300,
+      "mp": 17,
+      "maxMp": 108,
+      "level": 23,
+      "xp": 173115,
+      "atk": 92,
+      "def": 37,
+      "gold": 156699,
+      "potions": 204,
+      "scrolls": 10,
+      "kills": 2049,
+      "turn": 59359,
+      "activeTime": 12167.389999991276,
+      "position": [
+        6,
+        5
+      ],
+      "equipment": {
+        "weapon": {
+          "x": 20,
+          "y": 23,
+          "name": "Bow",
+          "sprite": "bow",
+          "gold": 50,
+          "kind": "weapon",
+          "atk": 8,
+          "str": 1,
+          "range": 3,
+          "id": 2
+        },
+        "armor": {
+          "x": 82,
+          "y": 28,
+          "name": "Armor",
+          "sprite": "armor",
+          "gold": 45,
+          "kind": "armor",
+          "def": 4,
+          "str": 1,
+          "id": 1
+        },
+        "ring": {
+          "x": 42,
+          "y": 13,
+          "name": "Ring",
+          "sprite": "ring",
+          "gold": 80,
+          "kind": "ring",
+          "maxHp": 20,
+          "atk": 3,
+          "def": 2,
+          "str": 1,
+          "dex": 2,
+          "id": 0
+        }
+      },
+      "spells": {
+        "fireball": true,
+        "heal": true,
+        "magicBarrier": true,
+        "greaterHeal": true,
+        "frostbolt": true
+      },
+      "retreatRemaining": 0,
+      "boss": null,
+      "bossDefeated": false,
+      "messages": [
+        "Dark Wizard: “I died to one of those once. You are doing fine.”",
+        "You drink a potion. +105 HP",
+        "Potion stored! Press H to drink.",
+        "Potion stored! Press H to drink.",
+        "You descend to depth 71. +3 gold"
+      ],
+      "goal": "key-first discovered descent",
+      "stopped": null
+    },
+    {
+      "kind": "kills",
+      "step": 3470,
+      "depth": 71,
+      "hp": 269,
+      "mp": 4,
+      "kills": 2050,
+      "potions": 205,
+      "gold": 156827,
+      "messages": [
+        "You shoot Slime with your Bow.",
+        "You shoot Slime with your Bow.",
+        "You shoot Slime with your Bow.",
+        "Slime slain! +255 XP +128 gold",
+        "Magic Barrier slams Slime into the wall for 112 damage!"
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 3499,
+      "depth": 71,
+      "hp": 192,
+      "mp": 4,
+      "kills": 2051,
+      "potions": 205,
+      "gold": 156955,
+      "messages": [
+        "You shoot Slime with your Bow.",
+        "You shoot Slime with your Bow.",
+        "You shoot Slime with your Bow.",
+        "Slime slain! +255 XP +128 gold",
+        "You shoot Slime with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 3555,
+      "depth": 71,
+      "hp": 177,
+      "mp": 4,
+      "kills": 2052,
+      "potions": 204,
+      "gold": 157083,
+      "messages": [
+        "You drink a potion. +113 HP",
+        "Wasp shoots you with a stinger for 64!",
+        "You shoot Wasp with your Bow.",
+        "Wasp slain! +510 XP +128 gold",
+        "You shoot Wasp with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 3597,
+      "depth": 71,
+      "hp": 225,
+      "mp": 4,
+      "kills": 2053,
+      "potions": 203,
+      "gold": 157211,
+      "messages": [
+        "Wasp: “'Tis but a scratch.”",
+        "Wasp shoots you with a stinger for 64!",
+        "You drink a potion. +112 HP",
+        "Orc slain! +1275 XP +128 gold",
+        "You shoot Orc with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 3625,
+      "depth": 71,
+      "hp": 172,
+      "mp": 4,
+      "kills": 2054,
+      "potions": 202,
+      "gold": 157339,
+      "messages": [
+        "Wasp shoots you with a stinger for 64!",
+        "You shoot Wasp with your Bow.",
+        "You dodge Wasp's stinger!",
+        "Wasp slain! +510 XP +128 gold",
+        "You shoot Wasp with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 3630,
+      "depth": 71,
+      "hp": 172,
+      "mp": 4,
+      "kills": 2055,
+      "potions": 202,
+      "gold": 157467,
+      "messages": [
+        "You dodge Wasp's stinger!",
+        "Wasp slain! +510 XP +128 gold",
+        "You shoot Wasp with your Bow.",
+        "Goblin slain! +561 XP +128 gold",
+        "You shoot Goblin with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 3848,
+      "depth": 71,
+      "hp": 300,
+      "mp": 4,
+      "kills": 2056,
+      "potions": 189,
+      "gold": 157595,
+      "messages": [
+        "You dodge the Skeleton's strike!",
+        "You dodge Wasp's stinger!",
+        "You shoot Goblin with your Bow.",
+        "Wasp slain! +510 XP +128 gold",
+        "You shoot Wasp with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 3884,
+      "depth": 71,
+      "hp": 300,
+      "mp": 4,
+      "kills": 2057,
+      "potions": 188,
+      "gold": 157723,
+      "messages": [
+        "You dodge the Orc's strike!",
+        "You shoot Goblin with your Bow.",
+        "You shoot Goblin with your Bow.",
+        "Goblin slain! +561 XP +128 gold",
+        "You shoot Goblin with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 3923,
+      "depth": 71,
+      "hp": 300,
+      "mp": 4,
+      "kills": 2058,
+      "potions": 188,
+      "gold": 157851,
+      "messages": [
+        "You shoot Orc with your Bow.",
+        "You shoot Orc with your Bow.",
+        "You shoot Orc with your Bow.",
+        "Orc slain! +1275 XP +128 gold",
+        "You shoot Orc with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 3935,
+      "depth": 71,
+      "hp": 300,
+      "mp": 4,
+      "kills": 2059,
+      "potions": 188,
+      "gold": 157979,
+      "messages": [
+        "Bat: “None shall pass!”",
+        "You shoot Bat with your Bow.",
+        "Bat slain! +357 XP +128 gold",
+        "Dark Wizard: “I hate bats. They start rumors in the rafters.”",
+        "You shoot Bat with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 3962,
+      "depth": 71,
+      "hp": 300,
+      "mp": 4,
+      "kills": 2060,
+      "potions": 188,
+      "gold": 158107,
+      "messages": [
+        "You shoot Orc with your Bow.",
+        "Orc: “'Tis but a scratch.”",
+        "You shoot Orc with your Bow.",
+        "Orc slain! +1275 XP +128 gold",
+        "You shoot Orc with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 4016,
+      "depth": 71,
+      "hp": 300,
+      "mp": 4,
+      "kills": 2061,
+      "potions": 188,
+      "gold": 158235,
+      "messages": [
+        "You shoot Skeleton with your Bow.",
+        "You shoot Skeleton with your Bow.",
+        "You shoot Skeleton with your Bow.",
+        "Skeleton slain! +816 XP +128 gold",
+        "You shoot Skeleton with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 4048,
+      "depth": 71,
+      "hp": 300,
+      "mp": 4,
+      "kills": 2062,
+      "potions": 188,
+      "gold": 158363,
+      "messages": [
+        "You shoot Slime with your Bow.",
+        "You shoot Slime with your Bow.",
+        "You shoot Slime with your Bow.",
+        "Slime slain! +255 XP +128 gold",
+        "You shoot Slime with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 4070,
+      "depth": 71,
+      "hp": 214,
+      "mp": 4,
+      "kills": 2063,
+      "potions": 186,
+      "gold": 158491,
+      "messages": [
+        "The flames burn you!",
+        "Wasp shoots you with a stinger for 64!",
+        "You drink a potion. +118 HP",
+        "Wasp slain! +510 XP +128 gold",
+        "You shoot Wasp with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 4208,
+      "depth": 71,
+      "hp": 222,
+      "mp": 7,
+      "kills": 2064,
+      "potions": 185,
+      "gold": 158619,
+      "messages": [
+        "You shoot Goblin with your Bow.",
+        "You shoot Goblin with your Bow.",
+        "You shoot Goblin with your Bow.",
+        "Goblin slain! +561 XP +128 gold",
+        "You shoot Goblin with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 4329,
+      "depth": 71,
+      "hp": 300,
+      "mp": 10,
+      "kills": 2065,
+      "potions": 185,
+      "gold": 158807,
+      "messages": [
+        "You shoot Wasp with your Bow.",
+        "You dodge Wasp's stinger!",
+        "You shoot Wasp with your Bow.",
+        "Wasp slain! +510 XP +128 gold",
+        "You shoot Wasp with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 4401,
+      "depth": 71,
+      "hp": 300,
+      "mp": 10,
+      "kills": 2066,
+      "potions": 185,
+      "gold": 158935,
+      "messages": [
+        "You shoot Bat with your Bow.",
+        "You shoot Bat with your Bow.",
+        "Bat slain! +357 XP +128 gold",
+        "Dark Wizard: “I hate bats. They start rumors in the rafters.”",
+        "You shoot Bat with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 4511,
+      "depth": 71,
+      "hp": 237,
+      "mp": 10,
+      "kills": 2067,
+      "potions": 183,
+      "gold": 159063,
+      "messages": [
+        "You drink a potion. +87 HP",
+        "You shoot Bat with your Bow.",
+        "You shoot Bat with your Bow.",
+        "Bat slain! +357 XP +128 gold",
+        "You shoot Bat with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 4616,
+      "depth": 71,
+      "hp": 273,
+      "mp": 3,
+      "kills": 2068,
+      "potions": 187,
+      "gold": 159191,
+      "messages": [
+        "Slime: “None shall pass!”",
+        "You shoot Slime with your Bow.",
+        "You shoot Slime with your Bow.",
+        "Slime slain! +255 XP +128 gold",
+        "Magic Barrier slams Slime into the wall for 112 damage!"
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 4633,
+      "depth": 71,
+      "hp": 273,
+      "mp": 3,
+      "kills": 2069,
+      "potions": 188,
+      "gold": 159319,
+      "messages": [
+        "You shoot Bat with your Bow.",
+        "You shoot Bat with your Bow.",
+        "Bat slain! +357 XP +128 gold",
+        "Dark Wizard: “I hate bats. They start rumors in the rafters.”",
+        "You shoot Bat with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 4961,
+      "depth": 71,
+      "hp": 196,
+      "mp": 3,
+      "kills": 2070,
+      "potions": 188,
+      "gold": 159447,
+      "messages": [
+        "You shoot Healer with your Bow.",
+        "Healer casts a healing spell on themselves for 68 HP!",
+        "You shoot Healer with your Bow.",
+        "Healer slain! +893 XP +128 gold",
+        "You shoot Healer with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 5152,
+      "depth": 71,
+      "hp": 183,
+      "mp": 3,
+      "kills": 2071,
+      "potions": 180,
+      "gold": 159575,
+      "messages": [
+        "Healer casts a healing spell on themselves for 68 HP!",
+        "You shoot Healer with your Bow.",
+        "Mage casts a spell and hits you for 80!",
+        "Healer slain! +893 XP +128 gold",
+        "You shoot Healer with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 5176,
+      "depth": 71,
+      "hp": 229,
+      "mp": 3,
+      "kills": 2072,
+      "potions": 177,
+      "gold": 159703,
+      "messages": [
+        "Mage casts a spell and hits you for 80!",
+        "You drink a potion. +84 HP",
+        "Mage slain! +714 XP +128 gold",
+        "A golden floor key drops! Stand on it and press Space.",
+        "You shoot Mage with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 5481,
+      "depth": 71,
+      "hp": 300,
+      "mp": 3,
+      "kills": 2073,
+      "potions": 165,
+      "gold": 159831,
+      "messages": [
+        "You shoot Skeleton with your Bow.",
+        "You shoot Skeleton with your Bow.",
+        "You shoot Skeleton with your Bow.",
+        "Skeleton slain! +816 XP +128 gold",
+        "You shoot Skeleton with your Bow."
+      ]
+    },
+    {
+      "kind": "transition",
+      "step": 5568,
+      "depth": 72,
+      "area": "dungeon",
+      "hp": 300,
+      "maxHp": 300,
+      "mp": 8,
+      "maxMp": 108,
+      "level": 23,
+      "xp": 187753,
+      "atk": 92,
+      "def": 37,
+      "gold": 159834,
+      "potions": 166,
+      "scrolls": 10,
+      "kills": 2073,
+      "turn": 61425,
+      "activeTime": 12592.209999990011,
+      "position": [
+        6,
+        5
+      ],
+      "equipment": {
+        "weapon": {
+          "x": 20,
+          "y": 23,
+          "name": "Bow",
+          "sprite": "bow",
+          "gold": 50,
+          "kind": "weapon",
+          "atk": 8,
+          "str": 1,
+          "range": 3,
+          "id": 2
+        },
+        "armor": {
+          "x": 82,
+          "y": 28,
+          "name": "Armor",
+          "sprite": "armor",
+          "gold": 45,
+          "kind": "armor",
+          "def": 4,
+          "str": 1,
+          "id": 1
+        },
+        "ring": {
+          "x": 42,
+          "y": 13,
+          "name": "Ring",
+          "sprite": "ring",
+          "gold": 80,
+          "kind": "ring",
+          "maxHp": 20,
+          "atk": 3,
+          "def": 2,
+          "str": 1,
+          "dex": 2,
+          "id": 0
+        }
+      },
+      "spells": {
+        "fireball": true,
+        "heal": true,
+        "magicBarrier": true,
+        "greaterHeal": true,
+        "frostbolt": true
+      },
+      "retreatRemaining": 0,
+      "boss": null,
+      "bossDefeated": false,
+      "messages": [
+        "Orc: “Run away!”",
+        "You shoot Orc with your Bow.",
+        "Potion stored! Press H to drink.",
+        "Key collected! This floor’s stairs are permanently unlocked.",
+        "You descend to depth 72. +3 gold"
+      ],
+      "goal": "key-first discovered descent",
+      "stopped": null
+    },
+    {
+      "kind": "kills",
+      "step": 5668,
+      "depth": 72,
+      "hp": 186,
+      "mp": 12,
+      "kills": 2074,
+      "potions": 166,
+      "gold": 159963,
+      "messages": [
+        "You shoot Goblin with your Bow.",
+        "Wasp shoots you with a stinger for 65!",
+        "You shoot Goblin with your Bow.",
+        "Goblin slain! +569 XP +129 gold",
+        "You shoot Goblin with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 5679,
+      "depth": 72,
+      "hp": 258,
+      "mp": 12,
+      "kills": 2075,
+      "potions": 165,
+      "gold": 160092,
+      "messages": [
+        "You shoot Wasp with your Bow.",
+        "Wasp shoots you with a stinger for 65!",
+        "You drink a potion. +137 HP",
+        "Bat slain! +362 XP +129 gold",
+        "You shoot Bat with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 5698,
+      "depth": 72,
+      "hp": 246,
+      "mp": 12,
+      "kills": 2076,
+      "potions": 162,
+      "gold": 160221,
+      "messages": [
+        "You drink a potion. +77 HP",
+        "Wasp shoots you with a stinger for 65!",
+        "You drink a potion. +108 HP",
+        "Wasp slain! +517 XP +129 gold",
+        "You shoot Wasp with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 5728,
+      "depth": 72,
+      "hp": 246,
+      "mp": 12,
+      "kills": 2077,
+      "potions": 162,
+      "gold": 160350,
+      "messages": [
+        "You shoot Goblin with your Bow.",
+        "You shoot Goblin with your Bow.",
+        "You shoot Goblin with your Bow.",
+        "Goblin slain! +569 XP +129 gold",
+        "You shoot Goblin with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 5749,
+      "depth": 72,
+      "hp": 181,
+      "mp": 12,
+      "kills": 2078,
+      "potions": 162,
+      "gold": 160479,
+      "messages": [
+        "You shoot Wasp with your Bow.",
+        "You shoot Wasp with your Bow.",
+        "You dodge Wasp's stinger!",
+        "Wasp slain! +517 XP +129 gold",
+        "You shoot Wasp with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 5785,
+      "depth": 72,
+      "hp": 181,
+      "mp": 12,
+      "kills": 2079,
+      "potions": 162,
+      "gold": 160608,
+      "messages": [
+        "You shoot Bat with your Bow.",
+        "You shoot Bat with your Bow.",
+        "Bat slain! +362 XP +129 gold",
+        "Dark Wizard: “I hate bats. They start rumors in the rafters.”",
+        "You shoot Bat with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 5867,
+      "depth": 72,
+      "hp": 181,
+      "mp": 12,
+      "kills": 2080,
+      "potions": 162,
+      "gold": 160737,
+      "messages": [
+        "Orc: “Ni!”",
+        "You shoot Orc with your Bow.",
+        "You shoot Orc with your Bow.",
+        "Orc slain! +1293 XP +129 gold",
+        "You shoot Orc with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 5931,
+      "depth": 72,
+      "hp": 275,
+      "mp": 12,
+      "kills": 2081,
+      "potions": 157,
+      "gold": 160866,
+      "messages": [
+        "You dodge the Orc's strike!",
+        "You shoot Orc with your Bow.",
+        "You shoot Orc with your Bow.",
+        "Orc slain! +1293 XP +129 gold",
+        "You shoot Orc with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 5966,
+      "depth": 72,
+      "hp": 194,
+      "mp": 12,
+      "kills": 2082,
+      "potions": 157,
+      "gold": 160995,
+      "messages": [
+        "You dodge Mage's spell!",
+        "You shoot Goblin with your Bow.",
+        "Mage casts a spell and hits you for 81!",
+        "Goblin slain! +569 XP +129 gold",
+        "You shoot Goblin with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 6014,
+      "depth": 72,
+      "hp": 194,
+      "mp": 12,
+      "kills": 2083,
+      "potions": 157,
+      "gold": 161124,
+      "messages": [
+        "You shoot Goblin with your Bow.",
+        "Goblin: “None shall pass!”",
+        "You shoot Goblin with your Bow.",
+        "You shoot Goblin with your Bow.",
+        "Goblin slain! +569 XP +129 gold"
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 6111,
+      "depth": 72,
+      "hp": 212,
+      "mp": 12,
+      "kills": 2084,
+      "potions": 151,
+      "gold": 161253,
+      "messages": [
+        "Mage's spell fizzles!",
+        "You shoot Mage with your Bow.",
+        "You dodge Mage's spell!",
+        "Mage slain! +724 XP +129 gold",
+        "You shoot Mage with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 6126,
+      "depth": 72,
+      "hp": 224,
+      "mp": 12,
+      "kills": 2085,
+      "potions": 150,
+      "gold": 161382,
+      "messages": [
+        "You shoot Bat with your Bow.",
+        "You shoot Bat with your Bow.",
+        "Bat slain! +362 XP +129 gold",
+        "Dark Wizard: “I hate bats. They start rumors in the rafters.”",
+        "You shoot Bat with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 6137,
+      "depth": 72,
+      "hp": 224,
+      "mp": 12,
+      "kills": 2086,
+      "potions": 150,
+      "gold": 161511,
+      "messages": [
+        "You dodge Mage's spell!",
+        "You shoot Slime with your Bow.",
+        "Mage's spell fizzles!",
+        "Slime slain! +259 XP +129 gold",
+        "You shoot Slime with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 6242,
+      "depth": 72,
+      "hp": 182,
+      "mp": 12,
+      "kills": 2087,
+      "potions": 146,
+      "gold": 161640,
+      "messages": [
+        "Dark Wizard: “You walked into that with such confidence.”",
+        "You drink a potion. +119 HP",
+        "Mage casts a spell and hits you for 81!",
+        "Slime slain! +259 XP +129 gold",
+        "You shoot Slime with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 6475,
+      "depth": 72,
+      "hp": 200,
+      "mp": 12,
+      "kills": 2088,
+      "potions": 144,
+      "gold": 161829,
+      "messages": [
+        "Goblin: “'Tis but a scratch.”",
+        "You shoot Goblin with your Bow.",
+        "Elixir! +60 gold",
+        "Goblin slain! +569 XP +129 gold",
+        "You shoot Goblin with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 6508,
+      "depth": 72,
+      "hp": 300,
+      "mp": 12,
+      "kills": 2089,
+      "potions": 141,
+      "gold": 161958,
+      "messages": [
+        "You shoot Mage with your Bow.",
+        "Mage casts a spell and hits you for 81!",
+        "You drink a potion. +162 HP",
+        "Mage slain! +724 XP +129 gold",
+        "You shoot Mage with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 6721,
+      "depth": 72,
+      "hp": 183,
+      "mp": 12,
+      "kills": 2090,
+      "potions": 138,
+      "gold": 162087,
+      "messages": [
+        "You shoot Wasp with your Bow.",
+        "You dodge Wasp's stinger!",
+        "Wasp shoots you with a stinger for 65!",
+        "Wasp slain! +517 XP +129 gold",
+        "You shoot Wasp with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 7295,
+      "depth": 72,
+      "hp": 204,
+      "mp": 12,
+      "kills": 2091,
+      "potions": 136,
+      "gold": 162216,
+      "messages": [
+        "You shoot Skeleton with your Bow.",
+        "You shoot Skeleton with your Bow.",
+        "You shoot Skeleton with your Bow.",
+        "Skeleton slain! +827 XP +129 gold",
+        "You shoot Skeleton with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 7566,
+      "depth": 72,
+      "hp": 300,
+      "mp": 12,
+      "kills": 2092,
+      "potions": 129,
+      "gold": 162345,
+      "messages": [
+        "Healer casts a healing spell on Skeleton for 64 HP!",
+        "You dodge the Skeleton's strike!",
+        "You shoot Skeleton with your Bow.",
+        "Skeleton slain! +827 XP +129 gold",
+        "You shoot Skeleton with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 7576,
+      "depth": 72,
+      "hp": 300,
+      "mp": 12,
+      "kills": 2093,
+      "potions": 129,
+      "gold": 162474,
+      "messages": [
+        "You shoot Healer with your Bow.",
+        "You shoot Healer with your Bow.",
+        "You shoot Healer with your Bow.",
+        "Healer slain! +905 XP +129 gold",
+        "You shoot Healer with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 7661,
+      "depth": 72,
+      "hp": 234,
+      "mp": 12,
+      "kills": 2094,
+      "potions": 128,
+      "gold": 162603,
+      "messages": [
+        "You shoot Orc with your Bow.",
+        "You shoot Orc with your Bow.",
+        "Orc slain! +1293 XP +129 gold",
+        "A golden floor key drops! Stand on it and press Space.",
+        "You shoot Orc with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 7805,
+      "depth": 72,
+      "hp": 300,
+      "mp": 1,
+      "kills": 2095,
+      "potions": 127,
+      "gold": 162732,
+      "messages": [
+        "You shoot Goblin with your Bow.",
+        "You shoot Goblin with your Bow.",
+        "You shoot Goblin with your Bow.",
+        "Goblin slain! +569 XP +129 gold",
+        "You shoot Goblin with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 7867,
+      "depth": 72,
+      "hp": 219,
+      "mp": 1,
+      "kills": 2096,
+      "potions": 129,
+      "gold": 162861,
+      "messages": [
+        "You shoot Orc with your Bow.",
+        "You shoot Orc with your Bow.",
+        "Potion stored! Press H to drink.",
+        "Orc slain! +1293 XP +129 gold",
+        "You shoot Orc with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 7902,
+      "depth": 72,
+      "hp": 180,
+      "mp": 1,
+      "kills": 2097,
+      "potions": 127,
+      "gold": 162990,
+      "messages": [
+        "You shoot Mage with your Bow.",
+        "Mage: “Ni!”",
+        "Mage casts a spell and hits you for 81!",
+        "Mage slain! +724 XP +129 gold",
+        "You shoot Mage with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 7951,
+      "depth": 72,
+      "hp": 233,
+      "mp": 1,
+      "kills": 2098,
+      "potions": 126,
+      "gold": 163119,
+      "messages": [
+        "You shoot Bat with your Bow.",
+        "You dodge Mage's spell!",
+        "You shoot Bat with your Bow.",
+        "Bat slain! +362 XP +129 gold",
+        "You shoot Bat with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 7954,
+      "depth": 72,
+      "hp": 233,
+      "mp": 1,
+      "kills": 2099,
+      "potions": 126,
+      "gold": 163248,
+      "messages": [
+        "You shoot Bat with your Bow.",
+        "Bat slain! +362 XP +129 gold",
+        "You shoot Bat with your Bow.",
+        "Bat slain! +362 XP +129 gold",
+        "You shoot Bat with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 7965,
+      "depth": 72,
+      "hp": 233,
+      "mp": 1,
+      "kills": 2100,
+      "potions": 126,
+      "gold": 163377,
+      "messages": [
+        "Skeleton: “'Tis but a scratch.”",
+        "You shoot Skeleton with your Bow.",
+        "You shoot Skeleton with your Bow.",
+        "Skeleton slain! +827 XP +129 gold",
+        "You shoot Skeleton with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 7978,
+      "depth": 72,
+      "hp": 237,
+      "mp": 1,
+      "kills": 2101,
+      "potions": 125,
+      "gold": 163506,
+      "messages": [
+        "You drink a potion. +85 HP",
+        "You shoot Slime with your Bow.",
+        "You shoot Slime with your Bow.",
+        "Slime slain! +259 XP +129 gold",
+        "You shoot Slime with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 8006,
+      "depth": 72,
+      "hp": 300,
+      "mp": 1,
+      "kills": 2102,
+      "potions": 123,
+      "gold": 163635,
+      "messages": [
+        "You shoot Mage with your Bow.",
+        "Mage casts a spell and hits you for 81!",
+        "You drink a potion. +141 HP",
+        "Mage slain! +724 XP +129 gold",
+        "You shoot Mage with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 8275,
+      "depth": 72,
+      "hp": 181,
+      "mp": 12,
+      "kills": 2103,
+      "potions": 125,
+      "gold": 163764,
+      "messages": [
+        "Mage: “Run away!”",
+        "You shoot Mage with your Bow.",
+        "You dodge Mage's spell!",
+        "Mage slain! +724 XP +129 gold",
+        "You shoot Mage with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 8627,
+      "depth": 72,
+      "hp": 261,
+      "mp": 8,
+      "kills": 2104,
+      "potions": 121,
+      "gold": 163893,
+      "messages": [
+        "Mage's spell fizzles!",
+        "You shoot Slime with your Bow.",
+        "Mage's spell fizzles!",
+        "Slime slain! +259 XP +129 gold",
+        "You shoot Slime with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 8661,
+      "depth": 72,
+      "hp": 261,
+      "mp": 8,
+      "kills": 2105,
+      "potions": 121,
+      "gold": 164022,
+      "messages": [
+        "You dodge Mage's spell!",
+        "You shoot Mage with your Bow.",
+        "You dodge Mage's spell!",
+        "Mage slain! +724 XP +129 gold",
+        "You shoot Mage with your Bow."
+      ]
+    },
+    {
+      "kind": "transition",
+      "step": 8884,
+      "depth": 73,
+      "area": "dungeon",
+      "hp": 256,
+      "maxHp": 300,
+      "mp": 19,
+      "maxMp": 108,
+      "level": 23,
+      "xp": 208466,
+      "atk": 92,
+      "def": 37,
+      "gold": 164025,
+      "potions": 124,
+      "scrolls": 11,
+      "kills": 2105,
+      "turn": 64649,
+      "activeTime": 13255.509999988037,
+      "position": [
+        6,
+        5
+      ],
+      "equipment": {
+        "weapon": {
+          "x": 20,
+          "y": 23,
+          "name": "Bow",
+          "sprite": "bow",
+          "gold": 50,
+          "kind": "weapon",
+          "atk": 8,
+          "str": 1,
+          "range": 3,
+          "id": 2
+        },
+        "armor": {
+          "x": 82,
+          "y": 28,
+          "name": "Armor",
+          "sprite": "armor",
+          "gold": 45,
+          "kind": "armor",
+          "def": 4,
+          "str": 1,
+          "id": 1
+        },
+        "ring": {
+          "x": 42,
+          "y": 13,
+          "name": "Ring",
+          "sprite": "ring",
+          "gold": 80,
+          "kind": "ring",
+          "maxHp": 20,
+          "atk": 3,
+          "def": 2,
+          "str": 1,
+          "dex": 2,
+          "id": 0
+        }
+      },
+      "spells": {
+        "fireball": true,
+        "heal": true,
+        "magicBarrier": true,
+        "greaterHeal": true,
+        "frostbolt": true
+      },
+      "retreatRemaining": 0,
+      "boss": null,
+      "bossDefeated": false,
+      "messages": [
+        "Healer casts a healing spell on themselves for 68 HP!",
+        "Hidden spikes pierce your boots!",
+        "Dark Wizard: “You walked into that with such confidence.”",
+        "You drink a potion. +107 HP",
+        "You descend to depth 73. +3 gold"
+      ],
+      "goal": "key-first discovered descent",
+      "stopped": null
+    },
+    {
+      "kind": "kills",
+      "step": 8925,
+      "depth": 73,
+      "hp": 256,
+      "mp": 7,
+      "kills": 2106,
+      "potions": 126,
+      "gold": 164156,
+      "messages": [
+        "You shoot Slime with your Bow.",
+        "You shoot Slime with your Bow.",
+        "You shoot Slime with your Bow.",
+        "Slime slain! +262 XP +131 gold",
+        "You shoot Slime with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 8991,
+      "depth": 73,
+      "hp": 256,
+      "mp": 7,
+      "kills": 2107,
+      "potions": 126,
+      "gold": 164287,
+      "messages": [
+        "You shoot Skeleton with your Bow.",
+        "You shoot Skeleton with your Bow.",
+        "You shoot Skeleton with your Bow.",
+        "Skeleton slain! +838 XP +131 gold",
+        "You shoot Skeleton with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 9092,
+      "depth": 73,
+      "hp": 223,
+      "mp": 9,
+      "kills": 2108,
+      "potions": 124,
+      "gold": 164418,
+      "messages": [
+        "Mage's spell fizzles!",
+        "You shoot Wasp with your Bow.",
+        "You dodge Wasp's stinger!",
+        "Wasp slain! +524 XP +131 gold",
+        "You shoot Wasp with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 9186,
+      "depth": 73,
+      "hp": 206,
+      "mp": 9,
+      "kills": 2109,
+      "potions": 112,
+      "gold": 164549,
+      "messages": [
+        "You dodge Mage's spell!",
+        "You shoot Mage with your Bow.",
+        "You dodge Mage's spell!",
+        "Mage slain! +734 XP +131 gold",
+        "You shoot Mage with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 9211,
+      "depth": 73,
+      "hp": 234,
+      "mp": 9,
+      "kills": 2110,
+      "potions": 111,
+      "gold": 164680,
+      "messages": [
+        "You shoot Wasp with your Bow.",
+        "Wasp shoots you with a stinger for 66!",
+        "You shoot Wasp with your Bow.",
+        "Wasp slain! +524 XP +131 gold",
+        "You shoot Wasp with your Bow."
+      ]
+    },
+    {
+      "kind": "transition",
+      "step": 9871,
+      "depth": 73,
+      "area": "town",
+      "hp": 136,
+      "maxHp": 300,
+      "mp": 9,
+      "maxMp": 108,
+      "level": 23,
+      "xp": 211348,
+      "atk": 92,
+      "def": 37,
+      "gold": 164680,
+      "potions": 0,
+      "scrolls": 10,
+      "kills": 2110,
+      "turn": 65502,
+      "activeTime": 13452.189999987451,
+      "position": [
+        38,
+        26
+      ],
+      "equipment": {
+        "weapon": {
+          "x": 20,
+          "y": 23,
+          "name": "Bow",
+          "sprite": "bow",
+          "gold": 50,
+          "kind": "weapon",
+          "atk": 8,
+          "str": 1,
+          "range": 3,
+          "id": 2
+        },
+        "armor": {
+          "x": 82,
+          "y": 28,
+          "name": "Armor",
+          "sprite": "armor",
+          "gold": 45,
+          "kind": "armor",
+          "def": 4,
+          "str": 1,
+          "id": 1
+        },
+        "ring": {
+          "x": 42,
+          "y": 13,
+          "name": "Ring",
+          "sprite": "ring",
+          "gold": 80,
+          "kind": "ring",
+          "maxHp": 20,
+          "atk": 3,
+          "def": 2,
+          "str": 1,
+          "dex": 2,
+          "id": 0
+        }
+      },
+      "spells": {
+        "fireball": true,
+        "heal": true,
+        "magicBarrier": true,
+        "greaterHeal": true,
+        "frostbolt": true
+      },
+      "retreatRemaining": 0,
+      "boss": null,
+      "bossDefeated": false,
+      "messages": [
+        "Healer casts a healing spell on Mage for 58 HP!",
+        "You dodge Mage's spell!",
+        "You dodge Mage's spell!",
+        "Mage casts a spell and hits you for 82!",
+        "The Town Scroll opens a return portal at the town gate."
+      ],
+      "goal": "combat approach",
+      "stopped": null
+    },
+    {
+      "kind": "transition",
+      "step": 9908,
+      "depth": 73,
+      "area": "dungeon",
+      "hp": 300,
+      "maxHp": 300,
+      "mp": 108,
+      "maxMp": 108,
+      "level": 23,
+      "xp": 211348,
+      "atk": 92,
+      "def": 37,
+      "gold": 164680,
+      "potions": 0,
+      "scrolls": 10,
+      "kills": 2110,
+      "turn": 65537,
+      "activeTime": 13452.40999998745,
+      "position": [
+        12,
+        8
+      ],
+      "equipment": {
+        "weapon": {
+          "x": 20,
+          "y": 23,
+          "name": "Bow",
+          "sprite": "bow",
+          "gold": 50,
+          "kind": "weapon",
+          "atk": 8,
+          "str": 1,
+          "range": 3,
+          "id": 2
+        },
+        "armor": {
+          "x": 82,
+          "y": 28,
+          "name": "Armor",
+          "sprite": "armor",
+          "gold": 45,
+          "kind": "armor",
+          "def": 4,
+          "str": 1,
+          "id": 1
+        },
+        "ring": {
+          "x": 42,
+          "y": 13,
+          "name": "Ring",
+          "sprite": "ring",
+          "gold": 80,
+          "kind": "ring",
+          "maxHp": 20,
+          "atk": 3,
+          "def": 2,
+          "str": 1,
+          "dex": 2,
+          "id": 0
+        }
+      },
+      "spells": {
+        "fireball": true,
+        "heal": true,
+        "magicBarrier": true,
+        "greaterHeal": true,
+        "frostbolt": true
+      },
+      "retreatRemaining": 0,
+      "boss": null,
+      "bossDefeated": false,
+      "messages": [
+        "Mage casts a spell and hits you for 82!",
+        "The Town Scroll opens a return portal at the town gate.",
+        "The Inn restores your health and mana.",
+        "Mira: \"The dungeon gets louder every year. I sell maps now. Mostly.\"",
+        "You step back through the town portal."
+      ],
+      "goal": "town gate",
+      "stopped": null
+    },
+    {
+      "kind": "transition",
+      "step": 10076,
+      "depth": 73,
+      "area": "town",
+      "hp": 136,
+      "maxHp": 300,
+      "mp": 2,
+      "maxMp": 108,
+      "level": 23,
+      "xp": 211348,
+      "atk": 92,
+      "def": 37,
+      "gold": 164680,
+      "potions": 0,
+      "scrolls": 9,
+      "kills": 2110,
+      "turn": 65691,
+      "activeTime": 13485.849999987351,
+      "position": [
+        38,
+        26
+      ],
+      "equipment": {
+        "weapon": {
+          "x": 20,
+          "y": 23,
+          "name": "Bow",
+          "sprite": "bow",
+          "gold": 50,
+          "kind": "weapon",
+          "atk": 8,
+          "str": 1,
+          "range": 3,
+          "id": 2
+        },
+        "armor": {
+          "x": 82,
+          "y": 28,
+          "name": "Armor",
+          "sprite": "armor",
+          "gold": 45,
+          "kind": "armor",
+          "def": 4,
+          "str": 1,
+          "id": 1
+        },
+        "ring": {
+          "x": 42,
+          "y": 13,
+          "name": "Ring",
+          "sprite": "ring",
+          "gold": 80,
+          "kind": "ring",
+          "maxHp": 20,
+          "atk": 3,
+          "def": 2,
+          "str": 1,
+          "dex": 2,
+          "id": 0
+        }
+      },
+      "spells": {
+        "fireball": true,
+        "heal": true,
+        "magicBarrier": true,
+        "greaterHeal": true,
+        "frostbolt": true
+      },
+      "retreatRemaining": 0,
+      "boss": null,
+      "bossDefeated": false,
+      "messages": [
+        "You cast Greater Heal and recover 165 HP.",
+        "Mage casts a spell and hits you for 82!",
+        "You shoot Mage with your Bow.",
+        "Mage casts a spell and hits you for 82!",
+        "The Town Scroll opens a return portal at the town gate."
+      ],
+      "goal": "combat approach",
+      "stopped": null
+    },
+    {
+      "kind": "transition",
+      "step": 10113,
+      "depth": 73,
+      "area": "dungeon",
+      "hp": 300,
+      "maxHp": 300,
+      "mp": 108,
+      "maxMp": 108,
+      "level": 23,
+      "xp": 211348,
+      "atk": 92,
+      "def": 37,
+      "gold": 164680,
+      "potions": 0,
+      "scrolls": 9,
+      "kills": 2110,
+      "turn": 65726,
+      "activeTime": 13486.06999998735,
+      "position": [
+        28,
+        8
+      ],
+      "equipment": {
+        "weapon": {
+          "x": 20,
+          "y": 23,
+          "name": "Bow",
+          "sprite": "bow",
+          "gold": 50,
+          "kind": "weapon",
+          "atk": 8,
+          "str": 1,
+          "range": 3,
+          "id": 2
+        },
+        "armor": {
+          "x": 82,
+          "y": 28,
+          "name": "Armor",
+          "sprite": "armor",
+          "gold": 45,
+          "kind": "armor",
+          "def": 4,
+          "str": 1,
+          "id": 1
+        },
+        "ring": {
+          "x": 42,
+          "y": 13,
+          "name": "Ring",
+          "sprite": "ring",
+          "gold": 80,
+          "kind": "ring",
+          "maxHp": 20,
+          "atk": 3,
+          "def": 2,
+          "str": 1,
+          "dex": 2,
+          "id": 0
+        }
+      },
+      "spells": {
+        "fireball": true,
+        "heal": true,
+        "magicBarrier": true,
+        "greaterHeal": true,
+        "frostbolt": true
+      },
+      "retreatRemaining": 0,
+      "boss": null,
+      "bossDefeated": false,
+      "messages": [
+        "Mage casts a spell and hits you for 82!",
+        "The Town Scroll opens a return portal at the town gate.",
+        "Mira: \"If you find a key, keep it. Nobody remembers finders around here.\"",
+        "The Inn restores your health and mana.",
+        "You step back through the town portal."
+      ],
+      "goal": "town gate",
+      "stopped": null
+    },
+    {
+      "kind": "kills",
+      "step": 10177,
+      "depth": 73,
+      "hp": 300,
+      "mp": 48,
+      "kills": 2111,
+      "potions": 0,
+      "gold": 164811,
+      "messages": [
+        "You shoot Goblin with your Bow.",
+        "You dodge Mage's spell!",
+        "You shoot Goblin with your Bow.",
+        "Goblin slain! +576 XP +131 gold",
+        "Magic Barrier slams Goblin into the wall for 110 damage!"
+      ]
+    },
+    {
+      "kind": "transition",
+      "step": 10192,
+      "depth": 73,
+      "area": "town",
+      "hp": 144,
+      "maxHp": 300,
+      "mp": 36,
+      "maxMp": 108,
+      "level": 23,
+      "xp": 211924,
+      "atk": 92,
+      "def": 37,
+      "gold": 164811,
+      "potions": 0,
+      "scrolls": 8,
+      "kills": 2111,
+      "turn": 65782,
+      "activeTime": 13501.689999987304,
+      "position": [
+        38,
+        26
+      ],
+      "equipment": {
+        "weapon": {
+          "x": 20,
+          "y": 23,
+          "name": "Bow",
+          "sprite": "bow",
+          "gold": 50,
+          "kind": "weapon",
+          "atk": 8,
+          "str": 1,
+          "range": 3,
+          "id": 2
+        },
+        "armor": {
+          "x": 82,
+          "y": 28,
+          "name": "Armor",
+          "sprite": "armor",
+          "gold": 45,
+          "kind": "armor",
+          "def": 4,
+          "str": 1,
+          "id": 1
+        },
+        "ring": {
+          "x": 42,
+          "y": 13,
+          "name": "Ring",
+          "sprite": "ring",
+          "gold": 80,
+          "kind": "ring",
+          "maxHp": 20,
+          "atk": 3,
+          "def": 2,
+          "str": 1,
+          "dex": 2,
+          "id": 0
+        }
+      },
+      "spells": {
+        "fireball": true,
+        "heal": true,
+        "magicBarrier": true,
+        "greaterHeal": true,
+        "frostbolt": true
+      },
+      "retreatRemaining": 0,
+      "boss": null,
+      "bossDefeated": false,
+      "messages": [
+        "You shoot Healer with your Bow.",
+        "Healer casts a healing spell on themselves for 69 HP!",
+        "Mage casts a spell and hits you for 82!",
+        "Mage's spell fizzles!",
+        "The Town Scroll opens a return portal at the town gate."
+      ],
+      "goal": "combat approach",
+      "stopped": null
+    },
+    {
+      "kind": "transition",
+      "step": 10229,
+      "depth": 73,
+      "area": "dungeon",
+      "hp": 300,
+      "maxHp": 300,
+      "mp": 108,
+      "maxMp": 108,
+      "level": 23,
+      "xp": 211924,
+      "atk": 92,
+      "def": 37,
+      "gold": 164811,
+      "potions": 0,
+      "scrolls": 8,
+      "kills": 2111,
+      "turn": 65817,
+      "activeTime": 13501.909999987303,
+      "position": [
+        45,
+        8
+      ],
+      "equipment": {
+        "weapon": {
+          "x": 20,
+          "y": 23,
+          "name": "Bow",
+          "sprite": "bow",
+          "gold": 50,
+          "kind": "weapon",
+          "atk": 8,
+          "str": 1,
+          "range": 3,
+          "id": 2
+        },
+        "armor": {
+          "x": 82,
+          "y": 28,
+          "name": "Armor",
+          "sprite": "armor",
+          "gold": 45,
+          "kind": "armor",
+          "def": 4,
+          "str": 1,
+          "id": 1
+        },
+        "ring": {
+          "x": 42,
+          "y": 13,
+          "name": "Ring",
+          "sprite": "ring",
+          "gold": 80,
+          "kind": "ring",
+          "maxHp": 20,
+          "atk": 3,
+          "def": 2,
+          "str": 1,
+          "dex": 2,
+          "id": 0
+        }
+      },
+      "spells": {
+        "fireball": true,
+        "heal": true,
+        "magicBarrier": true,
+        "greaterHeal": true,
+        "frostbolt": true
+      },
+      "retreatRemaining": 0,
+      "boss": null,
+      "bossDefeated": false,
+      "messages": [
+        "Mage's spell fizzles!",
+        "The Town Scroll opens a return portal at the town gate.",
+        "Mira: \"The Inn heals free. The Store does not. Priorities.\"",
+        "The Inn restores your health and mana.",
+        "You step back through the town portal."
+      ],
+      "goal": "town gate",
+      "stopped": null
+    },
+    {
+      "kind": "transition",
+      "step": 10267,
+      "depth": 73,
+      "area": "town",
+      "hp": 144,
+      "maxHp": 300,
+      "mp": 78,
+      "maxMp": 108,
+      "level": 23,
+      "xp": 211924,
+      "atk": 92,
+      "def": 37,
+      "gold": 164811,
+      "potions": 0,
+      "scrolls": 7,
+      "kills": 2111,
+      "turn": 65838,
+      "activeTime": 13509.169999987282,
+      "position": [
+        38,
+        26
+      ],
+      "equipment": {
+        "weapon": {
+          "x": 20,
+          "y": 23,
+          "name": "Bow",
+          "sprite": "bow",
+          "gold": 50,
+          "kind": "weapon",
+          "atk": 8,
+          "str": 1,
+          "range": 3,
+          "id": 2
+        },
+        "armor": {
+          "x": 82,
+          "y": 28,
+          "name": "Armor",
+          "sprite": "armor",
+          "gold": 45,
+          "kind": "armor",
+          "def": 4,
+          "str": 1,
+          "id": 1
+        },
+        "ring": {
+          "x": 42,
+          "y": 13,
+          "name": "Ring",
+          "sprite": "ring",
+          "gold": 80,
+          "kind": "ring",
+          "maxHp": 20,
+          "atk": 3,
+          "def": 2,
+          "str": 1,
+          "dex": 2,
+          "id": 0
+        }
+      },
+      "spells": {
+        "fireball": true,
+        "heal": true,
+        "magicBarrier": true,
+        "greaterHeal": true,
+        "frostbolt": true
+      },
+      "retreatRemaining": 0,
+      "boss": null,
+      "bossDefeated": false,
+      "messages": [
+        "Mage casts a spell and hits you for 82!",
+        "Mage casts a spell and hits you for 82!",
+        "You cast Heal and recover 90 HP.",
+        "Mage casts a spell and hits you for 82!",
+        "The Town Scroll opens a return portal at the town gate."
+      ],
+      "goal": "explore known frontier",
+      "stopped": null
+    },
+    {
+      "kind": "transition",
+      "step": 10304,
+      "depth": 73,
+      "area": "dungeon",
+      "hp": 300,
+      "maxHp": 300,
+      "mp": 108,
+      "maxMp": 108,
+      "level": 23,
+      "xp": 211924,
+      "atk": 92,
+      "def": 37,
+      "gold": 164811,
+      "potions": 0,
+      "scrolls": 7,
+      "kills": 2111,
+      "turn": 65873,
+      "activeTime": 13509.389999987281,
+      "position": [
+        59,
+        5
+      ],
+      "equipment": {
+        "weapon": {
+          "x": 20,
+          "y": 23,
+          "name": "Bow",
+          "sprite": "bow",
+          "gold": 50,
+          "kind": "weapon",
+          "atk": 8,
+          "str": 1,
+          "range": 3,
+          "id": 2
+        },
+        "armor": {
+          "x": 82,
+          "y": 28,
+          "name": "Armor",
+          "sprite": "armor",
+          "gold": 45,
+          "kind": "armor",
+          "def": 4,
+          "str": 1,
+          "id": 1
+        },
+        "ring": {
+          "x": 42,
+          "y": 13,
+          "name": "Ring",
+          "sprite": "ring",
+          "gold": 80,
+          "kind": "ring",
+          "maxHp": 20,
+          "atk": 3,
+          "def": 2,
+          "str": 1,
+          "dex": 2,
+          "id": 0
+        }
+      },
+      "spells": {
+        "fireball": true,
+        "heal": true,
+        "magicBarrier": true,
+        "greaterHeal": true,
+        "frostbolt": true
+      },
+      "retreatRemaining": 0,
+      "boss": null,
+      "bossDefeated": false,
+      "messages": [
+        "Mage casts a spell and hits you for 82!",
+        "The Town Scroll opens a return portal at the town gate.",
+        "The Inn restores your health and mana.",
+        "Mira: \"Bridge is sturdy. River is not. Do not test either.\"",
+        "You step back through the town portal."
+      ],
+      "goal": "town gate",
+      "stopped": null
+    },
+    {
+      "kind": "kills",
+      "step": 10369,
+      "depth": 73,
+      "hp": 226,
+      "mp": 38,
+      "kills": 2112,
+      "potions": 0,
+      "gold": 164942,
+      "messages": [
+        "You shoot Skeleton with your Bow.",
+        "Skeleton: “Ni!”",
+        "You shoot Skeleton with your Bow.",
+        "Skeleton slain! +838 XP +131 gold",
+        "You shoot Skeleton with your Bow."
+      ]
+    },
+    {
+      "kind": "transition",
+      "step": 10422,
+      "depth": 73,
+      "area": "town",
+      "hp": 136,
+      "maxHp": 300,
+      "mp": 6,
+      "maxMp": 108,
+      "level": 23,
+      "xp": 212762,
+      "atk": 92,
+      "def": 37,
+      "gold": 164942,
+      "potions": 0,
+      "scrolls": 6,
+      "kills": 2112,
+      "turn": 65938,
+      "activeTime": 13532.709999987212,
+      "position": [
+        38,
+        26
+      ],
+      "equipment": {
+        "weapon": {
+          "x": 20,
+          "y": 23,
+          "name": "Bow",
+          "sprite": "bow",
+          "gold": 50,
+          "kind": "weapon",
+          "atk": 8,
+          "str": 1,
+          "range": 3,
+          "id": 2
+        },
+        "armor": {
+          "x": 82,
+          "y": 28,
+          "name": "Armor",
+          "sprite": "armor",
+          "gold": 45,
+          "kind": "armor",
+          "def": 4,
+          "str": 1,
+          "id": 1
+        },
+        "ring": {
+          "x": 42,
+          "y": 13,
+          "name": "Ring",
+          "sprite": "ring",
+          "gold": 80,
+          "kind": "ring",
+          "maxHp": 20,
+          "atk": 3,
+          "def": 2,
+          "str": 1,
+          "dex": 2,
+          "id": 0
+        }
+      },
+      "spells": {
+        "fireball": true,
+        "heal": true,
+        "magicBarrier": true,
+        "greaterHeal": true,
+        "frostbolt": true
+      },
+      "retreatRemaining": 0,
+      "boss": null,
+      "bossDefeated": false,
+      "messages": [
+        "Mage's spell fizzles!",
+        "You shoot Goblin with your Bow.",
+        "Mage casts a spell and hits you for 82!",
+        "Mage casts a spell and hits you for 82!",
+        "The Town Scroll opens a return portal at the town gate."
+      ],
+      "goal": "combat approach",
+      "stopped": null
+    },
+    {
+      "kind": "transition",
+      "step": 10459,
+      "depth": 73,
+      "area": "dungeon",
+      "hp": 300,
+      "maxHp": 300,
+      "mp": 108,
+      "maxMp": 108,
+      "level": 23,
+      "xp": 212762,
+      "atk": 92,
+      "def": 37,
+      "gold": 164942,
+      "potions": 0,
+      "scrolls": 6,
+      "kills": 2112,
+      "turn": 65973,
+      "activeTime": 13532.929999987211,
+      "position": [
+        52,
+        8
+      ],
+      "equipment": {
+        "weapon": {
+          "x": 20,
+          "y": 23,
+          "name": "Bow",
+          "sprite": "bow",
+          "gold": 50,
+          "kind": "weapon",
+          "atk": 8,
+          "str": 1,
+          "range": 3,
+          "id": 2
+        },
+        "armor": {
+          "x": 82,
+          "y": 28,
+          "name": "Armor",
+          "sprite": "armor",
+          "gold": 45,
+          "kind": "armor",
+          "def": 4,
+          "str": 1,
+          "id": 1
+        },
+        "ring": {
+          "x": 42,
+          "y": 13,
+          "name": "Ring",
+          "sprite": "ring",
+          "gold": 80,
+          "kind": "ring",
+          "maxHp": 20,
+          "atk": 3,
+          "def": 2,
+          "str": 1,
+          "dex": 2,
+          "id": 0
+        }
+      },
+      "spells": {
+        "fireball": true,
+        "heal": true,
+        "magicBarrier": true,
+        "greaterHeal": true,
+        "frostbolt": true
+      },
+      "retreatRemaining": 0,
+      "boss": null,
+      "bossDefeated": false,
+      "messages": [
+        "Mage casts a spell and hits you for 82!",
+        "The Town Scroll opens a return portal at the town gate.",
+        "The Inn restores your health and mana.",
+        "Mira: \"That little dragon following you is new. I would not ask.\"",
+        "You step back through the town portal."
+      ],
+      "goal": "town gate",
+      "stopped": null
+    },
+    {
+      "kind": "kills",
+      "step": 10518,
+      "depth": 73,
+      "hp": 218,
+      "mp": 62,
+      "kills": 2113,
+      "potions": 0,
+      "gold": 165073,
+      "messages": [
+        "You shoot Skeleton with your Bow.",
+        "You shoot Skeleton with your Bow.",
+        "Magic Barrier slams Skeleton into the wall for 109 damage!",
+        "Skeleton slain! +838 XP +131 gold",
+        "You shoot Skeleton with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 10561,
+      "depth": 73,
+      "hp": 160,
+      "mp": 18,
+      "kills": 2114,
+      "potions": 0,
+      "gold": 165204,
+      "messages": [
+        "Healer casts a healing spell on Mage for 58 HP!",
+        "You dodge Mage's spell!",
+        "You shoot Mage with your Bow.",
+        "Mage slain! +734 XP +131 gold",
+        "You shoot Mage with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 10562,
+      "depth": 73,
+      "hp": 160,
+      "mp": 4,
+      "kills": 2115,
+      "potions": 0,
+      "gold": 165335,
+      "messages": [
+        "You shoot Mage with your Bow.",
+        "Mage slain! +734 XP +131 gold",
+        "You shoot Mage with your Bow.",
+        "Slime slain! +262 XP +131 gold",
+        "Magic Barrier slams Slime into the wall for 111 damage!"
+      ]
+    },
+    {
+      "kind": "transition",
+      "step": 10570,
+      "depth": 73,
+      "area": "town",
+      "hp": 78,
+      "maxHp": 300,
+      "mp": 4,
+      "maxMp": 108,
+      "level": 23,
+      "xp": 214596,
+      "atk": 92,
+      "def": 37,
+      "gold": 165335,
+      "potions": 0,
+      "scrolls": 5,
+      "kills": 2115,
+      "turn": 66050,
+      "activeTime": 13554.929999987145,
+      "position": [
+        38,
+        26
+      ],
+      "equipment": {
+        "weapon": {
+          "x": 20,
+          "y": 23,
+          "name": "Bow",
+          "sprite": "bow",
+          "gold": 50,
+          "kind": "weapon",
+          "atk": 8,
+          "str": 1,
+          "range": 3,
+          "id": 2
+        },
+        "armor": {
+          "x": 82,
+          "y": 28,
+          "name": "Armor",
+          "sprite": "armor",
+          "gold": 45,
+          "kind": "armor",
+          "def": 4,
+          "str": 1,
+          "id": 1
+        },
+        "ring": {
+          "x": 42,
+          "y": 13,
+          "name": "Ring",
+          "sprite": "ring",
+          "gold": 80,
+          "kind": "ring",
+          "maxHp": 20,
+          "atk": 3,
+          "def": 2,
+          "str": 1,
+          "dex": 2,
+          "id": 0
+        }
+      },
+      "spells": {
+        "fireball": true,
+        "heal": true,
+        "magicBarrier": true,
+        "greaterHeal": true,
+        "frostbolt": true
+      },
+      "retreatRemaining": 0,
+      "boss": null,
+      "bossDefeated": false,
+      "messages": [
+        "Dust and falling stones! Move off the cracked tile!",
+        "Dark Wizard: “The floor warned you. I admired your commitment.”",
+        "Healer casts a healing spell on themselves for 69 HP!",
+        "Mage casts a spell and hits you for 82!",
+        "The Town Scroll opens a return portal at the town gate."
+      ],
+      "goal": "combat approach",
+      "stopped": null
+    },
+    {
+      "kind": "transition",
+      "step": 10607,
+      "depth": 73,
+      "area": "dungeon",
+      "hp": 300,
+      "maxHp": 300,
+      "mp": 108,
+      "maxMp": 108,
+      "level": 23,
+      "xp": 214596,
+      "atk": 92,
+      "def": 37,
+      "gold": 165335,
+      "potions": 0,
+      "scrolls": 5,
+      "kills": 2115,
+      "turn": 66085,
+      "activeTime": 13555.149999987145,
+      "position": [
+        56,
+        5
+      ],
+      "equipment": {
+        "weapon": {
+          "x": 20,
+          "y": 23,
+          "name": "Bow",
+          "sprite": "bow",
+          "gold": 50,
+          "kind": "weapon",
+          "atk": 8,
+          "str": 1,
+          "range": 3,
+          "id": 2
+        },
+        "armor": {
+          "x": 82,
+          "y": 28,
+          "name": "Armor",
+          "sprite": "armor",
+          "gold": 45,
+          "kind": "armor",
+          "def": 4,
+          "str": 1,
+          "id": 1
+        },
+        "ring": {
+          "x": 42,
+          "y": 13,
+          "name": "Ring",
+          "sprite": "ring",
+          "gold": 80,
+          "kind": "ring",
+          "maxHp": 20,
+          "atk": 3,
+          "def": 2,
+          "str": 1,
+          "dex": 2,
+          "id": 0
+        }
+      },
+      "spells": {
+        "fireball": true,
+        "heal": true,
+        "magicBarrier": true,
+        "greaterHeal": true,
+        "frostbolt": true
+      },
+      "retreatRemaining": 0,
+      "boss": null,
+      "bossDefeated": false,
+      "messages": [
+        "Mage casts a spell and hits you for 82!",
+        "The Town Scroll opens a return portal at the town gate.",
+        "Mira: \"Depth fifty has a throne. I hear the skeletons gossip there.\"",
+        "The Inn restores your health and mana.",
+        "You step back through the town portal."
+      ],
+      "goal": "town gate",
+      "stopped": null
+    },
+    {
+      "kind": "kills",
+      "step": 10720,
+      "depth": 73,
+      "hp": 300,
+      "mp": 48,
+      "kills": 2116,
+      "potions": 0,
+      "gold": 165466,
+      "messages": [
+        "Healer casts a healing spell on themselves for 69 HP!",
+        "You shoot Healer with your Bow.",
+        "Magic Barrier slams Slime into the wall for 111 damage!",
+        "Slime slain! +262 XP +131 gold",
+        "You shoot Slime with your Bow."
+      ]
+    },
+    {
+      "kind": "transition",
+      "step": 10954,
+      "depth": 73,
+      "area": "town",
+      "hp": 86,
+      "maxHp": 300,
+      "mp": 2,
+      "maxMp": 108,
+      "level": 23,
+      "xp": 214858,
+      "atk": 92,
+      "def": 37,
+      "gold": 165466,
+      "potions": 0,
+      "scrolls": 4,
+      "kills": 2116,
+      "turn": 66400,
+      "activeTime": 13624.449999986939,
+      "position": [
+        38,
+        26
+      ],
+      "equipment": {
+        "weapon": {
+          "x": 20,
+          "y": 23,
+          "name": "Bow",
+          "sprite": "bow",
+          "gold": 50,
+          "kind": "weapon",
+          "atk": 8,
+          "str": 1,
+          "range": 3,
+          "id": 2
+        },
+        "armor": {
+          "x": 82,
+          "y": 28,
+          "name": "Armor",
+          "sprite": "armor",
+          "gold": 45,
+          "kind": "armor",
+          "def": 4,
+          "str": 1,
+          "id": 1
+        },
+        "ring": {
+          "x": 42,
+          "y": 13,
+          "name": "Ring",
+          "sprite": "ring",
+          "gold": 80,
+          "kind": "ring",
+          "maxHp": 20,
+          "atk": 3,
+          "def": 2,
+          "str": 1,
+          "dex": 2,
+          "id": 0
+        }
+      },
+      "spells": {
+        "fireball": true,
+        "heal": true,
+        "magicBarrier": true,
+        "greaterHeal": true,
+        "frostbolt": true
+      },
+      "retreatRemaining": 0,
+      "boss": null,
+      "bossDefeated": false,
+      "messages": [
+        "Healer casts a healing spell on Goblin for 51 HP!",
+        "You shoot Goblin with your Bow.",
+        "Healer casts a healing spell on Goblin for 51 HP!",
+        "Wasp shoots you with a stinger for 66!",
+        "The Town Scroll opens a return portal at the town gate."
+      ],
+      "goal": "combat approach",
+      "stopped": null
+    },
+    {
+      "kind": "transition",
+      "step": 10991,
+      "depth": 73,
+      "area": "dungeon",
+      "hp": 300,
+      "maxHp": 300,
+      "mp": 108,
+      "maxMp": 108,
+      "level": 23,
+      "xp": 214858,
+      "atk": 92,
+      "def": 37,
+      "gold": 165466,
+      "potions": 0,
+      "scrolls": 4,
+      "kills": 2116,
+      "turn": 66435,
+      "activeTime": 13624.669999986938,
+      "position": [
+        18,
+        16
+      ],
+      "equipment": {
+        "weapon": {
+          "x": 20,
+          "y": 23,
+          "name": "Bow",
+          "sprite": "bow",
+          "gold": 50,
+          "kind": "weapon",
+          "atk": 8,
+          "str": 1,
+          "range": 3,
+          "id": 2
+        },
+        "armor": {
+          "x": 82,
+          "y": 28,
+          "name": "Armor",
+          "sprite": "armor",
+          "gold": 45,
+          "kind": "armor",
+          "def": 4,
+          "str": 1,
+          "id": 1
+        },
+        "ring": {
+          "x": 42,
+          "y": 13,
+          "name": "Ring",
+          "sprite": "ring",
+          "gold": 80,
+          "kind": "ring",
+          "maxHp": 20,
+          "atk": 3,
+          "def": 2,
+          "str": 1,
+          "dex": 2,
+          "id": 0
+        }
+      },
+      "spells": {
+        "fireball": true,
+        "heal": true,
+        "magicBarrier": true,
+        "greaterHeal": true,
+        "frostbolt": true
+      },
+      "retreatRemaining": 0,
+      "boss": null,
+      "bossDefeated": false,
+      "messages": [
+        "Wasp shoots you with a stinger for 66!",
+        "The Town Scroll opens a return portal at the town gate.",
+        "Mira: \"Prices rise deeper down. Shocking, I know.\"",
+        "The Inn restores your health and mana.",
+        "You step back through the town portal."
+      ],
+      "goal": "town gate",
+      "stopped": null
+    },
+    {
+      "kind": "kills",
+      "step": 11011,
+      "depth": 73,
+      "hp": 234,
+      "mp": 94,
+      "kills": 2117,
+      "potions": 0,
+      "gold": 165597,
+      "messages": [
+        "You dodge the Slime's strike!",
+        "Wasp shoots you with a stinger for 66!",
+        "You shoot Slime with your Bow.",
+        "Slime slain! +262 XP +131 gold",
+        "You shoot Slime with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 11045,
+      "depth": 73,
+      "hp": 180,
+      "mp": 50,
+      "kills": 2118,
+      "potions": 0,
+      "gold": 165728,
+      "messages": [
+        "Healer casts a healing spell on themselves for 69 HP!",
+        "You shoot Healer with your Bow.",
+        "You shoot Healer with your Bow.",
+        "Healer slain! +917 XP +131 gold",
+        "You shoot Healer with your Bow."
+      ]
+    },
+    {
+      "kind": "transition",
+      "step": 11047,
+      "depth": 73,
+      "area": "town",
+      "hp": 114,
+      "maxHp": 300,
+      "mp": 50,
+      "maxMp": 108,
+      "level": 23,
+      "xp": 216037,
+      "atk": 92,
+      "def": 37,
+      "gold": 165728,
+      "potions": 0,
+      "scrolls": 3,
+      "kills": 2118,
+      "turn": 66490,
+      "activeTime": 13635.669999986905,
+      "position": [
+        38,
+        26
+      ],
+      "equipment": {
+        "weapon": {
+          "x": 20,
+          "y": 23,
+          "name": "Bow",
+          "sprite": "bow",
+          "gold": 50,
+          "kind": "weapon",
+          "atk": 8,
+          "str": 1,
+          "range": 3,
+          "id": 2
+        },
+        "armor": {
+          "x": 82,
+          "y": 28,
+          "name": "Armor",
+          "sprite": "armor",
+          "gold": 45,
+          "kind": "armor",
+          "def": 4,
+          "str": 1,
+          "id": 1
+        },
+        "ring": {
+          "x": 42,
+          "y": 13,
+          "name": "Ring",
+          "sprite": "ring",
+          "gold": 80,
+          "kind": "ring",
+          "maxHp": 20,
+          "atk": 3,
+          "def": 2,
+          "str": 1,
+          "dex": 2,
+          "id": 0
+        }
+      },
+      "spells": {
+        "fireball": true,
+        "heal": true,
+        "magicBarrier": true,
+        "greaterHeal": true,
+        "frostbolt": true
+      },
+      "retreatRemaining": 0,
+      "boss": null,
+      "bossDefeated": false,
+      "messages": [
+        "You shoot Healer with your Bow.",
+        "Healer slain! +917 XP +131 gold",
+        "You shoot Healer with your Bow.",
+        "Wasp shoots you with a stinger for 66!",
+        "The Town Scroll opens a return portal at the town gate."
+      ],
+      "goal": "known loot/key/rescue",
+      "stopped": null
+    },
+    {
+      "kind": "transition",
+      "step": 11084,
+      "depth": 73,
+      "area": "dungeon",
+      "hp": 300,
+      "maxHp": 300,
+      "mp": 108,
+      "maxMp": 108,
+      "level": 23,
+      "xp": 216037,
+      "atk": 92,
+      "def": 37,
+      "gold": 165728,
+      "potions": 0,
+      "scrolls": 3,
+      "kills": 2118,
+      "turn": 66525,
+      "activeTime": 13635.889999986905,
+      "position": [
+        18,
+        16
+      ],
+      "equipment": {
+        "weapon": {
+          "x": 20,
+          "y": 23,
+          "name": "Bow",
+          "sprite": "bow",
+          "gold": 50,
+          "kind": "weapon",
+          "atk": 8,
+          "str": 1,
+          "range": 3,
+          "id": 2
+        },
+        "armor": {
+          "x": 82,
+          "y": 28,
+          "name": "Armor",
+          "sprite": "armor",
+          "gold": 45,
+          "kind": "armor",
+          "def": 4,
+          "str": 1,
+          "id": 1
+        },
+        "ring": {
+          "x": 42,
+          "y": 13,
+          "name": "Ring",
+          "sprite": "ring",
+          "gold": 80,
+          "kind": "ring",
+          "maxHp": 20,
+          "atk": 3,
+          "def": 2,
+          "str": 1,
+          "dex": 2,
+          "id": 0
+        }
+      },
+      "spells": {
+        "fireball": true,
+        "heal": true,
+        "magicBarrier": true,
+        "greaterHeal": true,
+        "frostbolt": true
+      },
+      "retreatRemaining": 0,
+      "boss": null,
+      "bossDefeated": false,
+      "messages": [
+        "Wasp shoots you with a stinger for 66!",
+        "The Town Scroll opens a return portal at the town gate.",
+        "The Inn restores your health and mana.",
+        "Mira: \"I waved at a hero once. They ran into a wall.\"",
+        "You step back through the town portal."
+      ],
+      "goal": "town gate",
+      "stopped": null
+    },
+    {
+      "kind": "kills",
+      "step": 11107,
+      "depth": 73,
+      "hp": 300,
+      "mp": 94,
+      "kills": 2119,
+      "potions": 0,
+      "gold": 165859,
+      "messages": [
+        "You shoot Slime with your Bow.",
+        "You shoot Slime with your Bow.",
+        "You shoot Slime with your Bow.",
+        "Slime slain! +262 XP +131 gold",
+        "You shoot Slime with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 11154,
+      "depth": 73,
+      "hp": 267,
+      "mp": 62,
+      "kills": 2120,
+      "potions": 0,
+      "gold": 165990,
+      "messages": [
+        "Healer casts a healing spell on themselves for 69 HP!",
+        "You dodge Wasp's stinger!",
+        "You shoot Wasp with your Bow.",
+        "Wasp slain! +524 XP +131 gold",
+        "You shoot Wasp with your Bow."
+      ]
+    },
+    {
+      "kind": "transition",
+      "step": 11208,
+      "depth": 73,
+      "area": "town",
+      "hp": 90,
+      "maxHp": 300,
+      "mp": 2,
+      "maxMp": 108,
+      "level": 23,
+      "xp": 216823,
+      "atk": 92,
+      "def": 37,
+      "gold": 165990,
+      "potions": 0,
+      "scrolls": 2,
+      "kills": 2120,
+      "turn": 66648,
+      "activeTime": 13660.529999986831,
+      "position": [
+        38,
+        26
+      ],
+      "equipment": {
+        "weapon": {
+          "x": 20,
+          "y": 23,
+          "name": "Bow",
+          "sprite": "bow",
+          "gold": 50,
+          "kind": "weapon",
+          "atk": 8,
+          "str": 1,
+          "range": 3,
+          "id": 2
+        },
+        "armor": {
+          "x": 82,
+          "y": 28,
+          "name": "Armor",
+          "sprite": "armor",
+          "gold": 45,
+          "kind": "armor",
+          "def": 4,
+          "str": 1,
+          "id": 1
+        },
+        "ring": {
+          "x": 42,
+          "y": 13,
+          "name": "Ring",
+          "sprite": "ring",
+          "gold": 80,
+          "kind": "ring",
+          "maxHp": 20,
+          "atk": 3,
+          "def": 2,
+          "str": 1,
+          "dex": 2,
+          "id": 0
+        }
+      },
+      "spells": {
+        "fireball": true,
+        "heal": true,
+        "magicBarrier": true,
+        "greaterHeal": true,
+        "frostbolt": true
+      },
+      "retreatRemaining": 0,
+      "boss": null,
+      "bossDefeated": false,
+      "messages": [
+        "Skeleton hits you for 105!",
+        "Healer casts a healing spell on Skeleton for 65 HP!",
+        "Skeleton hits you for 105!",
+        "You shoot Skeleton with your Bow.",
+        "The Town Scroll opens a return portal at the town gate."
+      ],
+      "goal": "combat approach",
+      "stopped": null
+    },
+    {
+      "kind": "transition",
+      "step": 11245,
+      "depth": 73,
+      "area": "dungeon",
+      "hp": 300,
+      "maxHp": 300,
+      "mp": 108,
+      "maxMp": 108,
+      "level": 23,
+      "xp": 216823,
+      "atk": 92,
+      "def": 37,
+      "gold": 165990,
+      "potions": 0,
+      "scrolls": 2,
+      "kills": 2120,
+      "turn": 66683,
+      "activeTime": 13660.74999998683,
+      "position": [
+        18,
+        13
+      ],
+      "equipment": {
+        "weapon": {
+          "x": 20,
+          "y": 23,
+          "name": "Bow",
+          "sprite": "bow",
+          "gold": 50,
+          "kind": "weapon",
+          "atk": 8,
+          "str": 1,
+          "range": 3,
+          "id": 2
+        },
+        "armor": {
+          "x": 82,
+          "y": 28,
+          "name": "Armor",
+          "sprite": "armor",
+          "gold": 45,
+          "kind": "armor",
+          "def": 4,
+          "str": 1,
+          "id": 1
+        },
+        "ring": {
+          "x": 42,
+          "y": 13,
+          "name": "Ring",
+          "sprite": "ring",
+          "gold": 80,
+          "kind": "ring",
+          "maxHp": 20,
+          "atk": 3,
+          "def": 2,
+          "str": 1,
+          "dex": 2,
+          "id": 0
+        }
+      },
+      "spells": {
+        "fireball": true,
+        "heal": true,
+        "magicBarrier": true,
+        "greaterHeal": true,
+        "frostbolt": true
+      },
+      "retreatRemaining": 0,
+      "boss": null,
+      "bossDefeated": false,
+      "messages": [
+        "You shoot Skeleton with your Bow.",
+        "The Town Scroll opens a return portal at the town gate.",
+        "The Inn restores your health and mana.",
+        "Mira: \"The dungeon gets louder every year. I sell maps now. Mostly.\"",
+        "You step back through the town portal."
+      ],
+      "goal": "town gate",
+      "stopped": null
+    },
+    {
+      "kind": "kills",
+      "step": 11291,
+      "depth": 73,
+      "hp": 300,
+      "mp": 80,
+      "kills": 2121,
+      "potions": 0,
+      "gold": 166121,
+      "messages": [
+        "Skeleton: “Run away!”",
+        "You shoot Skeleton with your Bow.",
+        "You shoot Skeleton with your Bow.",
+        "Skeleton slain! +838 XP +131 gold",
+        "Magic Barrier slams Skeleton into the wall for 109 damage!"
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 11324,
+      "depth": 73,
+      "hp": 300,
+      "mp": 66,
+      "kills": 2122,
+      "potions": 0,
+      "gold": 166252,
+      "messages": [
+        "You dodge Wasp's stinger!",
+        "You shoot Wasp with your Bow.",
+        "You shoot Slime with your Bow.",
+        "Slime slain! +262 XP +131 gold",
+        "You shoot Slime with your Bow."
+      ]
+    },
+    {
+      "kind": "transition",
+      "step": 11407,
+      "depth": 73,
+      "area": "town",
+      "hp": 144,
+      "maxHp": 300,
+      "mp": 8,
+      "maxMp": 108,
+      "level": 23,
+      "xp": 217923,
+      "atk": 92,
+      "def": 37,
+      "gold": 166252,
+      "potions": 0,
+      "scrolls": 1,
+      "kills": 2122,
+      "turn": 66840,
+      "activeTime": 13693.089999986734,
+      "position": [
+        38,
+        26
+      ],
+      "equipment": {
+        "weapon": {
+          "x": 20,
+          "y": 23,
+          "name": "Bow",
+          "sprite": "bow",
+          "gold": 50,
+          "kind": "weapon",
+          "atk": 8,
+          "str": 1,
+          "range": 3,
+          "id": 2
+        },
+        "armor": {
+          "x": 82,
+          "y": 28,
+          "name": "Armor",
+          "sprite": "armor",
+          "gold": 45,
+          "kind": "armor",
+          "def": 4,
+          "str": 1,
+          "id": 1
+        },
+        "ring": {
+          "x": 42,
+          "y": 13,
+          "name": "Ring",
+          "sprite": "ring",
+          "gold": 80,
+          "kind": "ring",
+          "maxHp": 20,
+          "atk": 3,
+          "def": 2,
+          "str": 1,
+          "dex": 2,
+          "id": 0
+        }
+      },
+      "spells": {
+        "fireball": true,
+        "heal": true,
+        "magicBarrier": true,
+        "greaterHeal": true,
+        "frostbolt": true
+      },
+      "retreatRemaining": 0,
+      "boss": null,
+      "bossDefeated": false,
+      "messages": [
+        "Mage casts a spell and hits you for 82!",
+        "Mage casts a spell and hits you for 82!",
+        "You cast Heal and recover 90 HP.",
+        "Mage casts a spell and hits you for 82!",
+        "The Town Scroll opens a return portal at the town gate."
+      ],
+      "goal": "combat approach",
+      "stopped": null
+    },
+    {
+      "kind": "transition",
+      "step": 11444,
+      "depth": 73,
+      "area": "dungeon",
+      "hp": 300,
+      "maxHp": 300,
+      "mp": 108,
+      "maxMp": 108,
+      "level": 23,
+      "xp": 217923,
+      "atk": 92,
+      "def": 37,
+      "gold": 166252,
+      "potions": 0,
+      "scrolls": 1,
+      "kills": 2122,
+      "turn": 66875,
+      "activeTime": 13693.309999986734,
+      "position": [
+        34,
+        1
+      ],
+      "equipment": {
+        "weapon": {
+          "x": 20,
+          "y": 23,
+          "name": "Bow",
+          "sprite": "bow",
+          "gold": 50,
+          "kind": "weapon",
+          "atk": 8,
+          "str": 1,
+          "range": 3,
+          "id": 2
+        },
+        "armor": {
+          "x": 82,
+          "y": 28,
+          "name": "Armor",
+          "sprite": "armor",
+          "gold": 45,
+          "kind": "armor",
+          "def": 4,
+          "str": 1,
+          "id": 1
+        },
+        "ring": {
+          "x": 42,
+          "y": 13,
+          "name": "Ring",
+          "sprite": "ring",
+          "gold": 80,
+          "kind": "ring",
+          "maxHp": 20,
+          "atk": 3,
+          "def": 2,
+          "str": 1,
+          "dex": 2,
+          "id": 0
+        }
+      },
+      "spells": {
+        "fireball": true,
+        "heal": true,
+        "magicBarrier": true,
+        "greaterHeal": true,
+        "frostbolt": true
+      },
+      "retreatRemaining": 0,
+      "boss": null,
+      "bossDefeated": false,
+      "messages": [
+        "You cast Heal and recover 90 HP.",
+        "Mage casts a spell and hits you for 82!",
+        "The Town Scroll opens a return portal at the town gate.",
+        "The Inn restores your health and mana.",
+        "You step back through the town portal."
+      ],
+      "goal": "town gate",
+      "stopped": null
+    },
+    {
+      "kind": "kills",
+      "step": 11540,
+      "depth": 73,
+      "hp": 226,
+      "mp": 64,
+      "kills": 2123,
+      "potions": 0,
+      "gold": 166383,
+      "messages": [
+        "Mage casts a spell and hits you for 82!",
+        "You cast Heal and recover 90 HP.",
+        "You shoot Mage with your Bow.",
+        "Mage slain! +734 XP +131 gold",
+        "You shoot Mage with your Bow."
+      ]
+    },
+    {
+      "kind": "transition",
+      "step": 11570,
+      "depth": 73,
+      "area": "town",
+      "hp": 42,
+      "maxHp": 300,
+      "mp": 20,
+      "maxMp": 108,
+      "level": 23,
+      "xp": 218657,
+      "atk": 92,
+      "def": 37,
+      "gold": 166383,
+      "potions": 0,
+      "scrolls": 0,
+      "kills": 2123,
+      "turn": 66984,
+      "activeTime": 13718.309999986659,
+      "position": [
+        38,
+        26
+      ],
+      "equipment": {
+        "weapon": {
+          "x": 20,
+          "y": 23,
+          "name": "Bow",
+          "sprite": "bow",
+          "gold": 50,
+          "kind": "weapon",
+          "atk": 8,
+          "str": 1,
+          "range": 3,
+          "id": 2
+        },
+        "armor": {
+          "x": 82,
+          "y": 28,
+          "name": "Armor",
+          "sprite": "armor",
+          "gold": 45,
+          "kind": "armor",
+          "def": 4,
+          "str": 1,
+          "id": 1
+        },
+        "ring": {
+          "x": 42,
+          "y": 13,
+          "name": "Ring",
+          "sprite": "ring",
+          "gold": 80,
+          "kind": "ring",
+          "maxHp": 20,
+          "atk": 3,
+          "def": 2,
+          "str": 1,
+          "dex": 2,
+          "id": 0
+        }
+      },
+      "spells": {
+        "fireball": true,
+        "heal": true,
+        "magicBarrier": true,
+        "greaterHeal": true,
+        "frostbolt": true
+      },
+      "retreatRemaining": 0,
+      "boss": null,
+      "bossDefeated": false,
+      "messages": [
+        "Dark Wizard: “I died to one of those once. You are doing fine.”",
+        "You cast Heal and recover 90 HP.",
+        "Skeleton hits you for 105!",
+        "Mage casts a spell and hits you for 82!",
+        "The Town Scroll opens a return portal at the town gate."
+      ],
+      "goal": "combat approach",
+      "stopped": null
+    },
+    {
+      "kind": "transition",
+      "step": 11607,
+      "depth": 73,
+      "area": "dungeon",
+      "hp": 300,
+      "maxHp": 300,
+      "mp": 108,
+      "maxMp": 108,
+      "level": 23,
+      "xp": 218657,
+      "atk": 92,
+      "def": 37,
+      "gold": 166383,
+      "potions": 0,
+      "scrolls": 0,
+      "kills": 2123,
+      "turn": 67019,
+      "activeTime": 13718.529999986658,
+      "position": [
+        47,
+        1
+      ],
+      "equipment": {
+        "weapon": {
+          "x": 20,
+          "y": 23,
+          "name": "Bow",
+          "sprite": "bow",
+          "gold": 50,
+          "kind": "weapon",
+          "atk": 8,
+          "str": 1,
+          "range": 3,
+          "id": 2
+        },
+        "armor": {
+          "x": 82,
+          "y": 28,
+          "name": "Armor",
+          "sprite": "armor",
+          "gold": 45,
+          "kind": "armor",
+          "def": 4,
+          "str": 1,
+          "id": 1
+        },
+        "ring": {
+          "x": 42,
+          "y": 13,
+          "name": "Ring",
+          "sprite": "ring",
+          "gold": 80,
+          "kind": "ring",
+          "maxHp": 20,
+          "atk": 3,
+          "def": 2,
+          "str": 1,
+          "dex": 2,
+          "id": 0
+        }
+      },
+      "spells": {
+        "fireball": true,
+        "heal": true,
+        "magicBarrier": true,
+        "greaterHeal": true,
+        "frostbolt": true
+      },
+      "retreatRemaining": 0,
+      "boss": null,
+      "bossDefeated": false,
+      "messages": [
+        "Mage casts a spell and hits you for 82!",
+        "The Town Scroll opens a return portal at the town gate.",
+        "Mira: \"If you find a key, keep it. Nobody remembers finders around here.\"",
+        "The Inn restores your health and mana.",
+        "You step back through the town portal."
+      ],
+      "goal": "town gate",
+      "stopped": null
+    },
+    {
+      "kind": "kills",
+      "step": 11663,
+      "depth": 73,
+      "hp": 300,
+      "mp": 90,
+      "kills": 2124,
+      "potions": 0,
+      "gold": 166514,
+      "messages": [
+        "Mage: “Run away!”",
+        "You shoot Mage with your Bow.",
+        "Mage's spell fizzles!",
+        "Mage slain! +734 XP +131 gold",
+        "You shoot Mage with your Bow."
+      ]
+    },
+    {
+      "kind": "transition",
+      "step": 11733,
+      "depth": 73,
+      "area": "town",
+      "hp": 300,
+      "maxHp": 300,
+      "mp": 18,
+      "maxMp": 108,
+      "level": 23,
+      "xp": 219391,
+      "atk": 92,
+      "def": 37,
+      "gold": 166514,
+      "potions": 0,
+      "scrolls": 0,
+      "kills": 2124,
+      "turn": 67138,
+      "activeTime": 13743.389999986584,
+      "position": [
+        38,
+        26
+      ],
+      "equipment": {
+        "weapon": {
+          "x": 20,
+          "y": 23,
+          "name": "Bow",
+          "sprite": "bow",
+          "gold": 50,
+          "kind": "weapon",
+          "atk": 8,
+          "str": 1,
+          "range": 3,
+          "id": 2
+        },
+        "armor": {
+          "x": 82,
+          "y": 28,
+          "name": "Armor",
+          "sprite": "armor",
+          "gold": 45,
+          "kind": "armor",
+          "def": 4,
+          "str": 1,
+          "id": 1
+        },
+        "ring": {
+          "x": 42,
+          "y": 13,
+          "name": "Ring",
+          "sprite": "ring",
+          "gold": 80,
+          "kind": "ring",
+          "maxHp": 20,
+          "atk": 3,
+          "def": 2,
+          "str": 1,
+          "dex": 2,
+          "id": 0
+        }
+      },
+      "spells": {
+        "fireball": true,
+        "heal": true,
+        "magicBarrier": true,
+        "greaterHeal": true,
+        "frostbolt": true
+      },
+      "retreatRemaining": 60,
+      "boss": null,
+      "bossDefeated": false,
+      "messages": [
+        "Magic Barrier shoves Bat 3 tiles away.",
+        "You shoot Mage with your Bow.",
+        "Mage casts a spell and hits you for 82!",
+        "Dark Wizard: “A strategic retreat. A very noble word for jogging away.”",
+        "You retreat to town with full health."
+      ],
+      "goal": "combat approach",
+      "stopped": null
+    },
+    {
+      "kind": "transition",
+      "step": 11770,
+      "depth": 73,
+      "area": "dungeon",
+      "hp": 300,
+      "maxHp": 300,
+      "mp": 108,
+      "maxMp": 108,
+      "level": 23,
+      "xp": 219391,
+      "atk": 92,
+      "def": 37,
+      "gold": 166514,
+      "potions": 0,
+      "scrolls": 0,
+      "kills": 2124,
+      "turn": 67173,
+      "activeTime": 13743.609999986584,
+      "position": [
+        62,
+        3
+      ],
+      "equipment": {
+        "weapon": {
+          "x": 20,
+          "y": 23,
+          "name": "Bow",
+          "sprite": "bow",
+          "gold": 50,
+          "kind": "weapon",
+          "atk": 8,
+          "str": 1,
+          "range": 3,
+          "id": 2
+        },
+        "armor": {
+          "x": 82,
+          "y": 28,
+          "name": "Armor",
+          "sprite": "armor",
+          "gold": 45,
+          "kind": "armor",
+          "def": 4,
+          "str": 1,
+          "id": 1
+        },
+        "ring": {
+          "x": 42,
+          "y": 13,
+          "name": "Ring",
+          "sprite": "ring",
+          "gold": 80,
+          "kind": "ring",
+          "maxHp": 20,
+          "atk": 3,
+          "def": 2,
+          "str": 1,
+          "dex": 2,
+          "id": 0
+        }
+      },
+      "spells": {
+        "fireball": true,
+        "heal": true,
+        "magicBarrier": true,
+        "greaterHeal": true,
+        "frostbolt": true
+      },
+      "retreatRemaining": 59.780000000000655,
+      "boss": null,
+      "bossDefeated": false,
+      "messages": [
+        "Dark Wizard: “A strategic retreat. A very noble word for jogging away.”",
+        "You retreat to town with full health.",
+        "Mira: \"The Inn heals free. The Store does not. Priorities.\"",
+        "The Inn restores your health and mana.",
+        "You return to depth 73 where you retreated."
+      ],
+      "goal": "town gate",
+      "stopped": null
+    },
+    {
+      "kind": "death",
+      "step": 11816,
+      "depth": 73,
+      "area": "dungeon",
+      "hp": 0,
+      "maxHp": 300,
+      "mp": 78,
+      "maxMp": 108,
+      "level": 23,
+      "xp": 219391,
+      "atk": 92,
+      "def": 37,
+      "gold": 166514,
+      "potions": 0,
+      "scrolls": 0,
+      "kills": 2124,
+      "turn": 67207,
+      "activeTime": 13752.629999986557,
+      "position": [
+        58,
+        5
+      ],
+      "equipment": {
+        "weapon": {
+          "x": 20,
+          "y": 23,
+          "name": "Bow",
+          "sprite": "bow",
+          "gold": 50,
+          "kind": "weapon",
+          "atk": 8,
+          "str": 1,
+          "range": 3,
+          "id": 2
+        },
+        "armor": {
+          "x": 82,
+          "y": 28,
+          "name": "Armor",
+          "sprite": "armor",
+          "gold": 45,
+          "kind": "armor",
+          "def": 4,
+          "str": 1,
+          "id": 1
+        },
+        "ring": {
+          "x": 42,
+          "y": 13,
+          "name": "Ring",
+          "sprite": "ring",
+          "gold": 80,
+          "kind": "ring",
+          "maxHp": 20,
+          "atk": 3,
+          "def": 2,
+          "str": 1,
+          "dex": 2,
+          "id": 0
+        }
+      },
+      "spells": {
+        "fireball": true,
+        "heal": true,
+        "magicBarrier": true,
+        "greaterHeal": true,
+        "frostbolt": true
+      },
+      "retreatRemaining": 50.7600000000275,
+      "boss": null,
+      "bossDefeated": false,
+      "messages": [
+        "You dodge Mage's spell!",
+        "You dodge Mage's spell!",
+        "Mage casts a spell and hits you for 82!",
+        "Mage casts a spell and hits you for 82!",
+        "Mage casts a spell and hits you for 82!"
+      ],
+      "goal": "combat approach",
+      "stopped": null
+    }
+  ],
+  "nativeGR09": "unverified",
+  "scope": "Continuation from genuinely earned public Wizard victory save, no progression conversion or supplied resources. RNG resumes from a fresh receiver stream (portable saves do not persist RNG). Controller walks known terrain, targets visible enemies, picks actual loot, spends real gold with confirmed market UI, uses normal spells/potions/retreat/travel. Seeded combat/generation RNG, 200ms input and 220ms real AI/hazard/recovery loop, accelerated virtual clock; only render/audio are stubbed. No player/world field assignment, debug travel, scripted kill, hidden carrier or unrevealed-spike lookup. Automated policy is not human feel/full natural campaign acceptance."
+}

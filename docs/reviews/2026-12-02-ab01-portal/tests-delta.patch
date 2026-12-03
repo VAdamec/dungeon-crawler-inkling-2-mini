@@ -1,0 +1,88 @@
+diff --git a/tests/game.test.cjs b/tests/game.test.cjs
+index 447f905..881b785 100644
+--- a/tests/game.test.cjs
++++ b/tests/game.test.cjs
+@@ -2342,7 +2342,7 @@ test('help and HUD describe Town Scroll availability and portal state', () => {
+   g.run('state.townScrolls = 1; render()');
+   assert.equal(String(g.elements.scrolls.textContent), '1');
+   assert.match(g.elements.spellList.textContent, /J Town Scroll \(1\)/);
+-  g.run('state.townPortalOpen = true; render()');
++  g.run('enterDungeonFromTown(); useTownScroll()');
+   assert.match(g.elements.spellList.textContent, /J Town Portal \(ready\)/);
+   assert.match(g.elements.objective.textContent, /portal/i);
+ });
+@@ -5484,3 +5484,74 @@ test('M3 final ending discards a staged cart and cannot carry its session into e
+   assert.equal(g.run('!!state.player.spells.frostbolt'),false);assert.equal(g.run('confirmTrade(window.m3Old)'),false);
+   g.run('skipEnding();newGame()');assert.equal(g.run('state.trade'),null);assert.equal(g.elements.gameLayout.inert,false);
+ });
++
++test('AB-01 scroll and debug portals advertise their destination and usable arrival shortcut', () => {
++  for (const kind of ['scroll','cheat']) {
++    const g=game();g.run('enterFloor(2,false,true);state.townScrolls=2;state.player.hp=37;state.player.mp=7;');
++    g.run(kind==='scroll'?'useTownScroll()':'teleportTown()');
++    assert.equal(g.run('state.townPortalOpen'),true);
++    assert.equal(g.run('inRenderCamera(state.townGate.x,state.townGate.y)'),false,'return gate is offscreen at the fixed arrival spawn');
++    assert.match(g.elements.objective.textContent,/depth 2/);
++    assert.match(g.elements.objective.textContent,/Press J to return now/);
++    assert.match(g.elements.objective.textContent,/◇ gate/);
++    assert.doesNotMatch(g.elements.objective.textContent,/Press J there/);
++    const before=saveFixture(g);g.run('render();renderMinimap()');assert.deepEqual(saveFixture(g),before,'return feedback must be read-only');
++    g.key('j');assert.equal(g.run('state.area'), 'dungeon');assert.equal(g.run('state.depth'),2);
++    assert.deepEqual(g.json('[state.player.hp,state.player.mp,state.townPortalOpen,state.townExit]'),[37,7,false,null]);
++  }
++});
++
++test('AB-01 retreat exposes a destination and Space gate return without promising a scroll portal', () => {
++  const g=game();g.run("enterFloor(2,false,true);state.player.mp=7;state.pause={kind:'retreat'};confirmRetreat()");
++  assert.match(g.elements.objective.textContent,/Return to depth 2/);
++  assert.match(g.elements.objective.textContent,/Space.*◇ gate/);
++  assert.doesNotMatch(g.elements.objective.textContent,/Press J|portal/i);
++  const deadline=g.run('state.retreatReadyAt'),hp=g.run('state.player.hp'),exit=g.json('state.townExit');
++  g.key('j');assert.equal(g.run('state.area'),'town');assert.deepEqual(g.json('state.townExit'),exit);
++  g.run('state.player.x=state.townGate.x;state.player.y=state.townGate.y;pickup()');
++  assert.deepEqual(g.json('[state.area,state.depth,state.player.x,state.player.y,state.player.hp,state.player.mp,state.retreatReadyAt]'),['dungeon',2,exit.x,exit.y,hp,7,deadline]);
++  assert.deepEqual(g.json('[state.townExit,state.townPortalOpen]'),[null,false]);
++});
++
++test('AB-01 town chart marks the gate and portal state without exposing dungeon secrets', () => {
++  const g=game(42,true,'town');
++  const marker=()=>g.minimapCalls.some(c=>c[0]==='moveTo'&&c[1]===g.run('(state.townGate.x+.5)*3')&&c[2]===g.run('(state.townGate.y+.5)*3-5'));
++  g.minimapCalls.length=0;g.run('renderMinimap()');assert.equal(marker(),true,'fresh town still identifies its permanent dungeon gate');
++  assert.ok(g.minimapCalls.some(c=>c[0]==='set'&&c[2]==='#f4cf78'));
++  assert.doesNotMatch(g.elements.objective.textContent,/return now|Return to depth/);
++  g.run('enterDungeonFromTown();state.townScrolls=1;useTownScroll()');
++  g.minimapCalls.length=0;g.run('renderMinimap()');assert.ok(g.minimapCalls.some(c=>c[0]==='set'&&c[2]==='#b799ff'));assert.equal(marker(),true);
++  g.run('returnThroughTownPortal()');g.minimapCalls.length=0;g.run('renderMinimap()');assert.equal(marker(),false,'no town landmark on dungeon chart');
++  const chart=JSON.stringify(g.minimapCalls);
++  g.run("state.monsters.push({x:90,y:60,hp:3});state.treasures.push({x:90,y:60,name:'secret'});state.hazards.push({x:90,y:60,type:'spikes',revealed:false})");
++  g.minimapCalls.length=0;g.run('renderMinimap()');assert.equal(JSON.stringify(g.minimapCalls),chart);
++});
++
++test('AB-01 portal art remains drawn when its gate tile is outside but its artwork overlaps the viewport', () => {
++  const g=game();g.run(`state.townScrolls=1;useTownScroll();state.player.x=state.townGate.x-9;state.player.y=state.townGate.y;
++    updateCamera();window.portalDraws=[];drawWorldSprite=(...a)=>window.portalDraws.push(a);`);
++  assert.equal(g.run('inRenderCamera(state.townGate.x,state.townGate.y)'),false);
++  assert.equal(g.run("inArtCamera('townPortal',state.townGate.x,state.townGate.y,2)"),true);
++  g.run('drawFloorDetails()');assert.equal(g.run("window.portalDraws.filter(a=>a[0]==='townPortal').length"),1);
++  g.run('state.player.x=state.townGate.x;updateCamera();window.portalDraws=[];drawFloorDetails()');
++  assert.equal(g.run("window.portalDraws.filter(a=>a[0]==='townPortal').length"),1);
++  g.run('clearTownReturn();window.portalDraws=[];drawFloorDetails()');
++  assert.equal(g.run("window.portalDraws.filter(a=>a[0]==='townPortal').length"),0);
++});
++
++test('AB-01 saved return cues survive load, Help and cancelled shopping without changing the saved journey', () => {
++  for(const kind of ['scroll','cheat','retreat']) {
++    const source=game();source.run('enterFloor(2,false,true);state.townScrolls=2;state.player.hp=37;state.player.mp=7;state.gold=500;');
++    source.run(kind==='scroll'?'useTownScroll()':kind==='cheat'?'teleportTown()':"state.pause={kind:'retreat'};confirmRetreat()");
++    const dto=saveFixture(source),g=game(42,true,'town',true);assert.equal(s2Load(g,dto),true);assert.deepEqual(saveFixture(g),dto);
++    assert.match(g.elements.objective.textContent,/depth 2/);
++    const exit=g.json('state.townExit'),scrolls=g.run('state.townScrolls'),mp=g.run('state.player.mp'),hp=g.run('state.player.hp'),deadline=g.run('state.retreatReadyAt');
++    g.run('openHelp();closeHelp();state.player.x=state.merchant.x;state.player.y=state.merchant.y;openTrade();tradeBuy("stock:0");closeTrade(false)');
++    assert.equal(g.run('state.gold'),500);assert.deepEqual(g.json('state.townExit'),exit);
++    g.run('state.player.x=state.townGate.x;state.player.y=state.townGate.y;pickup()');
++    assert.deepEqual(g.json('[state.depth,state.player.x,state.player.y,state.player.hp,state.player.mp,state.townScrolls,state.retreatReadyAt]'),[2,exit.x,exit.y,hp,mp,scrolls,deadline]);
++    assert.deepEqual(g.json('[state.townExit,state.townPortalOpen]'),[null,false]);
++    assert.equal(g.run('returnThroughTownPortal()'),false);
++    g.run('enterTown()');assert.doesNotMatch(g.elements.objective.textContent,/return now|Return to depth/);
++  }
++});

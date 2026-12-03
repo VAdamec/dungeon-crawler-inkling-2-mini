@@ -1,0 +1,209 @@
+{
+  "browser": "158.0.8127.91",
+  "results": [
+    {
+      "mobile": false,
+      "initialV2Download": true,
+      "v1PreviewCancelExact": true,
+      "v1Confirmed15FloorLoadExact": true,
+      "v2DownloadExact": true,
+      "wellFormedCandidateCooperativeRefused": true,
+      "filenameIgnored": true,
+      "freshContextV2LoadExact": true
+    },
+    {
+      "mobile": true,
+      "initialV2Download": true,
+      "v1PreviewCancelExact": true,
+      "v1Confirmed15FloorLoadExact": true,
+      "v2DownloadExact": true,
+      "wellFormedCandidateCooperativeRefused": true,
+      "filenameIgnored": true,
+      "freshContextV2LoadExact": true
+    },
+    {
+      "isolatedCandidateModel": true,
+      "physicalKeyboardBlocked": true,
+      "spellKeyboardAllowed": true,
+      "helpClockFrozen": true,
+      "thawAndProtectionBoundaries": true,
+      "explicitAdmissionStillClosed": true
+    },
+    {
+      "mobile": false,
+      "controlledCandidateArt": [
+        {
+          "depth": 40,
+          "visual": {
+            "sprite": "bossMedusa",
+            "scale": 2,
+            "x": 2703,
+            "y": 1712,
+            "footX": 2704,
+            "footY": 1760,
+            "width": 92,
+            "height": 96,
+            "left": 2657,
+            "right": 2749,
+            "top": 1664,
+            "bottom": 1760,
+            "cellW": 128,
+            "cellH": 128
+          },
+          "warmDrawMedianMs": 0.20000004768371582,
+          "warmDrawMaxMs": 0.40000003576278687,
+          "introActionFrame": 4,
+          "defeatFrame": 5,
+          "capturedFacing": true,
+          "readOnlyDraw": true,
+          "halfHeightFollower": true,
+          "onceOnlyRewards": true
+        },
+        {
+          "depth": 60,
+          "visual": {
+            "sprite": "bossDarkWizard",
+            "scale": 2,
+            "x": 2703,
+            "y": 1712,
+            "footX": 2704,
+            "footY": 1760,
+            "width": 104,
+            "height": 96,
+            "left": 2651,
+            "right": 2755,
+            "top": 1664,
+            "bottom": 1760,
+            "cellW": 128,
+            "cellH": 128
+          },
+          "warmDrawMedianMs": 0.20000004768371582,
+          "warmDrawMaxMs": 0.3999999761581421,
+          "introActionFrame": 4,
+          "defeatFrame": 5,
+          "capturedFacing": true,
+          "readOnlyDraw": true,
+          "halfHeightFollower": true,
+          "onceOnlyRewards": true
+        },
+        {
+          "depth": 80,
+          "visual": {
+            "sprite": "golem",
+            "scale": 2,
+            "x": 2638.5,
+            "y": 1644,
+            "footX": 2640,
+            "footY": 1696,
+            "width": 117,
+            "height": 104,
+            "left": 2580,
+            "right": 2697,
+            "top": 1592,
+            "bottom": 1696,
+            "cellW": 128,
+            "cellH": 128
+          },
+          "warmDrawMedianMs": 0.2999999523162842,
+          "warmDrawMaxMs": 0.5,
+          "introActionFrame": 4,
+          "defeatFrame": 5,
+          "capturedFacing": true,
+          "readOnlyDraw": true,
+          "halfHeightFollower": true,
+          "onceOnlyRewards": true
+        }
+      ]
+    },
+    {
+      "mobile": true,
+      "controlledCandidateArt": [
+        {
+          "depth": 40,
+          "visual": {
+            "sprite": "bossMedusa",
+            "scale": 2,
+            "x": 2703,
+            "y": 1712,
+            "footX": 2704,
+            "footY": 1760,
+            "width": 92,
+            "height": 96,
+            "left": 2657,
+            "right": 2749,
+            "top": 1664,
+            "bottom": 1760,
+            "cellW": 128,
+            "cellH": 128
+          },
+          "warmDrawMedianMs": 0.19999998807907104,
+          "warmDrawMaxMs": 0.7000000476837158,
+          "introActionFrame": 4,
+          "defeatFrame": 5,
+          "capturedFacing": true,
+          "readOnlyDraw": true,
+          "halfHeightFollower": true,
+          "onceOnlyRewards": true
+        },
+        {
+          "depth": 60,
+          "visual": {
+            "sprite": "bossDarkWizard",
+            "scale": 2,
+            "x": 2703,
+            "y": 1712,
+            "footX": 2704,
+            "footY": 1760,
+            "width": 104,
+            "height": 96,
+            "left": 2651,
+            "right": 2755,
+            "top": 1664,
+            "bottom": 1760,
+            "cellW": 128,
+            "cellH": 128
+          },
+          "warmDrawMedianMs": 0.2999999523162842,
+          "warmDrawMaxMs": 0.5,
+          "introActionFrame": 4,
+          "defeatFrame": 5,
+          "capturedFacing": true,
+          "readOnlyDraw": true,
+          "halfHeightFollower": true,
+          "onceOnlyRewards": true
+        },
+        {
+          "depth": 80,
+          "visual": {
+            "sprite": "golem",
+            "scale": 2,
+            "x": 2638.5,
+            "y": 1644,
+            "footX": 2640,
+            "footY": 1696,
+            "width": 117,
+            "height": 104,
+            "left": 2580,
+            "right": 2697,
+            "top": 1592,
+            "bottom": 1696,
+            "cellW": 128,
+            "cellH": 128
+          },
+          "warmDrawMedianMs": 0.19999998807907104,
+          "warmDrawMaxMs": 0.3999999761581421,
+          "introActionFrame": 4,
+          "defeatFrame": 5,
+          "capturedFacing": true,
+          "readOnlyDraw": true,
+          "halfHeightFollower": true,
+          "onceOnlyRewards": true
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "external": [],
+  "transport": "restricted loopback HTTP; offline after bootstrap; actual Blob downloads/FileReader/automated file-input uploads; desktop/touch emulation, not native file://, OS chooser or physical mobile",
+  "nativeGR09": "unverified"
+}

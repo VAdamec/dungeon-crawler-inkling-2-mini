@@ -1,0 +1,311 @@
+{
+  "rows": [
+    {
+      "kind": "hydra",
+      "depth": 10,
+      "mobile": false,
+      "source": "42-hydra-first-sight.json.gz",
+      "start": {
+        "profile": "milestones-20-v2",
+        "hp": 165,
+        "maxHp": 200,
+        "mp": 68,
+        "potions": 48,
+        "scrolls": 2,
+        "level": 13,
+        "depth": 10,
+        "area": "dungeon",
+        "gold": 3303,
+        "kills": 200,
+        "activeTime": 2415.5999999998867,
+        "bossHp": 229,
+        "bossDefeated": false,
+        "gameOver": false,
+        "position": [
+          85,
+          39
+        ],
+        "pause": null,
+        "messages": [
+          "You shoot Goblin with your Bow.",
+          "You shoot Orc with your Bow.",
+          "You shoot Orc with your Bow.",
+          "Orc slain! +208 XP +21 gold",
+          "You shoot Orc with your Bow."
+        ]
+      },
+      "final": {
+        "profile": "milestones-20-v2",
+        "hp": 185,
+        "maxHp": 210,
+        "mp": 72,
+        "potions": 48,
+        "scrolls": 2,
+        "level": 14,
+        "depth": 10,
+        "area": "dungeon",
+        "gold": 3628,
+        "kills": 201,
+        "activeTime": 2416.5949999998866,
+        "bossHp": -56,
+        "bossDefeated": true,
+        "gameOver": false,
+        "position": [
+          85,
+          39
+        ],
+        "pause": null,
+        "messages": [
+          "Hydra agrees to join you as a tiny, reluctant companion.",
+          "Hydra: “Congratulations. I now yearn for a smaller office.”",
+          "Level up! You are now level 14!",
+          "Hydra slain! +488 XP +325 gold. Hydra is defeated! Find this floor’s key to open the stairs.",
+          "You shoot Hydra with your Bow."
+        ]
+      },
+      "actions": 5,
+      "outcome": "win",
+      "wallSeconds": 1.252,
+      "actualInterval220ms": true,
+      "clockRngOrRafOverrides": false,
+      "download": "hydra-browser-after.json.gz"
+    },
+    {
+      "kind": "cook",
+      "depth": 15,
+      "mobile": true,
+      "source": "42-cook-first-sight.json.gz",
+      "start": {
+        "profile": "milestones-20-v2",
+        "hp": 193,
+        "maxHp": 230,
+        "mp": 80,
+        "potions": 85,
+        "scrolls": 2,
+        "level": 16,
+        "depth": 15,
+        "area": "dungeon",
+        "gold": 9111,
+        "kills": 391,
+        "activeTime": 3805.2799999986228,
+        "bossHp": 380,
+        "bossDefeated": false,
+        "gameOver": false,
+        "position": [
+          77,
+          18
+        ],
+        "pause": null,
+        "messages": [
+          "You shoot Orc with your Bow.",
+          "Orc slain! +295 XP +29 gold",
+          "You shoot Orc with your Bow.",
+          "Slime slain! +59 XP +29 gold",
+          "You shoot Slime with your Bow."
+        ]
+      },
+      "final": {
+        "profile": "milestones-20-v2",
+        "hp": 160,
+        "maxHp": 230,
+        "mp": 80,
+        "potions": 85,
+        "scrolls": 2,
+        "level": 16,
+        "depth": 15,
+        "area": "dungeon",
+        "gold": 9701,
+        "kills": 392,
+        "activeTime": 3807.5179999986226,
+        "bossHp": -54,
+        "bossDefeated": true,
+        "gameOver": false,
+        "position": [
+          77,
+          20
+        ],
+        "pause": null,
+        "messages": [
+          "Cook is now available at the companion board.",
+          "Cook agrees to join you as a tiny, reluctant companion.",
+          "Cook: “I was much taller before our little arrangement.”",
+          "Cook defeated! +885 XP +590 gold. Cook is defeated! The kitchen is safe now. The stairs are unlocked!",
+          "You shoot Cook with your Bow."
+        ]
+      },
+      "actions": 12,
+      "outcome": "win",
+      "wallSeconds": 2.5,
+      "actualInterval220ms": true,
+      "clockRngOrRafOverrides": false,
+      "download": "cook-browser-after.json.gz"
+    },
+    {
+      "kind": "mimic",
+      "depth": 20,
+      "mobile": false,
+      "source": "42-mimic-first-sight.json.gz",
+      "start": {
+        "profile": "milestones-20-v2",
+        "hp": 216,
+        "maxHp": 240,
+        "mp": 84,
+        "potions": 119,
+        "scrolls": 3,
+        "level": 17,
+        "depth": 20,
+        "area": "dungeon",
+        "gold": 16877,
+        "kills": 584,
+        "activeTime": 5212.679999999651,
+        "bossHp": 262,
+        "bossDefeated": false,
+        "gameOver": false,
+        "position": [
+          86,
+          42
+        ],
+        "pause": null,
+        "messages": [
+          "You shoot Skeleton with your Bow.",
+          "Hidden spikes pierce your boots!",
+          "Cook: “The floor warned you. I admired your commitment.”",
+          "Hidden spikes pierce your boots!",
+          "You drink a potion. +94 HP"
+        ]
+      },
+      "final": {
+        "profile": "milestones-20-v2",
+        "hp": 216,
+        "maxHp": 240,
+        "mp": 84,
+        "potions": 119,
+        "scrolls": 3,
+        "level": 17,
+        "depth": 20,
+        "area": "dungeon",
+        "gold": 17337,
+        "kills": 585,
+        "activeTime": 5213.294999999651,
+        "bossHp": -10,
+        "bossDefeated": true,
+        "gameOver": false,
+        "position": [
+          86,
+          42
+        ],
+        "pause": null,
+        "messages": [
+          "Mimic is now available at the companion board.",
+          "Mimic agrees to join you as a tiny, reluctant companion.",
+          "Mimic: “Technically, I still haunt this floor. Rent free.”",
+          "Mimic slain! +690 XP +460 gold. Mimic is defeated! Find this floor’s key to open the stairs.",
+          "You shoot Mimic with your Bow."
+        ]
+      },
+      "actions": 4,
+      "outcome": "win",
+      "wallSeconds": 0.854,
+      "actualInterval220ms": true,
+      "clockRngOrRafOverrides": false,
+      "download": "mimic-browser-after.json.gz"
+    },
+    {
+      "kind": "bartender",
+      "depth": 25,
+      "mobile": true,
+      "source": "42-bartender-first-sight.json.gz",
+      "start": {
+        "profile": "milestones-20-v2",
+        "hp": 236,
+        "maxHp": 260,
+        "mp": 92,
+        "potions": 165,
+        "scrolls": 3,
+        "level": 19,
+        "depth": 25,
+        "area": "dungeon",
+        "gold": 26087,
+        "kills": 775,
+        "activeTime": 6628.36000000129,
+        "bossHp": 580,
+        "bossDefeated": false,
+        "gameOver": false,
+        "position": [
+          85,
+          42
+        ],
+        "pause": null,
+        "messages": [
+          "Slime slain! +94 XP +47 gold",
+          "You shoot Slime with your Bow.",
+          "Potion stored! Press H to drink.",
+          "Bartender: “Ni!”",
+          "You dodge Bartender's beer!"
+        ]
+      },
+      "final": {
+        "profile": "milestones-20-v2",
+        "hp": 144,
+        "maxHp": 260,
+        "mp": 92,
+        "potions": 165,
+        "scrolls": 3,
+        "level": 19,
+        "depth": 25,
+        "area": "dungeon",
+        "gold": 27027,
+        "kills": 776,
+        "activeTime": 6630.180000001289,
+        "bossHp": -41,
+        "bossDefeated": true,
+        "gameOver": false,
+        "position": [
+          84,
+          42
+        ],
+        "pause": null,
+        "messages": [
+          "Bartender is now available at the companion board.",
+          "Bartender agrees to join you as a tiny, reluctant companion.",
+          "Bartender: “Technically, I still haunt this floor. Rent free.”",
+          "Bartender defeated! +1410 XP +940 gold. Bartender is defeated! The pub is safe now. The stairs are unlocked!",
+          "You shoot Bartender with your Bow."
+        ]
+      },
+      "actions": 10,
+      "outcome": "win",
+      "wallSeconds": 2.1,
+      "actualInterval220ms": true,
+      "clockRngOrRafOverrides": false,
+      "download": "bartender-browser-after.json.gz"
+    }
+  ],
+  "errors": [],
+  "external": [],
+  "browser": "158.0.8127.91",
+  "runtime": [
+    {
+      "file": "index.html",
+      "sha256": "5174248226ee68de12f87349bcbb0fa6cf63359b27a0897738ffdd1f7d963b1d"
+    },
+    {
+      "file": "style.css",
+      "sha256": "cbf783c746123000e580ddfe23b613120322e8cdd5607b8243cd84e3c8e552e6"
+    },
+    {
+      "file": "js/art-runtime.js",
+      "sha256": "7b22dc5901378ced18c29474301647275e083359b336c3ef384627aaa75e28ef"
+    },
+    {
+      "file": "js/sprites.js",
+      "sha256": "023f543e4bdd8a849d25b7e0a83f3f34b87479be3566c6e67f7254f8114eac86"
+    },
+    {
+      "file": "js/game.js",
+      "sha256": "7cae6742ba953d8dfb2081bd8dc623b6d7f9ce952f356a1d4f5accbb71aca048"
+    }
+  ],
+  "nativeGR09": "unverified",
+  "scope": "Real-time keyboard/health dialogs and native220ms timers/rAF, earned public FileReader imports and save downloads, original positions/stats/resources. Controller pursues only last visible boss. Exact relocated five-file loopback/offline after bootstrap/storage disabled; desktop/touch-emulated viewports, keyboard input. Not browser replay of25 floors, native file URL/OS chooser/physical input/listening or human fairness."
+}

@@ -1,0 +1,1014 @@
+{
+  "id": "darkWizard",
+  "kind": "boss",
+  "cols": 6,
+  "rows": 4,
+  "size": 128,
+  "w": 104,
+  "h": 96,
+  "anchor": [
+    64,
+    116
+  ],
+  "worldScale": 2,
+  "scope": "preview-only candidate; awaiting visual review",
+  "density": 2,
+  "generator": "built-in image_gen",
+  "promptFile": "prompt.md",
+  "references": [
+    {
+      "file": "../user-boss-reference.jpeg",
+      "sha256": "ee18f14a6dfa546db05ea0fba75c80a4668f0d277f8224fa78948a23da55c9c3"
+    },
+    {
+      "file": "../../2026-11-25-0x72/knight-reference-v1/walk-sheet.png",
+      "sha256": "2c2eaed10dfda13fd485e6f24185a7bd1cc60dc9e72650d3d2f7c7efa95e1764"
+    }
+  ],
+  "sourceFile": "generated-source.png",
+  "sourceSHA256": "37cf7697a2d4c2d667ddacb814bce3fd92053456f16426635b638d75e5ecf435",
+  "sourceSize": [
+    1536,
+    1024
+  ],
+  "sheet": "darkWizard/sheet.png",
+  "sheetSHA256": "43583d3df8c9097bf941ba21a389c266545249d7218632a86afeb308d67e17a4",
+  "cellSize": [
+    128,
+    128
+  ],
+  "sheetSize": [
+    768,
+    512
+  ],
+  "alphaCutoff": 64,
+  "sharedScale": 0.4485981308411215,
+  "union": {
+    "x": 11,
+    "y": 20,
+    "width": 104,
+    "height": 96
+  },
+  "frames": [
+    {
+      "direction": "front",
+      "pose": "idle",
+      "frame": 0,
+      "crop": [
+        0,
+        0,
+        128,
+        128
+      ],
+      "anchor": [
+        64,
+        116
+      ],
+      "bounds": {
+        "x": 39,
+        "y": 25,
+        "width": 76,
+        "height": 91
+      },
+      "file": "frames/front-idle.png",
+      "rgbaSHA256": "d96e5100fa76066288131c1ede8152815f2ebb35c32adb8b0e4504956566a77f",
+      "sourceCell": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "sourceBounds": {
+        "x": 73,
+        "y": 34,
+        "width": 169,
+        "height": 202
+      },
+      "sourceAnchor": [
+        128,
+        236
+      ]
+    },
+    {
+      "direction": "front",
+      "pose": "walk-a",
+      "frame": 1,
+      "crop": [
+        128,
+        0,
+        128,
+        128
+      ],
+      "anchor": [
+        64,
+        116
+      ],
+      "bounds": {
+        "x": 36,
+        "y": 25,
+        "width": 77,
+        "height": 91
+      },
+      "file": "frames/front-walk-a.png",
+      "rgbaSHA256": "d47be3f057b35724d9533f3f5b88fe48f65e78367d90be1ea4506eeeeb2892d4",
+      "sourceCell": [
+        256,
+        0,
+        256,
+        256
+      ],
+      "sourceBounds": {
+        "x": 66,
+        "y": 34,
+        "width": 171,
+        "height": 203
+      },
+      "sourceAnchor": [
+        128,
+        237
+      ]
+    },
+    {
+      "direction": "front",
+      "pose": "walk-pass",
+      "frame": 2,
+      "crop": [
+        256,
+        0,
+        128,
+        128
+      ],
+      "anchor": [
+        64,
+        116
+      ],
+      "bounds": {
+        "x": 32,
+        "y": 25,
+        "width": 77,
+        "height": 91
+      },
+      "file": "frames/front-walk-pass.png",
+      "rgbaSHA256": "b4953b24bec722ac8ea6112bfe473b5a1b826574f57df77d874cc569abcd7703",
+      "sourceCell": [
+        512,
+        0,
+        256,
+        256
+      ],
+      "sourceBounds": {
+        "x": 57,
+        "y": 34,
+        "width": 171,
+        "height": 202
+      },
+      "sourceAnchor": [
+        128,
+        236
+      ]
+    },
+    {
+      "direction": "front",
+      "pose": "walk-b",
+      "frame": 3,
+      "crop": [
+        384,
+        0,
+        128,
+        128
+      ],
+      "anchor": [
+        64,
+        116
+      ],
+      "bounds": {
+        "x": 29,
+        "y": 25,
+        "width": 77,
+        "height": 91
+      },
+      "file": "frames/front-walk-b.png",
+      "rgbaSHA256": "fc0cfa7a2347f304b3405bf48c6e3c2313721b6ecef9dc2e82598be70e2cbd1c",
+      "sourceCell": [
+        768,
+        0,
+        256,
+        256
+      ],
+      "sourceBounds": {
+        "x": 50,
+        "y": 35,
+        "width": 172,
+        "height": 202
+      },
+      "sourceAnchor": [
+        128,
+        237
+      ]
+    },
+    {
+      "direction": "front",
+      "pose": "cast",
+      "frame": 4,
+      "crop": [
+        512,
+        0,
+        128,
+        128
+      ],
+      "anchor": [
+        64,
+        116
+      ],
+      "bounds": {
+        "x": 24,
+        "y": 20,
+        "width": 80,
+        "height": 96
+      },
+      "file": "frames/front-cast.png",
+      "rgbaSHA256": "ee5c4bbc71d9cb4762b3e87cdcace3d9450a5df69b0aa612a3a8238a2e5386ec",
+      "sourceCell": [
+        1024,
+        0,
+        256,
+        256
+      ],
+      "sourceBounds": {
+        "x": 39,
+        "y": 20,
+        "width": 178,
+        "height": 213
+      },
+      "sourceAnchor": [
+        128,
+        233
+      ]
+    },
+    {
+      "direction": "front",
+      "pose": "defeat",
+      "frame": 5,
+      "crop": [
+        640,
+        0,
+        128,
+        128
+      ],
+      "anchor": [
+        64,
+        116
+      ],
+      "bounds": {
+        "x": 16,
+        "y": 51,
+        "width": 92,
+        "height": 65
+      },
+      "file": "frames/front-defeat.png",
+      "rgbaSHA256": "2d64b311d09081c8a5f907945d45b2e502c74b9305406cf192fe87dac035ea9f",
+      "sourceCell": [
+        1280,
+        0,
+        256,
+        256
+      ],
+      "sourceBounds": {
+        "x": 22,
+        "y": 89,
+        "width": 205,
+        "height": 146
+      },
+      "sourceAnchor": [
+        128,
+        235
+      ]
+    },
+    {
+      "direction": "back",
+      "pose": "idle",
+      "frame": 0,
+      "crop": [
+        0,
+        128,
+        128,
+        128
+      ],
+      "anchor": [
+        64,
+        116
+      ],
+      "bounds": {
+        "x": 39,
+        "y": 27,
+        "width": 76,
+        "height": 89
+      },
+      "file": "frames/back-idle.png",
+      "rgbaSHA256": "a4700660c0bb5c4b2c0ba788a9cc7d1e107a5d036b65e8fa9a1b516ab1462941",
+      "sourceCell": [
+        0,
+        256,
+        256,
+        256
+      ],
+      "sourceBounds": {
+        "x": 73,
+        "y": 30,
+        "width": 169,
+        "height": 199
+      },
+      "sourceAnchor": [
+        128,
+        229
+      ]
+    },
+    {
+      "direction": "back",
+      "pose": "walk-a",
+      "frame": 1,
+      "crop": [
+        128,
+        128,
+        128,
+        128
+      ],
+      "anchor": [
+        64,
+        116
+      ],
+      "bounds": {
+        "x": 37,
+        "y": 26,
+        "width": 76,
+        "height": 90
+      },
+      "file": "frames/back-walk-a.png",
+      "rgbaSHA256": "c73810aa3affeb6e08eab48a4927699c16321a0ab182d1a39c9dbf41b2576bc5",
+      "sourceCell": [
+        256,
+        256,
+        256,
+        256
+      ],
+      "sourceBounds": {
+        "x": 68,
+        "y": 30,
+        "width": 170,
+        "height": 201
+      },
+      "sourceAnchor": [
+        128,
+        231
+      ]
+    },
+    {
+      "direction": "back",
+      "pose": "walk-pass",
+      "frame": 2,
+      "crop": [
+        256,
+        128,
+        128,
+        128
+      ],
+      "anchor": [
+        64,
+        116
+      ],
+      "bounds": {
+        "x": 33,
+        "y": 26,
+        "width": 76,
+        "height": 90
+      },
+      "file": "frames/back-walk-pass.png",
+      "rgbaSHA256": "7708dd0693b800f97ff4c92cf30fad9855598cddc565d6de70ff7b2862412abf",
+      "sourceCell": [
+        512,
+        256,
+        256,
+        256
+      ],
+      "sourceBounds": {
+        "x": 60,
+        "y": 31,
+        "width": 168,
+        "height": 200
+      },
+      "sourceAnchor": [
+        128,
+        231
+      ]
+    },
+    {
+      "direction": "back",
+      "pose": "walk-b",
+      "frame": 3,
+      "crop": [
+        384,
+        128,
+        128,
+        128
+      ],
+      "anchor": [
+        64,
+        116
+      ],
+      "bounds": {
+        "x": 31,
+        "y": 26,
+        "width": 76,
+        "height": 90
+      },
+      "file": "frames/back-walk-b.png",
+      "rgbaSHA256": "b1f66757f20245ddcc2fd471d71d07d571879b1c1cafde41e88c1e8c4bdd2337",
+      "sourceCell": [
+        768,
+        256,
+        256,
+        256
+      ],
+      "sourceBounds": {
+        "x": 54,
+        "y": 31,
+        "width": 170,
+        "height": 200
+      },
+      "sourceAnchor": [
+        128,
+        231
+      ]
+    },
+    {
+      "direction": "back",
+      "pose": "cast",
+      "frame": 4,
+      "crop": [
+        512,
+        128,
+        128,
+        128
+      ],
+      "anchor": [
+        64,
+        116
+      ],
+      "bounds": {
+        "x": 20,
+        "y": 20,
+        "width": 84,
+        "height": 96
+      },
+      "file": "frames/back-cast.png",
+      "rgbaSHA256": "3b40ff252e07430b136407115e9d67bd1e34958273891b82f02611e1d0435d60",
+      "sourceCell": [
+        1024,
+        256,
+        256,
+        256
+      ],
+      "sourceBounds": {
+        "x": 29,
+        "y": 15,
+        "width": 189,
+        "height": 214
+      },
+      "sourceAnchor": [
+        128,
+        229
+      ]
+    },
+    {
+      "direction": "back",
+      "pose": "defeat",
+      "frame": 5,
+      "crop": [
+        640,
+        128,
+        128,
+        128
+      ],
+      "anchor": [
+        64,
+        116
+      ],
+      "bounds": {
+        "x": 16,
+        "y": 52,
+        "width": 93,
+        "height": 64
+      },
+      "file": "frames/back-defeat.png",
+      "rgbaSHA256": "07b9af1d1946b85edbfffccbfe01dbb2e76ba9df628d67e1d7e9d48dcad046fb",
+      "sourceCell": [
+        1280,
+        256,
+        256,
+        256
+      ],
+      "sourceBounds": {
+        "x": 22,
+        "y": 86,
+        "width": 207,
+        "height": 143
+      },
+      "sourceAnchor": [
+        128,
+        229
+      ]
+    },
+    {
+      "direction": "left",
+      "pose": "idle",
+      "frame": 0,
+      "crop": [
+        0,
+        256,
+        128,
+        128
+      ],
+      "anchor": [
+        64,
+        116
+      ],
+      "bounds": {
+        "x": 37,
+        "y": 30,
+        "width": 71,
+        "height": 86
+      },
+      "file": "frames/left-idle.png",
+      "rgbaSHA256": "9a1cd75341405993c6381cefe9f6692569889e688840e60c943c0b36c3901adc",
+      "sourceCell": [
+        0,
+        512,
+        256,
+        256
+      ],
+      "sourceBounds": {
+        "x": 68,
+        "y": 33,
+        "width": 158,
+        "height": 192
+      },
+      "sourceAnchor": [
+        128,
+        225
+      ]
+    },
+    {
+      "direction": "left",
+      "pose": "walk-a",
+      "frame": 1,
+      "crop": [
+        128,
+        256,
+        128,
+        128
+      ],
+      "anchor": [
+        64,
+        116
+      ],
+      "bounds": {
+        "x": 34,
+        "y": 30,
+        "width": 76,
+        "height": 86
+      },
+      "file": "frames/left-walk-a.png",
+      "rgbaSHA256": "4924dd5265568f254af5352e845c44d27417f811b18c88dc9d1c51946ae5cd3e",
+      "sourceCell": [
+        256,
+        512,
+        256,
+        256
+      ],
+      "sourceBounds": {
+        "x": 62,
+        "y": 33,
+        "width": 169,
+        "height": 192
+      },
+      "sourceAnchor": [
+        128,
+        225
+      ]
+    },
+    {
+      "direction": "left",
+      "pose": "walk-pass",
+      "frame": 2,
+      "crop": [
+        256,
+        256,
+        128,
+        128
+      ],
+      "anchor": [
+        64,
+        116
+      ],
+      "bounds": {
+        "x": 32,
+        "y": 30,
+        "width": 76,
+        "height": 86
+      },
+      "file": "frames/left-walk-pass.png",
+      "rgbaSHA256": "5f8ebeda5fe3a20b4fe55061f1414ba8e72d367a0456cdbde2aaa24ebb0e8089",
+      "sourceCell": [
+        512,
+        512,
+        256,
+        256
+      ],
+      "sourceBounds": {
+        "x": 56,
+        "y": 33,
+        "width": 170,
+        "height": 192
+      },
+      "sourceAnchor": [
+        128,
+        225
+      ]
+    },
+    {
+      "direction": "left",
+      "pose": "walk-b",
+      "frame": 3,
+      "crop": [
+        384,
+        256,
+        128,
+        128
+      ],
+      "anchor": [
+        64,
+        116
+      ],
+      "bounds": {
+        "x": 28,
+        "y": 31,
+        "width": 76,
+        "height": 85
+      },
+      "file": "frames/left-walk-b.png",
+      "rgbaSHA256": "83ab74773acfe314c1c3d67278f9892679ff02f5ac6c2db8cab24c84ce91429e",
+      "sourceCell": [
+        768,
+        512,
+        256,
+        256
+      ],
+      "sourceBounds": {
+        "x": 47,
+        "y": 36,
+        "width": 171,
+        "height": 189
+      },
+      "sourceAnchor": [
+        128,
+        225
+      ]
+    },
+    {
+      "direction": "left",
+      "pose": "cast",
+      "frame": 4,
+      "crop": [
+        512,
+        256,
+        128,
+        128
+      ],
+      "anchor": [
+        64,
+        116
+      ],
+      "bounds": {
+        "x": 19,
+        "y": 23,
+        "width": 83,
+        "height": 93
+      },
+      "file": "frames/left-cast.png",
+      "rgbaSHA256": "f715464806d1e98d3527d59e1cc5893ffe016d98f6f24961eec30904ae2a7b10",
+      "sourceCell": [
+        1024,
+        512,
+        256,
+        256
+      ],
+      "sourceBounds": {
+        "x": 27,
+        "y": 17,
+        "width": 186,
+        "height": 208
+      },
+      "sourceAnchor": [
+        128,
+        225
+      ]
+    },
+    {
+      "direction": "left",
+      "pose": "defeat",
+      "frame": 5,
+      "crop": [
+        640,
+        256,
+        128,
+        128
+      ],
+      "anchor": [
+        64,
+        116
+      ],
+      "bounds": {
+        "x": 11,
+        "y": 51,
+        "width": 95,
+        "height": 65
+      },
+      "file": "frames/left-defeat.png",
+      "rgbaSHA256": "05ea1e45f837626ab46c78a6701ae8516646dde2acd91d6ff503757d717b87d8",
+      "sourceCell": [
+        1280,
+        512,
+        256,
+        256
+      ],
+      "sourceBounds": {
+        "x": 9,
+        "y": 81,
+        "width": 213,
+        "height": 144
+      },
+      "sourceAnchor": [
+        128,
+        225
+      ]
+    },
+    {
+      "direction": "right",
+      "pose": "idle",
+      "frame": 0,
+      "crop": [
+        0,
+        384,
+        128,
+        128
+      ],
+      "anchor": [
+        64,
+        116
+      ],
+      "bounds": {
+        "x": 32,
+        "y": 31,
+        "width": 71,
+        "height": 85
+      },
+      "file": "frames/right-idle.png",
+      "rgbaSHA256": "10e8233eb1e49249c031bd8b889e02e2758a8132bfa61ae7ee99242434f13367",
+      "sourceCell": [
+        0,
+        768,
+        256,
+        256
+      ],
+      "sourceBounds": {
+        "x": 56,
+        "y": 35,
+        "width": 160,
+        "height": 189
+      },
+      "sourceAnchor": [
+        128,
+        224
+      ]
+    },
+    {
+      "direction": "right",
+      "pose": "walk-a",
+      "frame": 1,
+      "crop": [
+        128,
+        384,
+        128,
+        128
+      ],
+      "anchor": [
+        64,
+        116
+      ],
+      "bounds": {
+        "x": 29,
+        "y": 32,
+        "width": 73,
+        "height": 84
+      },
+      "file": "frames/right-walk-a.png",
+      "rgbaSHA256": "a0e083cb33d651167d9016c063be5c65a38977e6fc5da939469fdab5f10958d1",
+      "sourceCell": [
+        256,
+        768,
+        256,
+        256
+      ],
+      "sourceBounds": {
+        "x": 51,
+        "y": 36,
+        "width": 162,
+        "height": 188
+      },
+      "sourceAnchor": [
+        128,
+        224
+      ]
+    },
+    {
+      "direction": "right",
+      "pose": "walk-pass",
+      "frame": 2,
+      "crop": [
+        256,
+        384,
+        128,
+        128
+      ],
+      "anchor": [
+        64,
+        116
+      ],
+      "bounds": {
+        "x": 26,
+        "y": 32,
+        "width": 74,
+        "height": 84
+      },
+      "file": "frames/right-walk-pass.png",
+      "rgbaSHA256": "a2dbcb6bea569f8fc1a06999d34eeddf16df72d4b8f522fb17d07af44ee38610",
+      "sourceCell": [
+        512,
+        768,
+        256,
+        256
+      ],
+      "sourceBounds": {
+        "x": 44,
+        "y": 36,
+        "width": 164,
+        "height": 188
+      },
+      "sourceAnchor": [
+        128,
+        224
+      ]
+    },
+    {
+      "direction": "right",
+      "pose": "walk-b",
+      "frame": 3,
+      "crop": [
+        384,
+        384,
+        128,
+        128
+      ],
+      "anchor": [
+        64,
+        116
+      ],
+      "bounds": {
+        "x": 23,
+        "y": 31,
+        "width": 76,
+        "height": 85
+      },
+      "file": "frames/right-walk-b.png",
+      "rgbaSHA256": "4f46b6a8620ea88add4a2e95df03b11fae19bd866ecf8be91d12a256bc17246a",
+      "sourceCell": [
+        768,
+        768,
+        256,
+        256
+      ],
+      "sourceBounds": {
+        "x": 37,
+        "y": 34,
+        "width": 169,
+        "height": 190
+      },
+      "sourceAnchor": [
+        128,
+        224
+      ]
+    },
+    {
+      "direction": "right",
+      "pose": "cast",
+      "frame": 4,
+      "crop": [
+        512,
+        384,
+        128,
+        128
+      ],
+      "anchor": [
+        64,
+        116
+      ],
+      "bounds": {
+        "x": 16,
+        "y": 22,
+        "width": 83,
+        "height": 94
+      },
+      "file": "frames/right-cast.png",
+      "rgbaSHA256": "3b8213300277afbbf838c75d31ac70e66c55dcbeebe7a03d24c47a6914782054",
+      "sourceCell": [
+        1024,
+        768,
+        256,
+        256
+      ],
+      "sourceBounds": {
+        "x": 22,
+        "y": 15,
+        "width": 183,
+        "height": 209
+      },
+      "sourceAnchor": [
+        128,
+        224
+      ]
+    },
+    {
+      "direction": "right",
+      "pose": "defeat",
+      "frame": 5,
+      "crop": [
+        640,
+        384,
+        128,
+        128
+      ],
+      "anchor": [
+        64,
+        116
+      ],
+      "bounds": {
+        "x": 11,
+        "y": 51,
+        "width": 92,
+        "height": 65
+      },
+      "file": "frames/right-defeat.png",
+      "rgbaSHA256": "11f3a3ca7e138a2dc234b045cab2af7b396c36057a2875e005c94387f13c1a14",
+      "sourceCell": [
+        1280,
+        768,
+        256,
+        256
+      ],
+      "sourceBounds": {
+        "x": 9,
+        "y": 82,
+        "width": 205,
+        "height": 144
+      },
+      "sourceAnchor": [
+        128,
+        226
+      ]
+    }
+  ],
+  "sequences": {
+    "idle": [
+      0
+    ],
+    "walk": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "cast": [
+      0,
+      4,
+      0
+    ],
+    "intro": [
+      0,
+      4
+    ],
+    "defeat": [
+      0,
+      5
+    ]
+  }
+}

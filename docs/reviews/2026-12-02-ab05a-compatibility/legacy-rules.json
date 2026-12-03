@@ -1,0 +1,880 @@
+{
+  "commit": "f7b42a060572275aa37d5e0dc702dc5a43cc54bb",
+  "source": "released 2.1.0 definitions also unchanged in current runtime",
+  "rows": [
+    {
+      "depth": 1,
+      "boss": null,
+      "themed": null,
+      "gate": false,
+      "biome": "crypt"
+    },
+    {
+      "depth": 2,
+      "boss": null,
+      "themed": null,
+      "gate": false,
+      "biome": "cavern"
+    },
+    {
+      "depth": 3,
+      "boss": null,
+      "themed": {
+        "name": "Cook",
+        "sprite": "orc",
+        "kind": "kitchen",
+        "prop": "cookingPot"
+      },
+      "gate": false,
+      "biome": "kitchen"
+    },
+    {
+      "depth": 4,
+      "boss": null,
+      "themed": null,
+      "gate": false,
+      "biome": "tavern"
+    },
+    {
+      "depth": 5,
+      "boss": {
+        "name": "Mimic",
+        "sprite": "mimic",
+        "minDepth": 5,
+        "hp": 118,
+        "atk": 30,
+        "def": 4,
+        "xp": 240,
+        "gold": 160,
+        "magic": false,
+        "ranged": false,
+        "throne": false,
+        "summons": false,
+        "dragon": false
+      },
+      "themed": null,
+      "gate": true,
+      "biome": "crypt"
+    },
+    {
+      "depth": 6,
+      "boss": null,
+      "themed": null,
+      "gate": false,
+      "biome": "cavern"
+    },
+    {
+      "depth": 7,
+      "boss": null,
+      "themed": {
+        "name": "Bartender",
+        "sprite": "skeleton",
+        "kind": "pub",
+        "prop": "barCounter"
+      },
+      "gate": false,
+      "biome": "tavern"
+    },
+    {
+      "depth": 8,
+      "boss": null,
+      "themed": null,
+      "gate": false,
+      "biome": "tavern"
+    },
+    {
+      "depth": 9,
+      "boss": null,
+      "themed": null,
+      "gate": false,
+      "biome": "crypt"
+    },
+    {
+      "depth": 10,
+      "boss": {
+        "name": "Hydra",
+        "sprite": "hydra",
+        "minDepth": 10,
+        "hp": 229,
+        "atk": 49,
+        "def": 5,
+        "xp": 488,
+        "gold": 325,
+        "magic": false,
+        "ranged": false,
+        "throne": false,
+        "summons": false,
+        "dragon": false
+      },
+      "themed": null,
+      "gate": true,
+      "biome": "cavern"
+    },
+    {
+      "depth": 11,
+      "boss": null,
+      "themed": null,
+      "gate": false,
+      "biome": "kitchen"
+    },
+    {
+      "depth": 12,
+      "boss": null,
+      "themed": null,
+      "gate": false,
+      "biome": "tavern"
+    },
+    {
+      "depth": 13,
+      "boss": null,
+      "themed": null,
+      "gate": false,
+      "biome": "crypt"
+    },
+    {
+      "depth": 14,
+      "boss": null,
+      "themed": null,
+      "gate": false,
+      "biome": "cavern"
+    },
+    {
+      "depth": 15,
+      "boss": null,
+      "themed": null,
+      "gate": false,
+      "biome": "kitchen"
+    },
+    {
+      "depth": 16,
+      "boss": null,
+      "themed": null,
+      "gate": false,
+      "biome": "tavern"
+    },
+    {
+      "depth": 17,
+      "boss": null,
+      "themed": null,
+      "gate": false,
+      "biome": "crypt"
+    },
+    {
+      "depth": 18,
+      "boss": null,
+      "themed": null,
+      "gate": false,
+      "biome": "cavern"
+    },
+    {
+      "depth": 19,
+      "boss": null,
+      "themed": null,
+      "gate": false,
+      "biome": "kitchen"
+    },
+    {
+      "depth": 20,
+      "boss": {
+        "name": "Wild Boar",
+        "sprite": "boar",
+        "minDepth": 20,
+        "hp": 426,
+        "atk": 89,
+        "def": 8,
+        "xp": 978,
+        "gold": 661,
+        "magic": false,
+        "ranged": false,
+        "throne": false,
+        "summons": false,
+        "dragon": false
+      },
+      "themed": null,
+      "gate": true,
+      "biome": "tavern"
+    },
+    {
+      "depth": 21,
+      "boss": null,
+      "themed": null,
+      "gate": false,
+      "biome": "crypt"
+    },
+    {
+      "depth": 22,
+      "boss": null,
+      "themed": null,
+      "gate": false,
+      "biome": "cavern"
+    },
+    {
+      "depth": 23,
+      "boss": null,
+      "themed": null,
+      "gate": false,
+      "biome": "kitchen"
+    },
+    {
+      "depth": 24,
+      "boss": null,
+      "themed": null,
+      "gate": false,
+      "biome": "tavern"
+    },
+    {
+      "depth": 25,
+      "boss": null,
+      "themed": null,
+      "gate": false,
+      "biome": "crypt"
+    },
+    {
+      "depth": 26,
+      "boss": null,
+      "themed": null,
+      "gate": false,
+      "biome": "cavern"
+    },
+    {
+      "depth": 27,
+      "boss": null,
+      "themed": null,
+      "gate": false,
+      "biome": "kitchen"
+    },
+    {
+      "depth": 28,
+      "boss": null,
+      "themed": null,
+      "gate": false,
+      "biome": "tavern"
+    },
+    {
+      "depth": 29,
+      "boss": null,
+      "themed": null,
+      "gate": false,
+      "biome": "crypt"
+    },
+    {
+      "depth": 30,
+      "boss": {
+        "name": "Medusa",
+        "sprite": "medusa",
+        "minDepth": 30,
+        "hp": 515,
+        "atk": 118,
+        "def": 9,
+        "xp": 1444,
+        "gold": 990,
+        "magic": true,
+        "magicType": "attack",
+        "magicRange": 4,
+        "ranged": false,
+        "throne": false,
+        "summons": false,
+        "dragon": false
+      },
+      "themed": null,
+      "gate": true,
+      "biome": "cavern"
+    },
+    {
+      "depth": 31,
+      "boss": null,
+      "themed": null,
+      "gate": false,
+      "biome": "kitchen"
+    },
+    {
+      "depth": 32,
+      "boss": null,
+      "themed": null,
+      "gate": false,
+      "biome": "tavern"
+    },
+    {
+      "depth": 33,
+      "boss": null,
+      "themed": null,
+      "gate": false,
+      "biome": "crypt"
+    },
+    {
+      "depth": 34,
+      "boss": null,
+      "themed": null,
+      "gate": false,
+      "biome": "cavern"
+    },
+    {
+      "depth": 35,
+      "boss": null,
+      "themed": null,
+      "gate": false,
+      "biome": "kitchen"
+    },
+    {
+      "depth": 36,
+      "boss": null,
+      "themed": null,
+      "gate": false,
+      "biome": "tavern"
+    },
+    {
+      "depth": 37,
+      "boss": null,
+      "themed": null,
+      "gate": false,
+      "biome": "crypt"
+    },
+    {
+      "depth": 38,
+      "boss": null,
+      "themed": null,
+      "gate": false,
+      "biome": "cavern"
+    },
+    {
+      "depth": 39,
+      "boss": null,
+      "themed": null,
+      "gate": false,
+      "biome": "kitchen"
+    },
+    {
+      "depth": 40,
+      "boss": {
+        "name": "Dark Wizard",
+        "sprite": "darkWizard",
+        "minDepth": 40,
+        "hp": 682,
+        "atk": 167,
+        "def": 11,
+        "xp": 1989,
+        "gold": 1398,
+        "magic": true,
+        "magicType": "attack",
+        "magicRange": 5,
+        "ranged": false,
+        "throne": false,
+        "summons": false,
+        "dragon": false
+      },
+      "themed": null,
+      "gate": true,
+      "biome": "tavern"
+    },
+    {
+      "depth": 41,
+      "boss": null,
+      "themed": null,
+      "gate": false,
+      "biome": "crypt"
+    },
+    {
+      "depth": 42,
+      "boss": null,
+      "themed": null,
+      "gate": false,
+      "biome": "cavern"
+    },
+    {
+      "depth": 43,
+      "boss": null,
+      "themed": null,
+      "gate": false,
+      "biome": "kitchen"
+    },
+    {
+      "depth": 44,
+      "boss": null,
+      "themed": null,
+      "gate": false,
+      "biome": "tavern"
+    },
+    {
+      "depth": 45,
+      "boss": null,
+      "themed": null,
+      "gate": false,
+      "biome": "crypt"
+    },
+    {
+      "depth": 46,
+      "boss": null,
+      "themed": null,
+      "gate": false,
+      "biome": "cavern"
+    },
+    {
+      "depth": 47,
+      "boss": null,
+      "themed": null,
+      "gate": false,
+      "biome": "kitchen"
+    },
+    {
+      "depth": 48,
+      "boss": null,
+      "themed": null,
+      "gate": false,
+      "biome": "tavern"
+    },
+    {
+      "depth": 49,
+      "boss": null,
+      "themed": null,
+      "gate": false,
+      "biome": "crypt"
+    },
+    {
+      "depth": 50,
+      "boss": {
+        "name": "Skeleton King",
+        "sprite": "skeletonKing",
+        "minDepth": 50,
+        "hp": 1032,
+        "atk": 212,
+        "def": 15,
+        "xp": 3339,
+        "gold": 2385,
+        "magic": false,
+        "ranged": true,
+        "range": 6,
+        "projectile": "bone",
+        "throne": true,
+        "summons": true,
+        "dragon": false
+      },
+      "themed": null,
+      "gate": true,
+      "biome": "cavern"
+    },
+    {
+      "depth": 51,
+      "boss": null,
+      "themed": null,
+      "gate": false,
+      "biome": "kitchen"
+    },
+    {
+      "depth": 52,
+      "boss": null,
+      "themed": null,
+      "gate": false,
+      "biome": "tavern"
+    },
+    {
+      "depth": 53,
+      "boss": null,
+      "themed": null,
+      "gate": false,
+      "biome": "crypt"
+    },
+    {
+      "depth": 54,
+      "boss": null,
+      "themed": null,
+      "gate": false,
+      "biome": "cavern"
+    },
+    {
+      "depth": 55,
+      "boss": null,
+      "themed": null,
+      "gate": false,
+      "biome": "kitchen"
+    },
+    {
+      "depth": 56,
+      "boss": null,
+      "themed": null,
+      "gate": false,
+      "biome": "tavern"
+    },
+    {
+      "depth": 57,
+      "boss": null,
+      "themed": null,
+      "gate": false,
+      "biome": "crypt"
+    },
+    {
+      "depth": 58,
+      "boss": null,
+      "themed": null,
+      "gate": false,
+      "biome": "cavern"
+    },
+    {
+      "depth": 59,
+      "boss": null,
+      "themed": null,
+      "gate": false,
+      "biome": "kitchen"
+    },
+    {
+      "depth": 60,
+      "boss": {
+        "name": "Hydra",
+        "sprite": "hydra",
+        "minDepth": 60,
+        "hp": 929,
+        "atk": 219,
+        "def": 16,
+        "xp": 3071,
+        "gold": 2205,
+        "magic": false,
+        "ranged": false,
+        "throne": false,
+        "summons": false,
+        "dragon": false
+      },
+      "themed": null,
+      "gate": true,
+      "biome": "tavern"
+    },
+    {
+      "depth": 61,
+      "boss": null,
+      "themed": null,
+      "gate": false,
+      "biome": "crypt"
+    },
+    {
+      "depth": 62,
+      "boss": null,
+      "themed": null,
+      "gate": false,
+      "biome": "cavern"
+    },
+    {
+      "depth": 63,
+      "boss": null,
+      "themed": null,
+      "gate": false,
+      "biome": "kitchen"
+    },
+    {
+      "depth": 64,
+      "boss": null,
+      "themed": null,
+      "gate": false,
+      "biome": "tavern"
+    },
+    {
+      "depth": 65,
+      "boss": null,
+      "themed": null,
+      "gate": false,
+      "biome": "crypt"
+    },
+    {
+      "depth": 66,
+      "boss": null,
+      "themed": null,
+      "gate": false,
+      "biome": "cavern"
+    },
+    {
+      "depth": 67,
+      "boss": null,
+      "themed": null,
+      "gate": false,
+      "biome": "kitchen"
+    },
+    {
+      "depth": 68,
+      "boss": null,
+      "themed": null,
+      "gate": false,
+      "biome": "tavern"
+    },
+    {
+      "depth": 69,
+      "boss": null,
+      "themed": null,
+      "gate": false,
+      "biome": "crypt"
+    },
+    {
+      "depth": 70,
+      "boss": {
+        "name": "Wild Boar",
+        "sprite": "boar",
+        "minDepth": 70,
+        "hp": 1299,
+        "atk": 277,
+        "def": 19,
+        "xp": 3833,
+        "gold": 2738,
+        "magic": false,
+        "ranged": false,
+        "throne": false,
+        "summons": false,
+        "dragon": false
+      },
+      "themed": null,
+      "gate": true,
+      "biome": "cavern"
+    },
+    {
+      "depth": 71,
+      "boss": null,
+      "themed": null,
+      "gate": false,
+      "biome": "kitchen"
+    },
+    {
+      "depth": 72,
+      "boss": null,
+      "themed": null,
+      "gate": false,
+      "biome": "tavern"
+    },
+    {
+      "depth": 73,
+      "boss": null,
+      "themed": null,
+      "gate": false,
+      "biome": "crypt"
+    },
+    {
+      "depth": 74,
+      "boss": null,
+      "themed": null,
+      "gate": false,
+      "biome": "cavern"
+    },
+    {
+      "depth": 75,
+      "boss": null,
+      "themed": null,
+      "gate": false,
+      "biome": "kitchen"
+    },
+    {
+      "depth": 76,
+      "boss": null,
+      "themed": null,
+      "gate": false,
+      "biome": "tavern"
+    },
+    {
+      "depth": 77,
+      "boss": null,
+      "themed": null,
+      "gate": false,
+      "biome": "crypt"
+    },
+    {
+      "depth": 78,
+      "boss": null,
+      "themed": null,
+      "gate": false,
+      "biome": "cavern"
+    },
+    {
+      "depth": 79,
+      "boss": null,
+      "themed": null,
+      "gate": false,
+      "biome": "kitchen"
+    },
+    {
+      "depth": 80,
+      "boss": {
+        "name": "Medusa",
+        "sprite": "medusa",
+        "minDepth": 80,
+        "hp": 1310,
+        "atk": 300,
+        "def": 20,
+        "xp": 4565,
+        "gold": 3320,
+        "magic": true,
+        "magicType": "attack",
+        "magicRange": 4,
+        "ranged": false,
+        "throne": false,
+        "summons": false,
+        "dragon": false
+      },
+      "themed": null,
+      "gate": true,
+      "biome": "tavern"
+    },
+    {
+      "depth": 81,
+      "boss": null,
+      "themed": null,
+      "gate": false,
+      "biome": "crypt"
+    },
+    {
+      "depth": 82,
+      "boss": null,
+      "themed": null,
+      "gate": false,
+      "biome": "cavern"
+    },
+    {
+      "depth": 83,
+      "boss": null,
+      "themed": null,
+      "gate": false,
+      "biome": "kitchen"
+    },
+    {
+      "depth": 84,
+      "boss": null,
+      "themed": null,
+      "gate": false,
+      "biome": "tavern"
+    },
+    {
+      "depth": 85,
+      "boss": null,
+      "themed": null,
+      "gate": false,
+      "biome": "crypt"
+    },
+    {
+      "depth": 86,
+      "boss": null,
+      "themed": null,
+      "gate": false,
+      "biome": "cavern"
+    },
+    {
+      "depth": 87,
+      "boss": null,
+      "themed": null,
+      "gate": false,
+      "biome": "kitchen"
+    },
+    {
+      "depth": 88,
+      "boss": null,
+      "themed": null,
+      "gate": false,
+      "biome": "tavern"
+    },
+    {
+      "depth": 89,
+      "boss": null,
+      "themed": null,
+      "gate": false,
+      "biome": "crypt"
+    },
+    {
+      "depth": 90,
+      "boss": {
+        "name": "Dark Wizard",
+        "sprite": "darkWizard",
+        "minDepth": 90,
+        "hp": 1518,
+        "atk": 381,
+        "def": 22,
+        "xp": 5348,
+        "gold": 3953,
+        "magic": true,
+        "magicType": "attack",
+        "magicRange": 5,
+        "ranged": false,
+        "throne": false,
+        "summons": false,
+        "dragon": false
+      },
+      "themed": null,
+      "gate": true,
+      "biome": "cavern"
+    },
+    {
+      "depth": 91,
+      "boss": null,
+      "themed": null,
+      "gate": false,
+      "biome": "kitchen"
+    },
+    {
+      "depth": 92,
+      "boss": null,
+      "themed": null,
+      "gate": false,
+      "biome": "tavern"
+    },
+    {
+      "depth": 93,
+      "boss": null,
+      "themed": null,
+      "gate": false,
+      "biome": "crypt"
+    },
+    {
+      "depth": 94,
+      "boss": null,
+      "themed": null,
+      "gate": false,
+      "biome": "cavern"
+    },
+    {
+      "depth": 95,
+      "boss": null,
+      "themed": null,
+      "gate": false,
+      "biome": "kitchen"
+    },
+    {
+      "depth": 96,
+      "boss": null,
+      "themed": null,
+      "gate": false,
+      "biome": "tavern"
+    },
+    {
+      "depth": 97,
+      "boss": null,
+      "themed": null,
+      "gate": false,
+      "biome": "crypt"
+    },
+    {
+      "depth": 98,
+      "boss": null,
+      "themed": null,
+      "gate": false,
+      "biome": "cavern"
+    },
+    {
+      "depth": 99,
+      "boss": null,
+      "themed": null,
+      "gate": false,
+      "biome": "kitchen"
+    },
+    {
+      "depth": 100,
+      "boss": {
+        "name": "Dragon",
+        "sprite": "dragon",
+        "minDepth": 100,
+        "hp": 2061,
+        "atk": 438,
+        "def": 24,
+        "xp": 6438,
+        "gold": 5150,
+        "magic": false,
+        "ranged": false,
+        "throne": false,
+        "summons": false,
+        "dragon": true
+      },
+      "themed": null,
+      "gate": true,
+      "biome": "throne"
+    }
+  ]
+}

@@ -1,0 +1,311 @@
+--- /tmp/dungeon-ab06-before/js/game.js	2026-12-02 20:42:21
++++ js/game.js	2026-12-02 20:47:22
+@@ -452,7 +452,7 @@
+   if (behavior === 'cat' && target.sprite === 'bat') companionTalk('bat');
+   spawnProjectile('bolt', companion, target, 0.25);
+   const damage = behavior === 'cat' && target.sprite === 'bat' ? (companion.damage || 1) + (companion.batBonus || 0) : (companion.damage || 1);
+-  damageMonster(target, damage);
++  damageMonster(target, damage, 'companion');
+ }
+ 
+ // Display-only sizing: saved legacy scale fields remain compatible with v1 saves.
+@@ -815,8 +815,15 @@
+   if (version===2) {
+     saveFields(run.petrification,['frozenUntil','protectedUntil']);
+     for (const value of Object.values(run.petrification)) saveNumber(value);
+-    // No active petrification model before AB-06; public milestones still unavailable.
+-    saveRequire(run.petrification.frozenUntil===0 && run.petrification.protectedUntil===0,'inactive petrification');
++    const { frozenUntil, protectedUntil } = run.petrification;
++    if (rules.id===LEGACY_CAMPAIGN_ID || run.area==='town') {
++      saveRequire(frozenUntil===0 && protectedUntil===0,'inactive petrification');
++    } else {
++      saveNumber(run.activeTime);
++      saveRequire((frozenUntil===0 && protectedUntil===0) ||
++        (frozenUntil>0 && protectedUntil>=frozenUntil &&
++         frozenUntil<=run.activeTime+2 && protectedUntil<=(run.activeTime+2)+2),'petrification deadlines');
++    }
+   }
+   saveCount(run.depth,1,rules.finalDepth); saveEnum(run.area,['town','dungeon']);
+   for (const key of ['kills','turn','townScrolls','gold','companionQuoteIndex','monsterQuoteIndex']) saveCount(run[key]);
+@@ -1848,6 +1855,7 @@
+   cancelSaveLoad(state && state.loadSession, false);
+   closeCompanionBoard(state && state.companionPicker, false);
+   if (state.area === 'town' || !state.town) return;
++  clearPetrification();
+   saveFloor();
+   clearBossIntro();
+   clearBossDefeat();
+@@ -2498,8 +2506,60 @@
+   return `${context} ${stairs}`;
+ }
+ 
+-function damageMonster(m, dmg) {
+-  if (state.gameOver || m.hp <= 0) return;
++// Candidate combat is dormant until campaign admission is separately enabled.
++function candidateCombat() { return state.campaignId === MILESTONE_CAMPAIGN_ID; }
++
++function bossDamageAllowed(monster, source = 'physical') {
++  if (!candidateCombat()) return true;
++  const physical = ['physical','melee','arrow','companion'].includes(source);
++  const magic = ['fireball','frostbolt','barrier'].includes(source);
++  if (source === 'scripted') return true; // Explicit developer/test intervention only.
++  if (!physical && !magic) return false;
++  if (state.godMode && ['melee','arrow','fireball','frostbolt','barrier'].includes(source)) return true;
++  if (!monster.isBoss) return true;
++  const kind = bossKind(monster);
++  return !(kind === 'medusa' && physical || kind === 'wizard' && magic);
++}
++
++function resistedBossAttack(monster) {
++  if (simulationBlocked() || state.activeTime < (state.motion.resistanceReadyAt || 0)) return;
++  state.motion.resistanceReadyAt = state.activeTime + 1;
++  log(`${monster.name} resists that attack!`);
++}
++
++function isPetrified() {
++  return candidateCombat() && state.area === 'dungeon' && !state.godMode &&
++    state.activeTime < state.petrification.frozenUntil;
++}
++
++function clearPetrification() {
++  state.petrification = { frozenUntil: 0, protectedUntil: 0 };
++}
++
++function medusaContact(monster) {
++  const p = state.player;
++  return candidateCombat() && state.area === 'dungeon' && monster.isBoss && bossKind(monster) === 'medusa' &&
++    monster.hp > 0 && state.monsters.includes(monster) &&
++    [p.x,p.y,monster.x,monster.y].every(Number.isInteger) &&
++    Math.abs(monster.x-p.x)+Math.abs(monster.y-p.y) === 1 &&
++    state.map[p.y]?.[p.x] === 0 && state.map[monster.y]?.[monster.x] === 0;
++}
++
++function applyMedusaContact(monster) {
++  if (!medusaContact(monster) || simulationBlocked() || state.godMode ||
++      state.activeTime < state.petrification.protectedUntil) return false;
++  const frozenUntil = state.activeTime + 2, protectedUntil = frozenUntil + 2;
++  if (protectedUntil > Number.MAX_SAFE_INTEGER || frozenUntil <= state.activeTime || protectedUntil <= frozenUntil) return false;
++  state.petrification = { frozenUntil, protectedUntil };
++  delete state.motion.moves.player;
++  state.motion.camera = null;
++  log('Medusa turns you to stone for 2 seconds! You can still cast spells.');
++  return true;
++}
++
++function damageMonster(m, dmg, source = 'physical') {
++  if (state.gameOver || m.hp <= 0) return false;
++  if (!bossDamageAllowed(m, source)) { resistedBossAttack(m); return false; }
+   m.hp -= dmg;
+   if (m.hp <= 0) {
+     state.kills++;
+@@ -2548,16 +2608,19 @@
+     if (keyDropped) log('A golden floor key drops! Stand on it and press Space.');
+   }
+   freezePlayerStats();
++  return true;
+ }
+ 
+ function attackMonster(m) {
++  if (isPetrified() || (candidateCombat() && simulationBlocked())) return;
+   if (state.trade) return;
+   if (state.loadSession) return;
+   if (state.gameOver || state.helpOpen || state.pause) return;
+   markCombat();
+   playSound('slash');
++  applyMedusaContact(m);
+   const dmg = Math.max(1, effectiveAtk() - m.def);
+-  damageMonster(m, heroDamage(m, dmg));
++  damageMonster(m, heroDamage(m, dmg), 'melee');
+   if (m.hp > 0) { monsterTalk(m); enemyAttack(m); }
+ }
+ 
+@@ -2604,6 +2667,7 @@
+ }
+ 
+ function shootBow() {
++  if (isPetrified() || (candidateCombat() && simulationBlocked())) return;
+   if (state.trade) return;
+   if (state.loadSession) return;
+   if (state.companionPicker) return;
+@@ -2620,13 +2684,14 @@
+   playSound('shoot');
+   state.turn++;
+   spawnProjectile('arrow', state.player, target);
+-  damageMonster(target, heroDamage(target, Math.max(1, effectiveAtk() - target.def)));
++  damageMonster(target, heroDamage(target, Math.max(1, effectiveAtk() - target.def)), 'arrow');
+   if (target.hp > 0) { monsterTalk(target); enemyAttack(target); }
+   log(`You shoot ${target.name} with your ${weapon.name}.`);
+   render();
+ }
+ 
+ function castSpell(spellName) {
++  if (candidateCombat() && simulationBlocked()) return;
+   if (state.trade) return;
+   if (state.loadSession) return;
+   if (state.companionPicker) return;
+@@ -2652,7 +2717,7 @@
+     const targets = visibleTargets(3);
+     for (const m of targets) {
+       spawnProjectile('fireball', p, m, 0.45);
+-      damageMonster(m, heroDamage(m, Math.max(1, Math.round(effectiveAtk() * 0.8) - Math.floor(m.def / 2))));
++      damageMonster(m, heroDamage(m, Math.max(1, Math.round(effectiveAtk() * 0.8) - Math.floor(m.def / 2))), 'fireball');
+       if (m.hp > 0) enemyAttack(m);
+     }
+     log(targets.length ? `You cast Fireball at ${targets.length} monster${targets.length === 1 ? '' : 's'}.`
+@@ -2661,7 +2726,7 @@
+     const target = nearestVisibleTarget(4);
+     if (target) {
+       spawnProjectile('frost', p, target, 0.35);
+-      damageMonster(target, heroDamage(target, Math.max(1, Math.round(effectiveAtk() * 1.6) - Math.floor(target.def / 2))));
++      damageMonster(target, heroDamage(target, Math.max(1, Math.round(effectiveAtk() * 1.6) - Math.floor(target.def / 2))), 'frostbolt');
+       if (target.hp > 0) enemyAttack(target);
+       log(`You cast Frostbolt at ${target.name}.`);
+     } else log('Frostbolt dissolves into empty air.');
+@@ -2671,23 +2736,28 @@
+     else {
+       spawnProjectile('bolt', p, target, 0.3);
+       const barrier = state.motion.projectiles[state.motion.projectiles.length - 1];
+-      const horizontal = Math.abs(target.x - p.x) >= Math.abs(target.y - p.y);
+-      const sx = horizontal ? Math.sign(target.x - p.x) : 0;
+-      const sy = horizontal ? 0 : Math.sign(target.y - p.y);
+-      let x = target.x, y = target.y, pushed = 0, impact = false;
+-      for (let i = 0; i < 3; i++) {
+-        const nx = x + sx, ny = y + sy;
+-        if (!state.map[ny] || state.map[ny][nx] !== 0 || monsterAt(nx, ny) || (nx === p.x && ny === p.y)) { impact = true; break; }
+-        x = nx; y = ny; pushed++;
++      if (!bossDamageAllowed(target, 'barrier')) {
++        resistedBossAttack(target);
++        enemyAttack(target);
++      } else {
++        const horizontal = Math.abs(target.x - p.x) >= Math.abs(target.y - p.y);
++        const sx = horizontal ? Math.sign(target.x - p.x) : 0;
++        const sy = horizontal ? 0 : Math.sign(target.y - p.y);
++        let x = target.x, y = target.y, pushed = 0, impact = false;
++        for (let i = 0; i < 3; i++) {
++          const nx = x + sx, ny = y + sy;
++          if (!state.map[ny] || state.map[ny][nx] !== 0 || monsterAt(nx, ny) || (nx === p.x && ny === p.y)) { impact = true; break; }
++          x = nx; y = ny; pushed++;
++        }
++        barrier.impact = impact || !pushed;
++        if (pushed) moveActorTo(target, x, y);
++        const damage = Math.max(2, Math.round(effectiveAtk() * 1.4) - Math.floor(target.def / 2));
++        if (impact || !pushed) {
++          damageMonster(target, heroDamage(target, damage), 'barrier');
++          log(`Magic Barrier slams ${target.name} into the wall for ${damage} damage!`);
++        } else log(`Magic Barrier shoves ${target.name} ${pushed} tiles away.`);
++        if (target.hp > 0) enemyAttack(target);
+       }
+-      barrier.impact = impact || !pushed;
+-      if (pushed) moveActorTo(target, x, y);
+-      const damage = Math.max(2, Math.round(effectiveAtk() * 1.4) - Math.floor(target.def / 2));
+-      if (impact || !pushed) {
+-        damageMonster(target, heroDamage(target, damage));
+-        log(`Magic Barrier slams ${target.name} into the wall for ${damage} damage!`);
+-      } else log(`Magic Barrier shoves ${target.name} ${pushed} tiles away.`);
+-      if (target.hp > 0) enemyAttack(target);
+     }
+   } else {
+     spawnProjectile(spellName === 'greaterHeal' ? 'greaterHeal' : 'heal', p, p, 0.6);
+@@ -2710,7 +2780,8 @@
+   if (p.mp < p.maxMp) p.mp = Math.min(p.maxMp, p.mp + 1);
+ }
+ 
+-function enemyAttack(m) {
++function enemyAttack(m, contact = false) {
++  if (candidateCombat() && simulationBlocked()) return;
+   if (state.trade) return;
+   if (state.gameOver || state.helpOpen || state.pause || m.hp <= 0 || state.activeTime < (m.nextAttackAt || 0)) return;
+   m.nextAttackAt = state.activeTime + ENEMY_ATTACK_INTERVAL;
+@@ -2718,7 +2789,8 @@
+   markCombat();
+   const distance = Math.max(Math.abs(m.x - state.player.x), Math.abs(m.y - state.player.y));
+   const inLine = hasLineOfSight(m.x, m.y, state.player.x, state.player.y);
+-  if (m.ranged && distance <= m.range && inLine) {
++  const contactStrike = contact && medusaContact(m);
++  if (!contactStrike && m.ranged && distance <= m.range && inLine) {
+     const projectile = m.projectile === 'bone' ? 'bone' : m.projectile === 'beer' ? 'beer' : 'stinger';
+     spawnProjectile(projectile, m, state.player);
+     if (Math.random() < dodgeChance()) { log(`You dodge ${m.name}'s ${m.projectile}!`); return; }
+@@ -2729,7 +2801,7 @@
+     } else log(`${m.name}'s ${m.projectile} misses!`);
+     return;
+   }
+-  if (m.magic && distance <= m.magicRange && inLine) {
++  if (!contactStrike && m.magic && distance <= m.magicRange && inLine) {
+     if (m.magicType === 'attack') {
+       spawnProjectile('bolt', m, state.player);
+       if (Math.random() < dodgeChance()) { log(`You dodge ${m.name}'s spell!`); return; }
+@@ -2757,6 +2829,7 @@
+     log(`You dodge the ${m.name}'s strike!`);
+     return;
+   }
++  if (contactStrike) applyMedusaContact(m);
+   const damage = Math.max(1, m.atk - effectiveDef());
+   hurtPlayer(damage, `${m.name} hits you for ${damage}!`);
+ }
+@@ -2839,6 +2912,7 @@
+   dismissTrade(state && state.trade, false);
+   cancelSaveLoad(state.loadSession, false);
+   if (won) { startEnding(); return; }
++  clearPetrification();
+   clearBossIntro();
+   clearBossDefeat();
+   clearMonsterSpeech();
+@@ -3189,6 +3263,7 @@
+ }
+ 
+ function movePlayer(dx, dy) {
++  if (isPetrified() || (candidateCombat() && simulationBlocked())) return;
+   if (state.trade) return;
+   if (state.loadSession) return;
+   if (state.companionPicker) return;
+@@ -3278,6 +3353,7 @@
+ 
+ function enterFloor(depth, fromBelow, fresh = false, arrivalTile = null) {
+   if (depth < 1 || depth > FINAL_DEPTH) return;
++  clearPetrification();
+   dismissTrade(state.trade, false);
+   cancelSaveLoad(state.loadSession, false);
+   closeCompanionBoard(state.companionPicker, false);
+@@ -4206,7 +4282,7 @@
+     if (attackRange) {
+       const distance = Math.max(Math.abs(p.x - m.x), Math.abs(p.y - m.y));
+       if (distance <= attackRange && hasLineOfSight(m.x, m.y, p.x, p.y)) {
+-        enemyAttack(m);
++        enemyAttack(m, medusaContact(m));
+         if (state.gameOver || state.helpOpen || state.pause) { render(); return; }
+         continue;
+       }
+@@ -4223,7 +4299,7 @@
+       if (nx < 0 || ny < 0 || nx >= W || ny >= H) continue;
+       if (state.map[ny][nx] !== 0) continue;
+       if (nx === p.x && ny === p.y) {
+-        enemyAttack(m);
++        enemyAttack(m, medusaContact(m));
+         if (state.gameOver || state.helpOpen || state.pause) { render(); return; }
+         continue;
+       }
+@@ -4765,8 +4841,15 @@
+   const position = actorRenderPosition(p);
+   const px = position.x * TILE + TILE / 2, py = worldSpriteCenterY('knight',position.y,2);
+   ctx.save(); ctx.translate(px, py);
++  if (isPetrified()) ctx.filter = 'grayscale(1)';
+   drawActorSprite('knight', 0, 0, 2, p);
+   ctx.restore();
++  if (isPetrified()) {
++    ctx.save();
++    ctx.fillStyle = '#d4efff'; ctx.font = 'bold 9px monospace'; ctx.textAlign = 'center';
++    ctx.fillText(`STONE ${(state.petrification.frozenUntil-state.activeTime).toFixed(1)}s`, px, py-30);
++    ctx.restore();
++  }
+   drawCompanion();
+   drawProjectiles();
+   drawMonsterSpeech();
+@@ -4801,6 +4884,7 @@
+   dismissTrade(state && state.trade, false);
+   cancelSaveLoad(state && state.loadSession, false);
+   if (state.ending || state.depth !== FINAL_DEPTH || !state.bossDefeated || !state.princess || !state.princess.rescued) return;
++  clearPetrification();
+   const dragon = state.boss || state.monsterSpawns.find(m => m.isDragon);
+   state.ending = { elapsed: 0, phase: 'reveal', completed: false, frameId: null,
+     lastTimestamp: null, events: new Set(), dragon: { ...dragon, hp: 0 } };

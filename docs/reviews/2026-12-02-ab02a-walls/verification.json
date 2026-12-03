@@ -1,0 +1,192 @@
+{
+  "browser": "158.0.8127.91",
+  "transport": "restricted loopback HTTP; offline after bootstrap; no file:// or native visibility claim",
+  "comparisons": [
+    {
+      "scene": "crypt",
+      "lighting": "torch",
+      "fog": false,
+      "collision": false,
+      "changedWallPixels": 60554,
+      "changedNonWallPixels": 0
+    },
+    {
+      "scene": "crypt",
+      "lighting": "neutral",
+      "fog": false,
+      "collision": false,
+      "changedWallPixels": 60554,
+      "changedNonWallPixels": 0
+    },
+    {
+      "scene": "crypt",
+      "lighting": "torch",
+      "fog": true,
+      "collision": false,
+      "changedWallPixels": 60545,
+      "changedNonWallPixels": 0
+    },
+    {
+      "scene": "cavern",
+      "lighting": "torch",
+      "fog": false,
+      "collision": false,
+      "changedWallPixels": 74450,
+      "changedNonWallPixels": 0
+    },
+    {
+      "scene": "cavern",
+      "lighting": "neutral",
+      "fog": false,
+      "collision": false,
+      "changedWallPixels": 74450,
+      "changedNonWallPixels": 0
+    },
+    {
+      "scene": "cavern",
+      "lighting": "torch",
+      "fog": true,
+      "collision": false,
+      "changedWallPixels": 74441,
+      "changedNonWallPixels": 0
+    },
+    {
+      "scene": "kitchen",
+      "lighting": "torch",
+      "fog": false,
+      "collision": false,
+      "changedWallPixels": 54010,
+      "changedNonWallPixels": 0
+    },
+    {
+      "scene": "kitchen",
+      "lighting": "neutral",
+      "fog": false,
+      "collision": false,
+      "changedWallPixels": 54014,
+      "changedNonWallPixels": 0
+    },
+    {
+      "scene": "kitchen",
+      "lighting": "torch",
+      "fog": true,
+      "collision": false,
+      "changedWallPixels": 53972,
+      "changedNonWallPixels": 0
+    },
+    {
+      "scene": "tavern",
+      "lighting": "torch",
+      "fog": false,
+      "collision": false,
+      "changedWallPixels": 53989,
+      "changedNonWallPixels": 0
+    },
+    {
+      "scene": "tavern",
+      "lighting": "neutral",
+      "fog": false,
+      "collision": false,
+      "changedWallPixels": 54000,
+      "changedNonWallPixels": 0
+    },
+    {
+      "scene": "tavern",
+      "lighting": "torch",
+      "fog": true,
+      "collision": false,
+      "changedWallPixels": 53948,
+      "changedNonWallPixels": 0
+    },
+    {
+      "scene": "throne",
+      "lighting": "torch",
+      "fog": false,
+      "collision": false,
+      "changedWallPixels": 23448,
+      "changedNonWallPixels": 0
+    },
+    {
+      "scene": "throne",
+      "lighting": "neutral",
+      "fog": false,
+      "collision": false,
+      "changedWallPixels": 23458,
+      "changedNonWallPixels": 0
+    },
+    {
+      "scene": "throne",
+      "lighting": "torch",
+      "fog": true,
+      "collision": false,
+      "changedWallPixels": 23392,
+      "changedNonWallPixels": 0
+    },
+    {
+      "scene": "junctions",
+      "lighting": "torch",
+      "fog": false,
+      "collision": false,
+      "changedWallPixels": 63088,
+      "changedNonWallPixels": 0
+    },
+    {
+      "scene": "junctions",
+      "lighting": "neutral",
+      "fog": false,
+      "collision": false,
+      "changedWallPixels": 63092,
+      "changedNonWallPixels": 0
+    },
+    {
+      "scene": "junctions",
+      "lighting": "torch",
+      "fog": true,
+      "collision": false,
+      "changedWallPixels": 63054,
+      "changedNonWallPixels": 0
+    },
+    {
+      "scene": "fractional",
+      "lighting": "torch",
+      "fog": false,
+      "collision": false,
+      "changedWallPixels": 63088,
+      "changedNonWallPixels": 0
+    },
+    {
+      "scene": "fractional",
+      "lighting": "neutral",
+      "fog": false,
+      "collision": false,
+      "changedWallPixels": 63092,
+      "changedNonWallPixels": 0
+    },
+    {
+      "scene": "fractional",
+      "lighting": "torch",
+      "fog": true,
+      "collision": false,
+      "changedWallPixels": 63054,
+      "changedNonWallPixels": 0
+    }
+  ],
+  "patternCount": 470,
+  "normalizedPatterns": 47,
+  "biomes": 5,
+  "opaqueAndBounded": true,
+  "fixtureUnchanged": true,
+  "baselineSourceMatch": true,
+  "errors": [],
+  "loadedPaths": [
+    "/docs/previews/2026-12-02-walls/index.html",
+    "/js/art-runtime.js",
+    "/js/sprites.js",
+    "/docs/previews/2026-12-02-walls/fixtures.js",
+    "/docs/previews/2026-12-02-walls/baseline-wall.js",
+    "/docs/previews/2026-12-02-walls/revised-wall.js",
+    "/docs/previews/2026-12-02-walls/preview.js"
+  ],
+  "narrowNoOverflow": true,
+  "nativeGR09": "unverified"
+}

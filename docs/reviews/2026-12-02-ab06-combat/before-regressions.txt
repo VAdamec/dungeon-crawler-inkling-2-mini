@@ -1,0 +1,265 @@
+✖ AB-06 source policy covers every source, candidate boss and legacy immunity compatibility (316.561708ms)
+✖ AB-06 actual sword, arrow and companion routes remain physical; resistance is throttled (199.876041ms)
+✖ AB-06 mixed Fireball and nearest Frostbolt/Barrier preserve targeting costs and cooldowns (201.612291ms)
+✖ AB-06 contact uses four logical walkable sides, never diagonal walls ranged or inactive actors (207.855834ms)
+✖ AB-06 fractional deadlines do not stack, thaw at two and protect until four active seconds (210.290333ms)
+✖ AB-06 frozen direct helpers/input block physical turns but allow magic potion and active enemies (204.636ms)
+✖ AB-06 ordinary pauses freeze deadlines; low-mana escape and natural recovery remain available (207.847ms)
+✖ AB-06 status resets only on true travel death finale and restart, not Help or canceled load (206.148041ms)
+✖ AB-06 candidate status validator and detached hydration preserve exact clocks; public gate stays shut (301.034958ms)
+✖ AB-06 timed AI chooses actual contact and hazards continue without extending stone (221.008375ms)
+✖ AB-06 candidate atomic load preserves status, resources and rollback; Cancel and stale token cannot refresh (295.526375ms)
+✖ AB-06 draw gives a read-only stone countdown and god mode ignores physical/status restrictions (348.69925ms)
+ℹ tests 12
+ℹ suites 0
+ℹ pass 0
+ℹ fail 12
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 3045.580958
+
+✖ failing tests:
+
+test at ../../../../../private/tmp/dungeon-ab06-before/tests/ab06-regressions.cjs:5869:1
+✖ AB-06 source policy covers every source, candidate boss and legacy immunity compatibility (316.561708ms)
+  AssertionError [ERR_ASSERTION]: false/medusa/physical
+  + actual - expected
+  
+  + undefined
+  - true
+  
+      at TestContext.<anonymous> (/private/tmp/dungeon-ab06-before/tests/ab06-regressions.cjs:5875:50)
+      at Test.runInAsyncScope (node:async_hooks:226:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.start (node:internal/test_runner/test:1262:17)
+      at startSubtestAfterBootstrap (node:internal/test_runner/harness:387:17) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: undefined,
+    expected: true,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at ../../../../../private/tmp/dungeon-ab06-before/tests/ab06-regressions.cjs:5884:1
+✖ AB-06 actual sword, arrow and companion routes remain physical; resistance is throttled (199.876041ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  9966 !== 10000
+  
+      at TestContext.<anonymous> (/private/tmp/dungeon-ab06-before/tests/ab06-regressions.cjs:5886:10)
+      at Test.runInAsyncScope (node:async_hooks:226:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async startSubtestAfterBootstrap (node:internal/test_runner/harness:387:3) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 9966,
+    expected: 10000,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at ../../../../../private/tmp/dungeon-ab06-before/tests/ab06-regressions.cjs:5893:1
+✖ AB-06 mixed Fireball and nearest Frostbolt/Barrier preserve targeting costs and cooldowns (201.612291ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  9990 !== 10000
+  
+      at TestContext.<anonymous> (/private/tmp/dungeon-ab06-before/tests/ab06-regressions.cjs:5896:10)
+      at Test.runInAsyncScope (node:async_hooks:226:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 9990,
+    expected: 10000,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at ../../../../../private/tmp/dungeon-ab06-before/tests/ab06-regressions.cjs:5905:1
+✖ AB-06 contact uses four logical walkable sides, never diagonal walls ranged or inactive actors (207.855834ms)
+  evalmachine.<anonymous>:1
+  clearPetrification();state.monsters[0].x=4;state.monsters[0].y=5
+  ^
+  
+  ReferenceError: clearPetrification is not defined
+      at evalmachine.<anonymous>:1:1
+      at Script.runInContext (node:vm:150:12)
+      at Object.runInContext (node:vm:302:6)
+      at Object.run (/private/tmp/dungeon-ab06-before/tests/ab06-regressions.cjs:145:21)
+      at TestContext.<anonymous> (/private/tmp/dungeon-ab06-before/tests/ab06-regressions.cjs:5906:68)
+      at Test.runInAsyncScope (node:async_hooks:226:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+
+test at ../../../../../private/tmp/dungeon-ab06-before/tests/ab06-regressions.cjs:5916:1
+✖ AB-06 fractional deadlines do not stack, thaw at two and protect until four active seconds (210.290333ms)
+  evalmachine.<anonymous>:1
+  state.activeTime=.1;applyMedusaContact(state.monsters[0])
+                      ^
+  
+  ReferenceError: applyMedusaContact is not defined
+      at evalmachine.<anonymous>:1:21
+      at Script.runInContext (node:vm:150:12)
+      at Object.runInContext (node:vm:302:6)
+      at Object.run (/private/tmp/dungeon-ab06-before/tests/ab06-regressions.cjs:145:21)
+      at TestContext.<anonymous> (/private/tmp/dungeon-ab06-before/tests/ab06-regressions.cjs:5917:23)
+      at Test.runInAsyncScope (node:async_hooks:226:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+
+test at ../../../../../private/tmp/dungeon-ab06-before/tests/ab06-regressions.cjs:5924:1
+✖ AB-06 frozen direct helpers/input block physical turns but allow magic potion and active enemies (204.636ms)
+  evalmachine.<anonymous>:1
+  applyMedusaContact(state.monsters[0]);state.equipment.weapon={name:"Bow",range:4};window.before=JSON.stringify([state.player.x,state.player.y,state.turn,state.monsters[0].hp]);Math.random=()=>{throw Error("blocked action consumed RNG")};movePlayer(1,0);attackMonster(state.monsters[0]);shootBow()
+  ^
+  
+  ReferenceError: applyMedusaContact is not defined
+      at evalmachine.<anonymous>:1:1
+      at Script.runInContext (node:vm:150:12)
+      at Object.runInContext (node:vm:302:6)
+      at Object.run (/private/tmp/dungeon-ab06-before/tests/ab06-regressions.cjs:145:21)
+      at TestContext.<anonymous> (/private/tmp/dungeon-ab06-before/tests/ab06-regressions.cjs:5925:23)
+      at Test.runInAsyncScope (node:async_hooks:226:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+
+test at ../../../../../private/tmp/dungeon-ab06-before/tests/ab06-regressions.cjs:5933:1
+✖ AB-06 ordinary pauses freeze deadlines; low-mana escape and natural recovery remain available (207.847ms)
+  evalmachine.<anonymous>:1
+  applyMedusaContact(state.monsters[0]);markCombat();state.player.mp=0;castSpell("frostbolt")
+  ^
+  
+  ReferenceError: applyMedusaContact is not defined
+      at evalmachine.<anonymous>:1:1
+      at Script.runInContext (node:vm:150:12)
+      at Object.runInContext (node:vm:302:6)
+      at Object.run (/private/tmp/dungeon-ab06-before/tests/ab06-regressions.cjs:145:21)
+      at TestContext.<anonymous> (/private/tmp/dungeon-ab06-before/tests/ab06-regressions.cjs:5934:23)
+      at Test.runInAsyncScope (node:async_hooks:226:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+
+test at ../../../../../private/tmp/dungeon-ab06-before/tests/ab06-regressions.cjs:5942:1
+✖ AB-06 status resets only on true travel death finale and restart, not Help or canceled load (206.148041ms)
+  evalmachine.<anonymous>:1
+  applyMedusaContact(state.monsters[0]);enterFloor(2,false,true)
+  ^
+  
+  ReferenceError: applyMedusaContact is not defined
+      at evalmachine.<anonymous>:1:1
+      at Script.runInContext (node:vm:150:12)
+      at Object.runInContext (node:vm:302:6)
+      at Object.run (/private/tmp/dungeon-ab06-before/tests/ab06-regressions.cjs:145:21)
+      at TestContext.<anonymous> (/private/tmp/dungeon-ab06-before/tests/ab06-regressions.cjs:5944:25)
+      at Test.runInAsyncScope (node:async_hooks:226:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+
+test at ../../../../../private/tmp/dungeon-ab06-before/tests/ab06-regressions.cjs:5950:1
+✖ AB-06 candidate status validator and detached hydration preserve exact clocks; public gate stays shut (301.034958ms)
+  AssertionError [ERR_ASSERTION]: Got unwanted exception.
+  Actual message: "Invalid save: inactive petrification"
+      at TestContext.<anonymous> (/private/tmp/dungeon-ab06-before/tests/ab06-regressions.cjs:5954:76)
+      at Test.runInAsyncScope (node:async_hooks:226:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: evalmachine.<anonymous>:514
+      if (!condition) throw new Error(`Invalid save: ${message}`);
+                      ^
+    
+    Error: Invalid save: inactive petrification
+        at saveRequire (evalmachine.<anonymous>:514:25)
+        at saveCampaignRunSteps (evalmachine.<anonymous>:819:5)
+        at saveCampaignRunSteps.next (<anonymous>)
+        at drainSaveSteps (evalmachine.<anonymous>:571:28)
+        at evalmachine.<anonymous>:1:1
+        at Script.runInContext (node:vm:150:12)
+        at Object.runInContext (node:vm:302:6)
+        at Object.run (/private/tmp/dungeon-ab06-before/tests/ab06-regressions.cjs:145:21)
+        at /private/tmp/dungeon-ab06-before/tests/ab06-regressions.cjs:5954:95
+        at getActual (node:assert:580:5),
+    expected: undefined,
+    operator: 'doesNotThrow',
+    diff: 'simple'
+  }
+
+test at ../../../../../private/tmp/dungeon-ab06-before/tests/ab06-regressions.cjs:5967:1
+✖ AB-06 timed AI chooses actual contact and hazards continue without extending stone (221.008375ms)
+  evalmachine.<anonymous>:1
+  isPetrified()
+  ^
+  
+  ReferenceError: isPetrified is not defined
+      at evalmachine.<anonymous>:1:1
+      at Script.runInContext (node:vm:150:12)
+      at Object.runInContext (node:vm:302:6)
+      at Object.run (/private/tmp/dungeon-ab06-before/tests/ab06-regressions.cjs:145:21)
+      at TestContext.<anonymous> (/private/tmp/dungeon-ab06-before/tests/ab06-regressions.cjs:5969:65)
+      at Test.runInAsyncScope (node:async_hooks:226:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+
+test at ../../../../../private/tmp/dungeon-ab06-before/tests/ab06-regressions.cjs:5976:1
+✖ AB-06 candidate atomic load preserves status, resources and rollback; Cancel and stale token cannot refresh (295.526375ms)
+  evalmachine.<anonymous>:514
+    if (!condition) throw new Error(`Invalid save: ${message}`);
+                    ^
+  
+  Error: Invalid save: inactive petrification
+      at saveRequire (evalmachine.<anonymous>:514:25)
+      at saveCampaignRunSteps (evalmachine.<anonymous>:819:5)
+      at saveCampaignRunSteps.next (<anonymous>)
+      at saveRunDataSteps (evalmachine.<anonymous>:806:10)
+      at saveRunDataSteps.next (<anonymous>)
+      at validateSaveDataSteps (evalmachine.<anonymous>:898:10)
+      at validateSaveDataSteps.next (<anonymous>)
+      at hydrateSaveDataSteps (evalmachine.<anonymous>:1291:23)
+      at hydrateSaveDataSteps.next (<anonymous>)
+      at drainSaveSteps (evalmachine.<anonymous>:571:28)
+
+test at ../../../../../private/tmp/dungeon-ab06-before/tests/ab06-regressions.cjs:5988:1
+✖ AB-06 draw gives a read-only stone countdown and god mode ignores physical/status restrictions (348.69925ms)
+  AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+  
+    assert.ok(g.calls.some(c=>c[0]==='fillText'&&c[1]==='STONE 1.5s'))
+  
+      at TestContext.<anonymous> (/private/tmp/dungeon-ab06-before/tests/ab06-regressions.cjs:5991:159)
+      at Test.runInAsyncScope (node:async_hooks:226:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }

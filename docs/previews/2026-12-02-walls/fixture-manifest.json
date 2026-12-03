@@ -1,0 +1,123 @@
+{
+  "seed": 20261202,
+  "scenes": [
+    {
+      "id": "crypt",
+      "title": "Generated depth 1 · crypt",
+      "source": "current AB-01 working-tree generation; seed 20261202; review positions staged",
+      "camera": {
+        "x": 40,
+        "y": 29
+      },
+      "hero": {
+        "x": 49,
+        "y": 36
+      }
+    },
+    {
+      "id": "cavern",
+      "title": "Generated depth 2 · cavern",
+      "source": "current AB-01 working-tree generation; seed 20261202; review positions staged",
+      "camera": {
+        "x": 5,
+        "y": 20
+      },
+      "hero": {
+        "x": 14,
+        "y": 26
+      }
+    },
+    {
+      "id": "kitchen",
+      "title": "Generated depth 3 · kitchen",
+      "source": "current AB-01 working-tree generation; seed 20261202; review positions staged",
+      "camera": {
+        "x": 19,
+        "y": 23
+      },
+      "hero": {
+        "x": 28,
+        "y": 30
+      }
+    },
+    {
+      "id": "tavern",
+      "title": "Generated depth 7 · tavern",
+      "source": "current AB-01 working-tree generation; seed 20261202; review positions staged",
+      "camera": {
+        "x": 19,
+        "y": 23
+      },
+      "hero": {
+        "x": 28,
+        "y": 30
+      }
+    },
+    {
+      "id": "throne",
+      "title": "Generated depth-50 throne room",
+      "source": "current AB-01 working-tree generation; seed 20261202; review positions staged",
+      "camera": {
+        "x": 68,
+        "y": 42
+      },
+      "hero": {
+        "x": 77,
+        "y": 49
+      }
+    },
+    {
+      "id": "junctions",
+      "title": "Authored junctions · narrow passages / pillars / corners",
+      "source": "authored diagnostic fixture, not a generated floor",
+      "camera": {
+        "x": 0,
+        "y": 0
+      },
+      "hero": {
+        "x": 6,
+        "y": 5
+      }
+    },
+    {
+      "id": "fractional",
+      "title": "Authored junctions · fractional camera / entering strip",
+      "source": "authored diagnostic fixture, not a generated floor",
+      "camera": {
+        "x": 0.25,
+        "y": 0.375
+      },
+      "hero": {
+        "x": 6,
+        "y": 5
+      }
+    }
+  ],
+  "sourceHashes": [
+    {
+      "file": "index.html",
+      "sha256": "bc99dea59842b4f89ce5cf4fa243f62bf005427fac96188b0054ad8db24b84e4"
+    },
+    {
+      "file": "style.css",
+      "sha256": "cbf783c746123000e580ddfe23b613120322e8cdd5607b8243cd84e3c8e552e6"
+    },
+    {
+      "file": "js/art-runtime.js",
+      "sha256": "ac12a9d1d03226eb16473922efc189ed0b601a784d5051be9d9587c9621d0ae9"
+    },
+    {
+      "file": "js/sprites.js",
+      "sha256": "0f9a18356afa369a1b2912caf80e589109a379fc3e019e32ee214e4b002301d2"
+    },
+    {
+      "file": "js/game.js",
+      "sha256": "1f5d9f7373154100910f7ae13d25712338a2c59bd344588e1027183a076d1f54"
+    },
+    {
+      "file": "tests/game.test.cjs",
+      "sha256": "94c84c1c873e4ac65173fce5741635f8dfddb9ce89cd36512bcb8755c16aec18"
+    }
+  ],
+  "fixturesSha256": "9d7edb478dfa788138b303db5bb2105c2f2c4ffbd2234ceb1511dbca77bf8e6b"
+}

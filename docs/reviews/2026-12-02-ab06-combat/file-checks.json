@@ -1,0 +1,52 @@
+{
+  "runtimeAndTests": [
+    {
+      "file": "index.html",
+      "sha256": "5174248226ee68de12f87349bcbb0fa6cf63359b27a0897738ffdd1f7d963b1d",
+      "currentSha256": "5174248226ee68de12f87349bcbb0fa6cf63359b27a0897738ffdd1f7d963b1d",
+      "unchanged": true
+    },
+    {
+      "file": "style.css",
+      "sha256": "cbf783c746123000e580ddfe23b613120322e8cdd5607b8243cd84e3c8e552e6",
+      "currentSha256": "cbf783c746123000e580ddfe23b613120322e8cdd5607b8243cd84e3c8e552e6",
+      "unchanged": true
+    },
+    {
+      "file": "js/art-runtime.js",
+      "sha256": "ac12a9d1d03226eb16473922efc189ed0b601a784d5051be9d9587c9621d0ae9",
+      "currentSha256": "ac12a9d1d03226eb16473922efc189ed0b601a784d5051be9d9587c9621d0ae9",
+      "unchanged": true
+    },
+    {
+      "file": "js/sprites.js",
+      "sha256": "4b5ada2976d591ae0221342c8e8630d5272644e5e7253a42e802d0cb832d3660",
+      "currentSha256": "4b5ada2976d591ae0221342c8e8630d5272644e5e7253a42e802d0cb832d3660",
+      "unchanged": true
+    },
+    {
+      "file": "js/game.js",
+      "sha256": "292f5e9dd08a91c0084d0c30062a912c2eba97874e454101cd568170bde0d3aa",
+      "currentSha256": "6da004cbd3ffa5d55fda62c1c490b0fbe51b63e3bad8f95bedfa4c93fff14db0",
+      "unchanged": false
+    },
+    {
+      "file": "tests/game.test.cjs",
+      "sha256": "389858ba0251fd86091bcee46eccdd6ae9b9a0e15a24cdfb54b7e86cc04779be",
+      "currentSha256": "3620cb7b06774b143e6601075fb580d098c88c3ebdb0f465f21a9c88c81f1849",
+      "unchanged": false
+    }
+  ],
+  "stagingUnchanged": true,
+  "diffWhitespaceClean": true,
+  "localDocumentationLinksValid": true,
+  "gameVersion": "2.1.0",
+  "rootStateFieldCount": 85,
+  "nativeGR09": "unverified",
+  "committedOrPublished": false,
+  "syntaxChecksPassed": true,
+  "fullGameTests": 344,
+  "focusedTests": 12,
+  "previewTests": 33,
+  "preImplementationNewFailures": 12
+}

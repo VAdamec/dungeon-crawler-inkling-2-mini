@@ -36,7 +36,7 @@ function artNormalizeRole(name, frame = 0, direction = 'front', seen = Object.cr
     const targetKind = sem.kind;
     if (targetKind === 'character') {
       const id = String(sem.id || '');
-      const out = artNormalizeRole(id, sem.fixed ? 0 : frame + (sem.frame || 0), sem.dir || direction, seen);
+      const out = artNormalizeRole(id, sem.fixed ? (sem.frame || 0) : frame + (sem.frame || 0), sem.dir || direction, seen);
       if (!out.covered) out.covered = !!(rt.coverage || []).some(c => c && c.runtime === raw);
       if (out.kind === 'missing') { out.error = out.error || `alias ${raw} -> missing character ${id}`; }
       return out;
@@ -649,9 +649,19 @@ function drawEquipmentIcon(slot, item) {
   else paintLegacySprite(target, name, (32 - size.width * ratio) / 2, (32 - size.height * ratio) / 2, ratio / ART_DENSITY);
 }
 
+function authoredBossFrame(name, pose) {
+  const character = artRuntime()?.characters[name];
+  return character?.poses && Object.prototype.hasOwnProperty.call(character.poses,pose) ? character.poses[pose] : null;
+}
+
 function actorAnimationPose(name, actor) {
   const pose = { frame: 0, sx: 1, sy: 1, rise: 0, facing: 1 };
-  if (!actor || typeof window.requestAnimationFrame !== 'function') return pose;
+  if (!actor) return pose;
+  const action = state.motion.actions && state.motion.actions[actorMotionKey(actor)];
+  if (action && state.motion.time < action.until && authoredBossFrame(name,'cast') !== null) {
+    pose.frame = authoredBossFrame(name,'cast'); return pose;
+  }
+  if (name==='petrifiedHero' || typeof window.requestAnimationFrame !== 'function') return pose;
   const moving = actorIsMoving(actor), key = actorMotionKey(actor), time = state.motion.time;
   pose.facing = state.motion.facing[key] || 1;
   const phase = Number.isFinite(actor.id) ? actor.id % 4 : 0;
@@ -858,6 +868,7 @@ function paintArtFloorTile(c, biome, tileX, tileY, accent = 0, sand = false) {
   } else artDrawMaterialPart(c, floor, 0, 0, TILE, TILE);
   return true;
 }
+// Preserved for the frozen pre-AB-02 review baseline; current cap tones are in the painter.
 const ART_WALL_EDGE_PALETTE = {
   crypt: ['#9b9e94', '#161b20'],
   cavern: ['#8f8879', '#171a1c'],
@@ -866,28 +877,38 @@ const ART_WALL_EDGE_PALETTE = {
   throne: ['#c3b68a', '#1b2023'],
 };
 function paintArtWallTile(c, biome, tileX, tileY, mask) {
-  const rt = artRuntime();
-  if (!rt) return false;
-  const env = rt.environment[biome] || rt.environment.crypt;
-  if (!env || !env.parts) return false;
-  const plan = artWallPlan(mask);
-  const [light, dark] = ART_WALL_EDGE_PALETTE[biome] || ART_WALL_EDGE_PALETTE.crypt;
-  // Whole wall tile remains opaque. No walkable floor is drawn beneath it.
-  c.fillStyle = '#1b2024';
-  c.fillRect(0, 0, TILE, TILE);
-  artDrawMaterialPart(c, env.parts.top, 0, 0, TILE, TILE);
-  c.fillStyle = 'rgba(5,12,20,0.4)';
-  c.fillRect(0, 0, TILE, TILE);
-  // Exposed face/coping inside this blocked tile only (accepted preview treatment).
-  if (plan.edges & 4) {
-    artDrawMaterialPart(c, env.parts.face, 0, 20, TILE, 12, 0, 20, 32, 12);
-    c.fillStyle = light; c.fillRect(0, 18, TILE, 2);
-    c.fillStyle = dark; c.fillRect(0, 31, TILE, 1);
+  const rt=artRuntime(),env=rt&&(rt.environment[biome]||rt.environment.crypt);
+  if(!env||!env.parts)return false;
+  const {edges,corners}=artWallPlan(mask),south=!!(edges&4);
+  const palette={crypt:['#62685f','#343b38'],cavern:['#686053','#393b36'],kitchen:['#796c55','#423c31'],tavern:['#74603e','#3c352b'],throne:['#88784e','#484234']}[biome]||['#62685f','#343b38'];
+  const [cap,bevel]=palette;
+  c.fillStyle='#1b2024';c.fillRect(0,0,32,32);
+  artDrawMaterialPart(c,env.parts.top,0,0,32,32);
+  c.fillStyle='rgba(5,12,20,0.4)';c.fillRect(0,0,32,32);
+  // One connected cap plane. Side bevels terminate at the front-face lip,
+  // rather than continuing as bright rails down the vertical face.
+  const topEnd=south?14:32;
+  if(edges&1){c.fillStyle=bevel;c.fillRect(0,0,32,4);c.fillStyle=cap;c.fillRect(0,1,32,2);}
+  if(edges&8){c.fillStyle=bevel;c.fillRect(0,0,4,topEnd);c.fillStyle=cap;c.fillRect(1,1,2,topEnd-1);}
+  if(edges&2){c.fillStyle=bevel;c.fillRect(28,0,4,topEnd);c.fillStyle=cap;c.fillRect(29,1,2,topEnd-1);}
+  if(south){
+    // Native-aspect crop of the existing face texture; no floor overhang.
+    artDrawMaterialPart(c,env.parts.face,0,14,32,18,0,14,32,18);
+    c.fillStyle=bevel;c.fillRect(0,12,32,4);
+    c.fillStyle=cap;c.fillRect(0,12,32,2);
+    c.fillStyle='rgba(4,8,12,.48)';c.fillRect(0,16,32,2);
+    c.fillStyle='#11191d';c.fillRect(0,30,32,2);
+    if(edges&8){c.fillStyle='rgba(4,8,12,.48)';c.fillRect(0,14,3,18);}
+    if(edges&2){c.fillStyle='rgba(4,8,12,.48)';c.fillRect(29,14,3,18);}
   }
-  if (plan.edges & 1) { c.fillStyle = light; c.fillRect(0, 0, TILE, 2); c.fillStyle = dark; c.fillRect(0, 2, TILE, 1); }
-  if (plan.edges & 8) { c.fillStyle = light; c.fillRect(0, 0, 2, TILE); c.fillStyle = dark; c.fillRect(2, 0, 1, TILE); }
-  if (plan.edges & 2) { c.fillStyle = light; c.fillRect(30, 0, 2, TILE); c.fillStyle = dark; c.fillRect(29, 0, 1, TILE); }
-  for (const [cx, cy] of plan.corners) { c.fillStyle = light; c.fillRect(cx, cy, 4, 4); }
+  // A connected, stepped inner bevel instead of an isolated bright 4x4 stud.
+  for(const [x,y] of corners){
+    const east=x>0,southCorner=y>0;
+    for(let i=0;i<4;i++){
+      c.fillStyle=bevel;c.fillRect(east?31-i:i,southCorner?28:0,1,southCorner?4-i:i+1);
+    }
+    c.fillStyle=cap;c.fillRect(east?29:1,southCorner?30:1,2,1);
+  }
   return true;
 }
 
@@ -906,7 +927,7 @@ function drawDungeonTile(x, y) {
   const townKind = water ? `water:${townLayout.water.has(`${x-1},${y}`)}:${townLayout.water.has(`${x+1},${y}`)}`
     : townLayout && townLayout.roads.has(townKey) ? (x >= 37 && x <= 40 ? 'cobble' : 'dirt') : wall ? 'forest' : 'grass';
   const key = artRuntime()
-    ? biome === 'town' ? `art:town:${townKind}` : `art:${biome}:${wall ? 'wall' : 'floor'}:${mask}:${sand}:${accent}`
+    ? biome === 'town' ? `art:town:${townKind}` : `art:${biome}:${wall ? 'wall-joined-v2' : 'floor'}:${mask}:${sand}:${accent}`
     : `${biome}:${wall ? 'wall' : 'floor'}:${edges}:${variant}:${sand}:${x%6}:${y%6}:${accent}`;
   const cache = graphicsCache().tiles;
   if (!cache[key]) {

@@ -1,0 +1,1234 @@
+{
+  "seed": 42,
+  "tag": "42-key-first",
+  "policy": "key-first",
+  "outcome": "controller-stuck",
+  "actions": 5382,
+  "won": [],
+  "final": {
+    "depth": 4,
+    "area": "dungeon",
+    "hp": 150,
+    "maxHp": 150,
+    "mp": 48,
+    "maxMp": 48,
+    "level": 8,
+    "xp": 403,
+    "atk": 47,
+    "def": 19,
+    "gold": 482,
+    "potions": 13,
+    "scrolls": 0,
+    "kills": 40,
+    "turn": 3238,
+    "activeTime": 671.5000000000502,
+    "position": [
+      30,
+      49
+    ],
+    "equipment": {
+      "weapon": {
+        "x": 89,
+        "y": 19,
+        "name": "Bow",
+        "sprite": "bow",
+        "gold": 50,
+        "kind": "weapon",
+        "atk": 8,
+        "str": 1,
+        "range": 3,
+        "id": 1
+      },
+      "armor": {
+        "x": 86,
+        "y": 3,
+        "name": "Armor",
+        "sprite": "armor",
+        "gold": 45,
+        "kind": "armor",
+        "def": 4,
+        "str": 1,
+        "id": 2
+      },
+      "ring": {
+        "x": 44,
+        "y": 50,
+        "name": "Ring",
+        "sprite": "ring",
+        "gold": 80,
+        "kind": "ring",
+        "maxHp": 20,
+        "atk": 3,
+        "def": 2,
+        "str": 1,
+        "dex": 2,
+        "id": 2
+      }
+    },
+    "spells": {
+      "fireball": true,
+      "heal": true,
+      "frostbolt": true
+    },
+    "retreatRemaining": 0,
+    "boss": null,
+    "bossDefeated": false,
+    "messages": [
+      "Marmalade: “I hate bats. They start rumors in the rafters.”",
+      "You shoot Bat with your Bow.",
+      "Potion stored! Press H to drink.",
+      "Goblin slain! +45 XP +10 gold",
+      "You shoot Goblin with your Bow."
+    ],
+    "goal": "discovered merchant",
+    "stopped": null
+  },
+  "checkpoints": [
+    {
+      "label": "start",
+      "file": "42-key-first-start.json.gz",
+      "step": 0,
+      "depth": 1,
+      "area": "town",
+      "hp": 60,
+      "maxHp": 60,
+      "mp": 20,
+      "maxMp": 20,
+      "level": 1,
+      "xp": 0,
+      "atk": 12,
+      "def": 5,
+      "gold": 0,
+      "potions": 0,
+      "scrolls": 0,
+      "kills": 0,
+      "turn": 0,
+      "activeTime": 0,
+      "position": [
+        38,
+        26
+      ],
+      "equipment": {
+        "weapon": null,
+        "armor": null,
+        "ring": null
+      },
+      "spells": {
+        "fireball": true,
+        "heal": true
+      },
+      "retreatRemaining": 0,
+      "boss": null,
+      "bossDefeated": false,
+      "messages": [
+        "You arrive in the village. Rest at the Inn, visit the Store, or enter the dungeon."
+      ],
+      "goal": "",
+      "stopped": null
+    },
+    {
+      "label": "arrival-1",
+      "file": "42-key-first-arrival-1.json.gz",
+      "step": 21,
+      "depth": 1,
+      "area": "dungeon",
+      "hp": 60,
+      "maxHp": 60,
+      "mp": 20,
+      "maxMp": 20,
+      "level": 1,
+      "xp": 0,
+      "atk": 12,
+      "def": 5,
+      "gold": 0,
+      "potions": 0,
+      "scrolls": 0,
+      "kills": 0,
+      "turn": 19,
+      "activeTime": 0.22,
+      "position": [
+        6,
+        5
+      ],
+      "equipment": {
+        "weapon": null,
+        "armor": null,
+        "ring": null
+      },
+      "spells": {
+        "fireball": true,
+        "heal": true
+      },
+      "retreatRemaining": 0,
+      "boss": null,
+      "bossDefeated": false,
+      "messages": [
+        "You arrive in the village. Rest at the Inn, visit the Store, or enter the dungeon.",
+        "Marmalade agrees to join you. \"The wife and children are counting on this.\"",
+        "Marmalade: “I am here for the meat and the money. The wife and children have standards.”",
+        "You descend into the dungeon."
+      ],
+      "goal": "town gate",
+      "stopped": null
+    }
+  ],
+  "events": [
+    {
+      "kind": "transition",
+      "step": 0,
+      "depth": 1,
+      "area": "town",
+      "hp": 60,
+      "maxHp": 60,
+      "mp": 20,
+      "maxMp": 20,
+      "level": 1,
+      "xp": 0,
+      "atk": 12,
+      "def": 5,
+      "gold": 0,
+      "potions": 0,
+      "scrolls": 0,
+      "kills": 0,
+      "turn": 0,
+      "activeTime": 0,
+      "position": [
+        38,
+        26
+      ],
+      "equipment": {
+        "weapon": null,
+        "armor": null,
+        "ring": null
+      },
+      "spells": {
+        "fireball": true,
+        "heal": true
+      },
+      "retreatRemaining": 0,
+      "boss": null,
+      "bossDefeated": false,
+      "messages": [
+        "You arrive in the village. Rest at the Inn, visit the Store, or enter the dungeon."
+      ],
+      "goal": "",
+      "stopped": null
+    },
+    {
+      "kind": "transition",
+      "step": 21,
+      "depth": 1,
+      "area": "dungeon",
+      "hp": 60,
+      "maxHp": 60,
+      "mp": 20,
+      "maxMp": 20,
+      "level": 1,
+      "xp": 0,
+      "atk": 12,
+      "def": 5,
+      "gold": 0,
+      "potions": 0,
+      "scrolls": 0,
+      "kills": 0,
+      "turn": 19,
+      "activeTime": 0.22,
+      "position": [
+        6,
+        5
+      ],
+      "equipment": {
+        "weapon": null,
+        "armor": null,
+        "ring": null
+      },
+      "spells": {
+        "fireball": true,
+        "heal": true
+      },
+      "retreatRemaining": 0,
+      "boss": null,
+      "bossDefeated": false,
+      "messages": [
+        "You arrive in the village. Rest at the Inn, visit the Store, or enter the dungeon.",
+        "Marmalade agrees to join you. \"The wife and children are counting on this.\"",
+        "Marmalade: “I am here for the meat and the money. The wife and children have standards.”",
+        "You descend into the dungeon."
+      ],
+      "goal": "town gate",
+      "stopped": null
+    },
+    {
+      "kind": "kills",
+      "step": 139,
+      "depth": 1,
+      "hp": 46,
+      "mp": 12,
+      "kills": 1,
+      "potions": 0,
+      "gold": 5,
+      "messages": [
+        "Marmalade: “The floor warned you. I admire the commitment.”",
+        "You cast Fireball at 1 monster.",
+        "Skeleton: “Ni!”",
+        "Skeleton hits you for 7!",
+        "Skeleton slain! +32 XP +5 gold"
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 355,
+      "depth": 1,
+      "hp": 58,
+      "mp": 16,
+      "kills": 2,
+      "potions": 0,
+      "gold": 10,
+      "messages": [
+        "Orc hits you for 11!",
+        "You cast Fireball at 1 monster.",
+        "Orc hits you for 11!",
+        "Orc slain! +50 XP +5 gold",
+        "Level up! You are now level 2!"
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 418,
+      "depth": 1,
+      "hp": 60,
+      "mp": 20,
+      "kills": 3,
+      "potions": 0,
+      "gold": 15,
+      "messages": [
+        "Level up! You are now level 2!",
+        "Bat: “'Tis but a scratch.”",
+        "Bat hits you for 1!",
+        "Bat slain! +14 XP +5 gold",
+        "Marmalade: “That one owes me nine mice and an apology.”"
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 533,
+      "depth": 1,
+      "hp": 80,
+      "mp": 28,
+      "kills": 4,
+      "potions": 0,
+      "gold": 20,
+      "messages": [
+        "Marmalade: “That one owes me nine mice and an apology.”",
+        "Goblin: “Run away!”",
+        "Goblin hits you for 3!",
+        "Goblin slain! +22 XP +5 gold",
+        "Level up! You are now level 3!"
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 679,
+      "depth": 1,
+      "hp": 71,
+      "mp": 20,
+      "kills": 5,
+      "potions": 1,
+      "gold": 25,
+      "messages": [
+        "Potion stored! Press H to drink.",
+        "You cast Fireball at 1 monster.",
+        "Orc: “Ni!”",
+        "Orc hits you for 9!",
+        "Orc slain! +50 XP +5 gold"
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 925,
+      "depth": 1,
+      "hp": 80,
+      "mp": 28,
+      "kills": 6,
+      "potions": 2,
+      "gold": 30,
+      "messages": [
+        "Orc: “Ni!”",
+        "Orc hits you for 9!",
+        "Orc slain! +50 XP +5 gold",
+        "Potion stored! Press H to drink.",
+        "Slime slain! +10 XP +5 gold"
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 932,
+      "depth": 1,
+      "hp": 90,
+      "mp": 32,
+      "kills": 7,
+      "potions": 2,
+      "gold": 35,
+      "messages": [
+        "Slime slain! +10 XP +5 gold",
+        "Skeleton: “None shall pass!”",
+        "Skeleton hits you for 5!",
+        "Skeleton slain! +32 XP +5 gold",
+        "Level up! You are now level 4!"
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 1197,
+      "depth": 1,
+      "hp": 90,
+      "mp": 32,
+      "kills": 8,
+      "potions": 2,
+      "gold": 40,
+      "messages": [
+        "Level up! You are now level 4!",
+        "Hidden spikes pierce your boots!",
+        "Marmalade: “The floor warned you. I admire the commitment.”",
+        "Slime slain! +10 XP +5 gold",
+        "A golden floor key drops! Stand on it and press Space."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 1210,
+      "depth": 1,
+      "hp": 86,
+      "mp": 32,
+      "kills": 9,
+      "potions": 2,
+      "gold": 45,
+      "messages": [
+        "A golden floor key drops! Stand on it and press Space.",
+        "Key collected! This floor’s stairs are permanently unlocked.",
+        "Skeleton: “'Tis but a scratch.”",
+        "Skeleton hits you for 4!",
+        "Skeleton slain! +32 XP +5 gold"
+      ]
+    },
+    {
+      "kind": "transition",
+      "step": 1347,
+      "depth": 2,
+      "area": "dungeon",
+      "hp": 83,
+      "maxHp": 90,
+      "mp": 32,
+      "maxMp": 32,
+      "level": 4,
+      "xp": 62,
+      "atk": 22,
+      "def": 12,
+      "gold": 78,
+      "potions": 2,
+      "scrolls": 0,
+      "kills": 9,
+      "turn": 1230,
+      "activeTime": 265.31999999999994,
+      "position": [
+        6,
+        5
+      ],
+      "equipment": {
+        "weapon": null,
+        "armor": {
+          "x": 86,
+          "y": 3,
+          "name": "Armor",
+          "sprite": "armor",
+          "gold": 45,
+          "kind": "armor",
+          "def": 4,
+          "str": 1,
+          "id": 2
+        },
+        "ring": null
+      },
+      "spells": {
+        "fireball": true,
+        "heal": true
+      },
+      "retreatRemaining": 0,
+      "boss": null,
+      "bossDefeated": false,
+      "messages": [
+        "Armor equipped!",
+        "Dust and falling stones! Move off the cracked tile!",
+        "Marmalade: “You walked into that with impressive confidence.”",
+        "Hidden spikes pierce your boots!",
+        "You descend to depth 2. +33 gold"
+      ],
+      "goal": "key-first discovered descent",
+      "stopped": null
+    },
+    {
+      "kind": "kills",
+      "step": 1377,
+      "depth": 2,
+      "hp": 69,
+      "mp": 24,
+      "kills": 10,
+      "potions": 2,
+      "gold": 85,
+      "messages": [
+        "Marmalade: “The floor warned you. I admire the commitment.”",
+        "You cast Fireball at 1 monster.",
+        "Orc: “Run away!”",
+        "Orc hits you for 6!",
+        "Orc slain! +68 XP +7 gold"
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 1392,
+      "depth": 2,
+      "hp": 83,
+      "mp": 20,
+      "kills": 11,
+      "potions": 2,
+      "gold": 92,
+      "messages": [
+        "Orc slain! +68 XP +7 gold",
+        "You cast Fireball at 1 monster.",
+        "Orc hits you for 6!",
+        "Orc slain! +68 XP +7 gold",
+        "Level up! You are now level 5!"
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 1429,
+      "depth": 2,
+      "hp": 78,
+      "mp": 21,
+      "kills": 12,
+      "potions": 2,
+      "gold": 99,
+      "messages": [
+        "Orc slain! +68 XP +7 gold",
+        "Level up! You are now level 5!",
+        "Orc: “Ni!”",
+        "Orc hits you for 5!",
+        "Orc slain! +68 XP +7 gold"
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 1487,
+      "depth": 2,
+      "hp": 81,
+      "mp": 25,
+      "kills": 13,
+      "potions": 3,
+      "gold": 106,
+      "messages": [
+        "Orc slain! +68 XP +7 gold",
+        "Potion stored! Press H to drink.",
+        "Skeleton: “None shall pass!”",
+        "Skeleton hits you for 1!",
+        "Skeleton slain! +43 XP +7 gold"
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 1496,
+      "depth": 2,
+      "hp": 88,
+      "mp": 29,
+      "kills": 14,
+      "potions": 3,
+      "gold": 113,
+      "messages": [
+        "Hidden spikes pierce your boots!",
+        "Marmalade: “You walked into that with impressive confidence.”",
+        "Orc hits you for 5!",
+        "Orc slain! +68 XP +7 gold",
+        "Level up! You are now level 6!"
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 1503,
+      "depth": 2,
+      "hp": 88,
+      "mp": 29,
+      "kills": 15,
+      "potions": 3,
+      "gold": 120,
+      "messages": [
+        "Marmalade: “You walked into that with impressive confidence.”",
+        "Orc hits you for 5!",
+        "Orc slain! +68 XP +7 gold",
+        "Level up! You are now level 6!",
+        "Bat slain! +19 XP +7 gold"
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 1516,
+      "depth": 2,
+      "hp": 87,
+      "mp": 29,
+      "kills": 16,
+      "potions": 3,
+      "gold": 127,
+      "messages": [
+        "Level up! You are now level 6!",
+        "Bat slain! +19 XP +7 gold",
+        "Skeleton: “'Tis but a scratch.”",
+        "Skeleton hits you for 1!",
+        "Skeleton slain! +43 XP +7 gold"
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 1523,
+      "depth": 2,
+      "hp": 84,
+      "mp": 29,
+      "kills": 17,
+      "potions": 3,
+      "gold": 134,
+      "messages": [
+        "Skeleton: “'Tis but a scratch.”",
+        "Skeleton hits you for 1!",
+        "Skeleton slain! +43 XP +7 gold",
+        "Orc hits you for 3!",
+        "Orc slain! +68 XP +7 gold"
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 1765,
+      "depth": 2,
+      "hp": 89,
+      "mp": 40,
+      "kills": 18,
+      "potions": 5,
+      "gold": 140,
+      "messages": [
+        "Hidden spikes pierce your boots!",
+        "Marmalade: “You walked into that with impressive confidence.”",
+        "Skeleton: “Run away!”",
+        "Skeleton hits you for 1!",
+        "Skeleton slain! +43 XP +7 gold"
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 2394,
+      "depth": 2,
+      "hp": 122,
+      "mp": 40,
+      "kills": 19,
+      "potions": 7,
+      "gold": 177,
+      "messages": [
+        "Ring equipped!",
+        "Potion stored! Press H to drink.",
+        "Hidden spikes pierce your boots!",
+        "Marmalade: “The floor warned you. I admire the commitment.”",
+        "Bat slain! +19 XP +7 gold"
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 2466,
+      "depth": 2,
+      "hp": 130,
+      "mp": 40,
+      "kills": 20,
+      "potions": 7,
+      "gold": 184,
+      "messages": [
+        "Marmalade: “The floor warned you. I admire the commitment.”",
+        "Bat slain! +19 XP +7 gold",
+        "Bat slain! +19 XP +7 gold",
+        "Marmalade: “A bat. Finally, payroll with wings.”",
+        "A golden floor key drops! Stand on it and press Space."
+      ]
+    },
+    {
+      "kind": "transition",
+      "step": 2526,
+      "depth": 3,
+      "area": "dungeon",
+      "hp": 130,
+      "maxHp": 130,
+      "mp": 40,
+      "maxMp": 40,
+      "level": 6,
+      "xp": 250,
+      "atk": 40,
+      "def": 17,
+      "gold": 187,
+      "potions": 7,
+      "scrolls": 0,
+      "kills": 20,
+      "turn": 2396,
+      "activeTime": 500.5600000000291,
+      "position": [
+        6,
+        5
+      ],
+      "equipment": {
+        "weapon": {
+          "name": "Sword",
+          "sprite": "sword",
+          "gold": 40,
+          "kind": "weapon",
+          "atk": 6,
+          "str": 2,
+          "id": 101
+        },
+        "armor": {
+          "x": 86,
+          "y": 3,
+          "name": "Armor",
+          "sprite": "armor",
+          "gold": 45,
+          "kind": "armor",
+          "def": 4,
+          "str": 1,
+          "id": 2
+        },
+        "ring": {
+          "x": 44,
+          "y": 50,
+          "name": "Ring",
+          "sprite": "ring",
+          "gold": 80,
+          "kind": "ring",
+          "maxHp": 20,
+          "atk": 3,
+          "def": 2,
+          "str": 1,
+          "dex": 2,
+          "id": 2
+        }
+      },
+      "spells": {
+        "fireball": true,
+        "heal": true
+      },
+      "retreatRemaining": 0,
+      "boss": null,
+      "bossDefeated": false,
+      "messages": [
+        "Bat slain! +19 XP +7 gold",
+        "Marmalade: “A bat. Finally, payroll with wings.”",
+        "A golden floor key drops! Stand on it and press Space.",
+        "Key collected! This floor’s stairs are permanently unlocked.",
+        "You descend to depth 3. +3 gold"
+      ],
+      "goal": "key-first discovered descent",
+      "stopped": null
+    },
+    {
+      "kind": "kills",
+      "step": 2553,
+      "depth": 3,
+      "hp": 129,
+      "mp": 40,
+      "kills": 21,
+      "potions": 8,
+      "gold": 196,
+      "messages": [
+        "You descend to depth 3. +3 gold",
+        "Potion stored! Press H to drink.",
+        "Skeleton: “Ni!”",
+        "Skeleton hits you for 1!",
+        "Skeleton slain! +54 XP +9 gold"
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 2581,
+      "depth": 3,
+      "hp": 140,
+      "mp": 44,
+      "kills": 22,
+      "potions": 9,
+      "gold": 205,
+      "messages": [
+        "Marmalade: “I hate bats. They start rumors in the rafters.”",
+        "Bat: “None shall pass!”",
+        "Bat hits you for 1!",
+        "Bat slain! +24 XP +9 gold",
+        "Level up! You are now level 7!"
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 2585,
+      "depth": 3,
+      "hp": 137,
+      "mp": 44,
+      "kills": 23,
+      "potions": 9,
+      "gold": 214,
+      "messages": [
+        "Bat hits you for 1!",
+        "Bat slain! +24 XP +9 gold",
+        "Level up! You are now level 7!",
+        "Orc hits you for 3!",
+        "Orc slain! +85 XP +9 gold"
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 2593,
+      "depth": 3,
+      "hp": 136,
+      "mp": 44,
+      "kills": 24,
+      "potions": 9,
+      "gold": 223,
+      "messages": [
+        "Level up! You are now level 7!",
+        "Orc hits you for 3!",
+        "Orc slain! +85 XP +9 gold",
+        "Skeleton hits you for 1!",
+        "Skeleton slain! +54 XP +9 gold"
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 2606,
+      "depth": 3,
+      "hp": 136,
+      "mp": 44,
+      "kills": 25,
+      "potions": 9,
+      "gold": 232,
+      "messages": [
+        "Orc slain! +85 XP +9 gold",
+        "Skeleton hits you for 1!",
+        "Skeleton slain! +54 XP +9 gold",
+        "Wasp's stinger misses!",
+        "Wasp slain! +34 XP +9 gold"
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 2609,
+      "depth": 3,
+      "hp": 135,
+      "mp": 44,
+      "kills": 26,
+      "potions": 9,
+      "gold": 241,
+      "messages": [
+        "Wasp's stinger misses!",
+        "Wasp slain! +34 XP +9 gold",
+        "Goblin: “'Tis but a scratch.”",
+        "Goblin hits you for 1!",
+        "Goblin slain! +37 XP +9 gold"
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 2629,
+      "depth": 3,
+      "hp": 134,
+      "mp": 44,
+      "kills": 27,
+      "potions": 9,
+      "gold": 250,
+      "messages": [
+        "Goblin: “'Tis but a scratch.”",
+        "Goblin hits you for 1!",
+        "Goblin slain! +37 XP +9 gold",
+        "Goblin hits you for 1!",
+        "Goblin slain! +37 XP +9 gold"
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 2735,
+      "depth": 3,
+      "hp": 140,
+      "mp": 44,
+      "kills": 28,
+      "potions": 9,
+      "gold": 259,
+      "messages": [
+        "Bow equipped (replacing Sword)!",
+        "Bat slain! +24 XP +9 gold",
+        "Marmalade: “That one owes me nine mice and an apology.”",
+        "A golden floor key drops! Stand on it and press Space.",
+        "You shoot Bat with your Bow."
+      ]
+    },
+    {
+      "kind": "transition",
+      "step": 2792,
+      "depth": 4,
+      "area": "dungeon",
+      "hp": 140,
+      "maxHp": 140,
+      "mp": 44,
+      "maxMp": 44,
+      "level": 7,
+      "xp": 294,
+      "atk": 44,
+      "def": 18,
+      "gold": 262,
+      "potions": 9,
+      "scrolls": 0,
+      "kills": 28,
+      "turn": 2657,
+      "activeTime": 553.8000000000357,
+      "position": [
+        6,
+        5
+      ],
+      "equipment": {
+        "weapon": {
+          "x": 89,
+          "y": 19,
+          "name": "Bow",
+          "sprite": "bow",
+          "gold": 50,
+          "kind": "weapon",
+          "atk": 8,
+          "str": 1,
+          "range": 3,
+          "id": 1
+        },
+        "armor": {
+          "x": 86,
+          "y": 3,
+          "name": "Armor",
+          "sprite": "armor",
+          "gold": 45,
+          "kind": "armor",
+          "def": 4,
+          "str": 1,
+          "id": 2
+        },
+        "ring": {
+          "x": 44,
+          "y": 50,
+          "name": "Ring",
+          "sprite": "ring",
+          "gold": 80,
+          "kind": "ring",
+          "maxHp": 20,
+          "atk": 3,
+          "def": 2,
+          "str": 1,
+          "dex": 2,
+          "id": 2
+        }
+      },
+      "spells": {
+        "fireball": true,
+        "heal": true
+      },
+      "retreatRemaining": 0,
+      "boss": null,
+      "bossDefeated": false,
+      "messages": [
+        "Marmalade: “That one owes me nine mice and an apology.”",
+        "A golden floor key drops! Stand on it and press Space.",
+        "You shoot Bat with your Bow.",
+        "Key collected! This floor’s stairs are permanently unlocked.",
+        "You descend to depth 4. +3 gold"
+      ],
+      "goal": "key-first discovered descent",
+      "stopped": null
+    },
+    {
+      "kind": "kills",
+      "step": 2811,
+      "depth": 4,
+      "hp": 140,
+      "mp": 44,
+      "kills": 29,
+      "potions": 9,
+      "gold": 272,
+      "messages": [
+        "Mage: “Run away!”",
+        "Mage's spell fizzles!",
+        "Mage slain! +57 XP +10 gold",
+        "A golden floor key drops! Stand on it and press Space.",
+        "You shoot Mage with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 2863,
+      "depth": 4,
+      "hp": 140,
+      "mp": 44,
+      "kills": 30,
+      "potions": 9,
+      "gold": 282,
+      "messages": [
+        "A golden floor key drops! Stand on it and press Space.",
+        "You shoot Mage with your Bow.",
+        "Key collected! This floor’s stairs are permanently unlocked.",
+        "Goblin slain! +45 XP +10 gold",
+        "You shoot Goblin with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 2898,
+      "depth": 4,
+      "hp": 140,
+      "mp": 44,
+      "kills": 31,
+      "potions": 9,
+      "gold": 292,
+      "messages": [
+        "Key collected! This floor’s stairs are permanently unlocked.",
+        "Goblin slain! +45 XP +10 gold",
+        "You shoot Goblin with your Bow.",
+        "Slime slain! +21 XP +10 gold",
+        "You shoot Slime with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 2991,
+      "depth": 4,
+      "hp": 140,
+      "mp": 44,
+      "kills": 32,
+      "potions": 11,
+      "gold": 362,
+      "messages": [
+        "Potion stored! Press H to drink.",
+        "Elixir! +60 gold",
+        "Bat slain! +29 XP +10 gold",
+        "Marmalade: “I hate bats. They start rumors in the rafters.”",
+        "You shoot Bat with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 3249,
+      "depth": 4,
+      "hp": 150,
+      "mp": 48,
+      "kills": 33,
+      "potions": 11,
+      "gold": 412,
+      "messages": [
+        "Orc: “Ni!”",
+        "You shoot Orc with your Bow.",
+        "Orc slain! +102 XP +10 gold",
+        "Level up! You are now level 8!",
+        "You shoot Orc with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 3266,
+      "depth": 4,
+      "hp": 150,
+      "mp": 48,
+      "kills": 34,
+      "potions": 11,
+      "gold": 422,
+      "messages": [
+        "Level up! You are now level 8!",
+        "You shoot Orc with your Bow.",
+        "You shoot Skeleton with your Bow.",
+        "Skeleton slain! +66 XP +10 gold",
+        "You shoot Skeleton with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 3299,
+      "depth": 4,
+      "hp": 150,
+      "mp": 48,
+      "kills": 35,
+      "potions": 11,
+      "gold": 432,
+      "messages": [
+        "Skeleton slain! +66 XP +10 gold",
+        "You shoot Skeleton with your Bow.",
+        "Bat slain! +29 XP +10 gold",
+        "Marmalade: “A bat. Finally, payroll with wings.”",
+        "You shoot Bat with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 3331,
+      "depth": 4,
+      "hp": 150,
+      "mp": 48,
+      "kills": 36,
+      "potions": 11,
+      "gold": 442,
+      "messages": [
+        "You shoot Bat with your Bow.",
+        "Skeleton: “None shall pass!”",
+        "You shoot Skeleton with your Bow.",
+        "Skeleton slain! +66 XP +10 gold",
+        "You shoot Skeleton with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 3335,
+      "depth": 4,
+      "hp": 150,
+      "mp": 48,
+      "kills": 37,
+      "potions": 11,
+      "gold": 452,
+      "messages": [
+        "Skeleton slain! +66 XP +10 gold",
+        "You shoot Skeleton with your Bow.",
+        "Mage's spell fizzles!",
+        "Mage slain! +57 XP +10 gold",
+        "You shoot Mage with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 3338,
+      "depth": 4,
+      "hp": 150,
+      "mp": 48,
+      "kills": 38,
+      "potions": 11,
+      "gold": 462,
+      "messages": [
+        "Mage's spell fizzles!",
+        "Mage slain! +57 XP +10 gold",
+        "You shoot Mage with your Bow.",
+        "Slime slain! +21 XP +10 gold",
+        "You shoot Slime with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 3358,
+      "depth": 4,
+      "hp": 150,
+      "mp": 48,
+      "kills": 39,
+      "potions": 12,
+      "gold": 472,
+      "messages": [
+        "You learned Frostbolt! Press V to cast it.",
+        "Frostbolt Tome!",
+        "Bat slain! +29 XP +10 gold",
+        "Marmalade: “I hate bats. They start rumors in the rafters.”",
+        "You shoot Bat with your Bow."
+      ]
+    },
+    {
+      "kind": "kills",
+      "step": 3376,
+      "depth": 4,
+      "hp": 150,
+      "mp": 48,
+      "kills": 40,
+      "potions": 13,
+      "gold": 482,
+      "messages": [
+        "Marmalade: “I hate bats. They start rumors in the rafters.”",
+        "You shoot Bat with your Bow.",
+        "Potion stored! Press H to drink.",
+        "Goblin slain! +45 XP +10 gold",
+        "You shoot Goblin with your Bow."
+      ]
+    },
+    {
+      "kind": "stuck",
+      "step": 5381,
+      "depth": 4,
+      "area": "dungeon",
+      "hp": 150,
+      "maxHp": 150,
+      "mp": 48,
+      "maxMp": 48,
+      "level": 8,
+      "xp": 403,
+      "atk": 47,
+      "def": 19,
+      "gold": 482,
+      "potions": 13,
+      "scrolls": 0,
+      "kills": 40,
+      "turn": 3238,
+      "activeTime": 671.5000000000502,
+      "position": [
+        30,
+        49
+      ],
+      "equipment": {
+        "weapon": {
+          "x": 89,
+          "y": 19,
+          "name": "Bow",
+          "sprite": "bow",
+          "gold": 50,
+          "kind": "weapon",
+          "atk": 8,
+          "str": 1,
+          "range": 3,
+          "id": 1
+        },
+        "armor": {
+          "x": 86,
+          "y": 3,
+          "name": "Armor",
+          "sprite": "armor",
+          "gold": 45,
+          "kind": "armor",
+          "def": 4,
+          "str": 1,
+          "id": 2
+        },
+        "ring": {
+          "x": 44,
+          "y": 50,
+          "name": "Ring",
+          "sprite": "ring",
+          "gold": 80,
+          "kind": "ring",
+          "maxHp": 20,
+          "atk": 3,
+          "def": 2,
+          "str": 1,
+          "dex": 2,
+          "id": 2
+        }
+      },
+      "spells": {
+        "fireball": true,
+        "heal": true,
+        "frostbolt": true
+      },
+      "retreatRemaining": 0,
+      "boss": null,
+      "bossDefeated": false,
+      "messages": [
+        "Marmalade: “I hate bats. They start rumors in the rafters.”",
+        "You shoot Bat with your Bow.",
+        "Potion stored! Press H to drink.",
+        "Goblin slain! +45 XP +10 gold",
+        "You shoot Goblin with your Bow."
+      ],
+      "goal": "discovered merchant",
+      "stopped": null
+    }
+  ],
+  "nativeGR09": "unverified",
+  "scope": "Fresh production revised milestone game. No profile override, debug travel, scripted damage, position/stat/equipment/HP/MP/item/gold grant. Known-terrain/visible-enemy normal-key controller; actual confirmed market, spells/potions/AI/hazards/keys/stairs/recovery. 200ms inputs and full220ms ticks under accelerated clock; render preserves health/pause/stat effects while canvas/audio stubbed. Requested optional fights deliberately completed before descent, so key-first here does not model bypassing them. Not human balance acceptance."
+}

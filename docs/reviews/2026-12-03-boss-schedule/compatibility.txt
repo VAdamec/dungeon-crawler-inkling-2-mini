@@ -1,0 +1,1 @@
+SCHEDULE_COMPATIBILITY_OK 200 old/new floor and next-RNG matches

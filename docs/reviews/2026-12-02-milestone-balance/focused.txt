@@ -1,0 +1,15 @@
+✔ Balance milestone melee retaliation cannot reach a distant bow or Fireball attacker (221410.381625ms)
+✔ Balance successful Barrier spacing prevents remote melee retaliation without preventing contact hits (443.022458ms)
+✔ Balance out-of-range attacks consume no monster cooldown RNG speech or recovery clocks (416.769292ms)
+✔ Balance caster retaliation requires its own range and sight while valid ranged attacks retain costs and cooldown (404.004292ms)
+✔ Balance legacy retaliation behavior and serialized boss definitions remain unchanged (895.591416ms)
+✔ Balance zero-MP petrification keeps potion help save and confirmed town recovery usable (722.486416ms)
+✔ Balance active ticks regenerate spent mana only after disengagement and keep paused time frozen (255.332333ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 224667.804

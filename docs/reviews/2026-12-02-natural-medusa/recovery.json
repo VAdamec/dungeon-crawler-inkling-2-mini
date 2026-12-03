@@ -1,0 +1,228 @@
+{
+  "rows": [
+    {
+      "seed": 42,
+      "mode": "scroll",
+      "start": {
+        "hp": 186,
+        "mp": 100,
+        "potions": 313,
+        "scrolls": 11
+      },
+      "depleted": {
+        "hp": 280,
+        "mp": 4,
+        "potions": 293,
+        "scrolls": 11,
+        "retreat": 0,
+        "activeTime": 11076.019999994516
+      },
+      "contactStatus": {
+        "frozenUntil": 11078.679999994514,
+        "protectedUntil": 11080.679999994514
+      },
+      "actions": 70,
+      "potionsUsed": 20,
+      "final": {
+        "hp": 280,
+        "maxHp": 280,
+        "mp": 100,
+        "maxMp": 100,
+        "potions": 293,
+        "scrolls": 10,
+        "retreat": 0,
+        "activeTime": 11076.899999994514,
+        "gold": 66703,
+        "kills": 1374
+      },
+      "file": "42-scroll-returned.json.gz"
+    },
+    {
+      "seed": 42,
+      "mode": "cooldown-no-scroll",
+      "start": {
+        "hp": 186,
+        "mp": 100,
+        "potions": 313,
+        "scrolls": 11
+      },
+      "depleted": {
+        "hp": 280,
+        "mp": 4,
+        "potions": 304,
+        "scrolls": 0,
+        "retreat": 41.9600000000537,
+        "activeTime": 11078.21999999451
+      },
+      "contactStatus": {
+        "frozenUntil": 11093.63999999447,
+        "protectedUntil": 11095.63999999447
+      },
+      "actions": 422,
+      "potionsUsed": 56,
+      "final": {
+        "hp": 280,
+        "maxHp": 280,
+        "mp": 100,
+        "maxMp": 100,
+        "potions": 257,
+        "scrolls": 0,
+        "retreat": 59.780000000000655,
+        "activeTime": 11120.459999994384,
+        "gold": 67506,
+        "kills": 1385
+      },
+      "file": "42-cooldown-no-scroll-returned.json.gz"
+    },
+    {
+      "seed": 713,
+      "mode": "scroll",
+      "start": {
+        "hp": 255,
+        "mp": 100,
+        "potions": 323,
+        "scrolls": 5
+      },
+      "depleted": {
+        "hp": 280,
+        "mp": 4,
+        "potions": 306,
+        "scrolls": 5,
+        "retreat": 0,
+        "activeTime": 11595.49999999297
+      },
+      "contactStatus": {
+        "frozenUntil": 11598.159999992968,
+        "protectedUntil": 11600.159999992968
+      },
+      "actions": 67,
+      "potionsUsed": 17,
+      "final": {
+        "hp": 280,
+        "maxHp": 280,
+        "mp": 100,
+        "maxMp": 100,
+        "potions": 306,
+        "scrolls": 4,
+        "retreat": 0,
+        "activeTime": 11596.599999992966,
+        "gold": 64791,
+        "kills": 1349
+      },
+      "file": "713-scroll-returned.json.gz"
+    },
+    {
+      "seed": 713,
+      "mode": "cooldown-no-scroll",
+      "start": {
+        "hp": 255,
+        "mp": 100,
+        "potions": 323,
+        "scrolls": 5
+      },
+      "depleted": {
+        "hp": 280,
+        "mp": 4,
+        "potions": 319,
+        "scrolls": 0,
+        "retreat": 43.06000000005042,
+        "activeTime": 11597.039999992965
+      },
+      "contactStatus": {
+        "frozenUntil": 11604.31999999295,
+        "protectedUntil": 11606.31999999295
+      },
+      "actions": 264,
+      "potionsUsed": 65,
+      "final": {
+        "hp": 280,
+        "maxHp": 280,
+        "mp": 100,
+        "maxMp": 100,
+        "potions": 258,
+        "scrolls": 0,
+        "retreat": 59.780000000000655,
+        "activeTime": 11640.379999992836,
+        "gold": 65083,
+        "kills": 1353
+      },
+      "file": "713-cooldown-no-scroll-returned.json.gz"
+    },
+    {
+      "seed": 20261202,
+      "mode": "scroll",
+      "start": {
+        "hp": 179,
+        "mp": 100,
+        "potions": 313,
+        "scrolls": 5
+      },
+      "depleted": {
+        "hp": 280,
+        "mp": 4,
+        "potions": 293,
+        "scrolls": 5,
+        "retreat": 0,
+        "activeTime": 11227.479999994064
+      },
+      "contactStatus": {
+        "frozenUntil": 11232.119999994056,
+        "protectedUntil": 11234.119999994056
+      },
+      "actions": 80,
+      "potionsUsed": 27,
+      "final": {
+        "hp": 280,
+        "maxHp": 280,
+        "mp": 100,
+        "maxMp": 100,
+        "potions": 286,
+        "scrolls": 4,
+        "retreat": 0,
+        "activeTime": 11230.559999994055,
+        "gold": 66648,
+        "kills": 1368
+      },
+      "file": "20261202-scroll-returned.json.gz"
+    },
+    {
+      "seed": 20261202,
+      "mode": "cooldown-no-scroll",
+      "start": {
+        "hp": 179,
+        "mp": 100,
+        "potions": 313,
+        "scrolls": 5
+      },
+      "depleted": {
+        "hp": 280,
+        "mp": 4,
+        "potions": 287,
+        "scrolls": 0,
+        "retreat": 42.18000000005304,
+        "activeTime": 11229.899999994057
+      },
+      "contactStatus": {
+        "frozenUntil": 11241.579999994028,
+        "protectedUntil": 11243.579999994028
+      },
+      "actions": 302,
+      "potionsUsed": 93,
+      "final": {
+        "hp": 280,
+        "maxHp": 280,
+        "mp": 100,
+        "maxMp": 100,
+        "potions": 220,
+        "scrolls": 0,
+        "retreat": 59.780000000000655,
+        "activeTime": 11272.35999999393,
+        "gold": 67086,
+        "kills": 1374
+      },
+      "file": "20261202-cooldown-no-scroll-returned.json.gz"
+    }
+  ],
+  "nativeGR09": "unverified",
+  "scope": "Branches from genuinely earned first-sight saves: intentionally waste MP through Heal; cooldown branch deliberately consumes every earned Scroll using real portals, confirms retreat then returns without resting, and waits under active AI with stored potions. Contact is reached by walking and bumping. No HP/MP/item/time/deadline grant. Controlled poor decisions, not observed natural arrival scarcity."
+}

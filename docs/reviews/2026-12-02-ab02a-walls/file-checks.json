@@ -1,0 +1,67 @@
+{
+  "protectedRuntimeAndTests": [
+    {
+      "file": "index.html",
+      "sha256": "bc99dea59842b4f89ce5cf4fa243f62bf005427fac96188b0054ad8db24b84e4",
+      "after": "bc99dea59842b4f89ce5cf4fa243f62bf005427fac96188b0054ad8db24b84e4",
+      "unchanged": true
+    },
+    {
+      "file": "style.css",
+      "sha256": "cbf783c746123000e580ddfe23b613120322e8cdd5607b8243cd84e3c8e552e6",
+      "after": "cbf783c746123000e580ddfe23b613120322e8cdd5607b8243cd84e3c8e552e6",
+      "unchanged": true
+    },
+    {
+      "file": "js/art-runtime.js",
+      "sha256": "ac12a9d1d03226eb16473922efc189ed0b601a784d5051be9d9587c9621d0ae9",
+      "after": "ac12a9d1d03226eb16473922efc189ed0b601a784d5051be9d9587c9621d0ae9",
+      "unchanged": true
+    },
+    {
+      "file": "js/sprites.js",
+      "sha256": "0f9a18356afa369a1b2912caf80e589109a379fc3e019e32ee214e4b002301d2",
+      "after": "0f9a18356afa369a1b2912caf80e589109a379fc3e019e32ee214e4b002301d2",
+      "unchanged": true
+    },
+    {
+      "file": "js/game.js",
+      "sha256": "1f5d9f7373154100910f7ae13d25712338a2c59bd344588e1027183a076d1f54",
+      "after": "1f5d9f7373154100910f7ae13d25712338a2c59bd344588e1027183a076d1f54",
+      "unchanged": true
+    },
+    {
+      "file": "tests/game.test.cjs",
+      "sha256": "94c84c1c873e4ac65173fce5741635f8dfddb9ce89cd36512bcb8755c16aec18",
+      "after": "94c84c1c873e4ac65173fce5741635f8dfddb9ce89cd36512bcb8755c16aec18",
+      "unchanged": true
+    }
+  ],
+  "syntax": [
+    "js/art-runtime.js",
+    "js/sprites.js",
+    "js/game.js",
+    "tests/game.test.cjs",
+    "docs/previews/2026-12-02-walls/preview.js",
+    "docs/previews/2026-12-02-walls/revised-wall.js",
+    "docs/previews/2026-12-02-walls/fixtures.js",
+    "docs/previews/2026-12-02-walls/baseline-wall.js",
+    "docs/previews/2026-12-02-walls/build-fixtures.cjs",
+    "docs/reviews/2026-12-02-ab02a-walls/check-preview.cjs"
+  ],
+  "localLinksChecked": 183,
+  "localLinksMissing": [],
+  "stagingUnchanged": true,
+  "diffWhitespace": "pass",
+  "previewComparisons": 21,
+  "zeroChangedNonWallPixels": true,
+  "opaqueBoundedCases": 470,
+  "existingPreparedTests": "27/27 fresh",
+  "gameTests": "312/312 AB-01 evidence reused; no runtime/test changes",
+  "artBake": "non-writing pass",
+  "nativeGR09": "unverified",
+  "runtimeIntegration": false,
+  "commitOrPublishing": false,
+  "finalFixtureSha256": "9d7edb478dfa788138b303db5bb2105c2f2c4ffbd2234ceb1511dbca77bf8e6b",
+  "verificationSha256": "68ecb5c81d426d4a52417a7eae9555ef9e6fd67304312834d90e6a930d11246c"
+}

@@ -1,0 +1,96 @@
+✖ Balance milestone melee retaliation cannot reach a distant bow or Fireball attacker (399.835208ms)
+✖ Balance successful Barrier spacing prevents remote melee retaliation without preventing contact hits (248.614667ms)
+✖ Balance out-of-range attacks consume no monster cooldown RNG speech or recovery clocks (252.884208ms)
+✖ Balance caster retaliation requires its own range and sight while valid ranged attacks retain costs and cooldown (263.092375ms)
+✔ Balance legacy retaliation behavior and serialized boss definitions remain unchanged (664.11275ms)
+✔ Balance zero-MP petrification keeps potion help save and confirmed town recovery usable (644.928167ms)
+✔ Balance active ticks regenerate spent mana only after disengagement and keep paused time frozen (215.768166ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 3
+ℹ fail 4
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2810.346292
+
+✖ failing tests:
+
+test at ../../../../../private/tmp/dungeon-balance-regressions/tests/game.test.cjs:6153:1
+✖ Balance milestone melee retaliation cannot reach a distant bow or Fireball attacker (399.835208ms)
+  AssertionError [ERR_ASSERTION]: shootBow()
+  
+  0 !== 60
+  
+      at TestContext.<anonymous> (/private/tmp/dungeon-balance-regressions/tests/game.test.cjs:6156:89)
+      at Test.runInAsyncScope (node:async_hooks:226:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.start (node:internal/test_runner/test:1262:17)
+      at startSubtestAfterBootstrap (node:internal/test_runner/harness:387:17) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: 0,
+    expected: 60,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at ../../../../../private/tmp/dungeon-balance-regressions/tests/game.test.cjs:6160:1
+✖ Balance successful Barrier spacing prevents remote melee retaliation without preventing contact hits (248.614667ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  0 !== 60
+  
+      at TestContext.<anonymous> (/private/tmp/dungeon-balance-regressions/tests/game.test.cjs:6161:424)
+      at Test.runInAsyncScope (node:async_hooks:226:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async startSubtestAfterBootstrap (node:internal/test_runner/harness:387:3) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 0,
+    expected: 60,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at ../../../../../private/tmp/dungeon-balance-regressions/tests/game.test.cjs:6165:1
+✖ Balance out-of-range attacks consume no monster cooldown RNG speech or recovery clocks (252.884208ms)
+  evalmachine.<anonymous>:1
+  render=()=>{};draw=()=>{};playSound=()=>{};enterFloor(80,false,true);clearBossIntro();state.monsters=[state.boss];state.player.x=state.boss.x+3;state.player.y=state.boss.y;state.activeTime=10;state.combatElapsed=5;state.manaRegenAt=11;state.monsterSpeech=null;Math.random=()=>{throw Error('ineligible retaliation RNG')};
+                                                                                                                                                                                                                                                                                       ^
+  
+  Error: ineligible retaliation RNG
+      at Math.random (evalmachine.<anonymous>:1:284)
+      at enemyAttack (evalmachine.<anonymous>:2841:12)
+      at evalmachine.<anonymous>:1:1
+      at Script.runInContext (node:vm:150:12)
+      at Object.runInContext (node:vm:302:6)
+      at Object.run (/private/tmp/dungeon-balance-regressions/tests/game.test.cjs:149:21)
+      at TestContext.<anonymous> (/private/tmp/dungeon-balance-regressions/tests/game.test.cjs:6166:495)
+      at Test.runInAsyncScope (node:async_hooks:226:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+
+test at ../../../../../private/tmp/dungeon-balance-regressions/tests/game.test.cjs:6169:1
+✖ Balance caster retaliation requires its own range and sight while valid ranged attacks retain costs and cooldown (263.092375ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  765 !== 1000
+  
+      at TestContext.<anonymous> (/private/tmp/dungeon-balance-regressions/tests/game.test.cjs:6171:77)
+      at Test.runInAsyncScope (node:async_hooks:226:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 765,
+    expected: 1000,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }

@@ -1,0 +1,14 @@
+{
+  "clientDate": "2026-12-02",
+  "timezone": "Europe/Prague",
+  "hostPlatform": "macOS-26.7.3-arm64-arm-64bit",
+  "browserEngine": "Chrome via existing Playwright library",
+  "playwrightLibrary": "/opt/homebrew/lib/node_modules/playwright",
+  "webkitExecutable": "/Users/vadamec/Library/Caches/ms-playwright/webkit-2370/pw_run.sh",
+  "webkitExecutableExists": false,
+  "nativeGR09": "unverified",
+  "nativeFileURL": "not observed; existing tool URL policy respected, no bypass attempted",
+  "externalSmokePath": "/var/folders/lp/737kz569419gglsqmvs0x0200000gn/T/opencode/smoke.js",
+  "externalSmokeExists": false,
+  "replacementSmoke": "check-package-smoke.cjs filesystem VM, not native browser smoke"
+}

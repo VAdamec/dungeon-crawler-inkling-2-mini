@@ -1,0 +1,52 @@
+diff --git a/js/game.js b/js/game.js
+index 1dc1f78..e6b190b 100644
+--- a/js/game.js
++++ b/js/game.js
+@@ -2015,8 +2015,9 @@ function drawTownSpeech() {
+   if (board && nearbyTile(state.player.x,state.player.y,board) && inRenderCamera(board.x,board.y)) {
+     drawBubble('Space: companions', (board.x+.5)*TILE, board.y*TILE-10);
+   }
+-  if (state.townPortalOpen && state.townGate && inRenderCamera(state.townGate.x, state.townGate.y)) {
+-    drawBubble('Portal ready (J)', state.townGate.x * TILE + TILE / 2, state.townGate.y * TILE - 12);
++  if (state.townExit && state.townGate && inRenderCamera(state.townGate.x, state.townGate.y)) {
++    const text = state.townPortalOpen ? `Portal to depth ${state.townExit.depth} (J)` : `Return to depth ${state.townExit.depth} (Space)`;
++    drawBubble(text, state.townGate.x * TILE + TILE / 2, state.townGate.y * TILE - 12);
+   }
+   const speech = state.town && state.town.speech;
+   if (!speech) return;
+@@ -4306,7 +4307,7 @@ function drawFloorDetails() {
+       drawWorldSprite(sprite,prop.x,prop.y,scale);
+     }
+   }
+-  if (state.area === 'town' && state.townPortalOpen && state.townGate && inRenderCamera(state.townGate.x, state.townGate.y)) {
++  if (state.area === 'town' && state.townPortalOpen && state.townGate && inArtCamera('townPortal', state.townGate.x, state.townGate.y, 2)) {
+     drawWorldSprite('townPortal', state.townGate.x, state.townGate.y, 2, 1 + (environmentAnimationFrame(state.townGate.x, state.townGate.y) % 4));
+   }
+   for (const obstacle of state.obstacles) {
+@@ -4992,7 +4993,9 @@ function setAudioVolume(channel, percent) {
+ function objectiveText() {
+   if (state.ending) return endingCaption();
+   if (state.area === 'town') {
+-    if (state.townPortalOpen) return 'A Town Scroll portal waits at the gate. Press J there for a one-way return.';
++    if (state.townExit) return state.townPortalOpen
++      ? `Portal to depth ${state.townExit.depth} ready. Press J to return now, or Space at the \u25c7 gate.`
++      : `Return to depth ${state.townExit.depth}: press Space beside the \u25c7 gate.`;
+     const selected = state.selectedCompanion || 'marmalade';
+     if (selected === 'marmalade' && state.entranceCat && !state.entranceCat.recruited && !state.entranceCat.retired && !state.companion) return 'A huge cat waits by the gate. Press Space beside it to recruit it.';
+     if (selected === 'pip' && state.entranceCat && !state.entranceCat.recruited && !state.companion) return 'Pip waits in town. Enter the dungeon to bring your dog companion.';
+@@ -5069,6 +5072,15 @@ function renderMinimap() {
+     mapCtx.fillStyle = color;
+     mapCtx.fillRect(stairs.x * scale, stairs.y * scale, scale, scale);
+   }
++  // Town is fully known. Keep its gate discoverable even outside the main view;
++  // violet means a one-use scroll/debug portal is open, gold means the gate.
++  if (inTown && state.townGate) {
++    const x = (state.townGate.x + .5) * scale, y = (state.townGate.y + .5) * scale;
++    mapCtx.beginPath(); mapCtx.moveTo(x, y - 5); mapCtx.lineTo(x + 5, y);
++    mapCtx.lineTo(x, y + 5); mapCtx.lineTo(x - 5, y); mapCtx.closePath();
++    mapCtx.fillStyle = state.townPortalOpen && state.townExit ? '#b799ff' : '#f4cf78'; mapCtx.fill();
++    mapCtx.strokeStyle = '#070b10'; mapCtx.lineWidth = 1; mapCtx.stroke();
++  }
+   const position = actorRenderPosition(state.player);
+   const px = position.x * scale, py = position.y * scale;
+   mapCtx.fillStyle = '#07151a'; mapCtx.fillRect(px - 1, py - 1, scale + 2, scale + 2);

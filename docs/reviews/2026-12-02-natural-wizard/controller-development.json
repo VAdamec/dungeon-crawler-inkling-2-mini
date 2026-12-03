@@ -1,0 +1,7 @@
+{
+  "findings": [
+    {
+      "finding": "Adapter incorrectly used load availability for final save capture after death; game deliberately allows loading at death while saving requires stable living play. Adapter now skips capture at death and still records the failure. No runtime change."
+    }
+  ]
+}

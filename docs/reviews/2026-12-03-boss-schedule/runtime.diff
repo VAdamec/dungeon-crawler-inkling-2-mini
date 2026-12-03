@@ -1,0 +1,42 @@
+--- before/js/game.js
++++ after/js/game.js
+@@ -141,10 +141,10 @@
+   ordinaryScaling:{hp:.2,melee:.15,ranged:.1,def:2,reward:.35,gold:5},
+   arenas:{boss:[18,14],throne:[24,18],final:[22,18]},
+ });
+-// Versioned campaign rules: new games use milestones; imported legacy runs keep their profile.
+-const MILESTONE_CAMPAIGN_ID = 'milestones-20-v1', DEFAULT_CAMPAIGN_ID = MILESTONE_CAMPAIGN_ID;
++// Frozen original milestone schedule: existing saves keep early themed encounters.
++const MILESTONE_CAMPAIGN_ID = 'milestones-20-v1';
+ const MILESTONE_CAMPAIGN = freezeCampaign({
+-  ...LEGACY_CAMPAIGN, id:MILESTONE_CAMPAIGN_ID, label:'100-depth milestones',
++  ...LEGACY_CAMPAIGN, id:MILESTONE_CAMPAIGN_ID, label:'100-depth milestones (original schedule)',
+   bosses:{
+     10:LEGACY_CAMPAIGN.bosses[10], 20:LEGACY_CAMPAIGN.bosses[5],
+     30:LEGACY_CAMPAIGN.bosses[20], 40:LEGACY_CAMPAIGN.bosses[30],
+@@ -157,9 +157,16 @@
+     golem:{id:'golem',name:'Golem',sprite:'golem',scale:.55,kind:'boss',behavior:'boss',linePool:'boss',damage:1,unlock:'defeat',desc:'Defeat Golem to unlock.'}},
+   companionIds:LEGACY_CAMPAIGN.companionIds.concat('golem'),
+ });
++// A new profile changes future generation without rewriting imported adventures.
++const REVISED_MILESTONE_CAMPAIGN_ID = 'milestones-20-v2', DEFAULT_CAMPAIGN_ID = REVISED_MILESTONE_CAMPAIGN_ID;
++const REVISED_MILESTONE_CAMPAIGN = freezeCampaign({
++  ...MILESTONE_CAMPAIGN, id:REVISED_MILESTONE_CAMPAIGN_ID, label:'100-depth milestones (first boss at 10)',
++  themed:{15:MILESTONE_CAMPAIGN.themed[3],25:MILESTONE_CAMPAIGN.themed[7]},
++});
+ function campaignRules(id = state ? state.campaignId : DEFAULT_CAMPAIGN_ID) {
+   if (id === LEGACY_CAMPAIGN_ID) return LEGACY_CAMPAIGN;
+   if (id === MILESTONE_CAMPAIGN_ID) return MILESTONE_CAMPAIGN;
++  if (id === REVISED_MILESTONE_CAMPAIGN_ID) return REVISED_MILESTONE_CAMPAIGN;
+   throw new Error('Invalid save: unknown campaign');
+ }
+ function campaignEncounter(depth, rules = campaignRules()) {
+@@ -2509,7 +2516,7 @@
+ }
+ 
+ // Profile-specific combat preserves released legacy behavior.
+-function candidateCombat() { return state.campaignId === MILESTONE_CAMPAIGN_ID; }
++function candidateCombat() { return state.campaignId === MILESTONE_CAMPAIGN_ID || state.campaignId === REVISED_MILESTONE_CAMPAIGN_ID; }
+ 
+ function bossDamageAllowed(monster, source = 'physical') {
+   if (!candidateCombat()) return true;

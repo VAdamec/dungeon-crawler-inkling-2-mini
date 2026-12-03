@@ -1,0 +1,25 @@
+{
+  "browser": "158.0.8127.91",
+  "results": [
+    {
+      "mobile": false,
+      "renderedStates": 768,
+      "manifestUnchanged": true,
+      "noRng": true,
+      "overflow": false,
+      "stepAndPlayPause": true
+    },
+    {
+      "mobile": true,
+      "renderedStates": 768,
+      "manifestUnchanged": true,
+      "noRng": true,
+      "overflow": false,
+      "stepAndPlayPause": true
+    }
+  ],
+  "errors": [],
+  "external": [],
+  "transport": "restricted loopback HTTP; offline after bootstrap; desktop/touch viewport emulation, not native file:// or physical mobile",
+  "nativeGR09": "unverified"
+}

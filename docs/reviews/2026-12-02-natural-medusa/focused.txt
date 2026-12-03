@@ -1,0 +1,10 @@
+✔ Natural earned Medusa checkpoints preserve cumulative keys hazards rewards and exact public save state (6206.463584ms)
+✔ Natural earned Medusa travel spends a real Scroll and resets a living boss without duplicating rewards (2075.876125ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 2
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 8403.571709

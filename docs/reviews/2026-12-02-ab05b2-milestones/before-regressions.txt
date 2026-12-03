@@ -1,0 +1,143 @@
+✖ AB-05B2 exact immutable milestone roster and gates retain frozen legacy definitions (350.749792ms)
+✖ AB-05B2 pins Golem stats without inherited powers and keeps moved species scaling exact (225.649208ms)
+✖ AB-05B2 candidate floors have correct arenas NPCs throne keys and reachability (209.323583ms)
+✖ AB-05B2 optional alive plus real key permits descent while main and missing keys block (224.272166ms)
+✖ AB-05B2 candidate deaths rewards companions and defeated revisits stay once-only (256.440458ms)
+✖ AB-05B2 candidate run model validates both contexts without granting save admission (230.210333ms)
+✖ AB-05B2 candidate finale still requires dragon plus princess and never creates depth101 (217.997208ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 0
+ℹ fail 7
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1855.004166
+
+✖ failing tests:
+
+test at ../../../../../private/tmp/dungeon-ab05b2-before/tests/game.test.cjs:5776:1
+✖ AB-05B2 exact immutable milestone roster and gates retain frozen legacy definitions (350.749792ms)
+  evalmachine.<anonymous>:1
+  JSON.stringify(Array.from({length:100},(_,i)=>{const d=i+1,e=campaignEncounter(d,MILESTONE_CAMPAIGN);return e?[d,e.boss?e.boss.name:e.themed.name,e.mainGate]:null;}).filter(Boolean))
+                                                                                   ^
+  
+  ReferenceError: MILESTONE_CAMPAIGN is not defined
+      at evalmachine.<anonymous>:1:82
+      at Array.from (<anonymous>)
+      at evalmachine.<anonymous>:1:22
+      at Script.runInContext (node:vm:150:12)
+      at Object.runInContext (node:vm:302:6)
+      at Object.json (/private/tmp/dungeon-ab05b2-before/tests/game.test.cjs:146:33)
+      at TestContext.<anonymous> (/private/tmp/dungeon-ab05b2-before/tests/game.test.cjs:5779:22)
+      at Test.runInAsyncScope (node:async_hooks:226:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.start (node:internal/test_runner/test:1262:17)
+
+test at ../../../../../private/tmp/dungeon-ab05b2-before/tests/game.test.cjs:5789:1
+✖ AB-05B2 pins Golem stats without inherited powers and keeps moved species scaling exact (225.649208ms)
+  evalmachine.<anonymous>:1
+  JSON.stringify(MILESTONE_CAMPAIGN.bosses[80])
+                 ^
+  
+  ReferenceError: MILESTONE_CAMPAIGN is not defined
+      at evalmachine.<anonymous>:1:16
+      at Script.runInContext (node:vm:150:12)
+      at Object.runInContext (node:vm:302:6)
+      at Object.json (/private/tmp/dungeon-ab05b2-before/tests/game.test.cjs:146:33)
+      at TestContext.<anonymous> (/private/tmp/dungeon-ab05b2-before/tests/game.test.cjs:5791:22)
+      at Test.runInAsyncScope (node:async_hooks:226:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+
+test at ../../../../../private/tmp/dungeon-ab05b2-before/tests/game.test.cjs:5802:1
+✖ AB-05B2 candidate floors have correct arenas NPCs throne keys and reachability (209.323583ms)
+  evalmachine.<anonymous>:2
+      state.campaignId=MILESTONE_CAMPAIGN_ID;render=()=>{};draw=()=>{};playSound=()=>{};startBossIntro=()=>{};startBossDefeat=()=>{};
+                       ^
+  
+  ReferenceError: MILESTONE_CAMPAIGN_ID is not defined
+      at evalmachine.<anonymous>:2:22
+      at Script.runInContext (node:vm:150:12)
+      at Object.runInContext (node:vm:302:6)
+      at Object.run (/private/tmp/dungeon-ab05b2-before/tests/game.test.cjs:145:21)
+      at b2Candidate (/private/tmp/dungeon-ab05b2-before/tests/game.test.cjs:5768:5)
+      at TestContext.<anonymous> (/private/tmp/dungeon-ab05b2-before/tests/game.test.cjs:5804:13)
+      at Test.runInAsyncScope (node:async_hooks:226:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+
+test at ../../../../../private/tmp/dungeon-ab05b2-before/tests/game.test.cjs:5818:1
+✖ AB-05B2 optional alive plus real key permits descent while main and missing keys block (224.272166ms)
+  evalmachine.<anonymous>:2
+      state.campaignId=MILESTONE_CAMPAIGN_ID;render=()=>{};draw=()=>{};playSound=()=>{};startBossIntro=()=>{};startBossDefeat=()=>{};
+                       ^
+  
+  ReferenceError: MILESTONE_CAMPAIGN_ID is not defined
+      at evalmachine.<anonymous>:2:22
+      at Script.runInContext (node:vm:150:12)
+      at Object.runInContext (node:vm:302:6)
+      at Object.run (/private/tmp/dungeon-ab05b2-before/tests/game.test.cjs:145:21)
+      at b2Candidate (/private/tmp/dungeon-ab05b2-before/tests/game.test.cjs:5768:5)
+      at TestContext.<anonymous> (/private/tmp/dungeon-ab05b2-before/tests/game.test.cjs:5820:13)
+      at Test.runInAsyncScope (node:async_hooks:226:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+
+test at ../../../../../private/tmp/dungeon-ab05b2-before/tests/game.test.cjs:5827:1
+✖ AB-05B2 candidate deaths rewards companions and defeated revisits stay once-only (256.440458ms)
+  evalmachine.<anonymous>:2
+      state.campaignId=MILESTONE_CAMPAIGN_ID;render=()=>{};draw=()=>{};playSound=()=>{};startBossIntro=()=>{};startBossDefeat=()=>{};
+                       ^
+  
+  ReferenceError: MILESTONE_CAMPAIGN_ID is not defined
+      at evalmachine.<anonymous>:2:22
+      at Script.runInContext (node:vm:150:12)
+      at Object.runInContext (node:vm:302:6)
+      at Object.run (/private/tmp/dungeon-ab05b2-before/tests/game.test.cjs:145:21)
+      at b2Candidate (/private/tmp/dungeon-ab05b2-before/tests/game.test.cjs:5768:5)
+      at TestContext.<anonymous> (/private/tmp/dungeon-ab05b2-before/tests/game.test.cjs:5829:13)
+      at Test.runInAsyncScope (node:async_hooks:226:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+
+test at ../../../../../private/tmp/dungeon-ab05b2-before/tests/game.test.cjs:5837:1
+✖ AB-05B2 candidate run model validates both contexts without granting save admission (230.210333ms)
+  evalmachine.<anonymous>:2
+      state.campaignId=MILESTONE_CAMPAIGN_ID;render=()=>{};draw=()=>{};playSound=()=>{};startBossIntro=()=>{};startBossDefeat=()=>{};
+                       ^
+  
+  ReferenceError: MILESTONE_CAMPAIGN_ID is not defined
+      at evalmachine.<anonymous>:2:22
+      at Script.runInContext (node:vm:150:12)
+      at Object.runInContext (node:vm:302:6)
+      at Object.run (/private/tmp/dungeon-ab05b2-before/tests/game.test.cjs:145:21)
+      at b2Candidate (/private/tmp/dungeon-ab05b2-before/tests/game.test.cjs:5768:5)
+      at TestContext.<anonymous> (/private/tmp/dungeon-ab05b2-before/tests/game.test.cjs:5838:11)
+      at Test.runInAsyncScope (node:async_hooks:226:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+
+test at ../../../../../private/tmp/dungeon-ab05b2-before/tests/game.test.cjs:5850:1
+✖ AB-05B2 candidate finale still requires dragon plus princess and never creates depth101 (217.997208ms)
+  evalmachine.<anonymous>:2
+      state.campaignId=MILESTONE_CAMPAIGN_ID;render=()=>{};draw=()=>{};playSound=()=>{};startBossIntro=()=>{};startBossDefeat=()=>{};
+                       ^
+  
+  ReferenceError: MILESTONE_CAMPAIGN_ID is not defined
+      at evalmachine.<anonymous>:2:22
+      at Script.runInContext (node:vm:150:12)
+      at Object.runInContext (node:vm:302:6)
+      at Object.run (/private/tmp/dungeon-ab05b2-before/tests/game.test.cjs:145:21)
+      at b2Candidate (/private/tmp/dungeon-ab05b2-before/tests/game.test.cjs:5768:5)
+      at TestContext.<anonymous> (/private/tmp/dungeon-ab05b2-before/tests/game.test.cjs:5851:11)
+      at Test.runInAsyncScope (node:async_hooks:226:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)

@@ -1,0 +1,16 @@
+✔ Space recruits the gate cat before entering the dungeon (358.613333ms)
+✔ Marmalade follows, renders half hero height, and stays out of floor saves (296.686625ms)
+✔ GR-03 visual contract: manifest-derived bounds/anchors, boss scales, cache keys, and draw semantics (392.325708ms)
+✔ GR-04 bake is deterministic and round-trips selected source crops (411.879167ms)
+✔ AB-03 all companion roles use half-height union geometry with stable authored poses (217.594083ms)
+✔ AB-03 companion draw shares scale and interpolated feet with culling, shadows and speech (212.560625ms)
+✔ AB-03 companion sizing survives switching, travel and detached hydration without changing save data (2147.616917ms)
+✔ AB-03 visible companion overhang keeps motion alive without revealing unknown tiles (212.470916ms)
+ℹ tests 8
+ℹ suites 0
+ℹ pass 8
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 4400.712792

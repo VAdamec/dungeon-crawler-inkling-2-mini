@@ -1,0 +1,50 @@
+--- before/js/game.js
++++ after/js/game.js
+@@ -131,7 +131,7 @@
+   }
+   return value;
+ }
+-const LEGACY_CAMPAIGN_ID = 'legacy-2.1', DEFAULT_CAMPAIGN_ID = LEGACY_CAMPAIGN_ID;
++const LEGACY_CAMPAIGN_ID = 'legacy-2.1';
+ const LEGACY_CAMPAIGN = freezeCampaign({
+   id:LEGACY_CAMPAIGN_ID, label:'Legacy campaign', finalDepth:100,
+   bosses:BOSSES, themed:THEMED_FLOORS, monsters:MONSTER_TYPES, items:ITEM_TABLE,
+@@ -141,9 +141,8 @@
+   ordinaryScaling:{hp:.2,melee:.15,ranged:.1,def:2,reward:.35,gold:5},
+   arenas:{boss:[18,14],throne:[24,18],final:[22,18]},
+ });
+-// Complete candidate catalogue only. Admission/default remain legacy until
+-// AB-06/07 are ready; never pass model rules through a file-controlled flag.
+-const MILESTONE_CAMPAIGN_ID = 'milestones-20-v1';
++// Versioned campaign rules: new games use milestones; imported legacy runs keep their profile.
++const MILESTONE_CAMPAIGN_ID = 'milestones-20-v1', DEFAULT_CAMPAIGN_ID = MILESTONE_CAMPAIGN_ID;
+ const MILESTONE_CAMPAIGN = freezeCampaign({
+   ...LEGACY_CAMPAIGN, id:MILESTONE_CAMPAIGN_ID, label:'100-depth milestones',
+   bosses:{
+@@ -160,7 +159,7 @@
+ });
+ function campaignRules(id = state ? state.campaignId : DEFAULT_CAMPAIGN_ID) {
+   if (id === LEGACY_CAMPAIGN_ID) return LEGACY_CAMPAIGN;
+-  if (id === MILESTONE_CAMPAIGN_ID) throw new Error('Invalid save: unavailable campaign');
++  if (id === MILESTONE_CAMPAIGN_ID) return MILESTONE_CAMPAIGN;
+   throw new Error('Invalid save: unknown campaign');
+ }
+ function campaignEncounter(depth, rules = campaignRules()) {
+@@ -2509,7 +2508,7 @@
+   return `${context} ${stairs}`;
+ }
+ 
+-// Candidate combat is dormant until campaign admission is separately enabled.
++// Profile-specific combat preserves released legacy behavior.
+ function candidateCombat() { return state.campaignId === MILESTONE_CAMPAIGN_ID; }
+ 
+ function bossDamageAllowed(monster, source = 'physical') {
+@@ -2887,7 +2886,7 @@
+     tipY: Math.max(viewportTop + 3, Math.min(viewportTop + VIEW_H * TILE - 3, below ? visual.bottom + 3 : visual.top - 3)) };
+ }
+ 
+-// Render-only mapping: wire identities and released campaign art remain unchanged.
++// Render-only mapping: wire identities and legacy campaign art remain unchanged.
+ function bossArtRole(sprite) {
+   if (!candidateCombat()) return sprite;
+   return {medusa:'bossMedusa',darkWizard:'bossDarkWizard'}[sprite] || sprite;

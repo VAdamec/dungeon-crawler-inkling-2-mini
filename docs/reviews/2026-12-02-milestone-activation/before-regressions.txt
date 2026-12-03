@@ -1,0 +1,179 @@
+✖ Activation new games launch and restart with the complete milestone campaign (255.104167ms)
+✖ Activation valid v1 and both v2 profiles load bidirectionally with exact durable values and resources (376.625583ms)
+✖ Activation legacy imports retain unseen encounters travel and combat while new games use new rules (379.472208ms)
+✖ Activation public save/load preserves active protected expired and post-kill petrification deadlines (774.728542ms)
+✖ Activation strict readers reject unknown mixed-profile malformed status and forged Golem saves atomically (158.482459ms)
+✖ Activation cooperative file previews commit only on confirmation and label incoming profiles (157.9425ms)
+✖ Activation cross-profile presentation rollback cancel and stale callbacks preserve the receiver (163.695291ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 0
+ℹ fail 7
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2385.9335
+
+✖ failing tests:
+
+test at ../../../../../private/tmp/dungeon-activation-before/tests/activation-regressions.cjs:6089:1
+✖ Activation new games launch and restart with the complete milestone campaign (255.104167ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  + actual - expected
+  
+  + 'legacy-2.1'
+  - 'milestones-20-v1'
+  
+      at TestContext.<anonymous> (/private/tmp/dungeon-activation-before/tests/activation-regressions.cjs:6090:86)
+      at Test.runInAsyncScope (node:async_hooks:226:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.start (node:internal/test_runner/test:1262:17)
+      at startSubtestAfterBootstrap (node:internal/test_runner/harness:387:17) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 'legacy-2.1',
+    expected: 'milestones-20-v1',
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at ../../../../../private/tmp/dungeon-activation-before/tests/activation-regressions.cjs:6098:1
+✖ Activation valid v1 and both v2 profiles load bidirectionally with exact durable values and resources (376.625583ms)
+  AssertionError [ERR_ASSERTION]: real production default
+  + actual - expected
+  
+  + 'legacy-2.1'
+  - 'milestones-20-v1'
+  
+      at activationSave (/private/tmp/dungeon-activation-before/tests/activation-regressions.cjs:6085:35)
+      at TestContext.<anonymous> (/private/tmp/dungeon-activation-before/tests/activation-regressions.cjs:6099:49)
+      at Test.runInAsyncScope (node:async_hooks:226:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async startSubtestAfterBootstrap (node:internal/test_runner/harness:387:3) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: 'legacy-2.1',
+    expected: 'milestones-20-v1',
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at ../../../../../private/tmp/dungeon-activation-before/tests/activation-regressions.cjs:6110:1
+✖ Activation legacy imports retain unseen encounters travel and combat while new games use new rules (379.472208ms)
+  AssertionError [ERR_ASSERTION]: real production default
+  + actual - expected
+  
+  + 'legacy-2.1'
+  - 'milestones-20-v1'
+  
+      at activationSave (/private/tmp/dungeon-activation-before/tests/activation-regressions.cjs:6085:35)
+      at TestContext.<anonymous> (/private/tmp/dungeon-activation-before/tests/activation-regressions.cjs:6111:49)
+      at Test.runInAsyncScope (node:async_hooks:226:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: 'legacy-2.1',
+    expected: 'milestones-20-v1',
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at ../../../../../private/tmp/dungeon-activation-before/tests/activation-regressions.cjs:6120:1
+✖ Activation public save/load preserves active protected expired and post-kill petrification deadlines (774.728542ms)
+  AssertionError [ERR_ASSERTION]: killing Medusa and loading do not clear a valid remaining freeze
+  
+  false !== true
+  
+      at TestContext.<anonymous> (/private/tmp/dungeon-activation-before/tests/activation-regressions.cjs:6126:57)
+      at Test.runInAsyncScope (node:async_hooks:226:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at ../../../../../private/tmp/dungeon-activation-before/tests/activation-regressions.cjs:6129:1
+✖ Activation strict readers reject unknown mixed-profile malformed status and forged Golem saves atomically (158.482459ms)
+  AssertionError [ERR_ASSERTION]: real production default
+  + actual - expected
+  
+  + 'legacy-2.1'
+  - 'milestones-20-v1'
+  
+      at activationSave (/private/tmp/dungeon-activation-before/tests/activation-regressions.cjs:6085:35)
+      at TestContext.<anonymous> (/private/tmp/dungeon-activation-before/tests/activation-regressions.cjs:6130:19)
+      at Test.runInAsyncScope (node:async_hooks:226:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: 'legacy-2.1',
+    expected: 'milestones-20-v1',
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at ../../../../../private/tmp/dungeon-activation-before/tests/activation-regressions.cjs:6136:1
+✖ Activation cooperative file previews commit only on confirmation and label incoming profiles (157.9425ms)
+  AssertionError [ERR_ASSERTION]: real production default
+  + actual - expected
+  
+  + 'legacy-2.1'
+  - 'milestones-20-v1'
+  
+      at activationSave (/private/tmp/dungeon-activation-before/tests/activation-regressions.cjs:6085:35)
+      at TestContext.<anonymous> (/private/tmp/dungeon-activation-before/tests/activation-regressions.cjs:6137:19)
+      at Test.runInAsyncScope (node:async_hooks:226:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: 'legacy-2.1',
+    expected: 'milestones-20-v1',
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at ../../../../../private/tmp/dungeon-activation-before/tests/activation-regressions.cjs:6144:1
+✖ Activation cross-profile presentation rollback cancel and stale callbacks preserve the receiver (163.695291ms)
+  AssertionError [ERR_ASSERTION]: real production default
+  + actual - expected
+  
+  + 'legacy-2.1'
+  - 'milestones-20-v1'
+  
+      at activationSave (/private/tmp/dungeon-activation-before/tests/activation-regressions.cjs:6085:35)
+      at TestContext.<anonymous> (/private/tmp/dungeon-activation-before/tests/activation-regressions.cjs:6145:19)
+      at Test.runInAsyncScope (node:async_hooks:226:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: 'legacy-2.1',
+    expected: 'milestones-20-v1',
+    operator: 'strictEqual',
+    diff: 'simple'
+  }

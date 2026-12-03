@@ -1,0 +1,220 @@
+{
+  "results": [
+    {
+      "mobile": false,
+      "insideViewportUnseenGolemSpeechLootKeyFlameHidden": true,
+      "visibleFloorHiddenSpikesHidden": true,
+      "mainAndMinimapPixelEquality": true,
+      "revealedSpikePositiveControl": true,
+      "readOnlyRenderNoRng": true,
+      "followers": [
+        {
+          "id": "marmalade",
+          "role": "catCompanion",
+          "scale": 1.7142857142857142,
+          "unionHeight": 24,
+          "heroHeight": 48,
+          "ratio": 0.5
+        },
+        {
+          "id": "pip",
+          "role": "dog",
+          "scale": 1.7142857142857142,
+          "unionHeight": 24,
+          "heroHeight": 48,
+          "ratio": 0.5
+        },
+        {
+          "id": "mimic",
+          "role": "mimic",
+          "scale": 0.7272727272727273,
+          "unionHeight": 24,
+          "heroHeight": 48,
+          "ratio": 0.5
+        },
+        {
+          "id": "hydra",
+          "role": "hydra",
+          "scale": 0.5,
+          "unionHeight": 24,
+          "heroHeight": 48,
+          "ratio": 0.5
+        },
+        {
+          "id": "boar",
+          "role": "boar",
+          "scale": 0.6666666666666666,
+          "unionHeight": 24,
+          "heroHeight": 48,
+          "ratio": 0.5
+        },
+        {
+          "id": "medusa",
+          "role": "bossMedusa",
+          "scale": 0.5,
+          "unionHeight": 24,
+          "heroHeight": 48,
+          "ratio": 0.5
+        },
+        {
+          "id": "wizard",
+          "role": "bossDarkWizard",
+          "scale": 0.5,
+          "unionHeight": 24,
+          "heroHeight": 48,
+          "ratio": 0.5
+        },
+        {
+          "id": "skeletonKing",
+          "role": "skeletonKing",
+          "scale": 0.47058823529411764,
+          "unionHeight": 24,
+          "heroHeight": 48,
+          "ratio": 0.5
+        },
+        {
+          "id": "dragon",
+          "role": "dragonBoss",
+          "scale": 0.46153846153846156,
+          "unionHeight": 24,
+          "heroHeight": 48,
+          "ratio": 0.5
+        },
+        {
+          "id": "cook",
+          "role": "cook",
+          "scale": 0.7272727272727273,
+          "unionHeight": 24,
+          "heroHeight": 48,
+          "ratio": 0.5
+        },
+        {
+          "id": "bartender",
+          "role": "bartender",
+          "scale": 0.8,
+          "unionHeight": 24,
+          "heroHeight": 48,
+          "ratio": 0.5
+        },
+        {
+          "id": "golem",
+          "role": "golem",
+          "scale": 0.46153846153846156,
+          "unionHeight": 24,
+          "heroHeight": 48,
+          "ratio": 0.5
+        }
+      ]
+    },
+    {
+      "mobile": true,
+      "insideViewportUnseenGolemSpeechLootKeyFlameHidden": true,
+      "visibleFloorHiddenSpikesHidden": true,
+      "mainAndMinimapPixelEquality": true,
+      "revealedSpikePositiveControl": true,
+      "readOnlyRenderNoRng": true,
+      "followers": [
+        {
+          "id": "marmalade",
+          "role": "catCompanion",
+          "scale": 1.7142857142857142,
+          "unionHeight": 24,
+          "heroHeight": 48,
+          "ratio": 0.5
+        },
+        {
+          "id": "pip",
+          "role": "dog",
+          "scale": 1.7142857142857142,
+          "unionHeight": 24,
+          "heroHeight": 48,
+          "ratio": 0.5
+        },
+        {
+          "id": "mimic",
+          "role": "mimic",
+          "scale": 0.7272727272727273,
+          "unionHeight": 24,
+          "heroHeight": 48,
+          "ratio": 0.5
+        },
+        {
+          "id": "hydra",
+          "role": "hydra",
+          "scale": 0.5,
+          "unionHeight": 24,
+          "heroHeight": 48,
+          "ratio": 0.5
+        },
+        {
+          "id": "boar",
+          "role": "boar",
+          "scale": 0.6666666666666666,
+          "unionHeight": 24,
+          "heroHeight": 48,
+          "ratio": 0.5
+        },
+        {
+          "id": "medusa",
+          "role": "bossMedusa",
+          "scale": 0.5,
+          "unionHeight": 24,
+          "heroHeight": 48,
+          "ratio": 0.5
+        },
+        {
+          "id": "wizard",
+          "role": "bossDarkWizard",
+          "scale": 0.5,
+          "unionHeight": 24,
+          "heroHeight": 48,
+          "ratio": 0.5
+        },
+        {
+          "id": "skeletonKing",
+          "role": "skeletonKing",
+          "scale": 0.47058823529411764,
+          "unionHeight": 24,
+          "heroHeight": 48,
+          "ratio": 0.5
+        },
+        {
+          "id": "dragon",
+          "role": "dragonBoss",
+          "scale": 0.46153846153846156,
+          "unionHeight": 24,
+          "heroHeight": 48,
+          "ratio": 0.5
+        },
+        {
+          "id": "cook",
+          "role": "cook",
+          "scale": 0.7272727272727273,
+          "unionHeight": 24,
+          "heroHeight": 48,
+          "ratio": 0.5
+        },
+        {
+          "id": "bartender",
+          "role": "bartender",
+          "scale": 0.8,
+          "unionHeight": 24,
+          "heroHeight": 48,
+          "ratio": 0.5
+        },
+        {
+          "id": "golem",
+          "role": "golem",
+          "scale": 0.46153846153846156,
+          "unionHeight": 24,
+          "heroHeight": 48,
+          "ratio": 0.5
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "external": [],
+  "nativeGR09": "unverified",
+  "scope": "Controlled flat-map visibility fixture and isolated candidate follower measurement, not campaign admission or natural play."
+}

@@ -1,0 +1,63 @@
+{
+  "status": "review artifact; not a release or publication",
+  "versionBranding": "2.1.0 alpha unchanged; current unreleased worktree contents",
+  "sourceRoot": "/Users/vadamec/workspace/ai_tmp/opencode_testing",
+  "packagePath": "/var/folders/lp/737kz569419gglsqmvs0x0200000gn/T/dungeon-balance-review-h6cj8_j4/clean runtime package",
+  "extractedPath": "/var/folders/lp/737kz569419gglsqmvs0x0200000gn/T/dungeon-balance-review-h6cj8_j4/relocated unzipped game",
+  "archivePath": "/var/folders/lp/737kz569419gglsqmvs0x0200000gn/T/dungeon-balance-review-h6cj8_j4/dungeon-crawler-review-27dda3039420.zip",
+  "archiveBytes": 6735624,
+  "archiveSha256": "2496420cb1acdeb7f2c0cc28809708145f0cf444d1b1546a361ee85dcfdaf9f6",
+  "sourceFingerprint": "27dda3039420948157d534705436a2ed263604db8f550c91002db60ed80e5e7b",
+  "runtimeBytes": 17212980,
+  "files": [
+    {
+      "file": "index.html",
+      "bytes": 15028,
+      "sha256": "5174248226ee68de12f87349bcbb0fa6cf63359b27a0897738ffdd1f7d963b1d",
+      "tracked": true,
+      "copyMatches": true
+    },
+    {
+      "file": "style.css",
+      "bytes": 19269,
+      "sha256": "cbf783c746123000e580ddfe23b613120322e8cdd5607b8243cd84e3c8e552e6",
+      "tracked": true,
+      "copyMatches": true
+    },
+    {
+      "file": "js/art-runtime.js",
+      "bytes": 16539405,
+      "sha256": "7b22dc5901378ced18c29474301647275e083359b336c3ef384627aaa75e28ef",
+      "tracked": true,
+      "copyMatches": true
+    },
+    {
+      "file": "js/sprites.js",
+      "bytes": 347919,
+      "sha256": "023f543e4bdd8a849d25b7e0a83f3f34b87479be3566c6e67f7254f8114eac86",
+      "tracked": true,
+      "copyMatches": true
+    },
+    {
+      "file": "js/game.js",
+      "bytes": 291359,
+      "sha256": "aa5f31f2065631f7b79e8b107ae52ae79df7582a8035a7a8755465755d1f6821",
+      "tracked": true,
+      "copyMatches": true
+    }
+  ],
+  "scriptOrder": [
+    "js/art-runtime.js",
+    "js/sprites.js",
+    "js/game.js"
+  ],
+  "htmlLocalDependencies": [
+    "style.css",
+    "js/art-runtime.js",
+    "js/sprites.js",
+    "js/game.js"
+  ],
+  "cssReferences": [],
+  "zipCrcAndExtraction": true,
+  "nativeGR09": "unverified"
+}

@@ -1,0 +1,30 @@
+[
+  {
+    "profile": "desktop",
+    "dimensions": [
+      960,
+      642
+    ],
+    "changedPixels": 6,
+    "changedBounds": [
+      955,
+      336,
+      957,
+      362
+    ]
+  },
+  {
+    "profile": "touch",
+    "dimensions": [
+      374,
+      252
+    ],
+    "changedPixels": 1,
+    "changedBounds": [
+      370,
+      131,
+      371,
+      132
+    ]
+  }
+]

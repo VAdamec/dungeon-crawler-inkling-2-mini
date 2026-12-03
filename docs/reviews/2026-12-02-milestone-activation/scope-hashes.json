@@ -1,0 +1,32 @@
+[
+  {
+    "file": "index.html",
+    "before": "5174248226ee68de12f87349bcbb0fa6cf63359b27a0897738ffdd1f7d963b1d",
+    "after": "5174248226ee68de12f87349bcbb0fa6cf63359b27a0897738ffdd1f7d963b1d"
+  },
+  {
+    "file": "style.css",
+    "before": "cbf783c746123000e580ddfe23b613120322e8cdd5607b8243cd84e3c8e552e6",
+    "after": "cbf783c746123000e580ddfe23b613120322e8cdd5607b8243cd84e3c8e552e6"
+  },
+  {
+    "file": "js/art-runtime.js",
+    "before": "7b22dc5901378ced18c29474301647275e083359b336c3ef384627aaa75e28ef",
+    "after": "7b22dc5901378ced18c29474301647275e083359b336c3ef384627aaa75e28ef"
+  },
+  {
+    "file": "js/sprites.js",
+    "before": "023f543e4bdd8a849d25b7e0a83f3f34b87479be3566c6e67f7254f8114eac86",
+    "after": "023f543e4bdd8a849d25b7e0a83f3f34b87479be3566c6e67f7254f8114eac86"
+  },
+  {
+    "file": "js/game.js",
+    "before": "f491ba39df1481469b8a2922d7e6261d687276413a395db4a83edcef1ca32626",
+    "after": "b6f3b5659a7d3b8d65938480fa01ca75fe9c1a3f4c1c94575f082fdeccb00da6"
+  },
+  {
+    "file": "tests/game.test.cjs",
+    "before": "7f82c19280f12b6a8701a58db4d5fd9524a84ad7adce8827a616507f1733432c",
+    "after": "56e6fd5336f2062b69f254b3df8ffdd16b0d1bd6ce0655c0badd3f2ebbb58ee9"
+  }
+]

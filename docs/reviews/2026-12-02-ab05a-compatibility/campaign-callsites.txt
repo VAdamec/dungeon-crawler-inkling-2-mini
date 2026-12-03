@@ -1,0 +1,92 @@
+84:const THEMED_FLOORS = { 3: { name: 'Cook', sprite: 'orc', kind: 'kitchen', prop: 'cookingPot' },
+93:const BOSSES = {
+125:  const pool = MONSTER_TYPES.filter(t => depth >= (t.minDepth || 1));
+131:  if (depth === FINAL_DEPTH) return 'throne';
+132:  const themed = THEMED_FLOORS[depth];
+137:function bossForDepth(depth) {
+138:  const base = BOSSES[depth];
+156:function bossGateAt(depth) {
+157:  return depth === 5 || !!BOSSES[depth];
+160:function bossDepthList() {
+161:  return Object.keys(BOSSES).map(Number).sort((a, b) => a - b);
+185:  return ITEM_TABLE.filter(it => depth >= (it.minDepth || 1))
+434:const FINAL_DEPTH = 100, MAX_LEVEL = 100, ENEMY_ATTACK_INTERVAL = 0.8, RETREAT_COOLDOWN = 60;
+438:  'princess', 'visited', 'monsterSpawns', 'bossDefeated', 'floorKey', 'obstacles', 'hazards', 'hazardTime', 'biome', 'props'];
+450:  'dragon','isDragon','isThroneBoss','nextAttackAt','isGuard'];
+486:  let i=scan.index, bytes=scan.bytes, depth=scan.depth, quoted=scan.quoted, escaped=scan.escaped;
+496:    else if (char==='{' || char==='[') { depth++;saveRequire(depth<=SAVE_MAX_DEPTH,'nesting exceeds 16'); }
+499:  scan.index=i;scan.bytes=bytes;scan.depth=depth;scan.quoted=quoted;scan.escaped=escaped;
+546:    saveRequire(item.depth < SAVE_MAX_DEPTH && !ancestors.has(v), 'nesting/cycle');
+609:    const boss = bossForDepth(depth), themed = THEMED_FLOORS[depth];
+610:    if (boss) return { ...boss, maxHp:boss.hp, id:999, isBoss:true, isDragon:boss.dragon, isThroneBoss:!!boss.throne };
+619:  saveRequire(!!def && depth >= (def.minDepth || 1),'ordinary monster identity/depth');
+620:  if (monster.isGuard) saveRequire(depth === 50 && def.name === 'Skeleton' && monster.id >= 1000,'guard identity/depth');
+642:  saveMap(floor.map); saveVisited(floor.visited); saveBoolean(floor.descentRewarded); saveBoolean(floor.bossDefeated);
+646:    saveFields(room,['x','y','w','h','cx','cy'],['isArena','isThroneRoom']); savePoint(room);
+649:    for (const key of ['isArena','isThroneRoom']) if (key in room) saveBoolean(room[key]);
+650:    if (room.isThroneRoom) saveRequire(depth === 50 && room.isArena,'throne room role');
+652:  const bossFloor = !!(BOSSES[depth] || THEMED_FLOORS[depth]);
+657:  if (!bossFloor) saveRequire(!floor.bossDefeated,'defeat on non-boss floor');
+663:  const merchantFloor = !bossFloor && depth%2 === 0;
+667:  saveRequire((floor.princess !== null) === (depth === FINAL_DEPTH),'princess/depth');
+669:  if (depth === FINAL_DEPTH) saveRequire(floor.floorKey === null,'final floor key');
+686:  for (const prop of floor.props) { saveFields(prop,['x','y','sprite']); savePoint(prop,floor.map); saveEnum(prop.sprite,[BIOMES[floor.biome].prop,...(depth===50?['throne','torch','banner','tombstone']:[])]); }
+745:  saveCount(run.depth,1,FINAL_DEPTH); saveEnum(run.area,['town','dungeon']);
+749:  saveFields(run.floors,[],Array.from({length:FINAL_DEPTH},(_,i)=>String(i+1)));
+750:  const depths = Object.keys(run.floors); saveRequire(depths.length>=1 && depths.length<=FINAL_DEPTH,'floor count');
+751:  for (const key of depths) { saveRequire(/^[1-9][0-9]*$/.test(key),'floor depth key'); saveCount(Number(key),1,FINAL_DEPTH); saveFloorData(run.floors[key],Number(key)); yield; }
+789:    saveFields(run.townExit,['depth','x','y','reason']); saveCount(run.townExit.depth,1,FINAL_DEPTH); savePoint(run.townExit);
+803:      if (floor.bossDefeated && (monster.isBoss || monster.isGuard)) saveRequire(monster.hp<=0,'defeated boss/guard alive');
+808:    if ((BOSSES[run.depth] || THEMED_FLOORS[run.depth]) && !floor.bossDefeated) saveRequire(bosses.length===1 && bosses[0].hp>0,'missing living boss');
+858:  saveRequire(source.floors && Object.keys(source.floors).length<=FINAL_DEPTH,'source floor count');
+860:    saveRequire(/^[1-9][0-9]*$/.test(depth) && Number(depth)<=FINAL_DEPTH,'source floor depth');
+1239:    candidate.monsterSpawns=[]; candidate.monsters=[]; candidate.boss=null; candidate.bossDefeated=false;
+1268:    && session.area===state.area && session.depth===state.depth && session.started===state.started
+1429:    combatElapsed: 0, healElapsed: 0, activeTime: 0, manaRegenAt: 0, retreatReadyAt: 0, bossDefeated: false, bossSummonAt: 0,
+1481:  const bossData = bossForDepth(state.depth);
+1482:  const isBossLevel = !!bossData || !!THEMED_FLOORS[state.depth];
+1484:    const w = state.depth === FINAL_DEPTH ? 22 : state.depth === 50 ? 24 : 18;
+1485:    const h = state.depth === FINAL_DEPTH ? 18 : state.depth === 50 ? 18 : 14;
+1487:    rooms.push({ x, y, w, h, cx: x + (w >> 1), cy: y + (h >> 1), isArena: true, isThroneRoom: state.depth === 50 });
+1524:  state.bossDefeated = false;
+1571:  const themed = THEMED_FLOORS[state.depth];
+1593:      id: 999, isBoss: true, isDragon: bossData.dragon, isThroneBoss: !!bossData.throne };
+1601:    if (state.depth >= 2 && state.depth % 2 === 0) {
+1606:    if (state.depth % 2 === 0) {
+1629:  state.floorKey = state.depth < FINAL_DEPTH
+1753:  state.bossDefeated = false;
+1803:  state.bossDefeated = false;
+1845:function enterDungeonFromTown(depth = state.depth, arrival = null) {
+2103:  if (state.depth !== 50) return;
+2104:  const room = state.rooms.find(r => r.isThroneRoom);
+2429:      state.bossDefeated = true;
+2455:      const themed = m.isThemed && THEMED_FLOORS[state.depth];
+2457:        : m.isThroneBoss ? 'The throne falls silent. Its guards crumble, and the stairs are unlocked.'
+2458:          : m.isDragon ? `Rescue the princess at depth ${FINAL_DEPTH} to win!`
+2459:          : bossGateAt(state.depth) ? `${m.name} is defeated! The stairs are unlocked.`
+2975:  const guards = m.isThroneBoss ? state.monsters.filter(g => g.isGuard && g.hp > 0).map(g => {
+2991:  if (m.isThroneBoss) for (const guard of state.monsters) if (guard.isGuard) guard.hp = 0;
+3184:    if ((spawn.isBoss || spawn.isGuard) && state.bossDefeated) continue;
+3195:  if (depth < 1 || depth > FINAL_DEPTH) return;
+3210:  state.depth = depth;
+3233:  if (state.depth === FINAL_DEPTH) { log('The dungeon ends here. Defeat the dragon, then rescue the princess.'); render(); return; }
+3234:  if (bossGateAt(state.depth) && state.boss && !state.bossDefeated) {
+3260:  if (state.depth === 1) {
+3298:  tradeRequire(Number.isInteger(depth) && depth >= 1 && depth <= FINAL_DEPTH, 'pricing depth');
+3392:  tradeRequire(Number.isInteger(rules.pricingDepth) && rules.pricingDepth >= 1 && rules.pricingDepth <= FINAL_DEPTH, 'pricing depth');
+3548:    && session.area === state.area && session.depth === state.depth && session.actor === tradeMerchant();
+3828:  if (state.depth !== FINAL_DEPTH || !state.bossDefeated) { log('Defeat the dragon before rescuing the princess!'); render(); return; }
+3852:    const gate = bossGateAt(state.depth) && state.boss && !state.bossDefeated;
+4064:  if (!boss || !boss.isThroneBoss || boss.hp <= 0 || state.bossDefeated || state.activeTime < state.bossSummonAt) return;
+4066:  const room = state.rooms.find(r => r.isThroneRoom);
+4293:  const themed = THEMED_FLOORS[state.depth];
+4611:  for (const [stairs, glyph] of [[state.depth < FINAL_DEPTH ? state.stairs : null, '▼'], [state.upstairs, '▲']]) {
+4721:  if (state.ending || state.depth !== FINAL_DEPTH || !state.bossDefeated || !state.princess || !state.princess.rescued) return;
+5023:  if (state.boss && bossGateAt(state.depth) && !state.bossDefeated) {
+5026:    const finalCleared = state.floors[FINAL_DEPTH] && state.floors[FINAL_DEPTH].bossDefeated;
+5027:    campaign = finalCleared ? `Rescue the princess at depth ${FINAL_DEPTH} — stand on her tile and press Space.`
+5028:      : `Descend toward depth ${FINAL_DEPTH}.`;
+5086:  for (const [stairs, color] of [[state.upstairs, '#8ecaff'], [state.depth < FINAL_DEPTH ? state.stairs : null, '#f4cf78']]) {
+5152:  const depth = Number(raw);
+5153:  if (!Number.isInteger(depth) || depth < 1 || depth > FINAL_DEPTH) {
+5154:    consoleMessage(`Usage: loadLevel <1-${FINAL_DEPTH}>`);

@@ -1,0 +1,41 @@
+✔ requested monster/boss/NPC/companion/animal roster is complete, with one dragon alias (1.472292ms)
+✔ each character has 16 unique transparent poses, correct sheet dimensions and source hashes (276.712167ms)
+✔ all character frames fit their declared bounds with real alpha margins and consistent anchors (96.930334ms)
+✔ walking and creature loops change silhouette; wings and blob deformation are real (96.24025ms)
+✔ bosses remain visibly larger than the knight and Mimic has a closed-to-open sequence (0.13ms)
+✔ Marmalade and user-specific references are preserved as explicit, separate custom artwork (1.546333ms)
+✔ all 24 environment families export with verified source hashes and bounds (41.551917ms)
+✔ five biome materials have different luminance patterns, not just recolored copies (2.340458ms)
+✔ real fixtures preserve walkability, building doorsteps, river and arena dimensions (1.452ms)
+✔ strict environment export fails on missing source instead of substituting old artwork (4.334792ms)
+✔ final source ledger resolves every current runtime role, including semantic aliases (1.232625ms)
+✔ export is complete and every checked-in transparent frame matches its sheet (52.82675ms)
+✔ hidden spikes and closed portal contain no color or alpha information (5.288125ms)
+✔ animation sheets have distinct visible phases without independently rescaling them (0.303042ms)
+✔ projectiles remain small relative to knight and hidden floor has no grate alias (0.341083ms)
+✔ strict export fails if any requested generated source is absent (3.998333ms)
+✔ knight has four directions and four unique walking frames per direction (1.043417ms)
+✔ all PNG frames have real transparent margins, a uniform scale and the same foot baseline (11.184667ms)
+✔ walking phases change the lower-body silhouettes, not only equipment or colors (6.727958ms)
+✔ sheet crops and directional strips exactly match the individual exported frames (4.28325ms)
+✔ RGBA codec round-trips alpha and colors without a runtime or image dependency (7.521541ms)
+✔ 256 raw neighborhoods normalize to the 47 valid connected masks (1.493542ms)
+✔ diagonal floors create concave joints only when both adjoining walls connect (0.460834ms)
+✔ solid map borders and floor obstacles have explicit collision meaning (0.104833ms)
+✔ every wall plan draws inside its blocked tile, with balanced transforms (2.157625ms)
+✔ manifest reports frame counts and density units for all runtime roles (0.86325ms)
+✔ preview frame bounds and original crops are in range; entry uses local scripts (2.177583ms)
+✔ AB-04 manifest is preview-only with exactly three bosses and three status families (0.755583ms)
+✔ AB-04 sources and sheets have verified hashes and real empty alpha margins (129.942792ms)
+✔ AB-04 boss direction/pose matrix has unique walk, cast and defeat artwork (0.245834ms)
+✔ AB-04 export preserves one proportional scale and fixed feet rather than fitting each pose (0.139834ms)
+✔ AB-04 Golem fits the current dragon envelope and the statue fits hero height (0.142958ms)
+✔ AB-04 effect sequences change over four frames and do not include hidden gameplay state (0.674ms)
+ℹ tests 33
+ℹ suites 0
+ℹ pass 33
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 614.756667

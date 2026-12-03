@@ -1,0 +1,190 @@
+{
+  "initial": {
+    "scope": "Initial real-time Chrome observations with explore-all controller. First desktop wins/downloads; touch-emulated second case dies to independent Orc and Medusa hits. A prior uninstrumented bounded controller timeout is documented separately. Assertion stopped global error/request/version finalization; do not claim a complete browser pass from this run.",
+    "rows": [
+      {
+        "seed": 42,
+        "mobile": false,
+        "start": {
+          "hp": 186,
+          "mp": 100,
+          "potions": 313,
+          "scrolls": 11,
+          "level": 21,
+          "depth": 40,
+          "area": "dungeon",
+          "gold": 66703,
+          "kills": 1374,
+          "activeTime": 11060.179999994563,
+          "bossHp": 653,
+          "bossDefeated": false,
+          "gameOver": false,
+          "position": [
+            69,
+            26
+          ],
+          "pause": null,
+          "help": false,
+          "focus": "game",
+          "messages": [
+            "You shoot Healer with your Bow.",
+            "Healer slain! +513 XP +73 gold",
+            "You shoot Healer with your Bow.",
+            "Medusa casts a spell and hits you for 152!",
+            "You drink a potion. +74 HP"
+          ]
+        },
+        "final": {
+          "hp": 280,
+          "mp": 44,
+          "potions": 305,
+          "scrolls": 11,
+          "level": 21,
+          "depth": 40,
+          "area": "dungeon",
+          "gold": 68650,
+          "kills": 1384,
+          "activeTime": 11081.529999994511,
+          "bossHp": -7,
+          "bossDefeated": true,
+          "gameOver": false,
+          "position": [
+            67,
+            42
+          ],
+          "pause": null,
+          "help": false,
+          "focus": "game",
+          "messages": [
+            "Medusa is now available at the companion board.",
+            "Medusa agrees to join you as a tiny, reluctant companion.",
+            "Medusa: \u201cTechnically, I still haunt this floor. Rent free.\u201d",
+            "Medusa slain! +1881 XP +1290 gold. Medusa is defeated! The stairs are unlocked!",
+            "You cast Frostbolt at Medusa."
+          ]
+        },
+        "actions": 111,
+        "wallSeconds": 23.344,
+        "download": "42-browser-after.json.gz",
+        "actualInterval220ms": true,
+        "clockOrRafOverrides": false
+      },
+      {
+        "seed": 20261202,
+        "mobile": true,
+        "outcome": "death",
+        "final": {
+          "hp": 0,
+          "mp": 82,
+          "potions": 316,
+          "scrolls": 5,
+          "level": 21,
+          "depth": 40,
+          "area": "dungeon",
+          "gold": 68022,
+          "kills": 1386,
+          "activeTime": 11288.482999993937,
+          "bossHp": 323,
+          "bossDefeated": false,
+          "gameOver": true,
+          "position": [
+            57,
+            36
+          ],
+          "pause": null,
+          "help": false,
+          "focus": "game",
+          "messages": [
+            "You shoot Orc with your Bow.",
+            "Orc hits you for 75!",
+            "You shoot Orc with your Bow.",
+            "Medusa: \u201cNone shall pass!\u201d",
+            "Medusa casts a spell and hits you for 152!"
+          ]
+        },
+        "clockOrRafOverrides": false
+      }
+    ],
+    "nativeGR09": "unverified"
+  },
+  "focusedReplay": {
+    "rows": [
+      {
+        "seed": 20261202,
+        "mobile": true,
+        "start": {
+          "hp": 179,
+          "mp": 100,
+          "potions": 313,
+          "scrolls": 5,
+          "level": 21,
+          "depth": 40,
+          "area": "dungeon",
+          "gold": 66648,
+          "kills": 1368,
+          "activeTime": 11212.07999999411,
+          "bossHp": 653,
+          "bossDefeated": false,
+          "gameOver": false,
+          "position": [
+            68,
+            47
+          ],
+          "pause": null,
+          "help": false,
+          "focus": "game",
+          "messages": [
+            "You shoot Healer with your Bow.",
+            "You shoot Healer with your Bow.",
+            "Healer slain! +513 XP +73 gold",
+            "You shoot Healer with your Bow.",
+            "You dodge Medusa's spell!"
+          ]
+        },
+        "final": {
+          "hp": 246,
+          "mp": 38,
+          "potions": 309,
+          "scrolls": 5,
+          "level": 21,
+          "depth": 40,
+          "area": "dungeon",
+          "gold": 68157,
+          "kills": 1372,
+          "activeTime": 11223.165999994088,
+          "bossHp": -2,
+          "bossDefeated": true,
+          "gameOver": false,
+          "position": [
+            59,
+            49
+          ],
+          "pause": null,
+          "help": false,
+          "focus": "game",
+          "messages": [
+            "Medusa is now available at the companion board.",
+            "Medusa agrees to join you as a tiny, reluctant companion.",
+            "Medusa: \u201cTechnically, I still haunt this floor. Rent free.\u201d",
+            "Medusa slain! +1881 XP +1290 gold. Medusa is defeated! The stairs are unlocked!",
+            "You cast Fireball at 1 monster."
+          ]
+        },
+        "actions": 56,
+        "outcome": "win",
+        "wallSeconds": 12.155,
+        "download": "20261202-browser-after.json.gz",
+        "actualInterval220ms": true,
+        "clockOrRafOverrides": false
+      }
+    ],
+    "errors": [],
+    "external": [],
+    "browser": "158.0.8127.91",
+    "sourceFingerprint": "27dda3039420948157d534705436a2ed263604db8f550c91002db60ed80e5e7b",
+    "nativeGR09": "unverified",
+    "scope": "Real-time keyboard/health dialogs and native220ms game timer/rAF from earned first-sight public imports; ordinary damage/costs, no god mode/position/stat edits. Restricted relocated five-file loopback, offline after bootstrap, storage disabled. Desktop/touch-emulated viewports; not a replay of all40 floors, native file URL/OS chooser/physical mobile, or human balance acceptance."
+  },
+  "nativeGR09": "unverified",
+  "scope": "Retains initial desktop victory and touch-emulated death. Focused replay follows last observed boss instead of further exploration; it does not erase the earlier death. These are native-timer imported encounters, not a forty-floor browser or human playthrough."
+}

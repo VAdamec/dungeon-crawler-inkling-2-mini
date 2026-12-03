@@ -1,0 +1,44 @@
+const fs=require('node:fs'),path=require('node:path'),http=require('node:http'),vm=require('node:vm'),assert=require('node:assert/strict');
+const {chromium}=require('/opt/homebrew/lib/node_modules/playwright');
+(async()=>{
+ const root=path.resolve(__dirname,'../../..'),prefix='docs/previews/2026-12-02-walls/';
+ const runtime=['index.html','style.css','js/art-runtime.js','js/sprites.js','js/game.js'];
+ const review=['index.html','fixtures.js','baseline-wall.js','revised-wall.js','preview.js'].map(x=>prefix+x);
+ const fixture={window:{}};vm.runInNewContext(fs.readFileSync(path.join(root,prefix,'fixtures.js'),'utf8'),fixture);const scenes=fixture.window.WALL_REVIEW_FIXTURES.scenes;
+ const server=http.createServer((req,res)=>{
+  const name=req.url.split('?')[0].slice(1),m=/^(before|after)\/(.+)$/.exec(name);let file;
+  if(m&&runtime.includes(m[2]))file=path.join(m[1]==='before'?'/tmp/dungeon-ab08-before':root,m[2]);
+  else if(review.includes(name)||['js/art-runtime.js','js/sprites.js'].includes(name))file=path.join(root,name);
+  if(!file){res.writeHead(404);res.end();return;}
+  res.writeHead(200,{'Content-Type':file.endsWith('.html')?'text/html':file.endsWith('.css')?'text/css':'text/javascript','Cache-Control':'no-store'});res.end(fs.readFileSync(file));
+ });
+ await new Promise((ok,no)=>{server.once('error',no);server.listen(0,'127.0.0.1',ok);});
+ const base='http://127.0.0.1:'+server.address().port,browser=await chromium.launch({channel:'chrome',headless:true}),errors=[],external=[],failed=[];
+ const shots=path.join(__dirname,'screenshots');fs.mkdirSync(shots,{recursive:true});
+ const listen=p=>{p.on('pageerror',e=>errors.push(e.message));p.on('console',m=>{if(m.type()==='error')errors.push(m.text());});p.on('request',r=>{if(!r.url().startsWith(base)&&/^https?:/.test(r.url()))external.push(r.url());});p.on('requestfailed',r=>failed.push(r.url()));};
+ try{
+  const context=await browser.newContext({viewport:{width:1440,height:1000}});await context.route('**/favicon.ico',r=>r.fulfill({status:204,body:''}));
+  const p=await context.newPage();listen(p);await p.goto(base+'/'+prefix+'index.html');await p.waitForFunction(()=>window.wallReview);await context.setOffline(true);
+  const parity=await p.evaluate(()=>{
+   if(!document.getElementById('status').textContent.startsWith('Current runtime matches the approved proposal'))throw Error('wrong runtime');
+   Math.random=()=>{throw Error('render RNG')};const frozen=JSON.stringify(wallReview.scenes);let tiles=0,scenes=0;
+   const canvas=()=>{const c=document.createElement('canvas');c.width=c.height=64;return c;};
+   const raw=(painter,biome,mask)=>{const c=canvas(),g=c.getContext('2d',{willReadFrequently:true});g.translate(16,16);painter(g,biome,0,0,mask);return g.getImageData(0,0,64,64).data;};
+   for(const biome of ['crypt','cavern','kitchen','tavern','throne'])for(let mask=0;mask<256;mask++){
+    const actual=raw(paintArtWallTile,biome,mask),approved=raw(revisedWallPainter,biome,mask);
+    for(let i=0;i<actual.length;i++)if(actual[i]!==approved[i])throw Error('pixel mismatch '+biome+':'+mask);
+    for(let y=0;y<64;y++)for(let x=0;x<64;x++){const a=actual[(y*64+x)*4+3];if((x>=16&&x<48&&y>=16&&y<48)?a!==255:a!==0)throw Error('bounds/alpha');}tiles++;
+   }
+   for(const scene of wallReview.scenes)for(const options of [{lighting:'torch',fog:false,collision:false},{lighting:'neutral',fog:false,collision:false},{lighting:'torch',fog:true,collision:false}]){
+    const a=document.createElement('canvas'),b=document.createElement('canvas');a.width=b.width=1152;a.height=b.height=768;
+    const actual=wallReview.scenePixels('runtime',a,scene,options),approved=wallReview.scenePixels('after',b,scene,options);
+    for(let i=0;i<actual.data.length;i++)if(actual.data[i]!==approved.data[i])throw Error('scene parity '+scene.id);scenes++;
+   }
+   if(JSON.stringify(wallReview.scenes)!==frozen)throw Error('fixture mutation');
+   return {rawMaskBiomePixelMatches:tiles,sameSceneLightingPixelMatches:scenes,opaqueBounded:true,noRenderRng:true,fixturesUnchanged:true};
+  });
+  await context.close();
+  assert.deepEqual(errors,[]);assert.deepEqual(external,[]);assert.deepEqual(failed,[]);
+  fs.writeFileSync(path.join(__dirname,'walls.json'),JSON.stringify({parity,errors,external,failed,nativeGR09:'unverified',transport:'restricted loopback/offline standalone approved wall fixture comparison'},null,2)+'\n');console.log('AB08_WALL_PARITY_OK');
+ }finally{await browser.close();await new Promise(ok=>server.close(ok));}
+})().catch(e=>{console.error(e);process.exitCode=1;});

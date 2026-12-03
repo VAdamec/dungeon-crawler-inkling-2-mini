@@ -1,0 +1,47 @@
+{
+  "files": [
+    {
+      "file": "index.html",
+      "sha256": "bc99dea59842b4f89ce5cf4fa243f62bf005427fac96188b0054ad8db24b84e4",
+      "unchanged": true
+    },
+    {
+      "file": "style.css",
+      "sha256": "cbf783c746123000e580ddfe23b613120322e8cdd5607b8243cd84e3c8e552e6",
+      "unchanged": true
+    },
+    {
+      "file": "js/art-runtime.js",
+      "sha256": "ac12a9d1d03226eb16473922efc189ed0b601a784d5051be9d9587c9621d0ae9",
+      "unchanged": true
+    },
+    {
+      "file": "js/sprites.js",
+      "sha256": "4b5ada2976d591ae0221342c8e8630d5272644e5e7253a42e802d0cb832d3660",
+      "unchanged": true
+    },
+    {
+      "file": "js/game.js",
+      "sha256": "07d894bc92c53a49909e7a67a4ea6e13ef832ce933c087ab6b4027464184c329",
+      "unchanged": true
+    },
+    {
+      "file": "tests/game.test.cjs",
+      "sha256": "af8a4e35b51d36e5306f0e21514cd6c5e49e46123d0aa41c5ac78f3d2119baf1",
+      "unchanged": true
+    }
+  ],
+  "stagingUnchanged": true,
+  "approvedArtworkUnchanged": true,
+  "userReferenceUnchanged": true,
+  "syntaxPass": [
+    "js/art-runtime.js",
+    "js/sprites.js",
+    "js/game.js",
+    "tests/game.test.cjs",
+    "docs/reviews/2026-12-02-ab05a-compatibility/check-audit.cjs",
+    "docs/reviews/2026-12-02-ab05a-compatibility/verify-fixtures.cjs",
+    "docs/previews/2026-12-02-bosses/ab04-v1/preview.js"
+  ],
+  "nativeGR09": "unverified"
+}

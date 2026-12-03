@@ -1,0 +1,14 @@
+✔ AB-05B1 freezes released rules and keeps new runs, travel and debug on legacy (570.631084ms)
+✔ AB-05B1 all archived v1 saves hydrate detached and re-export exact durable values as v2 (5540.020458ms)
+✔ AB-05B1 v2 schema is strict and milestone admission never falls back to legacy (461.516292ms)
+✔ AB-05B1 raw v1 limits apply before normalization and oversized v2 export refuses losslessly (2872.403583ms)
+✔ AB-05B1 v1 and v2 loads retain atomic commit, rollback, cancel and resources (659.391583ms)
+✔ AB-05B1 cooperative and file UI paths preserve wire identity and reject unavailable campaigns (195.62425ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 6
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 10412.657084

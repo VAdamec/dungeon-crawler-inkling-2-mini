@@ -1,0 +1,49 @@
+{
+  "approvedOn": "2026-12-02",
+  "authority": "User: Artwork looks good, approved. Please proceed with AB-05A: audit campaign and save compatibility.",
+  "scope": "Visual approval of the selected AB-04 artwork/84 exported frames and preview compositions; not runtime integration, gameplay rules, release or native acceptance",
+  "manifestSHA256": "dbde020d8f2142f669b0ca205a7c94ed55602db9c659f2c9c27e0986157f256d",
+  "assets": [
+    {
+      "id": "medusa",
+      "sourceSHA256": "57e43f4a83756c8782b1ac025da3d303fb9c6c512852ea7e4665b5da29ef746d",
+      "sheetSHA256": "0f45131549403d9cd43d85ea479e6e7a485df82f46e4230b8f6e5f3428ba07b4",
+      "frames": 24
+    },
+    {
+      "id": "darkWizard",
+      "sourceSHA256": "37cf7697a2d4c2d667ddacb814bce3fd92053456f16426635b638d75e5ecf435",
+      "sheetSHA256": "43583d3df8c9097bf941ba21a389c266545249d7218632a86afeb308d67e17a4",
+      "frames": 24
+    },
+    {
+      "id": "golem",
+      "sourceSHA256": "b8f8617cd23d70d9918322e3e8e14cd95325f3002038c458b64d1ea8f6c709e3",
+      "sheetSHA256": "f05888d5455592bbaacee37fe56283746d406abdb822fbd3e9eefbb3b5cf693b",
+      "frames": 24
+    },
+    {
+      "id": "petrifiedHero",
+      "sourceSHA256": "8e957e2218012d5b863d826de4858a199bfd91da0b6eac074b0b6f504d4a4b1a",
+      "sheetSHA256": "4658c7397450d30e65c2080048834f89ece6a11ede341fe8f799b12c1bb159e8",
+      "frames": 4
+    },
+    {
+      "id": "freezeAura",
+      "sourceSHA256": "248e445af795d31a1b469d48e73f1070716fe9ca40acfee5603900c0d48a7fc4",
+      "sheetSHA256": "5037e05a00db91cf6f28ffc3586a2640942fc6d4f19e3992d9cfaf89f18d6142",
+      "frames": 4
+    },
+    {
+      "id": "magicDissipation",
+      "sourceSHA256": "4fd693984ce34fe81272dafaa305de0dff55df5ffabf705ee91e9f0190b17f5e",
+      "sheetSHA256": "202c09299a7aaffe11f1cfa4a48286bb9e5d4eba0aa44fcbd27be0f0ba6eca37",
+      "frames": 4
+    }
+  ],
+  "excluded": [
+    "freezeAura/generated-source.png (rejected v1 aura source)"
+  ],
+  "runtimeIntegration": false,
+  "nativeGR09": "unverified"
+}

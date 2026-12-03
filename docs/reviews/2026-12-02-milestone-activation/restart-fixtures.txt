@@ -1,0 +1,19 @@
+✔ legacy boss roster retains every original gate with distinct names and scaled rewards (1102.431166ms)
+✔ legacy boss floors retain large connected halls and trap-free arenas over varied generations (1145.300458ms)
+✔ boss defeat frames are clamped, hidden-tab safe, identity-bound, and skippable (695.383875ms)
+✔ legacy remaining bosses use distinct defeat motifs and cleanup without repeating rewards (1480.255ms)
+✔ Activation new games launch and restart with the complete milestone campaign (1147.810208ms)
+✔ Activation valid v1 and both v2 profiles load bidirectionally with exact durable values and resources (1024.432125ms)
+✔ Activation legacy imports retain unseen encounters travel and combat while new games use new rules (1139.56925ms)
+✔ Activation public save/load preserves active protected expired and post-kill petrification deadlines (741.124ms)
+✔ Activation strict readers reject unknown mixed-profile malformed status and forged Golem saves atomically (1359.185083ms)
+✔ Activation cooperative file previews commit only on confirmation and label incoming profiles (795.320458ms)
+✔ Activation cross-profile presentation rollback cancel and stale callbacks preserve the receiver (812.031958ms)
+ℹ tests 11
+ℹ suites 0
+ℹ pass 11
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 11562.0155

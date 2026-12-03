@@ -1,0 +1,70 @@
+437:const FLOOR_FIELDS = ['map', 'rooms', 'potions', 'stairs', 'upstairs', 'treasures', 'merchant', 'prisoner',
+441:const SAVE_FORMAT = 'dungeon-crawler-save', SAVE_FORMAT_VERSION = 1;
+442:const SAVE_MAX_BYTES = 32 * 1024 * 1024, SAVE_MAX_NODES = 4000000, SAVE_MAX_DEPTH = 16;
+443:const SAVE_RUN_FIELDS = ['depth','area','kills','turn','player','spellReadyAt','inventory','townScrolls','gold','equipment',
+448:const SAVE_MONSTER_FIELDS = ['name','sprite','x','y','hp','maxHp','atk','def','xp','gold','id','minDepth','range',
+452:function saveRequire(condition, message) {
+456:function saveFields(value, required, optional = []) {
+463:function saveList(value, max, min = 0) {
+467:function saveNumber(value, min = 0, max = Number.MAX_SAFE_INTEGER, integer = false) {
+472:function saveCount(value, min = 0, max = Number.MAX_SAFE_INTEGER) { saveNumber(value, min, max, true); }
+473:function saveBoolean(value) { saveRequire(typeof value === 'boolean', 'expected boolean'); }
+474:function saveEnum(value, choices) { saveRequire(choices.includes(value), 'unknown identity'); }
+475:function saveText(value, max) { saveRequire(typeof value === 'string' && value.length <= max, 'text length/type'); }
+477:function savePoint(value, map = null) {
+482:function saveTile(value, map = null) { saveFields(value, ['x','y']); savePoint(value, map); }
+493:    saveRequire(bytes<=SAVE_MAX_BYTES,'UTF-8 size exceeds 32 MiB');
+496:    else if (char==='{' || char==='[') { depth++;saveRequire(depth<=SAVE_MAX_DEPTH,'nesting exceeds 16'); }
+503:  saveText(text,SAVE_MAX_BYTES);
+513:function saveTextBudget(text) { return drainSaveSteps(saveTextBudgetSteps(text)); }
+515:function saveScalarBytes(value) {
+537:    saveRequire(++nodes <= SAVE_MAX_NODES, 'structure exceeds 4000000 nodes');
+542:      saveRequire(bytes <= SAVE_MAX_BYTES, 'UTF-8 size exceeds 32 MiB');
+546:    saveRequire(item.depth < SAVE_MAX_DEPTH && !ancestors.has(v), 'nesting/cycle');
+551:    saveRequire(keys.length <= SAVE_MAX_NODES - nodes, 'structure exceeds 4000000 nodes');
+557:    saveRequire(bytes <= SAVE_MAX_BYTES, 'UTF-8 size exceeds 32 MiB');
+563:function saveStructure(value) { return drainSaveSteps(saveStructureSteps(value)); }
+565:function saveMap(map) {
+570:function saveVisited(visited) {
+580:function saveUniqueIds(rows) {
+588:function saveItem(item, map = null) {
+599:function saveMerchant(merchant, map, town = false) {
+607:function saveMonsterDefinition(monster, depth) {
+628:function saveMonster(monster, depth, map, current) {
+629:  saveFields(monster,['name','sprite','x','y','hp','maxHp','atk','def','xp','gold','id'].concat(current?['nextAttackAt']:[]),SAVE_MONSTER_FIELDS);
+634:  for (const key of SAVE_MONSTER_FIELDS) {
+640:function saveFloorData(floor, depth) {
+641:  saveFields(floor,FLOOR_FIELDS.concat('descentRewarded'));
+706:function saveTownData(town) {
+744:  saveFields(run,SAVE_RUN_FIELDS.concat(['floors','town','encounter']));
+818:  saveRequire(data.format===SAVE_FORMAT,'format'); saveRequire(data.formatVersion===SAVE_FORMAT_VERSION,'unsupported format version');
+834:function saveRunData(run) { return drainSaveSteps(saveRunDataSteps(run)); }
+835:function validateSaveData(value) { return drainSaveSteps(validateSaveDataSteps(value)); }
+836:function parseSaveData(text) { return drainSaveSteps(parseSaveDataSteps(text)); }
+838:function savePick(source, fields) {
+844:function saveCaptureVisited(visited) {
+855:  const run=savePick(source,SAVE_RUN_FIELDS);
+862:    const floor=savePick(active?source:cached,FLOOR_FIELDS);
+866:    floor.monsterSpawns=floor.monsterSpawns.map(m=>savePick(m,SAVE_MONSTER_FIELDS));
+879:    run.encounter={monsters:source.monsters.map(m=>savePick(m,SAVE_MONSTER_FIELDS)),
+882:  return {format:SAVE_FORMAT,formatVersion:SAVE_FORMAT_VERSION,gameVersion:GAME_VERSION,createdAt:context.createdAt,run};
+885:function captureSaveData(source,context) { return validateSaveData(projectSaveData(source,context)); }
+899:function saveWorkNow() { return window.performance && typeof window.performance.now==='function' ? window.performance.now() : Date.now(); }
+931:function saveNeedsCooperation(value) {
+936:function saveGameFileCooperatively(owner,context) {
+962:function commitSaveFileData(session,ui,data,candidate) {
+995:function saveGameFile() {
+1122:function saveFileReadCurrent(session, read) {
+1145:function saveFileReadError(session, read, message) {
+1156:  if (!Number.isSafeInteger(file.size) || file.size<0 || file.size>SAVE_MAX_BYTES) {
+1218:    ...savePick(run,SAVE_RUN_FIELDS), floors:run.floors, town,
+1230:    for (const field of FLOOR_FIELDS) candidate[field] = run.floors[run.depth][field];
+1246:function hydrateSaveData(value) { return drainSaveSteps(hydrateSaveDataSteps(value)); }
+1248:function saveLoadAllowed() {
+1266:function saveLoadSessionBound(session) {
+1272:function saveLoadSessionCurrent(session) { return saveLoadSessionBound(session) && saveLoadAllowed(); }
+1345:function commitSaveLoad(session, value) {
+1763:function saveTown() {
+3164:function saveFloor() {
+3167:  for (const field of FLOOR_FIELDS) floor[field] = state[field];
+3213:    for (const field of FLOOR_FIELDS) state[field] = floor[field];

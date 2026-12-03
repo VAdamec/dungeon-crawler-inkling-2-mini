@@ -1,0 +1,1392 @@
+{
+  "rows": [
+    {
+      "tag": "42",
+      "seed": 42,
+      "policy": "explore-all",
+      "outcome": "medusa-defeated",
+      "actions": 55460,
+      "arrival": {
+        "label": "arrival-40",
+        "file": "42-arrival-40.json.gz",
+        "step": 55128,
+        "depth": 40,
+        "area": "dungeon",
+        "hp": 182,
+        "maxHp": 280,
+        "mp": 100,
+        "maxMp": 100,
+        "level": 21,
+        "xp": 35642,
+        "atk": 86,
+        "def": 35,
+        "gold": 65535,
+        "potions": 311,
+        "scrolls": 11,
+        "kills": 1358,
+        "turn": 54323,
+        "activeTime": 11014.1999999947,
+        "position": [
+          6,
+          5
+        ],
+        "equipment": {
+          "weapon": {
+            "x": 76,
+            "y": 55,
+            "name": "Bow",
+            "sprite": "bow",
+            "gold": 50,
+            "kind": "weapon",
+            "atk": 8,
+            "str": 1,
+            "range": 3,
+            "id": 0
+          },
+          "armor": {
+            "x": 86,
+            "y": 3,
+            "name": "Armor",
+            "sprite": "armor",
+            "gold": 45,
+            "kind": "armor",
+            "def": 4,
+            "str": 1,
+            "id": 2
+          },
+          "ring": {
+            "x": 44,
+            "y": 50,
+            "name": "Ring",
+            "sprite": "ring",
+            "gold": 80,
+            "kind": "ring",
+            "maxHp": 20,
+            "atk": 3,
+            "def": 2,
+            "str": 1,
+            "dex": 2,
+            "id": 2
+          }
+        },
+        "spells": {
+          "fireball": true,
+          "heal": true,
+          "greaterHeal": true,
+          "frostbolt": true,
+          "magicBarrier": true
+        },
+        "retreatRemaining": 0,
+        "boss": {
+          "name": "Medusa",
+          "hp": 653,
+          "maxHp": 653
+        },
+        "bossDefeated": false,
+        "messages": [
+          "The flames burn you!",
+          "Wild Boar: \u201cI died to one of those once. You are doing fine.\u201d",
+          "Dust and falling stones! Move off the cracked tile!",
+          "Dust and falling stones! Move off the cracked tile!",
+          "You descend to depth 40. +223 gold"
+        ],
+        "goal": "explore known frontier",
+        "stopped": null
+      },
+      "firstSight": {
+        "label": "medusa-first-sight",
+        "file": "42-medusa-first-sight.json.gz",
+        "step": 55359,
+        "depth": 40,
+        "area": "dungeon",
+        "hp": 186,
+        "maxHp": 280,
+        "mp": 100,
+        "maxMp": 100,
+        "level": 21,
+        "xp": 42643,
+        "atk": 86,
+        "def": 35,
+        "gold": 66703,
+        "potions": 313,
+        "scrolls": 11,
+        "kills": 1374,
+        "turn": 54542,
+        "activeTime": 11060.179999994563,
+        "position": [
+          69,
+          26
+        ],
+        "equipment": {
+          "weapon": {
+            "x": 76,
+            "y": 55,
+            "name": "Bow",
+            "sprite": "bow",
+            "gold": 50,
+            "kind": "weapon",
+            "atk": 8,
+            "str": 1,
+            "range": 3,
+            "id": 0
+          },
+          "armor": {
+            "x": 86,
+            "y": 3,
+            "name": "Armor",
+            "sprite": "armor",
+            "gold": 45,
+            "kind": "armor",
+            "def": 4,
+            "str": 1,
+            "id": 2
+          },
+          "ring": {
+            "x": 44,
+            "y": 50,
+            "name": "Ring",
+            "sprite": "ring",
+            "gold": 80,
+            "kind": "ring",
+            "maxHp": 20,
+            "atk": 3,
+            "def": 2,
+            "str": 1,
+            "dex": 2,
+            "id": 2
+          }
+        },
+        "spells": {
+          "fireball": true,
+          "heal": true,
+          "greaterHeal": true,
+          "frostbolt": true,
+          "magicBarrier": true
+        },
+        "retreatRemaining": 0,
+        "boss": {
+          "name": "Medusa",
+          "hp": 653,
+          "maxHp": 653
+        },
+        "bossDefeated": false,
+        "messages": [
+          "You shoot Healer with your Bow.",
+          "Healer slain! +513 XP +73 gold",
+          "You shoot Healer with your Bow.",
+          "Medusa casts a spell and hits you for 152!",
+          "You drink a potion. +74 HP"
+        ],
+        "goal": "explore known frontier",
+        "stopped": null
+      },
+      "after": {
+        "depth": 40,
+        "area": "dungeon",
+        "hp": 280,
+        "maxHp": 280,
+        "mp": 38,
+        "maxMp": 100,
+        "level": 21,
+        "xp": 45843,
+        "atk": 86,
+        "def": 35,
+        "gold": 68212,
+        "potions": 306,
+        "scrolls": 11,
+        "kills": 1378,
+        "turn": 54632,
+        "activeTime": 11078.819999994508,
+        "position": [
+          68,
+          33
+        ],
+        "equipment": {
+          "weapon": {
+            "x": 76,
+            "y": 55,
+            "name": "Bow",
+            "sprite": "bow",
+            "gold": 50,
+            "kind": "weapon",
+            "atk": 8,
+            "str": 1,
+            "range": 3,
+            "id": 0
+          },
+          "armor": {
+            "x": 86,
+            "y": 3,
+            "name": "Armor",
+            "sprite": "armor",
+            "gold": 45,
+            "kind": "armor",
+            "def": 4,
+            "str": 1,
+            "id": 2
+          },
+          "ring": {
+            "x": 44,
+            "y": 50,
+            "name": "Ring",
+            "sprite": "ring",
+            "gold": 80,
+            "kind": "ring",
+            "maxHp": 20,
+            "atk": 3,
+            "def": 2,
+            "str": 1,
+            "dex": 2,
+            "id": 2
+          }
+        },
+        "spells": {
+          "fireball": true,
+          "heal": true,
+          "greaterHeal": true,
+          "frostbolt": true,
+          "magicBarrier": true
+        },
+        "retreatRemaining": 0,
+        "boss": {
+          "name": "Medusa",
+          "hp": -2,
+          "maxHp": 653
+        },
+        "bossDefeated": true,
+        "messages": [
+          "Medusa is now available at the companion board.",
+          "Medusa agrees to join you as a tiny, reluctant companion.",
+          "Medusa: \u201cCongratulations. I now yearn for a smaller office.\u201d",
+          "Medusa slain! +1881 XP +1290 gold. Medusa is defeated! The stairs are unlocked!",
+          "You cast Fireball at 1 monster."
+        ],
+        "goal": "known loot/key/rescue",
+        "stopped": null
+      },
+      "encounterInputCounts": {
+        "v": 3,
+        "f": 4,
+        "h": 8,
+        "c": 2,
+        "ArrowUp": 13,
+        "ArrowLeft": 19,
+        "e": 13,
+        "ArrowDown": 20,
+        " ": 1,
+        "ArrowRight": 18
+      },
+      "encounterActiveSeconds": 18.63999999994485,
+      "netPotionChange": -7
+    },
+    {
+      "tag": "713",
+      "seed": 713,
+      "policy": "explore-all",
+      "outcome": "medusa-defeated",
+      "actions": 59856,
+      "arrival": {
+        "label": "arrival-40",
+        "file": "713-arrival-40.json.gz",
+        "step": 57836,
+        "depth": 40,
+        "area": "dungeon",
+        "hp": 237,
+        "maxHp": 280,
+        "mp": 100,
+        "maxMp": 100,
+        "level": 21,
+        "xp": 45035,
+        "atk": 86,
+        "def": 35,
+        "gold": 64426,
+        "potions": 323,
+        "scrolls": 5,
+        "kills": 1344,
+        "turn": 57151,
+        "activeTime": 11556.779999993085,
+        "position": [
+          6,
+          5
+        ],
+        "equipment": {
+          "weapon": {
+            "x": 16,
+            "y": 6,
+            "name": "Bow",
+            "sprite": "bow",
+            "gold": 50,
+            "kind": "weapon",
+            "atk": 8,
+            "str": 1,
+            "range": 3,
+            "id": 3
+          },
+          "armor": {
+            "x": 86,
+            "y": 35,
+            "name": "Armor",
+            "sprite": "armor",
+            "gold": 45,
+            "kind": "armor",
+            "def": 4,
+            "str": 1,
+            "id": 0
+          },
+          "ring": {
+            "x": 66,
+            "y": 14,
+            "name": "Ring",
+            "sprite": "ring",
+            "gold": 80,
+            "kind": "ring",
+            "maxHp": 20,
+            "atk": 3,
+            "def": 2,
+            "str": 1,
+            "dex": 2,
+            "id": 1
+          }
+        },
+        "spells": {
+          "fireball": true,
+          "heal": true,
+          "frostbolt": true,
+          "greaterHeal": true,
+          "magicBarrier": true
+        },
+        "retreatRemaining": 0,
+        "boss": {
+          "name": "Medusa",
+          "hp": 653,
+          "maxHp": 653
+        },
+        "bossDefeated": false,
+        "messages": [
+          "Dust and falling stones! Move off the cracked tile!",
+          "Wild Boar: \u201cThe floor warned you. I admired your commitment.\u201d",
+          "The flames burn you!",
+          "Wild Boar: \u201cI died to one of those once. You are doing fine.\u201d",
+          "You descend to depth 40. +3 gold"
+        ],
+        "goal": "explore known frontier",
+        "stopped": null
+      },
+      "firstSight": {
+        "label": "medusa-first-sight",
+        "file": "713-medusa-first-sight.json.gz",
+        "step": 57954,
+        "depth": 40,
+        "area": "dungeon",
+        "hp": 255,
+        "maxHp": 280,
+        "mp": 100,
+        "maxMp": 100,
+        "level": 21,
+        "xp": 46178,
+        "atk": 86,
+        "def": 35,
+        "gold": 64791,
+        "potions": 323,
+        "scrolls": 5,
+        "kills": 1349,
+        "turn": 57267,
+        "activeTime": 11580.099999993015,
+        "position": [
+          84,
+          27
+        ],
+        "equipment": {
+          "weapon": {
+            "x": 16,
+            "y": 6,
+            "name": "Bow",
+            "sprite": "bow",
+            "gold": 50,
+            "kind": "weapon",
+            "atk": 8,
+            "str": 1,
+            "range": 3,
+            "id": 3
+          },
+          "armor": {
+            "x": 86,
+            "y": 35,
+            "name": "Armor",
+            "sprite": "armor",
+            "gold": 45,
+            "kind": "armor",
+            "def": 4,
+            "str": 1,
+            "id": 0
+          },
+          "ring": {
+            "x": 66,
+            "y": 14,
+            "name": "Ring",
+            "sprite": "ring",
+            "gold": 80,
+            "kind": "ring",
+            "maxHp": 20,
+            "atk": 3,
+            "def": 2,
+            "str": 1,
+            "dex": 2,
+            "id": 1
+          }
+        },
+        "spells": {
+          "fireball": true,
+          "heal": true,
+          "frostbolt": true,
+          "greaterHeal": true,
+          "magicBarrier": true
+        },
+        "retreatRemaining": 0,
+        "boss": {
+          "name": "Medusa",
+          "hp": 653,
+          "maxHp": 653
+        },
+        "bossDefeated": false,
+        "messages": [
+          "Key collected! Defeat Medusa to unlock the stairs.",
+          "You shoot Slime with your Bow.",
+          "Slime slain! +147 XP +73 gold",
+          "You shoot Slime with your Bow.",
+          "You dodge Medusa's spell!"
+        ],
+        "goal": "explore known frontier",
+        "stopped": null
+      },
+      "after": {
+        "depth": 40,
+        "area": "dungeon",
+        "hp": 280,
+        "maxHp": 280,
+        "mp": 64,
+        "maxMp": 100,
+        "level": 21,
+        "xp": 61391,
+        "atk": 86,
+        "def": 35,
+        "gold": 68490,
+        "potions": 328,
+        "scrolls": 5,
+        "kills": 1383,
+        "turn": 59141,
+        "activeTime": 11959.599999991886,
+        "position": [
+          38,
+          50
+        ],
+        "equipment": {
+          "weapon": {
+            "x": 16,
+            "y": 6,
+            "name": "Bow",
+            "sprite": "bow",
+            "gold": 50,
+            "kind": "weapon",
+            "atk": 8,
+            "str": 1,
+            "range": 3,
+            "id": 3
+          },
+          "armor": {
+            "x": 86,
+            "y": 35,
+            "name": "Armor",
+            "sprite": "armor",
+            "gold": 45,
+            "kind": "armor",
+            "def": 4,
+            "str": 1,
+            "id": 0
+          },
+          "ring": {
+            "x": 66,
+            "y": 14,
+            "name": "Ring",
+            "sprite": "ring",
+            "gold": 80,
+            "kind": "ring",
+            "maxHp": 20,
+            "atk": 3,
+            "def": 2,
+            "str": 1,
+            "dex": 2,
+            "id": 1
+          }
+        },
+        "spells": {
+          "fireball": true,
+          "heal": true,
+          "frostbolt": true,
+          "greaterHeal": true,
+          "magicBarrier": true
+        },
+        "retreatRemaining": 0,
+        "boss": {
+          "name": "Medusa",
+          "hp": -2,
+          "maxHp": 653
+        },
+        "bossDefeated": true,
+        "messages": [
+          "Medusa is now available at the companion board.",
+          "Medusa agrees to join you as a tiny, reluctant companion.",
+          "Medusa: \u201cCongratulations. I now yearn for a smaller office.\u201d",
+          "Medusa slain! +1881 XP +1290 gold. Medusa is defeated! The stairs are unlocked!",
+          "You cast Frostbolt at Medusa."
+        ],
+        "goal": "patrol previously explored rooms for key",
+        "stopped": null
+      },
+      "encounterInputCounts": {
+        "v": 3,
+        "f": 4,
+        "ArrowUp": 334,
+        "h": 11,
+        "ArrowDown": 357,
+        "ArrowLeft": 546,
+        "ArrowRight": 500,
+        " ": 16,
+        "e": 130,
+        "c": 1
+      },
+      "encounterActiveSeconds": 379.4999999988704,
+      "netPotionChange": 5
+    },
+    {
+      "tag": "20261202",
+      "seed": 20261202,
+      "policy": "explore-all",
+      "outcome": "medusa-defeated",
+      "actions": 56398,
+      "arrival": {
+        "label": "arrival-40",
+        "file": "20261202-arrival-40.json.gz",
+        "step": 55846,
+        "depth": 40,
+        "area": "dungeon",
+        "hp": 280,
+        "maxHp": 280,
+        "mp": 100,
+        "maxMp": 100,
+        "level": 21,
+        "xp": 46309,
+        "atk": 86,
+        "def": 35,
+        "gold": 65407,
+        "potions": 310,
+        "scrolls": 5,
+        "kills": 1351,
+        "turn": 55152,
+        "activeTime": 11158.17999999427,
+        "position": [
+          6,
+          5
+        ],
+        "equipment": {
+          "weapon": {
+            "x": 36,
+            "y": 38,
+            "name": "Bow",
+            "sprite": "bow",
+            "gold": 50,
+            "kind": "weapon",
+            "atk": 8,
+            "str": 1,
+            "range": 3,
+            "id": 3
+          },
+          "armor": {
+            "x": 6,
+            "y": 35,
+            "name": "Armor",
+            "sprite": "armor",
+            "gold": 45,
+            "kind": "armor",
+            "def": 4,
+            "str": 1,
+            "id": 1
+          },
+          "ring": {
+            "x": 18,
+            "y": 4,
+            "name": "Ring",
+            "sprite": "ring",
+            "gold": 80,
+            "kind": "ring",
+            "maxHp": 20,
+            "atk": 3,
+            "def": 2,
+            "str": 1,
+            "dex": 2,
+            "id": 0
+          }
+        },
+        "spells": {
+          "fireball": true,
+          "heal": true,
+          "frostbolt": true,
+          "greaterHeal": true,
+          "magicBarrier": true
+        },
+        "retreatRemaining": 0,
+        "boss": {
+          "name": "Medusa",
+          "hp": 653,
+          "maxHp": 653
+        },
+        "bossDefeated": false,
+        "messages": [
+          "Slime slain! +143 XP +72 gold",
+          "You shoot Slime with your Bow.",
+          "Dust and falling stones! Move off the cracked tile!",
+          "Wild Boar: \u201cThe floor warned you. I admired your commitment.\u201d",
+          "You descend to depth 40. +3 gold"
+        ],
+        "goal": "explore known frontier",
+        "stopped": null
+      },
+      "firstSight": {
+        "label": "medusa-first-sight",
+        "file": "20261202-medusa-first-sight.json.gz",
+        "step": 56117,
+        "depth": 40,
+        "area": "dungeon",
+        "hp": 179,
+        "maxHp": 280,
+        "mp": 100,
+        "maxMp": 100,
+        "level": 21,
+        "xp": 52432,
+        "atk": 86,
+        "def": 35,
+        "gold": 66648,
+        "potions": 313,
+        "scrolls": 5,
+        "kills": 1368,
+        "turn": 55418,
+        "activeTime": 11212.07999999411,
+        "position": [
+          68,
+          47
+        ],
+        "equipment": {
+          "weapon": {
+            "x": 36,
+            "y": 38,
+            "name": "Bow",
+            "sprite": "bow",
+            "gold": 50,
+            "kind": "weapon",
+            "atk": 8,
+            "str": 1,
+            "range": 3,
+            "id": 3
+          },
+          "armor": {
+            "x": 6,
+            "y": 35,
+            "name": "Armor",
+            "sprite": "armor",
+            "gold": 45,
+            "kind": "armor",
+            "def": 4,
+            "str": 1,
+            "id": 1
+          },
+          "ring": {
+            "x": 18,
+            "y": 4,
+            "name": "Ring",
+            "sprite": "ring",
+            "gold": 80,
+            "kind": "ring",
+            "maxHp": 20,
+            "atk": 3,
+            "def": 2,
+            "str": 1,
+            "dex": 2,
+            "id": 0
+          }
+        },
+        "spells": {
+          "fireball": true,
+          "heal": true,
+          "frostbolt": true,
+          "greaterHeal": true,
+          "magicBarrier": true
+        },
+        "retreatRemaining": 0,
+        "boss": {
+          "name": "Medusa",
+          "hp": 653,
+          "maxHp": 653
+        },
+        "bossDefeated": false,
+        "messages": [
+          "You shoot Healer with your Bow.",
+          "You shoot Healer with your Bow.",
+          "Healer slain! +513 XP +73 gold",
+          "You shoot Healer with your Bow.",
+          "You dodge Medusa's spell!"
+        ],
+        "goal": "explore known frontier",
+        "stopped": null
+      },
+      "after": {
+        "depth": 40,
+        "area": "dungeon",
+        "hp": 207,
+        "maxHp": 280,
+        "mp": 26,
+        "maxMp": 100,
+        "level": 21,
+        "xp": 59851,
+        "atk": 86,
+        "def": 35,
+        "gold": 68947,
+        "potions": 306,
+        "scrolls": 5,
+        "kills": 1382,
+        "turn": 55677,
+        "activeTime": 11267.179999993947,
+        "position": [
+          36,
+          32
+        ],
+        "equipment": {
+          "weapon": {
+            "x": 36,
+            "y": 38,
+            "name": "Bow",
+            "sprite": "bow",
+            "gold": 50,
+            "kind": "weapon",
+            "atk": 8,
+            "str": 1,
+            "range": 3,
+            "id": 3
+          },
+          "armor": {
+            "x": 6,
+            "y": 35,
+            "name": "Armor",
+            "sprite": "armor",
+            "gold": 45,
+            "kind": "armor",
+            "def": 4,
+            "str": 1,
+            "id": 1
+          },
+          "ring": {
+            "x": 18,
+            "y": 4,
+            "name": "Ring",
+            "sprite": "ring",
+            "gold": 80,
+            "kind": "ring",
+            "maxHp": 20,
+            "atk": 3,
+            "def": 2,
+            "str": 1,
+            "dex": 2,
+            "id": 0
+          }
+        },
+        "spells": {
+          "fireball": true,
+          "heal": true,
+          "frostbolt": true,
+          "greaterHeal": true,
+          "magicBarrier": true
+        },
+        "retreatRemaining": 0,
+        "boss": {
+          "name": "Medusa",
+          "hp": -106,
+          "maxHp": 653
+        },
+        "bossDefeated": true,
+        "messages": [
+          "Medusa is now available at the companion board.",
+          "Medusa agrees to join you as a tiny, reluctant companion.",
+          "Medusa: \u201cTechnically, I still haunt this floor. Rent free.\u201d",
+          "Medusa slain! +1881 XP +1290 gold. Medusa is defeated! The stairs are unlocked!",
+          "You cast Frostbolt at Medusa."
+        ],
+        "goal": "known loot/key/rescue",
+        "stopped": null
+      },
+      "encounterInputCounts": {
+        "ArrowLeft": 69,
+        "ArrowDown": 38,
+        "e": 54,
+        "ArrowRight": 37,
+        " ": 7,
+        "ArrowUp": 53,
+        "h": 13,
+        "c": 2,
+        "v": 5,
+        "f": 3
+      },
+      "encounterActiveSeconds": 55.099999999836655,
+      "netPotionChange": -7
+    },
+    {
+      "tag": "42-key-first",
+      "seed": 42,
+      "policy": "key-first",
+      "outcome": "medusa-defeated",
+      "actions": 30063,
+      "arrival": {
+        "label": "arrival-40",
+        "file": "42-key-first-arrival-40.json.gz",
+        "step": 29684,
+        "depth": 40,
+        "area": "dungeon",
+        "hp": 187,
+        "maxHp": 270,
+        "mp": 96,
+        "maxMp": 96,
+        "level": 20,
+        "xp": 58813,
+        "atk": 83,
+        "def": 34,
+        "gold": 47629,
+        "potions": 177,
+        "scrolls": 6,
+        "kills": 1014,
+        "turn": 29077,
+        "activeTime": 5926.220000000478,
+        "position": [
+          6,
+          5
+        ],
+        "equipment": {
+          "weapon": {
+            "name": "Bow",
+            "sprite": "bow",
+            "gold": 50,
+            "kind": "weapon",
+            "atk": 8,
+            "str": 1,
+            "range": 3,
+            "id": 103
+          },
+          "armor": {
+            "x": 86,
+            "y": 3,
+            "name": "Armor",
+            "sprite": "armor",
+            "gold": 45,
+            "kind": "armor",
+            "def": 4,
+            "str": 1,
+            "id": 2
+          },
+          "ring": {
+            "x": 44,
+            "y": 50,
+            "name": "Ring",
+            "sprite": "ring",
+            "gold": 80,
+            "kind": "ring",
+            "maxHp": 20,
+            "atk": 3,
+            "def": 2,
+            "str": 1,
+            "dex": 2,
+            "id": 2
+          }
+        },
+        "spells": {
+          "fireball": true,
+          "heal": true,
+          "magicBarrier": true,
+          "frostbolt": true,
+          "greaterHeal": true
+        },
+        "retreatRemaining": 0,
+        "boss": {
+          "name": "Medusa",
+          "hp": 653,
+          "maxHp": 653
+        },
+        "bossDefeated": false,
+        "messages": [
+          "Wild Boar: \u201cThe floor warned you. I admired your commitment.\u201d",
+          "The flames burn you!",
+          "Wild Boar: \u201cI died to one of those once. You are doing fine.\u201d",
+          "Dust and falling stones! Move off the cracked tile!",
+          "You descend to depth 40. +3 gold"
+        ],
+        "goal": "key-first discovered descent",
+        "stopped": null
+      },
+      "firstSight": {
+        "label": "medusa-first-sight",
+        "file": "42-key-first-medusa-first-sight.json.gz",
+        "step": 30011,
+        "depth": 40,
+        "area": "dungeon",
+        "hp": 208,
+        "maxHp": 270,
+        "mp": 96,
+        "maxMp": 96,
+        "level": 20,
+        "xp": 65053,
+        "atk": 83,
+        "def": 34,
+        "gold": 48784,
+        "potions": 184,
+        "scrolls": 7,
+        "kills": 1029,
+        "turn": 29392,
+        "activeTime": 5991.560000000553,
+        "position": [
+          69,
+          54
+        ],
+        "equipment": {
+          "weapon": {
+            "name": "Bow",
+            "sprite": "bow",
+            "gold": 50,
+            "kind": "weapon",
+            "atk": 8,
+            "str": 1,
+            "range": 3,
+            "id": 103
+          },
+          "armor": {
+            "x": 86,
+            "y": 3,
+            "name": "Armor",
+            "sprite": "armor",
+            "gold": 45,
+            "kind": "armor",
+            "def": 4,
+            "str": 1,
+            "id": 2
+          },
+          "ring": {
+            "x": 44,
+            "y": 50,
+            "name": "Ring",
+            "sprite": "ring",
+            "gold": 80,
+            "kind": "ring",
+            "maxHp": 20,
+            "atk": 3,
+            "def": 2,
+            "str": 1,
+            "dex": 2,
+            "id": 2
+          }
+        },
+        "spells": {
+          "fireball": true,
+          "heal": true,
+          "magicBarrier": true,
+          "frostbolt": true,
+          "greaterHeal": true
+        },
+        "retreatRemaining": 0,
+        "boss": {
+          "name": "Medusa",
+          "hp": 653,
+          "maxHp": 653
+        },
+        "bossDefeated": false,
+        "messages": [
+          "You shoot Mage with your Bow.",
+          "You shoot Mage with your Bow.",
+          "Mage slain! +410 XP +73 gold",
+          "You shoot Mage with your Bow.",
+          "You dodge Medusa's spell!"
+        ],
+        "goal": "explore known frontier",
+        "stopped": null
+      },
+      "after": {
+        "depth": 40,
+        "area": "dungeon",
+        "hp": 270,
+        "maxHp": 270,
+        "mp": 24,
+        "maxMp": 96,
+        "level": 20,
+        "xp": 66934,
+        "atk": 83,
+        "def": 34,
+        "gold": 50074,
+        "potions": 179,
+        "scrolls": 7,
+        "kills": 1030,
+        "turn": 29437,
+        "activeTime": 6000.940000000564,
+        "position": [
+          62,
+          54
+        ],
+        "equipment": {
+          "weapon": {
+            "name": "Bow",
+            "sprite": "bow",
+            "gold": 50,
+            "kind": "weapon",
+            "atk": 8,
+            "str": 1,
+            "range": 3,
+            "id": 103
+          },
+          "armor": {
+            "x": 86,
+            "y": 3,
+            "name": "Armor",
+            "sprite": "armor",
+            "gold": 45,
+            "kind": "armor",
+            "def": 4,
+            "str": 1,
+            "id": 2
+          },
+          "ring": {
+            "x": 44,
+            "y": 50,
+            "name": "Ring",
+            "sprite": "ring",
+            "gold": 80,
+            "kind": "ring",
+            "maxHp": 20,
+            "atk": 3,
+            "def": 2,
+            "str": 1,
+            "dex": 2,
+            "id": 2
+          }
+        },
+        "spells": {
+          "fireball": true,
+          "heal": true,
+          "magicBarrier": true,
+          "frostbolt": true,
+          "greaterHeal": true
+        },
+        "retreatRemaining": 0,
+        "boss": {
+          "name": "Medusa",
+          "hp": -103,
+          "maxHp": 653
+        },
+        "bossDefeated": true,
+        "messages": [
+          "Medusa is now available at the companion board.",
+          "Medusa agrees to join you as a tiny, reluctant companion.",
+          "Medusa: \u201cTechnically, I still haunt this floor. Rent free.\u201d",
+          "Medusa slain! +1881 XP +1290 gold. Medusa is defeated! Find this floor\u2019s key to open the stairs.",
+          "You cast Frostbolt at Medusa."
+        ],
+        "goal": "explore known frontier",
+        "stopped": null
+      },
+      "encounterInputCounts": {
+        "v": 4,
+        "f": 4,
+        "ArrowLeft": 22,
+        "ArrowRight": 15,
+        "h": 5,
+        "c": 1,
+        "Escape": 1
+      },
+      "encounterActiveSeconds": 9.380000000011023,
+      "netPotionChange": -5
+    },
+    {
+      "tag": "713-key-first",
+      "seed": 713,
+      "policy": "key-first",
+      "outcome": "medusa-defeated",
+      "actions": 30391,
+      "arrival": {
+        "label": "arrival-40",
+        "file": "713-key-first-arrival-40.json.gz",
+        "step": 29704,
+        "depth": 40,
+        "area": "dungeon",
+        "hp": 240,
+        "maxHp": 270,
+        "mp": 96,
+        "maxMp": 96,
+        "level": 20,
+        "xp": 74185,
+        "atk": 83,
+        "def": 34,
+        "gold": 51147,
+        "potions": 186,
+        "scrolls": 3,
+        "kills": 1091,
+        "turn": 29191,
+        "activeTime": 5931.560000000483,
+        "position": [
+          6,
+          5
+        ],
+        "equipment": {
+          "weapon": {
+            "x": 20,
+            "y": 23,
+            "name": "Bow",
+            "sprite": "bow",
+            "gold": 50,
+            "kind": "weapon",
+            "atk": 8,
+            "str": 1,
+            "range": 3,
+            "id": 2
+          },
+          "armor": {
+            "x": 82,
+            "y": 28,
+            "name": "Armor",
+            "sprite": "armor",
+            "gold": 45,
+            "kind": "armor",
+            "def": 4,
+            "str": 1,
+            "id": 1
+          },
+          "ring": {
+            "x": 42,
+            "y": 13,
+            "name": "Ring",
+            "sprite": "ring",
+            "gold": 80,
+            "kind": "ring",
+            "maxHp": 20,
+            "atk": 3,
+            "def": 2,
+            "str": 1,
+            "dex": 2,
+            "id": 0
+          }
+        },
+        "spells": {
+          "fireball": true,
+          "heal": true,
+          "magicBarrier": true,
+          "greaterHeal": true,
+          "frostbolt": true
+        },
+        "retreatRemaining": 0,
+        "boss": {
+          "name": "Medusa",
+          "hp": 653,
+          "maxHp": 653
+        },
+        "bossDefeated": false,
+        "messages": [
+          "You shoot Goblin with your Bow.",
+          "You shoot Goblin with your Bow.",
+          "Goblin slain! +315 XP +72 gold",
+          "You shoot Goblin with your Bow.",
+          "You descend to depth 40. +3 gold"
+        ],
+        "goal": "key-first discovered descent",
+        "stopped": null
+      },
+      "firstSight": {
+        "label": "medusa-first-sight",
+        "file": "713-key-first-medusa-first-sight.json.gz",
+        "step": 29825,
+        "depth": 40,
+        "area": "dungeon",
+        "hp": 206,
+        "maxHp": 270,
+        "mp": 96,
+        "maxMp": 96,
+        "level": 20,
+        "xp": 76997,
+        "atk": 83,
+        "def": 34,
+        "gold": 51804,
+        "potions": 186,
+        "scrolls": 3,
+        "kills": 1100,
+        "turn": 29309,
+        "activeTime": 5955.540000000511,
+        "position": [
+          70,
+          27
+        ],
+        "equipment": {
+          "weapon": {
+            "x": 20,
+            "y": 23,
+            "name": "Bow",
+            "sprite": "bow",
+            "gold": 50,
+            "kind": "weapon",
+            "atk": 8,
+            "str": 1,
+            "range": 3,
+            "id": 2
+          },
+          "armor": {
+            "x": 82,
+            "y": 28,
+            "name": "Armor",
+            "sprite": "armor",
+            "gold": 45,
+            "kind": "armor",
+            "def": 4,
+            "str": 1,
+            "id": 1
+          },
+          "ring": {
+            "x": 42,
+            "y": 13,
+            "name": "Ring",
+            "sprite": "ring",
+            "gold": 80,
+            "kind": "ring",
+            "maxHp": 20,
+            "atk": 3,
+            "def": 2,
+            "str": 1,
+            "dex": 2,
+            "id": 0
+          }
+        },
+        "spells": {
+          "fireball": true,
+          "heal": true,
+          "magicBarrier": true,
+          "greaterHeal": true,
+          "frostbolt": true
+        },
+        "retreatRemaining": 0,
+        "boss": {
+          "name": "Medusa",
+          "hp": 653,
+          "maxHp": 653
+        },
+        "bossDefeated": false,
+        "messages": [
+          "You shoot Bat with your Bow.",
+          "Bat slain! +205 XP +73 gold",
+          "Wild Boar: \u201cThat one owes me nine mice and an apology.\u201d",
+          "You shoot Bat with your Bow.",
+          "You dodge Medusa's spell!"
+        ],
+        "goal": "explore known frontier",
+        "stopped": null
+      },
+      "after": {
+        "depth": 40,
+        "area": "dungeon",
+        "hp": 229,
+        "maxHp": 270,
+        "mp": 58,
+        "maxMp": 96,
+        "level": 20,
+        "xp": 86174,
+        "atk": 83,
+        "def": 34,
+        "gold": 54408,
+        "potions": 187,
+        "scrolls": 3,
+        "kills": 1119,
+        "turn": 29856,
+        "activeTime": 6067.00000000064,
+        "position": [
+          21,
+          36
+        ],
+        "equipment": {
+          "weapon": {
+            "x": 20,
+            "y": 23,
+            "name": "Bow",
+            "sprite": "bow",
+            "gold": 50,
+            "kind": "weapon",
+            "atk": 8,
+            "str": 1,
+            "range": 3,
+            "id": 2
+          },
+          "armor": {
+            "x": 82,
+            "y": 28,
+            "name": "Armor",
+            "sprite": "armor",
+            "gold": 45,
+            "kind": "armor",
+            "def": 4,
+            "str": 1,
+            "id": 1
+          },
+          "ring": {
+            "x": 42,
+            "y": 13,
+            "name": "Ring",
+            "sprite": "ring",
+            "gold": 80,
+            "kind": "ring",
+            "maxHp": 20,
+            "atk": 3,
+            "def": 2,
+            "str": 1,
+            "dex": 2,
+            "id": 0
+          }
+        },
+        "spells": {
+          "fireball": true,
+          "heal": true,
+          "magicBarrier": true,
+          "greaterHeal": true,
+          "frostbolt": true
+        },
+        "retreatRemaining": 0,
+        "boss": {
+          "name": "Medusa",
+          "hp": -42,
+          "maxHp": 653
+        },
+        "bossDefeated": true,
+        "messages": [
+          "Medusa is now available at the companion board.",
+          "Medusa agrees to join you as a tiny, reluctant companion.",
+          "Medusa: \u201cI was much taller before our little arrangement.\u201d",
+          "Medusa slain! +1881 XP +1290 gold. Medusa is defeated! The stairs are unlocked!",
+          "You cast Frostbolt at Medusa."
+        ],
+        "goal": "explore known frontier",
+        "stopped": null
+      },
+      "encounterInputCounts": {
+        "v": 4,
+        "f": 3,
+        "ArrowLeft": 156,
+        "ArrowDown": 105,
+        "e": 76,
+        "ArrowRight": 107,
+        " ": 9,
+        "ArrowUp": 96,
+        "h": 7,
+        "c": 2,
+        "Escape": 1
+      },
+      "encounterActiveSeconds": 111.46000000012918,
+      "netPotionChange": 1
+    }
+  ],
+  "nativeGR09": "unverified"
+}

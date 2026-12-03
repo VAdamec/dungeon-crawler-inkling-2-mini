@@ -1,0 +1,116 @@
+{
+  "rows": [
+    {
+      "tag": "42",
+      "source": "42-bartender-defeated.json.gz",
+      "startKey25": true,
+      "startGold": 27027,
+      "startKills": 776,
+      "actions": 29,
+      "final": {
+        "depth": 26,
+        "hp": 190,
+        "mp": 92,
+        "potions": 164,
+        "gold": 27030,
+        "kills": 776,
+        "key25": true,
+        "defeated25": true,
+        "rewarded25": true,
+        "gameOver": false
+      },
+      "outcome": "reached26",
+      "file": "42-through25.json.gz"
+    },
+    {
+      "tag": "713",
+      "source": "713-bartender-defeated.json.gz",
+      "startKey25": false,
+      "startGold": 27437,
+      "startKills": 779,
+      "actions": 35,
+      "final": {
+        "depth": 26,
+        "hp": 145,
+        "mp": 92,
+        "potions": 168,
+        "gold": 27487,
+        "kills": 780,
+        "key25": true,
+        "defeated25": true,
+        "rewarded25": true,
+        "gameOver": false
+      },
+      "outcome": "reached26",
+      "file": "713-through25.json.gz"
+    },
+    {
+      "tag": "20261203",
+      "source": "20261203-bartender-defeated.json.gz",
+      "startKey25": true,
+      "startGold": 27203,
+      "startKills": 783,
+      "actions": 30,
+      "final": {
+        "depth": 26,
+        "hp": 183,
+        "mp": 92,
+        "potions": 173,
+        "gold": 27206,
+        "kills": 783,
+        "key25": true,
+        "defeated25": true,
+        "rewarded25": true,
+        "gameOver": false
+      },
+      "outcome": "reached26",
+      "file": "20261203-through25.json.gz"
+    },
+    {
+      "tag": "713-key-first",
+      "source": "713-key-first-bartender-defeated.json.gz",
+      "startKey25": false,
+      "startGold": 19739,
+      "startKills": 585,
+      "actions": 183,
+      "final": {
+        "depth": 26,
+        "hp": 217,
+        "mp": 88,
+        "potions": 103,
+        "gold": 20165,
+        "kills": 594,
+        "key25": true,
+        "defeated25": true,
+        "rewarded25": true,
+        "gameOver": false
+      },
+      "outcome": "reached26",
+      "file": "713-key-first-through25.json.gz"
+    },
+    {
+      "tag": "42-key-first-cart-aware",
+      "source": "42-key-first-cart-aware-bartender-defeated.json.gz",
+      "startKey25": false,
+      "startGold": 19762,
+      "startKills": 590,
+      "actions": 498,
+      "final": {
+        "depth": 26,
+        "hp": 241,
+        "mp": 88,
+        "potions": 105,
+        "gold": 20846,
+        "kills": 613,
+        "key25": true,
+        "defeated25": true,
+        "rewarded25": true,
+        "gameOver": false
+      },
+      "outcome": "reached26",
+      "file": "42-key-first-cart-aware-through25.json.gz"
+    }
+  ],
+  "nativeGR09": "unverified",
+  "scope": "Public imports of earned Bartender victories then ordinary observed keys/combat/loot/stairs at200ms with full220ms AI ticks. Receiver RNG restarts; original wins retained. No profile/world/position/resource grants; this continuation is separate from the uninterrupted fresh runs."
+}

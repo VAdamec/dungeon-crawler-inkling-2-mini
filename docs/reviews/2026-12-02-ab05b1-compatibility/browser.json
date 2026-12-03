@@ -1,0 +1,29 @@
+{
+  "browser": "158.0.8127.91",
+  "results": [
+    {
+      "mobile": false,
+      "initialV2Download": true,
+      "v1PreviewCancelExact": true,
+      "v1Confirmed15FloorLoadExact": true,
+      "v2DownloadExact": true,
+      "unavailableCooperativeCampaignRefused": true,
+      "filenameIgnored": true,
+      "freshContextV2LoadExact": true
+    },
+    {
+      "mobile": true,
+      "initialV2Download": true,
+      "v1PreviewCancelExact": true,
+      "v1Confirmed15FloorLoadExact": true,
+      "v2DownloadExact": true,
+      "unavailableCooperativeCampaignRefused": true,
+      "filenameIgnored": true,
+      "freshContextV2LoadExact": true
+    }
+  ],
+  "errors": [],
+  "external": [],
+  "transport": "restricted loopback HTTP; offline after bootstrap; actual Blob downloads/FileReader/automated file-input uploads; desktop/touch emulation, not native file://, OS chooser or physical mobile",
+  "nativeGR09": "unverified"
+}

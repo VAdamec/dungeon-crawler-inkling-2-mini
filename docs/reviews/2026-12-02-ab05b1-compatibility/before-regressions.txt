@@ -1,0 +1,200 @@
+✖ AB-05B1 freezes released rules and keeps new runs, travel and debug on legacy (294.072ms)
+✖ AB-05B1 all archived v1 saves hydrate detached and re-export exact durable values as v2 (282.1965ms)
+✖ AB-05B1 v2 schema is strict and milestone admission never falls back to legacy (214.228916ms)
+✖ AB-05B1 raw v1 limits apply before normalization and oversized v2 export refuses losslessly (462.284167ms)
+✖ AB-05B1 v1 and v2 loads retain atomic commit, rollback, cancel and resources (329.332917ms)
+✖ AB-05B1 cooperative and file UI paths preserve wire identity and reject unavailable campaigns (102.956041ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 0
+ℹ fail 6
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1808.561458
+
+✖ failing tests:
+
+test at ../../../../../private/tmp/dungeon-ab05b1-before/tests/game.test.cjs:5686:1
+✖ AB-05B1 freezes released rules and keeps new runs, travel and debug on legacy (294.072ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  + actual - expected
+  
+  + undefined
+  - 'legacy-2.1'
+  
+      at TestContext.<anonymous> (/private/tmp/dungeon-ab05b1-before/tests/game.test.cjs:5690:10)
+      at Test.runInAsyncScope (node:async_hooks:226:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.start (node:internal/test_runner/test:1262:17)
+      at startSubtestAfterBootstrap (node:internal/test_runner/harness:387:17) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: undefined,
+    expected: 'legacy-2.1',
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at ../../../../../private/tmp/dungeon-ab05b1-before/tests/game.test.cjs:5699:1
+✖ AB-05B1 all archived v1 saves hydrate detached and re-export exact durable values as v2 (282.1965ms)
+  AssertionError [ERR_ASSERTION]: d3-alive
+  + actual - expected
+  ... Skipped lines
+  
+    {
+      createdAt: '2026-12-02T18:00:00.000Z',
+      format: 'dungeon-crawler-save',
+  +   formatVersion: 1,
+  -   formatVersion: 2,
+      gameVersion: '2.1.0',
+      run: {
+        activeTime: 0,
+        area: 'dungeon',
+  -     campaignId: 'legacy-2.1',
+        combatElapsed: 0,
+        companion: {
+          id: 'marmalade',
+          x: 5,
+          y: 5
+  ...
+        monsterSpeechReadyAt: 0,
+  -     petrification: {
+  -       frozenUntil: 0,
+  -       protectedUntil: 0
+  -     },
+        player: {
+          def: 3,
+          dex: 10,
+          hp: 60,
+          lvl: 1,
+  
+      at TestContext.<anonymous> (/private/tmp/dungeon-ab05b1-before/tests/game.test.cjs:5709:12)
+      at Test.runInAsyncScope (node:async_hooks:226:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async startSubtestAfterBootstrap (node:internal/test_runner/harness:387:3) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: { format: 'dungeon-crawler-save', formatVersion: 1, gameVersion: '2.1.0', createdAt: '2026-12-02T18:00:00.000Z', run: { depth: 3, area: 'dungeon', kills: 0, turn: 0, player: [Object], spellReadyAt: [Object], inventory: [], townScrolls: 0, gold: 0, equipment: [Object], warnedLow: false, warnedCritical: false, combatElapsed: 0, healElapsed: 0, activeTime: 0, manaRegenAt: 0, retreatReadyAt: 0, selectedCompanion: 'marmalade', unlockedCompanions: [Array], companionChoice: 'marmalade', companionEntryDone: true, companion: [Object], companionSpeechReadyAt: 0, companionQuoteIndex: 0, companionAttackAt: 3, entranceCat: [Object], townExit: null, townPortalOpen: false, monsterSpeechReadyAt: 0, monsterQuoteIndex: 0, messages: [Array], floors: [Object], town: [Object], encounter: [Object] } },
+    expected: { format: 'dungeon-crawler-save', formatVersion: 2, gameVersion: '2.1.0', createdAt: '2026-12-02T18:00:00.000Z', run: { depth: 3, area: 'dungeon', kills: 0, turn: 0, player: [Object], spellReadyAt: [Object], inventory: [], townScrolls: 0, gold: 0, equipment: [Object], warnedLow: false, warnedCritical: false, combatElapsed: 0, healElapsed: 0, activeTime: 0, manaRegenAt: 0, retreatReadyAt: 0, selectedCompanion: 'marmalade', unlockedCompanions: [Array], companionChoice: 'marmalade', companionEntryDone: true, companion: [Object], companionSpeechReadyAt: 0, companionQuoteIndex: 0, companionAttackAt: 3, entranceCat: [Object], townExit: null, townPortalOpen: false, monsterSpeechReadyAt: 0, monsterQuoteIndex: 0, messages: [Array], floors: [Object], town: [Object], encounter: [Object], campaignId: 'legacy-2.1', petrification: [Object] } },
+    operator: 'deepStrictEqual',
+    diff: 'simple'
+  }
+
+test at ../../../../../private/tmp/dungeon-ab05b1-before/tests/game.test.cjs:5714:1
+✖ AB-05B1 v2 schema is strict and milestone admission never falls back to legacy (214.228916ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  1 !== 2
+  
+      at TestContext.<anonymous> (/private/tmp/dungeon-ab05b1-before/tests/game.test.cjs:5715:44)
+      at Test.runInAsyncScope (node:async_hooks:226:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 1,
+    expected: 2,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at ../../../../../private/tmp/dungeon-ab05b1-before/tests/game.test.cjs:5724:1
+✖ AB-05B1 raw v1 limits apply before normalization and oversized v2 export refuses losslessly (462.284167ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  + actual - expected
+  
+  + undefined
+  - 'legacy-2.1'
+  
+      at TestContext.<anonymous> (/private/tmp/dungeon-ab05b1-before/tests/game.test.cjs:5733:12)
+      at Test.runInAsyncScope (node:async_hooks:226:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: undefined,
+    expected: 'legacy-2.1',
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at ../../../../../private/tmp/dungeon-ab05b1-before/tests/game.test.cjs:5741:1
+✖ AB-05B1 v1 and v2 loads retain atomic commit, rollback, cancel and resources (329.332917ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
+  + actual - expected
+  ... Skipped lines
+  
+    {
+      createdAt: '2026-11-26T12:00:00.000Z',
+      format: 'dungeon-crawler-save',
+  +   formatVersion: 1,
+  -   formatVersion: 2,
+      gameVersion: '2.1.0',
+      run: {
+        activeTime: 0,
+        area: 'dungeon',
+  -     campaignId: 'legacy-2.1',
+        combatElapsed: 0,
+        companion: {
+          id: 'marmalade',
+          x: 5,
+          y: 5
+  ...
+        monsterSpeechReadyAt: 0,
+  -     petrification: {
+  -       frozenUntil: 0,
+  -       protectedUntil: 0
+  -     },
+        player: {
+          def: 3,
+          dex: 10,
+          hp: 60,
+          lvl: 1,
+  
+      at TestContext.<anonymous> (/private/tmp/dungeon-ab05b1-before/tests/game.test.cjs:5748:170)
+      at Test.runInAsyncScope (node:async_hooks:226:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: { format: 'dungeon-crawler-save', formatVersion: 1, gameVersion: '2.1.0', createdAt: '2026-11-26T12:00:00.000Z', run: { depth: 1, area: 'dungeon', kills: 0, turn: 0, player: [Object], spellReadyAt: [Object], inventory: [], townScrolls: 0, gold: 0, equipment: [Object], warnedLow: false, warnedCritical: false, combatElapsed: 0, healElapsed: 0, activeTime: 0, manaRegenAt: 0, retreatReadyAt: 0, selectedCompanion: 'marmalade', unlockedCompanions: [Array], companionChoice: 'marmalade', companionEntryDone: true, companion: [Object], companionSpeechReadyAt: 0, companionQuoteIndex: 0, companionAttackAt: 3, entranceCat: [Object], townExit: null, townPortalOpen: false, monsterSpeechReadyAt: 0, monsterQuoteIndex: 0, messages: [Array], floors: [Object], town: [Object], encounter: [Object] } },
+    expected: { format: 'dungeon-crawler-save', formatVersion: 2, gameVersion: '2.1.0', createdAt: '2026-11-26T12:00:00.000Z', run: { depth: 1, area: 'dungeon', kills: 0, turn: 0, player: [Object], spellReadyAt: [Object], inventory: [], townScrolls: 0, gold: 0, equipment: [Object], warnedLow: false, warnedCritical: false, combatElapsed: 0, healElapsed: 0, activeTime: 0, manaRegenAt: 0, retreatReadyAt: 0, selectedCompanion: 'marmalade', unlockedCompanions: [Array], companionChoice: 'marmalade', companionEntryDone: true, companion: [Object], companionSpeechReadyAt: 0, companionQuoteIndex: 0, companionAttackAt: 3, entranceCat: [Object], townExit: null, townPortalOpen: false, monsterSpeechReadyAt: 0, monsterQuoteIndex: 0, messages: [Array], floors: [Object], town: [Object], encounter: [Object], campaignId: 'legacy-2.1', petrification: [Object] } },
+    operator: 'deepStrictEqual',
+    diff: 'simple'
+  }
+
+test at ../../../../../private/tmp/dungeon-ab05b1-before/tests/game.test.cjs:5752:1
+✖ AB-05B1 cooperative and file UI paths preserve wire identity and reject unavailable campaigns (102.956041ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  + actual - expected
+  
+  + undefined
+  - 'legacy-2.1'
+  
+      at TestContext.<anonymous> (/private/tmp/dungeon-ab05b1-before/tests/game.test.cjs:5756:12)
+      at Test.runInAsyncScope (node:async_hooks:226:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: undefined,
+    expected: 'legacy-2.1',
+    operator: 'strictEqual',
+    diff: 'simple'
+  }

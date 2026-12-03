@@ -1,0 +1,89 @@
+✖ AB-03 all companion roles use half-height union geometry with stable authored poses (378.549917ms)
+✖ AB-03 companion draw shares scale and interpolated feet with culling, shadows and speech (223.40175ms)
+✖ AB-03 companion sizing survives switching, travel and detached hydration without changing save data (398.982291ms)
+✖ AB-03 visible companion overhang keeps motion alive without revealing unknown tiles (225.88425ms)
+ℹ tests 4
+ℹ suites 0
+ℹ pass 0
+ℹ fail 4
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1369.124459
+
+✖ failing tests:
+
+test at ../../../../../private/tmp/dungeon-ab03-before/tests/game.test.cjs:5624:1
+✖ AB-03 all companion roles use half-height union geometry with stable authored poses (378.549917ms)
+  evalmachine.<anonymous>:2
+      const actor=makeCompanion(def.id,5,5), before=JSON.stringify(actor), v=companionVisual(actor);
+                                                                             ^
+  
+  ReferenceError: companionVisual is not defined
+      at evalmachine.<anonymous>:2:76
+      at Array.map (<anonymous>)
+      at evalmachine.<anonymous>:1:42
+      at Script.runInContext (node:vm:150:12)
+      at Object.runInContext (node:vm:302:6)
+      at Object.json (/private/tmp/dungeon-ab03-before/tests/game.test.cjs:142:33)
+      at TestContext.<anonymous> (/private/tmp/dungeon-ab03-before/tests/game.test.cjs:5626:16)
+      at Test.runInAsyncScope (node:async_hooks:226:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.start (node:internal/test_runner/test:1262:17)
+
+test at ../../../../../private/tmp/dungeon-ab03-before/tests/game.test.cjs:5641:1
+✖ AB-03 companion draw shares scale and interpolated feet with culling, shadows and speech (223.40175ms)
+  evalmachine.<anonymous>:2
+        const v=companionVisual(state.companion), oldDraw=drawActorSprite, oldCull=inArtCamera, oldPosition=actorRenderPosition;
+                ^
+  
+  ReferenceError: companionVisual is not defined
+      at evalmachine.<anonymous>:2:15
+      at evalmachine.<anonymous>:8:68
+      at Script.runInContext (node:vm:150:12)
+      at Object.runInContext (node:vm:302:6)
+      at Object.json (/private/tmp/dungeon-ab03-before/tests/game.test.cjs:142:33)
+      at TestContext.<anonymous> (/private/tmp/dungeon-ab03-before/tests/game.test.cjs:5644:17)
+      at Test.runInAsyncScope (node:async_hooks:226:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+
+test at ../../../../../private/tmp/dungeon-ab03-before/tests/game.test.cjs:5662:1
+✖ AB-03 companion sizing survives switching, travel and detached hydration without changing save data (398.982291ms)
+  evalmachine.<anonymous>:2
+        const detached=hydrateSaveData(before), v=companionVisual(detached.companion);
+                                                  ^
+  
+  ReferenceError: companionVisual is not defined
+      at evalmachine.<anonymous>:2:49
+      at evalmachine.<anonymous>:4:228
+      at Script.runInContext (node:vm:150:12)
+      at Object.runInContext (node:vm:302:6)
+      at Object.json (/private/tmp/dungeon-ab03-before/tests/game.test.cjs:142:33)
+      at TestContext.<anonymous> (/private/tmp/dungeon-ab03-before/tests/game.test.cjs:5666:20)
+      at Test.runInAsyncScope (node:async_hooks:226:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+
+test at ../../../../../private/tmp/dungeon-ab03-before/tests/game.test.cjs:5674:2
+✖ AB-03 visible companion overhang keeps motion alive without revealing unknown tiles (225.88425ms)
+  AssertionError [ERR_ASSERTION]: visible wing overhang animates even outside logical viewport
+  
+  false !== true
+  
+      at TestContext.<anonymous> (/private/tmp/dungeon-ab03-before/tests/game.test.cjs:5677:10)
+      at Test.runInAsyncScope (node:async_hooks:226:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }

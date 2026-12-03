@@ -109,8 +109,8 @@
   <section id="minimapPanel" aria-labelledby="minimapTitle">
     <h2 id="minimapTitle">Floor chart <span id="minimapDepth"></span></h2>
     <div class="minimap-content">
-      <canvas id="minimap" width="288" height="192" role="img" aria-label="Explored floor chart. Green marks your position; the outlined area is the main map view."></canvas>
-      <p class="minimap-legend"><span class="map-you">◆ You</span><span class="map-up">▲ Up</span><span class="map-down">▼ Down</span><span class="map-view">□ View</span></p>
+      <canvas id="minimap" width="288" height="192" role="img" aria-label="Explored floor chart. Green marks your position; a diamond marks the town gate, violet when a return portal is open; the outlined area is the main map view."></canvas>
+      <p class="minimap-legend"><span class="map-you">◆ You</span><span class="map-up">▲ Up</span><span class="map-down">▼ Down</span><span class="map-gate" title="Town gate: violet when a return portal is open">◇ Gate</span><span class="map-view">□ View</span></p>
     </div>
   </section>
 <aside id="equip" aria-labelledby="equipTitle">
@@ -176,7 +176,7 @@
 </div>
 <section id="saveFileControls" aria-labelledby="saveFileTitle">
   <h3 id="saveFileTitle">Your adventure</h3>
-  <p>Save to a file. Choose that file later to continue.</p>
+  <p>Save to a file. Choose that file later to continue. Keep original saves: new saves may not open in older builds.</p>
   <div class="file-actions"><button id="saveGameButton" type="button">Save game</button><button id="loadGameButton" type="button">Load game</button><button id="cancelSavePreparation" type="button" hidden>Cancel save (Esc)</button></div>
   <p id="saveGameStatus" class="file-status" role="status" aria-live="polite"></p>
 </section>

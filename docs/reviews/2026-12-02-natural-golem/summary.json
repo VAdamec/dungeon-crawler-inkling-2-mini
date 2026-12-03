@@ -1,0 +1,966 @@
+{
+  "rows": [
+    {
+      "tag": "42",
+      "source": {
+        "file": "docs/reviews/2026-12-02-natural-wizard/42-browser-after.json.gz",
+        "sha256": "5b7b9eb44e6a0579224e07ff0034f1da9328ef67fb0aa6caf4b63b5d296e9eab",
+        "startDepth": 60,
+        "startBossDefeated": true
+      },
+      "policy": "explore-all",
+      "tactic": "risk-aware",
+      "outcome": "death",
+      "actions": 35100,
+      "firstSight": null,
+      "after": {
+        "depth": 79,
+        "area": "dungeon",
+        "hp": 0,
+        "maxHp": 310,
+        "mp": 112,
+        "maxMp": 112,
+        "level": 24,
+        "xp": 298519,
+        "atk": 95,
+        "def": 39,
+        "gold": 258202,
+        "potions": 443,
+        "scrolls": 33,
+        "kills": 2919,
+        "turn": 120516,
+        "activeTime": 24639.0850000224,
+        "position": [
+          62,
+          34
+        ],
+        "equipment": {
+          "weapon": {
+            "x": 76,
+            "y": 55,
+            "name": "Bow",
+            "sprite": "bow",
+            "gold": 50,
+            "kind": "weapon",
+            "atk": 8,
+            "str": 1,
+            "range": 3,
+            "id": 0
+          },
+          "armor": {
+            "x": 86,
+            "y": 3,
+            "name": "Armor",
+            "sprite": "armor",
+            "gold": 45,
+            "kind": "armor",
+            "def": 4,
+            "str": 1,
+            "id": 2
+          },
+          "ring": {
+            "x": 44,
+            "y": 50,
+            "name": "Ring",
+            "sprite": "ring",
+            "gold": 80,
+            "kind": "ring",
+            "maxHp": 20,
+            "atk": 3,
+            "def": 2,
+            "str": 1,
+            "dex": 2,
+            "id": 2
+          }
+        },
+        "spells": {
+          "fireball": true,
+          "heal": true,
+          "greaterHeal": true,
+          "frostbolt": true,
+          "magicBarrier": true
+        },
+        "retreatRemaining": 0,
+        "boss": null,
+        "bossDefeated": false,
+        "messages": [
+          "You drink a potion. +146 HP",
+          "You drink a potion. +37 HP",
+          "You shoot Orc with your Bow.",
+          "Orc hits you for 164!",
+          "Orc hits you for 164!"
+        ],
+        "goal": "combat approach",
+        "stopped": null
+      },
+      "golemInputCounts": {},
+      "golemActiveSeconds": null
+    },
+    {
+      "tag": "713",
+      "source": {
+        "file": "docs/reviews/2026-12-02-natural-wizard/713-risk-aware-wizard-defeated.json.gz",
+        "sha256": "730e9a5c0dbe86d6a16274737c82ce93e20c96edc53b2337e4e7996979c476cc",
+        "startDepth": 60,
+        "startBossDefeated": true
+      },
+      "policy": "explore-all",
+      "tactic": "risk-aware",
+      "outcome": "death",
+      "actions": 32398,
+      "firstSight": null,
+      "after": {
+        "depth": 78,
+        "area": "dungeon",
+        "hp": 0,
+        "maxHp": 310,
+        "mp": 112,
+        "maxMp": 112,
+        "level": 24,
+        "xp": 298939,
+        "atk": 95,
+        "def": 39,
+        "gold": 246671,
+        "potions": 450,
+        "scrolls": 21,
+        "kills": 2855,
+        "turn": 119915,
+        "activeTime": 24473.22000002152,
+        "position": [
+          85,
+          21
+        ],
+        "equipment": {
+          "weapon": {
+            "x": 16,
+            "y": 6,
+            "name": "Bow",
+            "sprite": "bow",
+            "gold": 50,
+            "kind": "weapon",
+            "atk": 8,
+            "str": 1,
+            "range": 3,
+            "id": 3
+          },
+          "armor": {
+            "x": 86,
+            "y": 35,
+            "name": "Armor",
+            "sprite": "armor",
+            "gold": 45,
+            "kind": "armor",
+            "def": 4,
+            "str": 1,
+            "id": 0
+          },
+          "ring": {
+            "x": 66,
+            "y": 14,
+            "name": "Ring",
+            "sprite": "ring",
+            "gold": 80,
+            "kind": "ring",
+            "maxHp": 20,
+            "atk": 3,
+            "def": 2,
+            "str": 1,
+            "dex": 2,
+            "id": 1
+          }
+        },
+        "spells": {
+          "fireball": true,
+          "heal": true,
+          "frostbolt": true,
+          "greaterHeal": true,
+          "magicBarrier": true
+        },
+        "retreatRemaining": 0,
+        "boss": null,
+        "bossDefeated": false,
+        "messages": [
+          "You shoot Orc with your Bow.",
+          "You shoot Orc with your Bow.",
+          "You shoot Orc with your Bow.",
+          "Orc hits you for 162!",
+          "Mage casts a spell and hits you for 87!"
+        ],
+        "goal": "explore known frontier",
+        "stopped": null
+      },
+      "golemInputCounts": {},
+      "golemActiveSeconds": null
+    },
+    {
+      "tag": "20261202",
+      "source": {
+        "file": "docs/reviews/2026-12-02-natural-wizard/20261202-risk-aware-wizard-defeated.json.gz",
+        "sha256": "71783b2fe5773df467c708d1b200b55f74b2f6cbd9689ba01dc2a64cf87757b5",
+        "startDepth": 60,
+        "startBossDefeated": true
+      },
+      "policy": "explore-all",
+      "tactic": "risk-aware",
+      "outcome": "golem-defeated",
+      "actions": 35683,
+      "firstSight": {
+        "label": "golem-first-sight",
+        "file": "20261202-golem-first-sight.json.gz",
+        "step": 35638,
+        "depth": 80,
+        "area": "dungeon",
+        "hp": 310,
+        "maxHp": 310,
+        "mp": 112,
+        "maxMp": 112,
+        "level": 24,
+        "xp": 355693,
+        "atk": 95,
+        "def": 39,
+        "gold": 259800,
+        "potions": 417,
+        "scrolls": 27,
+        "kills": 2938,
+        "turn": 121796,
+        "activeTime": 24878.546000023664,
+        "position": [
+          81,
+          50
+        ],
+        "equipment": {
+          "weapon": {
+            "x": 36,
+            "y": 38,
+            "name": "Bow",
+            "sprite": "bow",
+            "gold": 50,
+            "kind": "weapon",
+            "atk": 8,
+            "str": 1,
+            "range": 3,
+            "id": 3
+          },
+          "armor": {
+            "x": 6,
+            "y": 35,
+            "name": "Armor",
+            "sprite": "armor",
+            "gold": 45,
+            "kind": "armor",
+            "def": 4,
+            "str": 1,
+            "id": 1
+          },
+          "ring": {
+            "x": 18,
+            "y": 4,
+            "name": "Ring",
+            "sprite": "ring",
+            "gold": 80,
+            "kind": "ring",
+            "maxHp": 20,
+            "atk": 3,
+            "def": 2,
+            "str": 1,
+            "dex": 2,
+            "id": 0
+          }
+        },
+        "spells": {
+          "fireball": true,
+          "heal": true,
+          "frostbolt": true,
+          "greaterHeal": true,
+          "magicBarrier": true
+        },
+        "retreatRemaining": 0,
+        "boss": {
+          "name": "Golem",
+          "hp": 1886,
+          "maxHp": 1886
+        },
+        "bossDefeated": false,
+        "messages": [
+          "Potion stored! Press H to drink.",
+          "Potion stored! Press H to drink.",
+          "Potion stored! Press H to drink.",
+          "Wasp: \u201cRun away!\u201d",
+          "Wasp's stinger misses!"
+        ],
+        "goal": "explore known frontier",
+        "stopped": null
+      },
+      "after": {
+        "depth": 80,
+        "area": "dungeon",
+        "hp": 310,
+        "maxHp": 310,
+        "mp": 112,
+        "maxMp": 112,
+        "level": 24,
+        "xp": 361039,
+        "atk": 95,
+        "def": 39,
+        "gold": 263574,
+        "potions": 409,
+        "scrolls": 27,
+        "kills": 2940,
+        "turn": 121829,
+        "activeTime": 24884.726000023693,
+        "position": [
+          81,
+          50
+        ],
+        "equipment": {
+          "weapon": {
+            "x": 36,
+            "y": 38,
+            "name": "Bow",
+            "sprite": "bow",
+            "gold": 50,
+            "kind": "weapon",
+            "atk": 8,
+            "str": 1,
+            "range": 3,
+            "id": 3
+          },
+          "armor": {
+            "x": 6,
+            "y": 35,
+            "name": "Armor",
+            "sprite": "armor",
+            "gold": 45,
+            "kind": "armor",
+            "def": 4,
+            "str": 1,
+            "id": 1
+          },
+          "ring": {
+            "x": 18,
+            "y": 4,
+            "name": "Ring",
+            "sprite": "ring",
+            "gold": 80,
+            "kind": "ring",
+            "maxHp": 20,
+            "atk": 3,
+            "def": 2,
+            "str": 1,
+            "dex": 2,
+            "id": 0
+          }
+        },
+        "spells": {
+          "fireball": true,
+          "heal": true,
+          "frostbolt": true,
+          "greaterHeal": true,
+          "magicBarrier": true
+        },
+        "retreatRemaining": 0,
+        "boss": {
+          "name": "Golem",
+          "hp": -33,
+          "maxHp": 1886
+        },
+        "bossDefeated": true,
+        "messages": [
+          "Golem is now available at the companion board.",
+          "Golem agrees to join you as a tiny, reluctant companion.",
+          "Golem: \u201cCongratulations. I now yearn for a smaller office.\u201d",
+          "Golem slain! +4773 XP +3631 gold. Golem is defeated! The stairs are unlocked!",
+          "You shoot Golem with your Bow."
+        ],
+        "goal": "explore known frontier",
+        "stopped": null
+      },
+      "golemInputCounts": {
+        "e": 33,
+        "h": 8,
+        "c": 3,
+        "Escape": 1
+      },
+      "golemActiveSeconds": 6.180000000029395
+    },
+    {
+      "tag": "42-key-first",
+      "source": {
+        "file": "docs/reviews/2026-12-02-natural-wizard/42-key-first-risk-aware-wizard-defeated.json.gz",
+        "sha256": "5afaf039eef2ed9d175dce32741d2aae8cdadd4b26b58233afa17bebcc615521",
+        "startDepth": 60,
+        "startBossDefeated": true
+      },
+      "policy": "key-first",
+      "tactic": "risk-aware",
+      "outcome": "golem-defeated",
+      "actions": 23049,
+      "firstSight": {
+        "label": "golem-first-sight",
+        "file": "42-key-first-golem-first-sight.json.gz",
+        "step": 23005,
+        "depth": 80,
+        "area": "dungeon",
+        "hp": 244,
+        "maxHp": 310,
+        "mp": 112,
+        "maxMp": 112,
+        "level": 24,
+        "xp": 98901,
+        "atk": 95,
+        "def": 39,
+        "gold": 201145,
+        "potions": 192,
+        "scrolls": 20,
+        "kills": 2297,
+        "turn": 71696,
+        "activeTime": 14743.499999983616,
+        "position": [
+          83,
+          41
+        ],
+        "equipment": {
+          "weapon": {
+            "name": "Bow",
+            "sprite": "bow",
+            "gold": 50,
+            "kind": "weapon",
+            "atk": 8,
+            "str": 1,
+            "range": 3,
+            "id": 103
+          },
+          "armor": {
+            "x": 86,
+            "y": 3,
+            "name": "Armor",
+            "sprite": "armor",
+            "gold": 45,
+            "kind": "armor",
+            "def": 4,
+            "str": 1,
+            "id": 2
+          },
+          "ring": {
+            "x": 44,
+            "y": 50,
+            "name": "Ring",
+            "sprite": "ring",
+            "gold": 80,
+            "kind": "ring",
+            "maxHp": 20,
+            "atk": 3,
+            "def": 2,
+            "str": 1,
+            "dex": 2,
+            "id": 2
+          }
+        },
+        "spells": {
+          "fireball": true,
+          "heal": true,
+          "magicBarrier": true,
+          "frostbolt": true,
+          "greaterHeal": true
+        },
+        "retreatRemaining": 0,
+        "boss": {
+          "name": "Golem",
+          "hp": 1886,
+          "maxHp": 1886
+        },
+        "bossDefeated": false,
+        "messages": [
+          "You shoot Healer with your Bow.",
+          "Potion stored! Press H to drink.",
+          "Hidden spikes pierce your boots!",
+          "Dark Wizard: \u201cThe floor warned you. I admired your commitment.\u201d",
+          "You drink a potion. +159 HP"
+        ],
+        "goal": "explore known frontier",
+        "stopped": null
+      },
+      "after": {
+        "depth": 80,
+        "area": "dungeon",
+        "hp": 310,
+        "maxHp": 310,
+        "mp": 112,
+        "maxMp": 112,
+        "level": 24,
+        "xp": 103674,
+        "atk": 95,
+        "def": 39,
+        "gold": 204776,
+        "potions": 182,
+        "scrolls": 20,
+        "kills": 2298,
+        "turn": 71725,
+        "activeTime": 14749.3799999836,
+        "position": [
+          82,
+          42
+        ],
+        "equipment": {
+          "weapon": {
+            "name": "Bow",
+            "sprite": "bow",
+            "gold": 50,
+            "kind": "weapon",
+            "atk": 8,
+            "str": 1,
+            "range": 3,
+            "id": 103
+          },
+          "armor": {
+            "x": 86,
+            "y": 3,
+            "name": "Armor",
+            "sprite": "armor",
+            "gold": 45,
+            "kind": "armor",
+            "def": 4,
+            "str": 1,
+            "id": 2
+          },
+          "ring": {
+            "x": 44,
+            "y": 50,
+            "name": "Ring",
+            "sprite": "ring",
+            "gold": 80,
+            "kind": "ring",
+            "maxHp": 20,
+            "atk": 3,
+            "def": 2,
+            "str": 1,
+            "dex": 2,
+            "id": 2
+          }
+        },
+        "spells": {
+          "fireball": true,
+          "heal": true,
+          "magicBarrier": true,
+          "frostbolt": true,
+          "greaterHeal": true
+        },
+        "retreatRemaining": 0,
+        "boss": {
+          "name": "Golem",
+          "hp": -33,
+          "maxHp": 1886
+        },
+        "bossDefeated": true,
+        "messages": [
+          "Golem is now available at the companion board.",
+          "Golem agrees to join you as a tiny, reluctant companion.",
+          "Golem: \u201cTechnically, I still haunt this floor. Rent free.\u201d",
+          "Golem slain! +4773 XP +3631 gold. Golem is defeated! Find this floor\u2019s key to open the stairs.",
+          "You shoot Golem with your Bow."
+        ],
+        "goal": "combat approach",
+        "stopped": null
+      },
+      "golemInputCounts": {
+        "h": 10,
+        "Escape": 2,
+        "ArrowDown": 1,
+        "ArrowLeft": 1,
+        "e": 27,
+        "c": 3
+      },
+      "golemActiveSeconds": 5.879999999982829
+    },
+    {
+      "tag": "713-key-first",
+      "source": {
+        "file": "docs/reviews/2026-12-02-natural-wizard/713-key-first-browser-after.json.gz",
+        "sha256": "70a7122f32ec1505701553e1649cb092a43ecab66cccb7908924ccb05ddc9f64",
+        "startDepth": 60,
+        "startBossDefeated": true
+      },
+      "policy": "key-first",
+      "tactic": "risk-aware",
+      "outcome": "death",
+      "actions": 15943,
+      "firstSight": null,
+      "after": {
+        "depth": 74,
+        "area": "dungeon",
+        "hp": 0,
+        "maxHp": 300,
+        "mp": 108,
+        "maxMp": 108,
+        "level": 23,
+        "xp": 261326,
+        "atk": 92,
+        "def": 37,
+        "gold": 173173,
+        "potions": 207,
+        "scrolls": 10,
+        "kills": 2166,
+        "turn": 60931,
+        "activeTime": 12505.849999990272,
+        "position": [
+          35,
+          21
+        ],
+        "equipment": {
+          "weapon": {
+            "x": 20,
+            "y": 23,
+            "name": "Bow",
+            "sprite": "bow",
+            "gold": 50,
+            "kind": "weapon",
+            "atk": 8,
+            "str": 1,
+            "range": 3,
+            "id": 2
+          },
+          "armor": {
+            "x": 82,
+            "y": 28,
+            "name": "Armor",
+            "sprite": "armor",
+            "gold": 45,
+            "kind": "armor",
+            "def": 4,
+            "str": 1,
+            "id": 1
+          },
+          "ring": {
+            "x": 42,
+            "y": 13,
+            "name": "Ring",
+            "sprite": "ring",
+            "gold": 80,
+            "kind": "ring",
+            "maxHp": 20,
+            "atk": 3,
+            "def": 2,
+            "str": 1,
+            "dex": 2,
+            "id": 0
+          }
+        },
+        "spells": {
+          "fireball": true,
+          "heal": true,
+          "magicBarrier": true,
+          "greaterHeal": true,
+          "frostbolt": true
+        },
+        "retreatRemaining": 0,
+        "boss": null,
+        "bossDefeated": false,
+        "messages": [
+          "You dodge the Skeleton's strike!",
+          "You shoot Orc with your Bow.",
+          "Healer casts a healing spell on Orc for 94 HP!",
+          "Orc hits you for 154!",
+          "Orc hits you for 154!"
+        ],
+        "goal": "explore known frontier",
+        "stopped": null
+      },
+      "golemInputCounts": {},
+      "golemActiveSeconds": null
+    },
+    {
+      "tag": "42-spacing",
+      "source": {
+        "file": "docs/reviews/2026-12-02-natural-golem/42-arrival-79.json.gz",
+        "sha256": "58374dabf6acc4853a2e629fdb5580e8845d1cc4658aec9b552e99a5c8cdad64",
+        "startDepth": 79,
+        "startBossDefeated": false
+      },
+      "policy": "explore-all",
+      "tactic": "spacing",
+      "outcome": "death",
+      "actions": 4001,
+      "firstSight": null,
+      "after": {
+        "depth": 80,
+        "area": "dungeon",
+        "hp": 0,
+        "maxHp": 310,
+        "mp": 0,
+        "maxMp": 112,
+        "level": 24,
+        "xp": 309923,
+        "atk": 95,
+        "def": 39,
+        "gold": 260115,
+        "potions": 398,
+        "scrolls": 34,
+        "kills": 2932,
+        "turn": 123738,
+        "activeTime": 25302.16500002591,
+        "position": [
+          34,
+          9
+        ],
+        "equipment": {
+          "weapon": {
+            "x": 76,
+            "y": 55,
+            "name": "Bow",
+            "sprite": "bow",
+            "gold": 50,
+            "kind": "weapon",
+            "atk": 8,
+            "str": 1,
+            "range": 3,
+            "id": 0
+          },
+          "armor": {
+            "x": 86,
+            "y": 3,
+            "name": "Armor",
+            "sprite": "armor",
+            "gold": 45,
+            "kind": "armor",
+            "def": 4,
+            "str": 1,
+            "id": 2
+          },
+          "ring": {
+            "x": 44,
+            "y": 50,
+            "name": "Ring",
+            "sprite": "ring",
+            "gold": 80,
+            "kind": "ring",
+            "maxHp": 20,
+            "atk": 3,
+            "def": 2,
+            "str": 1,
+            "dex": 2,
+            "id": 2
+          }
+        },
+        "spells": {
+          "fireball": true,
+          "heal": true,
+          "greaterHeal": true,
+          "frostbolt": true,
+          "magicBarrier": true
+        },
+        "retreatRemaining": 0,
+        "boss": {
+          "name": "Golem",
+          "hp": 1886,
+          "maxHp": 1886
+        },
+        "bossDefeated": false,
+        "messages": [
+          "You dodge the Goblin's strike!",
+          "You shoot Goblin with your Bow.",
+          "Orc hits you for 167!",
+          "Healer casts a healing spell on Goblin for 56 HP!",
+          "Orc hits you for 167!"
+        ],
+        "goal": "combat approach",
+        "stopped": null
+      },
+      "golemInputCounts": {},
+      "golemActiveSeconds": null
+    },
+    {
+      "tag": "713-spacing",
+      "source": {
+        "file": "docs/reviews/2026-12-02-natural-golem/713-arrival-70.json.gz",
+        "sha256": "f5cca5ab48bf48b1c4cb8c4e5b590f4e83e4fc4ec43cddead6755f402961b6a6",
+        "startDepth": 70,
+        "startBossDefeated": false
+      },
+      "policy": "explore-all",
+      "tactic": "spacing",
+      "outcome": "controller-limit",
+      "actions": 150000,
+      "firstSight": null,
+      "after": {
+        "depth": 71,
+        "area": "dungeon",
+        "hp": 310,
+        "maxHp": 310,
+        "mp": 3,
+        "maxMp": 112,
+        "level": 24,
+        "xp": 113577,
+        "atk": 95,
+        "def": 39,
+        "gold": 208433,
+        "potions": 428,
+        "scrolls": 17,
+        "kills": 2599,
+        "turn": 255020,
+        "activeTime": 51422.66000016413,
+        "position": [
+          25,
+          42
+        ],
+        "equipment": {
+          "weapon": {
+            "x": 16,
+            "y": 6,
+            "name": "Bow",
+            "sprite": "bow",
+            "gold": 50,
+            "kind": "weapon",
+            "atk": 8,
+            "str": 1,
+            "range": 3,
+            "id": 3
+          },
+          "armor": {
+            "x": 86,
+            "y": 35,
+            "name": "Armor",
+            "sprite": "armor",
+            "gold": 45,
+            "kind": "armor",
+            "def": 4,
+            "str": 1,
+            "id": 0
+          },
+          "ring": {
+            "x": 66,
+            "y": 14,
+            "name": "Ring",
+            "sprite": "ring",
+            "gold": 80,
+            "kind": "ring",
+            "maxHp": 20,
+            "atk": 3,
+            "def": 2,
+            "str": 1,
+            "dex": 2,
+            "id": 1
+          }
+        },
+        "spells": {
+          "fireball": true,
+          "heal": true,
+          "frostbolt": true,
+          "greaterHeal": true,
+          "magicBarrier": true
+        },
+        "retreatRemaining": 0,
+        "boss": null,
+        "bossDefeated": false,
+        "messages": [
+          "Healer casts a healing spell on themselves for 68 HP!",
+          "You shoot Healer with your Bow.",
+          "Healer casts a healing spell on Healer for 68 HP!",
+          "You shoot Healer with your Bow.",
+          "Healer casts a healing spell on themselves for 68 HP!"
+        ],
+        "goal": "combat approach",
+        "stopped": null
+      },
+      "golemInputCounts": {},
+      "golemActiveSeconds": null
+    },
+    {
+      "tag": "713-key-first-spacing",
+      "source": {
+        "file": "docs/reviews/2026-12-02-natural-golem/713-key-first-arrival-70.json.gz",
+        "sha256": "24058d2636e848515dcc3de81f9da165e5c7e9fb2c2fa79fbc1b3ad1745ddbf9",
+        "startDepth": 70,
+        "startBossDefeated": false
+      },
+      "policy": "key-first",
+      "tactic": "spacing",
+      "outcome": "death",
+      "actions": 11816,
+      "firstSight": null,
+      "after": {
+        "depth": 73,
+        "area": "dungeon",
+        "hp": 0,
+        "maxHp": 300,
+        "mp": 78,
+        "maxMp": 108,
+        "level": 23,
+        "xp": 219391,
+        "atk": 92,
+        "def": 37,
+        "gold": 166514,
+        "potions": 0,
+        "scrolls": 0,
+        "kills": 2124,
+        "turn": 67207,
+        "activeTime": 13752.629999986557,
+        "position": [
+          58,
+          5
+        ],
+        "equipment": {
+          "weapon": {
+            "x": 20,
+            "y": 23,
+            "name": "Bow",
+            "sprite": "bow",
+            "gold": 50,
+            "kind": "weapon",
+            "atk": 8,
+            "str": 1,
+            "range": 3,
+            "id": 2
+          },
+          "armor": {
+            "x": 82,
+            "y": 28,
+            "name": "Armor",
+            "sprite": "armor",
+            "gold": 45,
+            "kind": "armor",
+            "def": 4,
+            "str": 1,
+            "id": 1
+          },
+          "ring": {
+            "x": 42,
+            "y": 13,
+            "name": "Ring",
+            "sprite": "ring",
+            "gold": 80,
+            "kind": "ring",
+            "maxHp": 20,
+            "atk": 3,
+            "def": 2,
+            "str": 1,
+            "dex": 2,
+            "id": 0
+          }
+        },
+        "spells": {
+          "fireball": true,
+          "heal": true,
+          "magicBarrier": true,
+          "greaterHeal": true,
+          "frostbolt": true
+        },
+        "retreatRemaining": 50.7600000000275,
+        "boss": null,
+        "bossDefeated": false,
+        "messages": [
+          "You dodge Mage's spell!",
+          "You dodge Mage's spell!",
+          "Mage casts a spell and hits you for 82!",
+          "Mage casts a spell and hits you for 82!",
+          "Mage casts a spell and hits you for 82!"
+        ],
+        "goal": "combat approach",
+        "stopped": null
+      },
+      "golemInputCounts": {},
+      "golemActiveSeconds": null
+    }
+  ],
+  "nativeGR09": "unverified",
+  "scope": "Five original risk-aware continuations from public earned Wizard victories, plus three separate spacing replays with fresh receiver RNG; no failures removed or same-RNG causality claim."
+}

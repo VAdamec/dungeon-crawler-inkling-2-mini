@@ -1,0 +1,59 @@
+{
+  "buildId": "human-alpha-2026-12-03-cb35b3894ed2",
+  "previews": [
+    {
+      "id": "M40",
+      "actualFileReaderPreview": true,
+      "cancelPreservesLaunch": true
+    },
+    {
+      "id": "K50A",
+      "actualFileReaderPreview": true,
+      "cancelPreservesLaunch": true
+    },
+    {
+      "id": "K50B",
+      "actualFileReaderPreview": true,
+      "cancelPreservesLaunch": true
+    },
+    {
+      "id": "W60",
+      "actualFileReaderPreview": true,
+      "cancelPreservesLaunch": true
+    },
+    {
+      "id": "G80A",
+      "actualFileReaderPreview": true,
+      "cancelPreservesLaunch": true
+    },
+    {
+      "id": "G80B",
+      "actualFileReaderPreview": true,
+      "cancelPreservesLaunch": true
+    },
+    {
+      "id": "D100A",
+      "actualFileReaderPreview": true,
+      "cancelPreservesLaunch": true
+    },
+    {
+      "id": "D100B",
+      "actualFileReaderPreview": true,
+      "cancelPreservesLaunch": true
+    },
+    {
+      "id": "E100",
+      "actualFileReaderPreview": true,
+      "cancelPreservesLaunch": true
+    }
+  ],
+  "confirmedKingApproach": true,
+  "loadResumesLive": true,
+  "realScrollToTownAndSaveDownload": true,
+  "endingFileRescueSkipRestart": true,
+  "errors": [],
+  "external": [],
+  "browser": "158.0.8127.91",
+  "scope": "Extracted exact ZIP game; original timers/rAF and actual FileReader/Cancel/Confirm/Blob/keyboard controls. Restricted five-file loopback, offline after bootstrap/storage disabled. No native file URL, OS chooser, physical mobile, listening, full14s rerun or human fairness claim.",
+  "nativeGR09": "unverified"
+}

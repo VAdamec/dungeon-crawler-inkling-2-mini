@@ -1,0 +1,1183 @@
+{
+  "date": "2026-12-02",
+  "nativeGR09": "unverified",
+  "baseline": "pre-AB07 worktree snapshot /tmp/dungeon-ab07-before; not released2.1.0",
+  "transport": "restricted loopback HTTP; offline after bootstrap; no native file URL observation",
+  "browser": "158.0.8127.91",
+  "viewport": [
+    1450,
+    1100
+  ],
+  "seed": 713,
+  "trials": 3,
+  "method": "Same Chrome process/machine, pre-AB07 versus current AB08 source, fresh contexts, alternating order, warm filesystem; intervals disabled. Seven matched seeded scenes, 20 warmups/100 draw+minimap samples. Canvas figures are RGBA backing-size estimates, not GPU/RSS. V8 heap from forced-GC CDP; typed arrays counted separately. Constructor compile is lazy-function diagnostic, not isolated eager parse time. Fresh-page launch includes parse/execute/layout; this is not cold-machine startup.",
+  "summary": {
+    "baseline": {
+      "launchMedianMs": 128.94733300000007,
+      "initialScriptMedianMs": 33.319,
+      "constructorCompileMedianMs": 58.799999952316284,
+      "sourceBytes": 11969563,
+      "scenes": [
+        {
+          "label": "town",
+          "p50MedianMs": 0.19999998807907104,
+          "p95MedianMs": 0.3999999761581421,
+          "canvasRGBABytes": 365600,
+          "decodedBytes": 488480,
+          "jsHeapBytes": 19659800
+        },
+        {
+          "label": "crypt",
+          "p50MedianMs": 0.40000003576278687,
+          "p95MedianMs": 0.5999999642372131,
+          "canvasRGBABytes": 647520,
+          "decodedBytes": 595232,
+          "jsHeapBytes": 19852520
+        },
+        {
+          "label": "cavern",
+          "p50MedianMs": 0.3999999761581421,
+          "p95MedianMs": 0.5,
+          "canvasRGBABytes": 739008,
+          "decodedBytes": 604800,
+          "jsHeapBytes": 19950016
+        },
+        {
+          "label": "kitchen",
+          "p50MedianMs": 0.3999999761581421,
+          "p95MedianMs": 0.5,
+          "canvasRGBABytes": 834240,
+          "decodedBytes": 679552,
+          "jsHeapBytes": 20000804
+        },
+        {
+          "label": "tavern",
+          "p50MedianMs": 0.40000003576278687,
+          "p95MedianMs": 0.5,
+          "canvasRGBABytes": 935616,
+          "decodedBytes": 760448,
+          "jsHeapBytes": 20040572
+        },
+        {
+          "label": "throne",
+          "p50MedianMs": 0.5,
+          "p95MedianMs": 0.6000000238418579,
+          "canvasRGBABytes": 1222336,
+          "decodedBytes": 1022592,
+          "jsHeapBytes": 20017208
+        },
+        {
+          "label": "dragon",
+          "p50MedianMs": 0.40000003576278687,
+          "p95MedianMs": 0.5,
+          "canvasRGBABytes": 1484480,
+          "decodedBytes": 1284736,
+          "jsHeapBytes": 19994468
+        }
+      ],
+      "animation": {
+        "paints": 47,
+        "spanMs": 2065.199999988079,
+        "fps": 22.273871780101455,
+        "motionSeconds": 2.0999000000000008
+      },
+      "scaleStress": {
+        "addedFirst": 4,
+        "addedSecond": 0
+      }
+    },
+    "candidate": {
+      "launchMedianMs": 152.8744999999999,
+      "initialScriptMedianMs": 34.238,
+      "constructorCompileMedianMs": 86.30000001192093,
+      "sourceBytes": 17212699,
+      "scenes": [
+        {
+          "label": "town",
+          "p50MedianMs": 0.19999998807907104,
+          "p95MedianMs": 0.3999999761581421,
+          "canvasRGBABytes": 365600,
+          "decodedBytes": 488480,
+          "jsHeapBytes": 26627844
+        },
+        {
+          "label": "crypt",
+          "p50MedianMs": 0.40000003576278687,
+          "p95MedianMs": 0.5999999642372131,
+          "canvasRGBABytes": 647520,
+          "decodedBytes": 595232,
+          "jsHeapBytes": 26828680
+        },
+        {
+          "label": "cavern",
+          "p50MedianMs": 0.40000003576278687,
+          "p95MedianMs": 0.5,
+          "canvasRGBABytes": 739008,
+          "decodedBytes": 604800,
+          "jsHeapBytes": 26927088
+        },
+        {
+          "label": "kitchen",
+          "p50MedianMs": 0.40000003576278687,
+          "p95MedianMs": 0.5,
+          "canvasRGBABytes": 834240,
+          "decodedBytes": 679552,
+          "jsHeapBytes": 26978196
+        },
+        {
+          "label": "tavern",
+          "p50MedianMs": 0.40000003576278687,
+          "p95MedianMs": 0.5,
+          "canvasRGBABytes": 935616,
+          "decodedBytes": 760448,
+          "jsHeapBytes": 27017428
+        },
+        {
+          "label": "throne",
+          "p50MedianMs": 0.5,
+          "p95MedianMs": 0.6000000238418579,
+          "canvasRGBABytes": 1222336,
+          "decodedBytes": 1022592,
+          "jsHeapBytes": 26994300
+        },
+        {
+          "label": "dragon",
+          "p50MedianMs": 0.40000003576278687,
+          "p95MedianMs": 0.5999999642372131,
+          "canvasRGBABytes": 1484480,
+          "decodedBytes": 1284736,
+          "jsHeapBytes": 26972472
+        }
+      ],
+      "animation": {
+        "paints": 46,
+        "spanMs": 2083.100000023842,
+        "fps": 21.6024194707335,
+        "motionSeconds": 2.0833000000000004
+      },
+      "scaleStress": {
+        "addedFirst": 4,
+        "addedSecond": 0
+      }
+    }
+  },
+  "samples": [
+    {
+      "variant": "baseline",
+      "trial": 0,
+      "launchMs": 140.46462499999996,
+      "initialScriptMs": 34.863,
+      "constructorCompileMs": 58.799999952316284,
+      "sourceBytes": {
+        "index.html": 15028,
+        "style.css": 19269,
+        "js/game.js": 288606,
+        "js/sprites.js": 347398,
+        "js/art-runtime.js": 11299262
+      },
+      "scenes": [
+        {
+          "label": "town",
+          "p50": 0.19999998807907104,
+          "p95": 0.3999999761581421,
+          "max": 2.199999988079071,
+          "tiles": 216,
+          "player": [
+            38,
+            26
+          ],
+          "depth": 1,
+          "durableSha256": "75d8276bd5ef451585e4c63a2b6f90d605823a9339936625e6bde3070d4a7f4a",
+          "pixelSha256": "853c05ff657639dc21bf6b1b5c548f342cb125e6a908285ed3ebe33bc328bdcb",
+          "liveCacheCanvases": 13,
+          "canvasRGBABytes": 365600,
+          "decodedBytes": 488480,
+          "jsHeapBytes": 19659800
+        },
+        {
+          "label": "crypt",
+          "p50": 0.40000003576278687,
+          "p95": 0.5999999642372131,
+          "max": 0.6000000238418579,
+          "tiles": 216,
+          "player": [
+            6,
+            5
+          ],
+          "depth": 1,
+          "durableSha256": "3c700a4d0ce127f3c8cab2d8517cee5a572dcc29de613f15f503769af49a507d",
+          "pixelSha256": "88689ad8bff905368885bae82228b31c1c51026dda446ee59684a24d117352af",
+          "liveCacheCanvases": 40,
+          "canvasRGBABytes": 647520,
+          "decodedBytes": 595232,
+          "jsHeapBytes": 19852520
+        },
+        {
+          "label": "cavern",
+          "p50": 0.3999999761581421,
+          "p95": 0.5,
+          "max": 0.5,
+          "tiles": 216,
+          "player": [
+            6,
+            5
+          ],
+          "depth": 2,
+          "durableSha256": "c3b4825a881b06b48223370f6f9ff0a4c606b077189a3bd5b547dcddc834c294",
+          "pixelSha256": "69223a3d2f4781f4a0247c9bf69d99f6e05ccdacea468261f2f6d9352a30f206",
+          "liveCacheCanvases": 61,
+          "canvasRGBABytes": 739008,
+          "decodedBytes": 604800,
+          "jsHeapBytes": 19950016
+        },
+        {
+          "label": "kitchen",
+          "p50": 0.40000003576278687,
+          "p95": 0.5,
+          "max": 0.6000000238418579,
+          "tiles": 216,
+          "player": [
+            86,
+            54
+          ],
+          "depth": 3,
+          "durableSha256": "7a6673cc4a79f981f35c5579e0aaed9a46ab3b6ca8bd22b60c94b8f4db97c3da",
+          "pixelSha256": "77ed978d0d6173d8d39f26f2d6d0b2455b46db334f101131526824d4a20545f4",
+          "liveCacheCanvases": 68,
+          "canvasRGBABytes": 834240,
+          "decodedBytes": 679552,
+          "jsHeapBytes": 20000804
+        },
+        {
+          "label": "tavern",
+          "p50": 0.40000003576278687,
+          "p95": 0.5,
+          "max": 0.5,
+          "tiles": 216,
+          "player": [
+            86,
+            54
+          ],
+          "depth": 7,
+          "durableSha256": "c4dd04e8f4450e25d1b393df8f8202d8517fdbf203e46bbab9dbad8452a22b23",
+          "pixelSha256": "0bb044090d6615ca9b4d2a3e45f44625737c67c001e1ef2702d1217b36e02684",
+          "liveCacheCanvases": 75,
+          "canvasRGBABytes": 935616,
+          "decodedBytes": 760448,
+          "jsHeapBytes": 20040572
+        },
+        {
+          "label": "throne",
+          "p50": 0.5,
+          "p95": 0.5999999642372131,
+          "max": 0.6000000238418579,
+          "tiles": 216,
+          "player": [
+            83,
+            52
+          ],
+          "depth": 50,
+          "durableSha256": "3d41a031091c98387963d56f3491f72d4b76defa8434f1e8ddef53d2afbd759a",
+          "pixelSha256": "7b64ec50a0b975e301494d243c16c59737d67ccfb75363697ca5b8c5c2b1895e",
+          "liveCacheCanvases": 85,
+          "canvasRGBABytes": 1222336,
+          "decodedBytes": 1022592,
+          "jsHeapBytes": 20017208
+        },
+        {
+          "label": "dragon",
+          "p50": 0.40000003576278687,
+          "p95": 0.5,
+          "max": 0.6000000238418579,
+          "tiles": 216,
+          "player": [
+            84,
+            52
+          ],
+          "depth": 100,
+          "durableSha256": "5530bf55243c68f5100643174fb5b58239f9d97a7d08bbbc325b4a31ea58ba2d",
+          "pixelSha256": "d3cad0dcdcc434c00e2e6658a3338ebfebaabf1e44369ef13d2021eccd78b51e",
+          "liveCacheCanvases": 89,
+          "canvasRGBABytes": 1484480,
+          "decodedBytes": 1284736,
+          "jsHeapBytes": 19994468
+        }
+      ],
+      "candidateArt": [],
+      "candidateArtCache": null,
+      "plateau": {
+        "before": 89,
+        "after": 89
+      },
+      "scaleStress": {
+        "addedFirst": 4,
+        "addedSecond": 0
+      },
+      "animation": {
+        "paints": 47,
+        "spanMs": 2065.199999988079,
+        "fps": 22.273871780101455,
+        "motionSeconds": 2.0999000000000008
+      }
+    },
+    {
+      "variant": "candidate",
+      "trial": 0,
+      "launchMs": 152.8744999999999,
+      "initialScriptMs": 33.917,
+      "constructorCompileMs": 86.30000001192093,
+      "sourceBytes": {
+        "index.html": 15028,
+        "style.css": 19269,
+        "js/game.js": 291078,
+        "js/sprites.js": 347919,
+        "js/art-runtime.js": 16539405
+      },
+      "scenes": [
+        {
+          "label": "town",
+          "p50": 0.19999998807907104,
+          "p95": 0.3999999761581421,
+          "max": 2.100000023841858,
+          "tiles": 216,
+          "player": [
+            38,
+            26
+          ],
+          "depth": 1,
+          "durableSha256": "75d8276bd5ef451585e4c63a2b6f90d605823a9339936625e6bde3070d4a7f4a",
+          "pixelSha256": "853c05ff657639dc21bf6b1b5c548f342cb125e6a908285ed3ebe33bc328bdcb",
+          "liveCacheCanvases": 13,
+          "canvasRGBABytes": 365600,
+          "decodedBytes": 488480,
+          "jsHeapBytes": 26627844
+        },
+        {
+          "label": "crypt",
+          "p50": 0.40000003576278687,
+          "p95": 0.5,
+          "max": 0.6000000238418579,
+          "tiles": 216,
+          "player": [
+            6,
+            5
+          ],
+          "depth": 1,
+          "durableSha256": "3c700a4d0ce127f3c8cab2d8517cee5a572dcc29de613f15f503769af49a507d",
+          "pixelSha256": "88689ad8bff905368885bae82228b31c1c51026dda446ee59684a24d117352af",
+          "liveCacheCanvases": 40,
+          "canvasRGBABytes": 647520,
+          "decodedBytes": 595232,
+          "jsHeapBytes": 26828680
+        },
+        {
+          "label": "cavern",
+          "p50": 0.40000003576278687,
+          "p95": 0.5,
+          "max": 0.5,
+          "tiles": 216,
+          "player": [
+            6,
+            5
+          ],
+          "depth": 2,
+          "durableSha256": "c3b4825a881b06b48223370f6f9ff0a4c606b077189a3bd5b547dcddc834c294",
+          "pixelSha256": "69223a3d2f4781f4a0247c9bf69d99f6e05ccdacea468261f2f6d9352a30f206",
+          "liveCacheCanvases": 61,
+          "canvasRGBABytes": 739008,
+          "decodedBytes": 604800,
+          "jsHeapBytes": 26927088
+        },
+        {
+          "label": "kitchen",
+          "p50": 0.3999999761581421,
+          "p95": 0.5,
+          "max": 0.6000000238418579,
+          "tiles": 216,
+          "player": [
+            86,
+            54
+          ],
+          "depth": 3,
+          "durableSha256": "7a6673cc4a79f981f35c5579e0aaed9a46ab3b6ca8bd22b60c94b8f4db97c3da",
+          "pixelSha256": "77ed978d0d6173d8d39f26f2d6d0b2455b46db334f101131526824d4a20545f4",
+          "liveCacheCanvases": 68,
+          "canvasRGBABytes": 834240,
+          "decodedBytes": 679552,
+          "jsHeapBytes": 26978196
+        },
+        {
+          "label": "tavern",
+          "p50": 0.3999999761581421,
+          "p95": 0.5,
+          "max": 0.6000000238418579,
+          "tiles": 216,
+          "player": [
+            86,
+            54
+          ],
+          "depth": 7,
+          "durableSha256": "c4dd04e8f4450e25d1b393df8f8202d8517fdbf203e46bbab9dbad8452a22b23",
+          "pixelSha256": "0bb044090d6615ca9b4d2a3e45f44625737c67c001e1ef2702d1217b36e02684",
+          "liveCacheCanvases": 75,
+          "canvasRGBABytes": 935616,
+          "decodedBytes": 760448,
+          "jsHeapBytes": 27017428
+        },
+        {
+          "label": "throne",
+          "p50": 0.5,
+          "p95": 0.6000000238418579,
+          "max": 0.6000000238418579,
+          "tiles": 216,
+          "player": [
+            83,
+            52
+          ],
+          "depth": 50,
+          "durableSha256": "3d41a031091c98387963d56f3491f72d4b76defa8434f1e8ddef53d2afbd759a",
+          "pixelSha256": "7b64ec50a0b975e301494d243c16c59737d67ccfb75363697ca5b8c5c2b1895e",
+          "liveCacheCanvases": 85,
+          "canvasRGBABytes": 1222336,
+          "decodedBytes": 1022592,
+          "jsHeapBytes": 26994300
+        },
+        {
+          "label": "dragon",
+          "p50": 0.40000003576278687,
+          "p95": 0.5,
+          "max": 0.5999999642372131,
+          "tiles": 216,
+          "player": [
+            84,
+            52
+          ],
+          "depth": 100,
+          "durableSha256": "5530bf55243c68f5100643174fb5b58239f9d97a7d08bbbc325b4a31ea58ba2d",
+          "pixelSha256": "d3cad0dcdcc434c00e2e6658a3338ebfebaabf1e44369ef13d2021eccd78b51e",
+          "liveCacheCanvases": 89,
+          "canvasRGBABytes": 1484480,
+          "decodedBytes": 1284736,
+          "jsHeapBytes": 26972472
+        }
+      ],
+      "candidateArt": [
+        {
+          "label": "medusa",
+          "role": "bossMedusa",
+          "p50": 0.40000003576278687,
+          "p95": 0.5,
+          "max": 0.9000000357627869
+        },
+        {
+          "label": "wizard",
+          "role": "bossDarkWizard",
+          "p50": 0.40000003576278687,
+          "p95": 0.5,
+          "max": 4.299999952316284
+        },
+        {
+          "label": "golem",
+          "role": "golem",
+          "p50": 0.40000003576278687,
+          "p95": 0.5,
+          "max": 0.8999999761581421
+        }
+      ],
+      "candidateArtCache": {
+        "frames": 84,
+        "warmedCanvases": 173,
+        "afterVariedScales": 173,
+        "afterMoreScales": 173,
+        "scaleIndependent": true,
+        "jsHeapBytes": 25616100
+      },
+      "plateau": {
+        "before": 173,
+        "after": 173
+      },
+      "scaleStress": {
+        "addedFirst": 4,
+        "addedSecond": 0
+      },
+      "animation": {
+        "paints": 46,
+        "spanMs": 2083.100000023842,
+        "fps": 21.6024194707335,
+        "motionSeconds": 2.0833000000000004
+      }
+    },
+    {
+      "variant": "candidate",
+      "trial": 1,
+      "launchMs": 152.21766699999898,
+      "initialScriptMs": 34.238,
+      "constructorCompileMs": 86.40000003576279,
+      "sourceBytes": {
+        "index.html": 15028,
+        "style.css": 19269,
+        "js/game.js": 291078,
+        "js/sprites.js": 347919,
+        "js/art-runtime.js": 16539405
+      },
+      "scenes": [
+        {
+          "label": "town",
+          "p50": 0.19999998807907104,
+          "p95": 0.3999999761581421,
+          "max": 2.100000023841858,
+          "tiles": 216,
+          "player": [
+            38,
+            26
+          ],
+          "depth": 1,
+          "durableSha256": "75d8276bd5ef451585e4c63a2b6f90d605823a9339936625e6bde3070d4a7f4a",
+          "pixelSha256": "853c05ff657639dc21bf6b1b5c548f342cb125e6a908285ed3ebe33bc328bdcb",
+          "liveCacheCanvases": 13,
+          "canvasRGBABytes": 365600,
+          "decodedBytes": 488480,
+          "jsHeapBytes": 26634544
+        },
+        {
+          "label": "crypt",
+          "p50": 0.40000003576278687,
+          "p95": 0.5999999642372131,
+          "max": 0.6000000238418579,
+          "tiles": 216,
+          "player": [
+            6,
+            5
+          ],
+          "depth": 1,
+          "durableSha256": "3c700a4d0ce127f3c8cab2d8517cee5a572dcc29de613f15f503769af49a507d",
+          "pixelSha256": "88689ad8bff905368885bae82228b31c1c51026dda446ee59684a24d117352af",
+          "liveCacheCanvases": 40,
+          "canvasRGBABytes": 647520,
+          "decodedBytes": 595232,
+          "jsHeapBytes": 26828648
+        },
+        {
+          "label": "cavern",
+          "p50": 0.40000003576278687,
+          "p95": 0.5,
+          "max": 0.6000000238418579,
+          "tiles": 216,
+          "player": [
+            6,
+            5
+          ],
+          "depth": 2,
+          "durableSha256": "c3b4825a881b06b48223370f6f9ff0a4c606b077189a3bd5b547dcddc834c294",
+          "pixelSha256": "69223a3d2f4781f4a0247c9bf69d99f6e05ccdacea468261f2f6d9352a30f206",
+          "liveCacheCanvases": 61,
+          "canvasRGBABytes": 739008,
+          "decodedBytes": 604800,
+          "jsHeapBytes": 26927124
+        },
+        {
+          "label": "kitchen",
+          "p50": 0.40000003576278687,
+          "p95": 0.5,
+          "max": 0.5999999642372131,
+          "tiles": 216,
+          "player": [
+            86,
+            54
+          ],
+          "depth": 3,
+          "durableSha256": "7a6673cc4a79f981f35c5579e0aaed9a46ab3b6ca8bd22b60c94b8f4db97c3da",
+          "pixelSha256": "77ed978d0d6173d8d39f26f2d6d0b2455b46db334f101131526824d4a20545f4",
+          "liveCacheCanvases": 68,
+          "canvasRGBABytes": 834240,
+          "decodedBytes": 679552,
+          "jsHeapBytes": 26978196
+        },
+        {
+          "label": "tavern",
+          "p50": 0.40000003576278687,
+          "p95": 0.5,
+          "max": 0.6000000238418579,
+          "tiles": 216,
+          "player": [
+            86,
+            54
+          ],
+          "depth": 7,
+          "durableSha256": "c4dd04e8f4450e25d1b393df8f8202d8517fdbf203e46bbab9dbad8452a22b23",
+          "pixelSha256": "0bb044090d6615ca9b4d2a3e45f44625737c67c001e1ef2702d1217b36e02684",
+          "liveCacheCanvases": 75,
+          "canvasRGBABytes": 935616,
+          "decodedBytes": 760448,
+          "jsHeapBytes": 27017428
+        },
+        {
+          "label": "throne",
+          "p50": 0.5,
+          "p95": 0.6000000238418579,
+          "max": 0.699999988079071,
+          "tiles": 216,
+          "player": [
+            83,
+            52
+          ],
+          "depth": 50,
+          "durableSha256": "3d41a031091c98387963d56f3491f72d4b76defa8434f1e8ddef53d2afbd759a",
+          "pixelSha256": "7b64ec50a0b975e301494d243c16c59737d67ccfb75363697ca5b8c5c2b1895e",
+          "liveCacheCanvases": 85,
+          "canvasRGBABytes": 1222336,
+          "decodedBytes": 1022592,
+          "jsHeapBytes": 26994260
+        },
+        {
+          "label": "dragon",
+          "p50": 0.40000003576278687,
+          "p95": 0.5999999642372131,
+          "max": 0.6000000238418579,
+          "tiles": 216,
+          "player": [
+            84,
+            52
+          ],
+          "depth": 100,
+          "durableSha256": "5530bf55243c68f5100643174fb5b58239f9d97a7d08bbbc325b4a31ea58ba2d",
+          "pixelSha256": "d3cad0dcdcc434c00e2e6658a3338ebfebaabf1e44369ef13d2021eccd78b51e",
+          "liveCacheCanvases": 89,
+          "canvasRGBABytes": 1484480,
+          "decodedBytes": 1284736,
+          "jsHeapBytes": 26972500
+        }
+      ],
+      "candidateArt": [
+        {
+          "label": "medusa",
+          "role": "bossMedusa",
+          "p50": 0.40000003576278687,
+          "p95": 0.5,
+          "max": 0.7999999523162842
+        },
+        {
+          "label": "wizard",
+          "role": "bossDarkWizard",
+          "p50": 0.40000003576278687,
+          "p95": 0.5999999642372131,
+          "max": 4.100000023841858
+        },
+        {
+          "label": "golem",
+          "role": "golem",
+          "p50": 0.40000003576278687,
+          "p95": 0.5,
+          "max": 0.800000011920929
+        }
+      ],
+      "candidateArtCache": {
+        "frames": 84,
+        "warmedCanvases": 173,
+        "afterVariedScales": 173,
+        "afterMoreScales": 173,
+        "scaleIndependent": true,
+        "jsHeapBytes": 25616504
+      },
+      "plateau": {
+        "before": 173,
+        "after": 173
+      },
+      "scaleStress": {
+        "addedFirst": 4,
+        "addedSecond": 0
+      },
+      "animation": null
+    },
+    {
+      "variant": "baseline",
+      "trial": 1,
+      "launchMs": 128.94733300000007,
+      "initialScriptMs": 33.319,
+      "constructorCompileMs": 52,
+      "sourceBytes": {
+        "index.html": 15028,
+        "style.css": 19269,
+        "js/game.js": 288606,
+        "js/sprites.js": 347398,
+        "js/art-runtime.js": 11299262
+      },
+      "scenes": [
+        {
+          "label": "town",
+          "p50": 0.19999998807907104,
+          "p95": 0.3999999761581421,
+          "max": 2.300000011920929,
+          "tiles": 216,
+          "player": [
+            38,
+            26
+          ],
+          "depth": 1,
+          "durableSha256": "75d8276bd5ef451585e4c63a2b6f90d605823a9339936625e6bde3070d4a7f4a",
+          "pixelSha256": "853c05ff657639dc21bf6b1b5c548f342cb125e6a908285ed3ebe33bc328bdcb",
+          "liveCacheCanvases": 13,
+          "canvasRGBABytes": 365600,
+          "decodedBytes": 488480,
+          "jsHeapBytes": 19659968
+        },
+        {
+          "label": "crypt",
+          "p50": 0.40000003576278687,
+          "p95": 0.5999999642372131,
+          "max": 0.6000000238418579,
+          "tiles": 216,
+          "player": [
+            6,
+            5
+          ],
+          "depth": 1,
+          "durableSha256": "3c700a4d0ce127f3c8cab2d8517cee5a572dcc29de613f15f503769af49a507d",
+          "pixelSha256": "88689ad8bff905368885bae82228b31c1c51026dda446ee59684a24d117352af",
+          "liveCacheCanvases": 40,
+          "canvasRGBABytes": 647520,
+          "decodedBytes": 595232,
+          "jsHeapBytes": 19852156
+        },
+        {
+          "label": "cavern",
+          "p50": 0.40000003576278687,
+          "p95": 0.5999999642372131,
+          "max": 0.6000000238418579,
+          "tiles": 216,
+          "player": [
+            6,
+            5
+          ],
+          "depth": 2,
+          "durableSha256": "c3b4825a881b06b48223370f6f9ff0a4c606b077189a3bd5b547dcddc834c294",
+          "pixelSha256": "69223a3d2f4781f4a0247c9bf69d99f6e05ccdacea468261f2f6d9352a30f206",
+          "liveCacheCanvases": 61,
+          "canvasRGBABytes": 739008,
+          "decodedBytes": 604800,
+          "jsHeapBytes": 19950140
+        },
+        {
+          "label": "kitchen",
+          "p50": 0.3999999761581421,
+          "p95": 0.5,
+          "max": 0.5,
+          "tiles": 216,
+          "player": [
+            86,
+            54
+          ],
+          "depth": 3,
+          "durableSha256": "7a6673cc4a79f981f35c5579e0aaed9a46ab3b6ca8bd22b60c94b8f4db97c3da",
+          "pixelSha256": "77ed978d0d6173d8d39f26f2d6d0b2455b46db334f101131526824d4a20545f4",
+          "liveCacheCanvases": 68,
+          "canvasRGBABytes": 834240,
+          "decodedBytes": 679552,
+          "jsHeapBytes": 20000680
+        },
+        {
+          "label": "tavern",
+          "p50": 0.3999999761581421,
+          "p95": 0.5,
+          "max": 0.5999999642372131,
+          "tiles": 216,
+          "player": [
+            86,
+            54
+          ],
+          "depth": 7,
+          "durableSha256": "c4dd04e8f4450e25d1b393df8f8202d8517fdbf203e46bbab9dbad8452a22b23",
+          "pixelSha256": "0bb044090d6615ca9b4d2a3e45f44625737c67c001e1ef2702d1217b36e02684",
+          "liveCacheCanvases": 75,
+          "canvasRGBABytes": 935616,
+          "decodedBytes": 760448,
+          "jsHeapBytes": 20040488
+        },
+        {
+          "label": "throne",
+          "p50": 0.5,
+          "p95": 0.6000000238418579,
+          "max": 0.6000000238418579,
+          "tiles": 216,
+          "player": [
+            83,
+            52
+          ],
+          "depth": 50,
+          "durableSha256": "3d41a031091c98387963d56f3491f72d4b76defa8434f1e8ddef53d2afbd759a",
+          "pixelSha256": "7b64ec50a0b975e301494d243c16c59737d67ccfb75363697ca5b8c5c2b1895e",
+          "liveCacheCanvases": 85,
+          "canvasRGBABytes": 1222336,
+          "decodedBytes": 1022592,
+          "jsHeapBytes": 20017168
+        },
+        {
+          "label": "dragon",
+          "p50": 0.40000003576278687,
+          "p95": 0.5,
+          "max": 0.699999988079071,
+          "tiles": 216,
+          "player": [
+            84,
+            52
+          ],
+          "depth": 100,
+          "durableSha256": "5530bf55243c68f5100643174fb5b58239f9d97a7d08bbbc325b4a31ea58ba2d",
+          "pixelSha256": "d3cad0dcdcc434c00e2e6658a3338ebfebaabf1e44369ef13d2021eccd78b51e",
+          "liveCacheCanvases": 89,
+          "canvasRGBABytes": 1484480,
+          "decodedBytes": 1284736,
+          "jsHeapBytes": 19994468
+        }
+      ],
+      "candidateArt": [],
+      "candidateArtCache": null,
+      "plateau": {
+        "before": 89,
+        "after": 89
+      },
+      "scaleStress": {
+        "addedFirst": 4,
+        "addedSecond": 0
+      },
+      "animation": null
+    },
+    {
+      "variant": "baseline",
+      "trial": 2,
+      "launchMs": 123.22158299999865,
+      "initialScriptMs": 32.940999999999995,
+      "constructorCompileMs": 61.19999998807907,
+      "sourceBytes": {
+        "index.html": 15028,
+        "style.css": 19269,
+        "js/game.js": 288606,
+        "js/sprites.js": 347398,
+        "js/art-runtime.js": 11299262
+      },
+      "scenes": [
+        {
+          "label": "town",
+          "p50": 0.19999998807907104,
+          "p95": 0.30000001192092896,
+          "max": 2.199999988079071,
+          "tiles": 216,
+          "player": [
+            38,
+            26
+          ],
+          "depth": 1,
+          "durableSha256": "75d8276bd5ef451585e4c63a2b6f90d605823a9339936625e6bde3070d4a7f4a",
+          "pixelSha256": "853c05ff657639dc21bf6b1b5c548f342cb125e6a908285ed3ebe33bc328bdcb",
+          "liveCacheCanvases": 13,
+          "canvasRGBABytes": 365600,
+          "decodedBytes": 488480,
+          "jsHeapBytes": 19660016
+        },
+        {
+          "label": "crypt",
+          "p50": 0.40000003576278687,
+          "p95": 0.5,
+          "max": 0.699999988079071,
+          "tiles": 216,
+          "player": [
+            6,
+            5
+          ],
+          "depth": 1,
+          "durableSha256": "3c700a4d0ce127f3c8cab2d8517cee5a572dcc29de613f15f503769af49a507d",
+          "pixelSha256": "88689ad8bff905368885bae82228b31c1c51026dda446ee59684a24d117352af",
+          "liveCacheCanvases": 40,
+          "canvasRGBABytes": 647520,
+          "decodedBytes": 595232,
+          "jsHeapBytes": 19852568
+        },
+        {
+          "label": "cavern",
+          "p50": 0.3999999761581421,
+          "p95": 0.5,
+          "max": 0.5,
+          "tiles": 216,
+          "player": [
+            6,
+            5
+          ],
+          "depth": 2,
+          "durableSha256": "c3b4825a881b06b48223370f6f9ff0a4c606b077189a3bd5b547dcddc834c294",
+          "pixelSha256": "69223a3d2f4781f4a0247c9bf69d99f6e05ccdacea468261f2f6d9352a30f206",
+          "liveCacheCanvases": 61,
+          "canvasRGBABytes": 739008,
+          "decodedBytes": 604800,
+          "jsHeapBytes": 19950348
+        },
+        {
+          "label": "kitchen",
+          "p50": 0.3999999761581421,
+          "p95": 0.5,
+          "max": 0.6000000238418579,
+          "tiles": 216,
+          "player": [
+            86,
+            54
+          ],
+          "depth": 3,
+          "durableSha256": "7a6673cc4a79f981f35c5579e0aaed9a46ab3b6ca8bd22b60c94b8f4db97c3da",
+          "pixelSha256": "77ed978d0d6173d8d39f26f2d6d0b2455b46db334f101131526824d4a20545f4",
+          "liveCacheCanvases": 68,
+          "canvasRGBABytes": 834240,
+          "decodedBytes": 679552,
+          "jsHeapBytes": 20000872
+        },
+        {
+          "label": "tavern",
+          "p50": 0.40000003576278687,
+          "p95": 0.5,
+          "max": 0.5,
+          "tiles": 216,
+          "player": [
+            86,
+            54
+          ],
+          "depth": 7,
+          "durableSha256": "c4dd04e8f4450e25d1b393df8f8202d8517fdbf203e46bbab9dbad8452a22b23",
+          "pixelSha256": "0bb044090d6615ca9b4d2a3e45f44625737c67c001e1ef2702d1217b36e02684",
+          "liveCacheCanvases": 75,
+          "canvasRGBABytes": 935616,
+          "decodedBytes": 760448,
+          "jsHeapBytes": 20040748
+        },
+        {
+          "label": "throne",
+          "p50": 0.5,
+          "p95": 0.6000000238418579,
+          "max": 0.6000000238418579,
+          "tiles": 216,
+          "player": [
+            83,
+            52
+          ],
+          "depth": 50,
+          "durableSha256": "3d41a031091c98387963d56f3491f72d4b76defa8434f1e8ddef53d2afbd759a",
+          "pixelSha256": "7b64ec50a0b975e301494d243c16c59737d67ccfb75363697ca5b8c5c2b1895e",
+          "liveCacheCanvases": 85,
+          "canvasRGBABytes": 1222336,
+          "decodedBytes": 1022592,
+          "jsHeapBytes": 20017888
+        },
+        {
+          "label": "dragon",
+          "p50": 0.40000003576278687,
+          "p95": 0.5,
+          "max": 0.6000000238418579,
+          "tiles": 216,
+          "player": [
+            84,
+            52
+          ],
+          "depth": 100,
+          "durableSha256": "5530bf55243c68f5100643174fb5b58239f9d97a7d08bbbc325b4a31ea58ba2d",
+          "pixelSha256": "d3cad0dcdcc434c00e2e6658a3338ebfebaabf1e44369ef13d2021eccd78b51e",
+          "liveCacheCanvases": 89,
+          "canvasRGBABytes": 1484480,
+          "decodedBytes": 1284736,
+          "jsHeapBytes": 19994936
+        }
+      ],
+      "candidateArt": [],
+      "candidateArtCache": null,
+      "plateau": {
+        "before": 89,
+        "after": 89
+      },
+      "scaleStress": {
+        "addedFirst": 4,
+        "addedSecond": 0
+      },
+      "animation": null
+    },
+    {
+      "variant": "candidate",
+      "trial": 2,
+      "launchMs": 162.33758300000045,
+      "initialScriptMs": 34.664,
+      "constructorCompileMs": 86.30000001192093,
+      "sourceBytes": {
+        "index.html": 15028,
+        "style.css": 19269,
+        "js/game.js": 291078,
+        "js/sprites.js": 347919,
+        "js/art-runtime.js": 16539405
+      },
+      "scenes": [
+        {
+          "label": "town",
+          "p50": 0.19999998807907104,
+          "p95": 0.30000001192092896,
+          "max": 2.199999988079071,
+          "tiles": 216,
+          "player": [
+            38,
+            26
+          ],
+          "depth": 1,
+          "durableSha256": "75d8276bd5ef451585e4c63a2b6f90d605823a9339936625e6bde3070d4a7f4a",
+          "pixelSha256": "853c05ff657639dc21bf6b1b5c548f342cb125e6a908285ed3ebe33bc328bdcb",
+          "liveCacheCanvases": 13,
+          "canvasRGBABytes": 365600,
+          "decodedBytes": 488480,
+          "jsHeapBytes": 26634548
+        },
+        {
+          "label": "crypt",
+          "p50": 0.40000003576278687,
+          "p95": 0.6000000238418579,
+          "max": 0.800000011920929,
+          "tiles": 216,
+          "player": [
+            6,
+            5
+          ],
+          "depth": 1,
+          "durableSha256": "3c700a4d0ce127f3c8cab2d8517cee5a572dcc29de613f15f503769af49a507d",
+          "pixelSha256": "88689ad8bff905368885bae82228b31c1c51026dda446ee59684a24d117352af",
+          "liveCacheCanvases": 40,
+          "canvasRGBABytes": 647520,
+          "decodedBytes": 595232,
+          "jsHeapBytes": 26828628
+        },
+        {
+          "label": "cavern",
+          "p50": 0.40000003576278687,
+          "p95": 0.5,
+          "max": 0.6000000238418579,
+          "tiles": 216,
+          "player": [
+            6,
+            5
+          ],
+          "depth": 2,
+          "durableSha256": "c3b4825a881b06b48223370f6f9ff0a4c606b077189a3bd5b547dcddc834c294",
+          "pixelSha256": "69223a3d2f4781f4a0247c9bf69d99f6e05ccdacea468261f2f6d9352a30f206",
+          "liveCacheCanvases": 61,
+          "canvasRGBABytes": 739008,
+          "decodedBytes": 604800,
+          "jsHeapBytes": 26927104
+        },
+        {
+          "label": "kitchen",
+          "p50": 0.40000003576278687,
+          "p95": 0.5,
+          "max": 0.6000000238418579,
+          "tiles": 216,
+          "player": [
+            86,
+            54
+          ],
+          "depth": 3,
+          "durableSha256": "7a6673cc4a79f981f35c5579e0aaed9a46ab3b6ca8bd22b60c94b8f4db97c3da",
+          "pixelSha256": "77ed978d0d6173d8d39f26f2d6d0b2455b46db334f101131526824d4a20545f4",
+          "liveCacheCanvases": 68,
+          "canvasRGBABytes": 834240,
+          "decodedBytes": 679552,
+          "jsHeapBytes": 26978484
+        },
+        {
+          "label": "tavern",
+          "p50": 0.40000003576278687,
+          "p95": 0.5,
+          "max": 0.5,
+          "tiles": 216,
+          "player": [
+            86,
+            54
+          ],
+          "depth": 7,
+          "durableSha256": "c4dd04e8f4450e25d1b393df8f8202d8517fdbf203e46bbab9dbad8452a22b23",
+          "pixelSha256": "0bb044090d6615ca9b4d2a3e45f44625737c67c001e1ef2702d1217b36e02684",
+          "liveCacheCanvases": 75,
+          "canvasRGBABytes": 935616,
+          "decodedBytes": 760448,
+          "jsHeapBytes": 27017380
+        },
+        {
+          "label": "throne",
+          "p50": 0.5,
+          "p95": 0.699999988079071,
+          "max": 0.7000000476837158,
+          "tiles": 216,
+          "player": [
+            83,
+            52
+          ],
+          "depth": 50,
+          "durableSha256": "3d41a031091c98387963d56f3491f72d4b76defa8434f1e8ddef53d2afbd759a",
+          "pixelSha256": "7b64ec50a0b975e301494d243c16c59737d67ccfb75363697ca5b8c5c2b1895e",
+          "liveCacheCanvases": 85,
+          "canvasRGBABytes": 1222336,
+          "decodedBytes": 1022592,
+          "jsHeapBytes": 26992516
+        },
+        {
+          "label": "dragon",
+          "p50": 0.5,
+          "p95": 0.6000000238418579,
+          "max": 0.6000000238418579,
+          "tiles": 216,
+          "player": [
+            84,
+            52
+          ],
+          "depth": 100,
+          "durableSha256": "5530bf55243c68f5100643174fb5b58239f9d97a7d08bbbc325b4a31ea58ba2d",
+          "pixelSha256": "d3cad0dcdcc434c00e2e6658a3338ebfebaabf1e44369ef13d2021eccd78b51e",
+          "liveCacheCanvases": 89,
+          "canvasRGBABytes": 1484480,
+          "decodedBytes": 1284736,
+          "jsHeapBytes": 26971992
+        }
+      ],
+      "candidateArt": [
+        {
+          "label": "medusa",
+          "role": "bossMedusa",
+          "p50": 0.5,
+          "p95": 0.5,
+          "max": 0.8999999761581421
+        },
+        {
+          "label": "wizard",
+          "role": "bossDarkWizard",
+          "p50": 0.40000003576278687,
+          "p95": 0.6000000238418579,
+          "max": 4.199999988079071
+        },
+        {
+          "label": "golem",
+          "role": "golem",
+          "p50": 0.5,
+          "p95": 0.5,
+          "max": 0.7999999523162842
+        }
+      ],
+      "candidateArtCache": {
+        "frames": 84,
+        "warmedCanvases": 173,
+        "afterVariedScales": 173,
+        "afterMoreScales": 173,
+        "scaleIndependent": true,
+        "jsHeapBytes": 25616404
+      },
+      "plateau": {
+        "before": 173,
+        "after": 173
+      },
+      "scaleStress": {
+        "addedFirst": 4,
+        "addedSecond": 0
+      },
+      "animation": null
+    }
+  ],
+  "errors": [],
+  "remote": []
+}

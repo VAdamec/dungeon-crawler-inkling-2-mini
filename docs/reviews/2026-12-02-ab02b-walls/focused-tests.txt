@@ -1,0 +1,24 @@
+✔ minimap draws only explored terrain, discovered stairs, player and viewport without exposing hidden actors or traps (298.469541ms)
+✔ minimap follows floor-local exploration, scrolling and restart without mutating gameplay state (409.4685ms)
+✔ movement is logically immediate while actors, camera, health bars, speech and minimap interpolate (289.08425ms)
+✔ discovered wall torches and active vents animate without moving their fixtures or advancing trap damage (202.752625ms)
+✔ Magic Barrier shoves a foe three tiles or damages it against a wall (479.124292ms)
+✔ C3 every companion lights and explores terrain without minimap entity or hidden-spike leakage (206.992625ms)
+✔ connected wall edges follow the blocked footprint including corners and obstacle neighbors (202.727542ms)
+✔ wall painters keep every edge combination inside one blocked tile without RNG or map changes (193.480708ms)
+✔ wall tile cache distinguishes changed neighboring openings and reuses matching topology (191.534541ms)
+✔ hero walks along a one-tile corridor while both adjacent walls reject movement (716.204417ms)
+✔ GR-05 dungeon wall topology/material parity covers 256 masks, 5 biomes, fixtures, and cache keys (2055.314042ms)
+✔ GR-05 material surfaces preserve source identity and pixels across warm orders (175.788917ms)
+✔ wall torch animation keeps the whole mount pixel-stable while its flame changes (98.995833ms)
+✔ AB-02B all prepared wall patterns match the approved preview with opaque bounded pixels (816.995125ms)
+✔ AB-02B front faces and side caps join at the approved lip and concave corners are stepped (202.498625ms)
+✔ AB-02B wall cache rejects legacy surfaces and separates biome and diagonal topology (205.897667ms)
+ℹ tests 16
+ℹ suites 0
+ℹ pass 16
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 6860.654667

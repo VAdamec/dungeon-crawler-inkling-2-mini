@@ -1,0 +1,1 @@
+AB05A_AUDIT_OK 71 released-v1 golden fixtures, exact current hydration/DTO/alias checks; 8 compatibility probes

@@ -2,6 +2,8 @@
 
 Detailed controls, exploration rules, monster stats and spell reference for Dungeon Crawler 2.1.0 (alpha). [Back to the quick start](../README.md).
 
+Older saves still load here. New saves cannot be opened by the original 2.1 alpha build; keep your original files.
+
 ## Controls
 
 | Key | Action |
@@ -9,11 +11,11 @@ Detailed controls, exploration rules, monster stats and spell reference for Dung
 | ? / HUD ? button | Open or close Help & settings; pauses play |
 | Esc in Help | Close Help & settings |
 | Arrows / WASD | Move; attack by walking into a monster |
-| Space | In town, recruit Marmalade the cat, use the Inn, Store, villagers, or dungeon gate; in the dungeon, collect a key/item, open a merchant’s Buy list, rescue an NPC, or use the staircase under you |
+| Space | In town, recruit your selected companion, use the Inn, Store, villagers, or dungeon gate; in the dungeon, collect a key/item, open a merchant’s Buy list, rescue an NPC, or use the staircase under you |
 | Q / Backspace | Ascend while standing on ▲ |
 | H | Drink a stored potion |
 | E | Shoot the equipped Bow at the nearest eligible visible enemy |
-| J | Use a Town Scroll in the dungeon; press again at the town gate to return through the open portal |
+| J | Use a Town Scroll in the dungeon; press again anywhere in town to return through the open portal |
 | F / G / V / B / Z | Cast Fireball, Heal, Frostbolt, Greater Heal, or Magic Barrier if learned (each costs MP) |
 | X | Open the shop’s Sell list (nearby Store in town, exact merchant tile in the dungeon) |
 | Enter | Request retreat during normal play |
@@ -29,7 +31,11 @@ Dialog buttons also work with mouse or Tab and Enter/Space.
 
 ## Town hub
 
-Runs begin in a small persistent village with grass, sand roads, a river, bridge, trees, huts, an Inn with a doorstep, a Store with a doorstep, wandering villagers, small cats/dogs/chickens, and a dungeon gate. A huge, sarcastic cat named Marmalade waits near the gate; Space beside it recruits it before the first descent, and it joins automatically if you leave without asking. The town is fully visible without dungeon fog, and the player stays drawn above townsfolk and animals. Space at the Inn fully restores HP and MP. Space near the Store opens Buy; X opens Sell. Select items, add purchases/sales to the cart, then Confirm to apply them. Undo/Reset correct the cart; Cancel/Esc discards it. Stock persists for the run. Buying gear replaces the old item; sell it first to receive its sale value. Standing near a villager prompts a line of dialogue; walking into a villager talks instead of overlapping them. Townspeople and animals patrol fixed routes, and villagers chat on approach. Space at the gate uses an open Town Scroll portal, returns to a saved retreat point when one exists, or enters depth 1 otherwise. A prepared portal glows at the gate. Dungeon monsters, traps, healing, mana regeneration, companion attacks, and active-time cooldowns do not advance in town. Retreat still follows the dungeon rules described below.
+Choose Marmalade the cat or Pip the dog on the start screen. Meet your selected companion near the village gate and press Space to recruit it; it joins automatically on your first descent if you leave without asking. Later, use the companion post to switch between unlocked companions.
+
+Rest at the Inn to restore HP and MP. Space near the Store opens Buy; X opens Sell. Choose items and add them to the cart, then Confirm to apply the trade. Undo/Reset correct mistakes; Cancel/Esc discards the cart. Buying gear replaces your equipped item, so sell the old item first to receive its sale value.
+
+Use Space at the gate to enter the dungeon or return to a saved retreat point. An open Town Scroll portal glows at the gate; press J anywhere in town, or Space at the gate, to return through it once. Town time leaves dungeon enemies, traps, recovery and combat cooldowns unchanged.
 
 In a shop, arrows and Enter select an item; B adds a purchase, S adds a sale, U undoes, and Shift+U resets the cart. Tab reaches Confirm and Cancel. Time pauses while shopping; closing the menu never confirms it.
 
@@ -41,7 +47,7 @@ Space on an unlocked ▼ goes down; Space on ▲ goes up, and the ▲ on depth 1
 
 Potions are stored when found or bought, rather than consumed automatically. H uses one and heals up to maximum HP; a full-health player does not waste a potion.
 
-Town Scrolls are rare item drops and are also sold at the town Store. Pressing J in the dungeon consumes one, records the exact depth and tile, and opens a glow at the town gate. Press J there (or use Space at the gate) to return once; the portal then disappears. Only one portal can be open, and retreat, death, the ending, and restarting clear it without refunding the scroll. Dungeon travel while the portal is open does not move it.
+Town Scrolls are rare item drops and are also sold at the town Store. Pressing J in the dungeon consumes one, records the exact depth and tile, and opens a glow at the town gate. Press J anywhere in town (or use Space at the gate) to return once; the portal then disappears. Only one portal can be open, and retreat, death, the ending, and restarting clear it without refunding the scroll. Dungeon travel while the portal is open does not move it.
 
 Below 20% HP, time pauses so you can drink or choose Continue. Below 10%, the dialog also offers Retreat. Drinking leaves the dialog open until you continue. Each warning triggers once until you recover to its threshold; lethal damage still ends the run. Enemies, healing, and the combat cooldown stop during pauses.
 
@@ -55,7 +61,7 @@ Sound starts after your first keyboard/button interaction if browser audio is av
 
 Each floor is **96×64 tiles** (about 32 rooms), larger than the **18×12-tile viewport at 2× zoom**. The camera follows you and stops at the world edges; HUD, log, and equipment stay in place. Rooms connect through branching corridors and loops. Pillars and rubble block movement, and generation checks that all remaining floor tiles and important objects stay reachable. The HUD shows your world position.
 
-The **Floor chart** above the equipment on the right shows explored terrain for the current floor. Green marks you, blue/gold mark discovered up/down stairs, and the pale outline shows the main camera area. Unexplored terrain, monsters, items, keys, and traps are hidden. Exploration returns when you revisit a floor; R/reload clears unsaved exploration; loading your file restores it. The chart stacks below the map/log on narrow screens.
+The **Floor chart** above the equipment on the right shows explored terrain for the current floor. Green marks you, blue/gold mark discovered up/down stairs, and the pale outline shows the main camera area. Unexplored terrain, monsters, items, keys, and traps are hidden. Exploration returns when you revisit a floor; R/reload clears unsaved exploration; loading your file restores it. In town, the ◇ diamond marks the dungeon gate: violet when a return portal is open, gold otherwise. The objective above the map names your saved destination and return control. The chart stacks below the map/log on narrow screens.
 
 On floors 1–99, one random ordinary monster secretly carries that floor’s key. There is no carrier icon. Defeat it to drop a golden key, then stand on the drop and press Space. This permanently unlocks that floor’s down stairs. The key is collected before using stairs or interacting with an NPC on the same tile. Drops, collection, and unlocks survive revisits; returning monsters do not duplicate them. The Key HUD shows Missing, Dropped, or Unlocked. Depth 100 has no further descent and needs no floor key; the final dragon’s defeat unlocks the princess rescue.
 
@@ -67,21 +73,25 @@ Hazards stay off arrivals/stairs and their surrounding three tiles, as well as i
 
 ## Campaign and combat
 
-The objective below the HUD tracks a 100-floor campaign. Bosses guard depths 5, 10, 20, 30, 40, 50, 60, 70, 80, 90, and 100; the HUD names only the boss on your current floor, keeping later encounters a surprise. Find each floor’s hidden key carrier to descend, defeat the resident boss where one guards the stairs, then reach depth 100. The final dragon’s death unlocks the princess; stand on her and press Space to watch the animated ending. Boss rewards and defeat flags cannot be collected twice, while ordinary monsters still respawn. Merchants appear on every even non-boss floor and prisoners on even floors.
+New adventures have main bosses at depths 20, 40, 60, 80 and 100, with optional encounters at 3, 7, 10, 30 and 50. Collect each floor's key before descending; a main boss must also be defeated, while optional encounters can be left alive. The objective names the current floor's challenge. A save labelled **Legacy campaign** keeps its original boss schedule and combat rules. Restarting starts the new campaign.
+
+The final dragon's defeat unlocks the princess. Stand on her and press Space to watch the ending. Defeated bosses stay defeated on return, and their rewards cannot be collected twice. Merchants and prisoners appear on even floors without a boss encounter.
+
+In new adventures, **Medusa takes damage from spells only**. Direct contact turns you to stone for two seconds of active play, stopping movement, sword and bow; spells, potions and available escape options still work. You then have two seconds of protection from another freeze. **Dark Wizard resists offensive spells, including Magic Barrier pushes**; use a sword or bow. Self-healing still works. Golem is a large melee boss. Older saved adventures retain their previous boss vulnerabilities and do not gain contact petrification.
 
 Hero level stops at 100; further kills do not add XP or raise the cap.
 
 See the illustrated bestiary and spell reference below for enemy stats, magic costs, ranges, and damage formulas.
 
-Marmalade is the first companion: a twice-normal-size talking cat who follows beside the hero, lights nearby fog, and gives sarcastic, family-provisioning commentary. It prefers bats and deals 1 damage to ordinary monsters or 2 to bats every few seconds, all in aid of buying meat and money for its wife and children. The first boss defeat retires Marmalade and hands the companion role to the beaten boss. Later defeated bosses become tiny companions. A boss companion follows on an adjacent tile, lights nearby fog and explored terrain, deals exactly 1 damage to nearby visible enemies every three active seconds, and offers dry commentary on traps, retreats, shopping sprees, and rescued prisoners. The HUD names the active companion, and its remarks are also written to the adventure log.
+Choose Marmalade or Pip before starting. Companions follow beside you, light nearby terrain and add remarks to bubbles and the log. Marmalade prefers bats, dealing 1 damage normally or 2 against bats; other companions deal 1 damage every three active seconds. Defeating bosses unlocks them as companions; use the village companion post to switch between those you have unlocked. Followers stay about half your hero's height.
 
-Combat remains real time. Each enemy shares a 0.8-second cooldown between retaliation and timed attacks, including dodges; different enemies can attack independently. Late-floor HP and attack scaling are gentler than before, while XP and gold progression are retained. Use gear, stored potions, retreat, and safe rest to prepare for the final encounter.
+Combat remains real time. Each enemy shares a 0.8-second cooldown between retaliation and timed attacks, including dodges; different enemies can attack independently. In new milestone adventures, enemies need line of sight and attack reach to retaliate; keeping distance from melee foes matters. Late bosses can kill an unprepared hero in one hit. Bring potions, enough MP for Medusa, and a way back to town; the Inn restores HP and MP. A living boss returns at full health when you revisit its floor.
 
 Living monsters trade short Monty Python quotes in speech bubbles when hit or attacking. One monster can speak every five active seconds; its bubble lasts five active seconds, follows it as the camera scrolls, and stays inside the viewport. Pauses and hidden tabs freeze speech timers. Dead, unseen, and offscreen monsters show no bubble; travel, respawn, restart, player death, and the ending clear it. NPC dialogue remains separate.
 
 Each spoken quote also appears once in the left adventure log with the monster's name, so it remains readable after the bubble disappears.
 
-Boss floors have larger chambers and three-tile-wide connecting halls. The Mimic has an 18×14-tile arena; the dragon has a 22×18-tile hall. The depth-50 arena uses marble/carpet and column art without changing its saved biome or floor layout. Their central spawn areas stay clear of loot and ordinary monsters, and the arenas contain no traps or blocking props. Boss artwork has species-specific bounds; the winged, horned dragon spans nearly four world tiles across. Targeting and collision stay single-tile for every species. Health bars and speech sit above the larger artwork. Their combat target and movement still use one tile.
+Boss floors have larger chambers and three-tile-wide connecting halls. The Mimic has an 18×14-tile arena; Golem and the dragon have 22×18-tile halls. The depth-50 arena uses marble/carpet and column art without changing its saved biome or floor layout. Their central spawn areas stay clear of loot and ordinary monsters, and the arenas contain no traps or blocking props. Boss artwork has species-specific bounds; the winged, horned dragon spans nearly four world tiles across. Targeting and collision stay single-tile for every species. Health bars and speech sit above the larger artwork. Their combat target and movement still use one tile.
 
 Defeating a boss pauses play briefly for a victory flourish. The Mimic snaps shut, sprays coins, and collapses in place with a **MIMIC DEFEATED** banner. The dragon gets a screen-space cinematic: a darkened hall, lightning, embers, drooping wings, a falling dragon, and **DRAGON SLAIN**. Rewards, defeat flags, and objectives are applied immediately; Esc skips the flourish. The dragon animation clears before the later princess interaction starts the full ending. Intro portraits fit their cards, defeats pivot around captured feet, and the Skeleton King’s summoned guards collapse without extra XP/gold/kills. Companion speech waits until the flourish ends.
 
@@ -117,14 +127,39 @@ ATK is a stat, not guaranteed damage: melee subtracts the hero's effective defen
 
 <img src="screenshots/2026-11-25-integrated/monsters/marmalade.png" width="96" alt="Marmalade">
 
-**Marmalade** joins beside the town gate or automatically on the first descent. Every three active seconds it attacks for 1 damage, or 2 against its preferred target, bats. It follows between areas, adds a two-tile light radius, and comments in bubbles and the log. The first defeated boss replaces it; boss companions deal exactly 1 damage every three active seconds. Companions are run progression, not separate floor rewards that can be farmed on return.
+**Marmalade**, when selected, joins beside the town gate or automatically on the first descent. Every three active seconds it attacks for 1 damage, or 2 against its preferred target, bats. It follows between areas, adds a two-tile light radius, and comments in bubbles and the log. The first defeated boss replaces it; boss companions deal exactly 1 damage every three active seconds. Companions are run progression, not separate floor rewards that can be farmed on return.
 
 <details>
 <summary>Boss artwork, encounter stats and throne room (spoilers)</summary>
 
-![Current boss artwork, enlarged for documentation](screenshots/2026-11-25-integrated/bosses.png)
+These are actual scaled encounter stats for **new adventures**, not base values. Boss rewards are once-only, and targeting/collision use one tile despite the larger artwork.
 
-These are **actual scaled encounter stats at each listed depth**, not base values. Rewards are once per floor; defeated bosses stay defeated on return. Large artwork still has single-tile targeting and collision.
+**Main bosses**
+
+| Figure | Depth | Boss | HP | ATK | DEF | XP | Gold | Ability |
+| --- | ---: | --- | ---: | ---: | ---: | ---: | ---: | --- |
+| <img src="screenshots/2026-11-25-integrated/monsters/mimic.png" width="64" alt="Mimic"> | 20 | Mimic | 262 | 73 | 6 | 690 | 460 | Melee |
+| <img src="previews/2026-12-02-bosses/ab04-v1/medusa/frames/front-idle.png" width="64" alt="Medusa"> | 40 | Medusa | 653 | 152 | 11 | 1881 | 1290 | Magic-only damage; contact petrification; magic attack, 4 tiles |
+| <img src="previews/2026-12-02-bosses/ab04-v1/darkWizard/frames/front-idle.png" width="64" alt="Dark Wizard"> | 60 | Dark Wizard | 970 | 240 | 15 | 2914 | 2048 | Sword/arrow damage; immune to offensive magic and Barrier push; magic attack, 5 tiles |
+| <img src="previews/2026-12-02-bosses/ab04-v1/golem/frames/front-idle.png" width="64" alt="Golem"> | 80 | Golem | 1886 | 341 | 24 | 4773 | 3631 | Large melee boss |
+| <img src="screenshots/2026-11-25-integrated/monsters/dragon.png" width="64" alt="Dragon"> | 100 | Dragon | 2061 | 438 | 24 | 6438 | 5150 | Melee |
+
+**Optional encounters** — the first boss appears at depth 10; there are no bosses on depths 1–9 in new adventures. The floor key is still required, but you can descend without defeating these bosses.
+
+| Figure | Depth | Boss | HP | ATK | DEF | XP | Gold | Ability |
+| --- | ---: | --- | ---: | ---: | ---: | ---: | ---: | --- |
+| <img src="screenshots/2026-11-25-integrated/monsters/hydra.png" width="64" alt="Hydra"> | 10 | Hydra | 229 | 49 | 5 | 488 | 325 | Melee |
+| <img src="screenshots/2026-11-25-integrated/monsters/cook.png" width="64" alt="Cook"> | 15 | Cook | 380 | 62 | 9 | 885 | 590 | Melee |
+| <img src="screenshots/2026-11-25-integrated/monsters/bartender.png" width="64" alt="Bartender"> | 25 | Bartender | 580 | 92 | 11 | 1410 | 940 | Thrown beer, 4 tiles |
+| <img src="screenshots/2026-11-25-integrated/monsters/wild-boar.png" width="64" alt="Wild Boar"> | 30 | Wild Boar | 582 | 124 | 10 | 1403 | 949 | Melee |
+| <img src="screenshots/2026-11-25-integrated/monsters/skeleton-king.png" width="64" alt="Skeleton King"> | 50 | Skeleton King | 1032 | 212 | 15 | 3339 | 2385 | Bone projectiles, 6 tiles; summons skeleton guards |
+
+<details>
+<summary>Bosses retained by older saved adventures</summary>
+
+All existing saves keep their own encounter schedule, including Cook at 3 and Bartender at 7. Earlier milestone saves retain Golem and the new combat rules. Legacy saves keep the original boss roster, vulnerabilities and artwork below, without Golem or contact petrification. Start a new adventure to use the revised schedule.
+
+![Older-save boss artwork, enlarged for documentation](screenshots/2026-11-25-integrated/bosses.png)
 
 | Figure | Depth | Boss | HP | ATK | DEF | XP | Gold | Ability |
 | --- | ---: | --- | ---: | ---: | ---: | ---: | ---: | --- |
@@ -140,12 +175,7 @@ These are **actual scaled encounter stats at each listed depth**, not base value
 | <img src="screenshots/2026-11-25-integrated/monsters/dark-wizard.png" width="64" alt="Dark Wizard"> | 90 | Dark Wizard | 1518 | 381 | 22 | 5348 | 3953 | Magic attack, 5 tiles |
 | <img src="screenshots/2026-11-25-integrated/monsters/dragon.png" width="64" alt="Dragon"> | 100 | Dragon | 2061 | 438 | 24 | 6438 | 5150 | Melee |
 
-Themed encounters add the **Cook** in the depth-3 Orc's Kitchen and **Bartender** in the depth-7 Skeleton Pub. Their defeat is optional for descent; the floor key is still required. They now use dedicated Cook and Bartender character sheets; their gameplay remains unchanged.
-
-| Figure | Depth | Encounter | HP | ATK | DEF | XP | Gold | Ability |
-| --- | ---: | --- | ---: | ---: | ---: | ---: | ---: | --- |
-| <img src="screenshots/2026-11-25-integrated/monsters/cook.png" width="64" alt="Cook"> | 3 | Cook | 140 | 26 | 6 | 255 | 170 | Melee |
-| <img src="screenshots/2026-11-25-integrated/monsters/bartender.png" width="64" alt="Bartender"> | 7 | Bartender | 220 | 38 | 7 | 465 | 310 | Thrown beer, 4 tiles |
+</details>
 
 The Skeleton King has a dedicated 24×18 throne arena with a dais, torch rows, banners and guard alcoves. This screenshot uses a fresh generated floor and prepared camera/exploration to show the room; the hero stats are not an endgame balance example.
 

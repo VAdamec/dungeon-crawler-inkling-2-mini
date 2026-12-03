@@ -1,0 +1,88 @@
+{
+  "rows": [
+    {
+      "seed": "42-key-first-rapid",
+      "mobile": false,
+      "spacing": false,
+      "keyCounts": {
+        "z": 2,
+        "ArrowRight": 5,
+        "h": 1,
+        "v": 2,
+        "e": 35,
+        "ArrowLeft": 3,
+        "ArrowDown": 7
+      },
+      "start": {
+        "hp": 294,
+        "mp": 116,
+        "potions": 12,
+        "scrolls": 2,
+        "level": 25,
+        "depth": 100,
+        "area": "dungeon",
+        "gold": 340937,
+        "kills": 3106,
+        "activeTime": 23159.72000001458,
+        "bossHp": 2061,
+        "bossDefeated": false,
+        "gameOver": false,
+        "position": [
+          69,
+          41
+        ],
+        "pause": null,
+        "help": false,
+        "focus": "game",
+        "messages": [
+          "Skeleton hits you for 150!",
+          "You shoot Skeleton with your Bow.",
+          "You drink a potion. +124 HP",
+          "Skeleton slain! +1141 XP +178 gold",
+          "You shoot Skeleton with your Bow."
+        ]
+      },
+      "final": {
+        "hp": 320,
+        "mp": 68,
+        "potions": 11,
+        "scrolls": 2,
+        "level": 25,
+        "depth": 100,
+        "area": "dungeon",
+        "gold": 346265,
+        "kills": 3108,
+        "activeTime": 23165.400000014604,
+        "bossHp": -5,
+        "bossDefeated": true,
+        "gameOver": false,
+        "position": [
+          71,
+          48
+        ],
+        "pause": null,
+        "help": false,
+        "focus": "game",
+        "messages": [
+          "Dragon is now available at the companion board.",
+          "Dragon agrees to join you as a tiny, reluctant companion.",
+          "Dragon: “Congratulations. I now yearn for a smaller office.”",
+          "Dragon defeated! +6438 XP +5150 gold. Rescue the princess at depth 100 to win!",
+          "You shoot Dragon with your Bow."
+        ]
+      },
+      "actions": 55,
+      "outcome": "win",
+      "wallSeconds": 6.649,
+      "download": "42-key-first-rapid-browser-after.json.gz",
+      "actualInterval220ms": true,
+      "clockOrRafOverrides": false
+    }
+  ],
+  "errors": [],
+  "external": [],
+  "browser": "158.0.8127.91",
+  "sourceFingerprint": "27dda3039420948157d534705436a2ed263604db8f550c91002db60ed80e5e7b",
+  "nativeGR09": "unverified",
+  "scope": "Real-time keyboard/health dialogs and native220ms game timer/rAF from earned dragon100 first-sight import; rapid100ms adaptive controller, actual costs and public town recovery, no numerical/RNG/clock changes; ordinary damage/costs, no god mode/position/stat edits. Restricted relocated five-file loopback, offline after bootstrap, storage disabled. Desktop/touch-emulated viewports; not a replay of all100 floors, native file URL/OS chooser/physical mobile, or human balance acceptance."
+}

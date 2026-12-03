@@ -1,0 +1,15 @@
+✔ AB-05B2 exact immutable milestone roster and gates retain frozen legacy definitions (328.177709ms)
+✔ AB-05B2 pins Golem stats without inherited powers and keeps moved species scaling exact (214.946417ms)
+✔ AB-05B2 candidate floors have correct arenas NPCs throne keys and reachability (1962.803709ms)
+✔ AB-05B2 optional alive plus real key permits descent while main and missing keys block (3612.258625ms)
+✔ AB-05B2 candidate deaths rewards companions and defeated revisits stay once-only (3415.854083ms)
+✔ AB-05B2 candidate run model validates both contexts without granting save admission (2469.688208ms)
+✔ AB-05B2 candidate finale still requires dragon plus princess and never creates depth101 (293.469667ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 12434.53875

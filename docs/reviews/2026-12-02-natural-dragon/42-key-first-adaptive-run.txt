@@ -1,0 +1,25 @@
+{"event":"transition","step":0,"depth":89,"area":"dungeon","hp":212,"mp":112,"level":24,"kills":2630,"potions":0}
+PROGRESS {"step":0,"depth":89,"area":"dungeon","hp":212,"maxHp":310,"mp":112,"maxMp":112,"level":24,"xp":386333,"atk":95,"def":39,"gold":257412,"potions":0,"scrolls":23,"kills":2630,"turn":84772,"activeTime":21507.140000005846,"position":[27,15],"equipment":{"weapon":{"name":"Bow","sprite":"bow","gold":50,"kind":"weapon","atk":8,"str":1,"range":3,"id":103},"armor":{"x":86,"y":3,"name":"Armor","sprite":"armor","gold":45,"kind":"armor","def":4,"str":1,"id":2},"ring":{"x":44,"y":50,"name":"Ring","sprite":"ring","gold":80,"kind":"ring","maxHp":20,"atk":3,"def":2,"str":1,"dex":2,"id":2}},"spells":{"fireball":true,"heal":true,"magicBarrier":true,"frostbolt":true,"greaterHeal":true},"retreatRemaining":0,"boss":null,"bossDefeated":false,"messages":["Mage slain! +890 XP +159 gold","You shoot Mage with your Bow.","Orc: “'Tis but a scratch.”","You shoot Orc with your Bow.","You shoot Orc with your Bow."],"goal":"","stopped":null}
+{"event":"transition","step":96,"depth":89,"area":"town","hp":310,"mp":61,"level":24,"kills":2631,"potions":0}
+{"event":"transition","step":133,"depth":89,"area":"dungeon","hp":310,"mp":112,"level":24,"kills":2631,"potions":0}
+{"event":"transition","step":259,"depth":89,"area":"town","hp":173,"mp":6,"level":24,"kills":2636,"potions":0}
+{"event":"transition","step":296,"depth":89,"area":"dungeon","hp":310,"mp":112,"level":24,"kills":2636,"potions":0}
+{"event":"transition","step":359,"depth":89,"area":"town","hp":92,"mp":56,"level":24,"kills":2638,"potions":0}
+{"event":"transition","step":396,"depth":89,"area":"dungeon","hp":310,"mp":112,"level":24,"kills":2638,"potions":0}
+{"event":"transition","step":522,"depth":89,"area":"town","hp":294,"mp":71,"level":24,"kills":2642,"potions":0}
+{"event":"transition","step":559,"depth":89,"area":"dungeon","hp":212,"mp":112,"level":24,"kills":2642,"potions":0}
+{"event":"transition","step":649,"depth":89,"area":"town","hp":68,"mp":8,"level":24,"kills":2647,"potions":0}
+{"event":"transition","step":686,"depth":89,"area":"dungeon","hp":310,"mp":112,"level":24,"kills":2647,"potions":0}
+{"event":"transition","step":736,"depth":89,"area":"town","hp":82,"mp":70,"level":24,"kills":2649,"potions":0}
+{"event":"transition","step":773,"depth":89,"area":"dungeon","hp":310,"mp":112,"level":24,"kills":2649,"potions":0}
+{"event":"transition","step":896,"depth":89,"area":"town","hp":305,"mp":65,"level":24,"kills":2652,"potions":0}
+{"event":"transition","step":933,"depth":89,"area":"dungeon","hp":310,"mp":112,"level":24,"kills":2652,"potions":0}
+{"event":"transition","step":996,"depth":89,"area":"town","hp":310,"mp":68,"level":24,"kills":2653,"potions":0}
+{"event":"transition","step":1033,"depth":89,"area":"dungeon","hp":310,"mp":112,"level":24,"kills":2653,"potions":0}
+{"event":"transition","step":1231,"depth":89,"area":"town","hp":310,"mp":84,"level":24,"kills":2656,"potions":0}
+{"event":"transition","step":1268,"depth":89,"area":"dungeon","hp":310,"mp":112,"level":24,"kills":2656,"potions":0}
+{"event":"transition","step":1313,"depth":89,"area":"town","hp":198,"mp":68,"level":24,"kills":2656,"potions":0}
+{"event":"transition","step":1350,"depth":89,"area":"dungeon","hp":310,"mp":112,"level":24,"kills":2656,"potions":0}
+{"event":"transition","step":1419,"depth":89,"area":"town","hp":70,"mp":0,"level":24,"kills":2659,"potions":0}
+{"event":"transition","step":1456,"depth":89,"area":"dungeon","hp":212,"mp":112,"level":24,"kills":2659,"potions":0}
+NATURAL_DONE {"outcome":"death","actions":1489,"depth":89,"area":"dungeon","hp":0,"maxHp":310,"mp":68,"maxMp":112,"level":24,"xp":416698,"atk":95,"def":39,"gold":262341,"potions":0,"scrolls":13,"kills":2661,"turn":85935,"activeTime":21722.780000006987,"position":[44,47],"equipment":{"weapon":{"name":"Bow","sprite":"bow","gold":50,"kind":"weapon","atk":8,"str":1,"range":3,"id":103},"armor":{"x":86,"y":3,"name":"Armor","sprite":"armor","gold":45,"kind":"armor","def":4,"str":1,"id":2},"ring":{"x":44,"y":50,"name":"Ring","sprite":"ring","gold":80,"kind":"ring","maxHp":20,"atk":3,"def":2,"str":1,"dex":2,"id":2}},"spells":{"fireball":true,"heal":true,"magicBarrier":true,"frostbolt":true,"greaterHeal":true},"retreatRemaining":0,"boss":null,"bossDefeated":false,"messages":["You shoot Skeleton with your Bow.","Skeleton hits you for 131!","Skeleton slain! +1018 XP +159 gold","Magic Barrier slams Skeleton into the wall for 109 damage!","Mage casts a spell and hits you for 98!"],"goal":"known loot/key/rescue","stopped":null}

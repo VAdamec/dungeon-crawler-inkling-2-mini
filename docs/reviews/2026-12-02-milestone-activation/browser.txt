@@ -1,0 +1,1 @@
+ACTIVATION_BROWSER_OK real new-game defaults, cross-profile v1/v2 Cancel/commit, frozen saves and fresh-context Golem import

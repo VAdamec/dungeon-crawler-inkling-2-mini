@@ -1,0 +1,21 @@
+--- pre-playtest/js/game.js
++++ current/js/game.js
+@@ -2796,11 +2796,16 @@
+   if (candidateCombat() && simulationBlocked()) return;
+   if (state.trade) return;
+   if (state.gameOver || state.helpOpen || state.pause || m.hp <= 0 || state.activeTime < (m.nextAttackAt || 0)) return;
++  const distance = Math.max(Math.abs(m.x - state.player.x), Math.abs(m.y - state.player.y));
++  const inLine = hasLineOfSight(m.x, m.y, state.player.x, state.player.y);
++  // Retaliation uses the same reach as active AI. A bow/spell hit or Barrier
++  // push must not turn an out-of-range caster or melee foe into a remote strike.
++  // Retain the released legacy branch for imported campaign compatibility.
++  if (candidateCombat() && (!inLine || !(distance <= 1 ||
++      m.ranged && distance <= m.range || m.magic && distance <= m.magicRange))) return;
+   m.nextAttackAt = state.activeTime + ENEMY_ATTACK_INTERVAL;
+   monsterTalk(m);
+   markCombat();
+-  const distance = Math.max(Math.abs(m.x - state.player.x), Math.abs(m.y - state.player.y));
+-  const inLine = hasLineOfSight(m.x, m.y, state.player.x, state.player.y);
+   const contactStrike = contact && medusaContact(m);
+   showBossAction(m);
+   if (!contactStrike && m.ranged && distance <= m.range && inLine) {

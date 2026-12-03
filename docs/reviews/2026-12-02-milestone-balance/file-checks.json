@@ -1,0 +1,45 @@
+{
+  "syntax": [
+    "js/art-runtime.js",
+    "js/sprites.js",
+    "js/game.js",
+    "tests/game.test.cjs",
+    "docs/reviews/2026-12-02-milestone-balance/probe-before.cjs",
+    "docs/reviews/2026-12-02-milestone-balance/check-progression.cjs",
+    "docs/reviews/2026-12-02-milestone-balance/check-browser.cjs",
+    "docs/reviews/2026-12-02-milestone-balance/check-smoke.cjs",
+    "docs/reviews/2026-12-02-milestone-balance/check-duels.cjs",
+    "docs/reviews/2026-12-02-milestone-balance/check-legacy.cjs"
+  ],
+  "unchangedRuntime": [
+    {
+      "file": "index.html",
+      "sha256": "5174248226ee68de12f87349bcbb0fa6cf63359b27a0897738ffdd1f7d963b1d",
+      "unchanged": true
+    },
+    {
+      "file": "style.css",
+      "sha256": "cbf783c746123000e580ddfe23b613120322e8cdd5607b8243cd84e3c8e552e6",
+      "unchanged": true
+    },
+    {
+      "file": "js/art-runtime.js",
+      "sha256": "7b22dc5901378ced18c29474301647275e083359b336c3ef384627aaa75e28ef",
+      "unchanged": true
+    },
+    {
+      "file": "js/sprites.js",
+      "sha256": "023f543e4bdd8a849d25b7e0a83f3f34b87479be3566c6e67f7254f8114eac86",
+      "unchanged": true
+    }
+  ],
+  "testsAppendOnly": true,
+  "newGroups": 7,
+  "stagingUnchanged": true,
+  "gitDiffCheck": true,
+  "localLinkCount": 291,
+  "brokenLinks": [],
+  "externalSmokePresent": false,
+  "nativeGR09": "unverified",
+  "commitsOrPublishing": false
+}

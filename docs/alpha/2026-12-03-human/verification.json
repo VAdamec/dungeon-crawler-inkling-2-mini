@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-03",
+  "buildId": "human-alpha-2026-12-03-cb35b3894ed2",
+  "archiveSha256": "42c5f2fd5902552210f09e6e0659ba0b9065fb1307607787667e343163e7a6ae",
+  "runtimeAndTestHashesUnchanged": {
+    "index.html": "5174248226ee68de12f87349bcbb0fa6cf63359b27a0897738ffdd1f7d963b1d",
+    "style.css": "cbf783c746123000e580ddfe23b613120322e8cdd5607b8243cd84e3c8e552e6",
+    "js/art-runtime.js": "7b22dc5901378ced18c29474301647275e083359b336c3ef384627aaa75e28ef",
+    "js/sprites.js": "023f543e4bdd8a849d25b7e0a83f3f34b87479be3566c6e67f7254f8114eac86",
+    "js/game.js": "aa5f31f2065631f7b79e8b107ae52ae79df7582a8035a7a8755465755d1f6821",
+    "tests/game.test.cjs": "02289ae6bca834cba7328ef233ded33e3012c4228178e1427696aad267317906"
+  },
+  "priorStagingPreserved": true,
+  "archive": "package-check.json",
+  "determinism": "determinism-check.json",
+  "publicSaveChecks": "save-check.json",
+  "browserChecks": "browser-check.json",
+  "browserArchiveScope": "Browser checked exact same runtime/save bytes before addition of unchanged repository credits; final archive separately CRC/hash/extraction checked.",
+  "markdownLocalLinksChecked": 201,
+  "preparationScriptSyntax": "Python AST and node --check pass",
+  "gitDiffCheck": "pass",
+  "latestBehavioralSuite": {
+    "passed": 378,
+    "rerunForThisTask": false,
+    "source": "docs/reviews/2026-12-02-natural-dragon/README.md"
+  },
+  "humanAcceptance": "not executed; preparation only",
+  "remaining": [
+    "Human comfortable-input fairness and recovery/cost reports",
+    "Native file:// launch and OS chooser Cancel/retry",
+    "Physical-device controls/rotation/audio and listening",
+    "Current second-engine/Firefox acceptance",
+    "Final human visual/audio and full-campaign acceptance",
+    "Native background/minimize GR-09: UNVERIFIED"
+  ],
+  "nativeGR09": "unverified",
+  "runtimeChanges": false,
+  "commitsOrPublishing": false
+}

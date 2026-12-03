@@ -1,0 +1,102 @@
+[
+  {
+    "depth": 3,
+    "main": false,
+    "name": "Cook",
+    "hp": 140,
+    "atk": 26,
+    "def": 6,
+    "xp": 255,
+    "gold": 170
+  },
+  {
+    "depth": 7,
+    "main": false,
+    "name": "Bartender",
+    "hp": 220,
+    "atk": 38,
+    "def": 7,
+    "xp": 465,
+    "gold": 310
+  },
+  {
+    "depth": 10,
+    "main": false,
+    "name": "Hydra",
+    "hp": 229,
+    "atk": 49,
+    "def": 5,
+    "xp": 488,
+    "gold": 325
+  },
+  {
+    "depth": 20,
+    "main": true,
+    "name": "Mimic",
+    "hp": 262,
+    "atk": 73,
+    "def": 6,
+    "xp": 690,
+    "gold": 460
+  },
+  {
+    "depth": 30,
+    "main": false,
+    "name": "Wild Boar",
+    "hp": 582,
+    "atk": 124,
+    "def": 10,
+    "xp": 1403,
+    "gold": 949
+  },
+  {
+    "depth": 40,
+    "main": true,
+    "name": "Medusa",
+    "hp": 653,
+    "atk": 152,
+    "def": 11,
+    "xp": 1881,
+    "gold": 1290
+  },
+  {
+    "depth": 50,
+    "main": false,
+    "name": "Skeleton King",
+    "hp": 1032,
+    "atk": 212,
+    "def": 15,
+    "xp": 3339,
+    "gold": 2385
+  },
+  {
+    "depth": 60,
+    "main": true,
+    "name": "Dark Wizard",
+    "hp": 970,
+    "atk": 240,
+    "def": 15,
+    "xp": 2914,
+    "gold": 2048
+  },
+  {
+    "depth": 80,
+    "main": true,
+    "name": "Golem",
+    "hp": 1886,
+    "atk": 341,
+    "def": 24,
+    "xp": 4773,
+    "gold": 3631
+  },
+  {
+    "depth": 100,
+    "main": true,
+    "name": "Dragon",
+    "hp": 2061,
+    "atk": 438,
+    "def": 24,
+    "xp": 6438,
+    "gold": 5150
+  }
+]

@@ -1,0 +1,138 @@
+{
+  "browser": "158.0.8127.91",
+  "parity": {
+    "rawMaskBiomePixelMatches": 1280,
+    "sameSceneLightingPixelMatches": 21,
+    "opaqueBounded": true,
+    "noRenderRng": true,
+    "fixturesUnchanged": true
+  },
+  "comparisons": [
+    {
+      "mobile": false,
+      "scene": "crypt",
+      "exactDurableState": true,
+      "cameraEqual": true,
+      "changedWallPixels": 61252,
+      "changedNonWallPixels": 0,
+      "revisedCacheEntries": 17
+    },
+    {
+      "mobile": false,
+      "scene": "cavern",
+      "exactDurableState": true,
+      "cameraEqual": true,
+      "changedWallPixels": 70688,
+      "changedNonWallPixels": 0,
+      "revisedCacheEntries": 30
+    },
+    {
+      "mobile": false,
+      "scene": "kitchen",
+      "exactDurableState": true,
+      "cameraEqual": true,
+      "changedWallPixels": 34276,
+      "changedNonWallPixels": 0,
+      "revisedCacheEntries": 42
+    },
+    {
+      "mobile": false,
+      "scene": "tavern",
+      "exactDurableState": true,
+      "cameraEqual": true,
+      "changedWallPixels": 38660,
+      "changedNonWallPixels": 0,
+      "revisedCacheEntries": 58
+    },
+    {
+      "mobile": false,
+      "scene": "throne",
+      "exactDurableState": true,
+      "cameraEqual": true,
+      "changedWallPixels": 5928,
+      "changedNonWallPixels": 0,
+      "revisedCacheEntries": 58
+    },
+    {
+      "mobile": true,
+      "scene": "crypt",
+      "exactDurableState": true,
+      "cameraEqual": true,
+      "changedWallPixels": 61252,
+      "changedNonWallPixels": 0,
+      "revisedCacheEntries": 17
+    },
+    {
+      "mobile": true,
+      "scene": "cavern",
+      "exactDurableState": true,
+      "cameraEqual": true,
+      "changedWallPixels": 70688,
+      "changedNonWallPixels": 0,
+      "revisedCacheEntries": 30
+    },
+    {
+      "mobile": true,
+      "scene": "kitchen",
+      "exactDurableState": true,
+      "cameraEqual": true,
+      "changedWallPixels": 34276,
+      "changedNonWallPixels": 0,
+      "revisedCacheEntries": 42
+    },
+    {
+      "mobile": true,
+      "scene": "tavern",
+      "exactDurableState": true,
+      "cameraEqual": true,
+      "changedWallPixels": 38660,
+      "changedNonWallPixels": 0,
+      "revisedCacheEntries": 58
+    },
+    {
+      "mobile": true,
+      "scene": "throne",
+      "exactDurableState": true,
+      "cameraEqual": true,
+      "changedWallPixels": 5928,
+      "changedNonWallPixels": 0,
+      "revisedCacheEntries": 58
+    }
+  ],
+  "mechanics": [
+    {
+      "mobile": false,
+      "stage": "before",
+      "blockedMoveStateUnchanged": true,
+      "wallAdjacent": true,
+      "artCacheSurvivesRestart": true
+    },
+    {
+      "mobile": false,
+      "stage": "after",
+      "blockedMoveStateUnchanged": true,
+      "wallAdjacent": true,
+      "artCacheSurvivesRestart": true
+    },
+    {
+      "mobile": true,
+      "stage": "before",
+      "blockedMoveStateUnchanged": true,
+      "wallAdjacent": true,
+      "artCacheSurvivesRestart": true
+    },
+    {
+      "mobile": true,
+      "stage": "after",
+      "blockedMoveStateUnchanged": true,
+      "wallAdjacent": true,
+      "artCacheSurvivesRestart": true
+    }
+  ],
+  "errors": [],
+  "external": [],
+  "failed": [],
+  "transport": "restricted loopback HTTP; offline after bootstrap; actual game.js views plus separate approved-preview parity; not native file://",
+  "nativeGR09": "unverified",
+  "setup": "Seeded generation; review hero positions; intervals stopped/animation fixed. Desktop/touch viewport emulation, not physical mobile."
+}

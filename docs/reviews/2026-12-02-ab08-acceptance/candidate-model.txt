@@ -1,0 +1,1 @@
+AB08_CANDIDATE_OK 100 candidate floors/runs; strict negatives; real King guard collapse; valid candidate wire remains publicly unavailable

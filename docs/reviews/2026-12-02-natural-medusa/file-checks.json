@@ -1,0 +1,320 @@
+{
+  "syntax": [
+    "js/art-runtime.js",
+    "js/sprites.js",
+    "js/game.js",
+    "tests/game.test.cjs",
+    "docs/reviews/2026-12-02-natural-medusa/run-natural.cjs",
+    "docs/reviews/2026-12-02-natural-medusa/check-browser.cjs",
+    "docs/reviews/2026-12-02-natural-medusa/check-recovery.cjs",
+    "docs/reviews/2026-12-02-natural-medusa/controller.js"
+  ],
+  "pythonSyntax": true,
+  "unchangedRuntime": [
+    {
+      "file": "index.html",
+      "sha256": "5174248226ee68de12f87349bcbb0fa6cf63359b27a0897738ffdd1f7d963b1d",
+      "unchanged": true
+    },
+    {
+      "file": "style.css",
+      "sha256": "cbf783c746123000e580ddfe23b613120322e8cdd5607b8243cd84e3c8e552e6",
+      "unchanged": true
+    },
+    {
+      "file": "js/art-runtime.js",
+      "sha256": "7b22dc5901378ced18c29474301647275e083359b336c3ef384627aaa75e28ef",
+      "unchanged": true
+    },
+    {
+      "file": "js/sprites.js",
+      "sha256": "023f543e4bdd8a849d25b7e0a83f3f34b87479be3566c6e67f7254f8114eac86",
+      "unchanged": true
+    },
+    {
+      "file": "js/game.js",
+      "sha256": "aa5f31f2065631f7b79e8b107ae52ae79df7582a8035a7a8755465755d1f6821",
+      "unchanged": true
+    }
+  ],
+  "testsAppendOnly": true,
+  "newGroups": 2,
+  "fullTests": 369,
+  "focusedGroups": 2,
+  "stagingUnchanged": true,
+  "gitDiffCheck": true,
+  "localLinkCount": 249,
+  "brokenLinks": [],
+  "controllerForbiddenInterventionsAbsent": [
+    "loadLevel(",
+    "enterFloor(",
+    "damageMonster(",
+    "applyMedusaContact(",
+    "carrierId",
+    "Math.random("
+  ],
+  "fixtures": [
+    {
+      "file": "20261202-arrival-1.json.gz",
+      "bytes": 5007,
+      "sha256": "7d46a7603060f40719ac606428bf2413d55981c1b19336656098ff2495812d7d"
+    },
+    {
+      "file": "20261202-arrival-10.json.gz",
+      "bytes": 124956,
+      "sha256": "2417d712a67587ceeaeea71471736a1da2258e11556b6acd263b29ae0c335d29"
+    },
+    {
+      "file": "20261202-arrival-20.json.gz",
+      "bytes": 261454,
+      "sha256": "c5a9f35547700e61ea3e9f343704d2038feac357f1b8f33a12141c11806de02c"
+    },
+    {
+      "file": "20261202-arrival-30.json.gz",
+      "bytes": 401717,
+      "sha256": "0f9fd3d49004f0720cf0b9bbb32e7eb93aca3b565046ca62cddef34f49fb1cdf"
+    },
+    {
+      "file": "20261202-arrival-39.json.gz",
+      "bytes": 531229,
+      "sha256": "62fd324aebd169a6d27e2bceb9d68f6e3dbfefe6f8ffe2bdf4c8aa896f499183"
+    },
+    {
+      "file": "20261202-arrival-40.json.gz",
+      "bytes": 546068,
+      "sha256": "19365d59d4264eeb91ff9238be26d36acf4551611935278a07d0147205443cd2"
+    },
+    {
+      "file": "20261202-before-depth40.json.gz",
+      "bytes": 542141,
+      "sha256": "3b5e0b03a7f9b8851b8f0bb0d5f24e3fe2cc556bd7c9ae5965c5e5a6b509958f"
+    },
+    {
+      "file": "20261202-browser-after.json.gz",
+      "bytes": 549835,
+      "sha256": "6b2ed471987f4f7e603364ac335c70900e89103261125d558cd20bbcd4ac83ee"
+    },
+    {
+      "file": "20261202-cooldown-no-scroll-returned.json.gz",
+      "bytes": 548762,
+      "sha256": "f2e45691d675da3213afd1e52fea16959887a6cba9091204f0af468cf4ef6197"
+    },
+    {
+      "file": "20261202-medusa-first-sight.json.gz",
+      "bytes": 549429,
+      "sha256": "d61e8df676c28a76e37066d3926097c1338f4e7fdfabba5c5a6b4d4e9654387c"
+    },
+    {
+      "file": "20261202-scroll-returned.json.gz",
+      "bytes": 549338,
+      "sha256": "dcf5956b63d9187499ae72cadb2b02327d711338e152c765dc087c7575f22ce8"
+    },
+    {
+      "file": "42-arrival-1.json.gz",
+      "bytes": 5134,
+      "sha256": "4063a34d76a8700f65925d8d8a1ebe43c4e56efbe25d4e15f1ecfbd77cdb886e"
+    },
+    {
+      "file": "42-arrival-10.json.gz",
+      "bytes": 124411,
+      "sha256": "68629cb6461eebda00cd2aca2be7fd0fa36b1e89263a640f664797f883568c30"
+    },
+    {
+      "file": "42-arrival-20.json.gz",
+      "bytes": 261753,
+      "sha256": "e3923765b268ee2e77d7b4a1bcfb37487a9c3b98b786a4f976111433c83dfc71"
+    },
+    {
+      "file": "42-arrival-30.json.gz",
+      "bytes": 400792,
+      "sha256": "2c343efe8449054589ea11245f2b74a7678fb752416c980a07f5f71445e7bd6a"
+    },
+    {
+      "file": "42-arrival-39.json.gz",
+      "bytes": 531093,
+      "sha256": "9ed53a507783feeaad1f746167491828953fbe8c809fd2090c4a4e4769b532bf"
+    },
+    {
+      "file": "42-arrival-40.json.gz",
+      "bytes": 544335,
+      "sha256": "ff9f8791c3b7899826bde3cc50a247ac809eb215b8f525d53e1c357dc3164300"
+    },
+    {
+      "file": "42-before-depth40.json.gz",
+      "bytes": 540296,
+      "sha256": "907653eb9e8057390c3690b6798d9fe3fb86ef0346b7ce4d4437c95198a7d42f"
+    },
+    {
+      "file": "42-browser-after.json.gz",
+      "bytes": 547722,
+      "sha256": "77644091e67e05639b64ea55ee6b4994ba2ac302a3d047b7d1f385f1393d70d6"
+    },
+    {
+      "file": "42-cooldown-no-scroll-returned.json.gz",
+      "bytes": 546425,
+      "sha256": "65e0ff664cf88b0ea228214504bf13432da62faf84c9f78faf5daa2b56d06b61"
+    },
+    {
+      "file": "42-key-first-arrival-1.json.gz",
+      "bytes": 5134,
+      "sha256": "4063a34d76a8700f65925d8d8a1ebe43c4e56efbe25d4e15f1ecfbd77cdb886e"
+    },
+    {
+      "file": "42-key-first-arrival-10.json.gz",
+      "bytes": 102774,
+      "sha256": "0a5a75847dd432eb8f93bb41f71308f8540b6783a735bd417c056aaa1bd0cabd"
+    },
+    {
+      "file": "42-key-first-arrival-20.json.gz",
+      "bytes": 193642,
+      "sha256": "c2fed9fa4719b072cb4aea6496b81bef5433bb049ae02d9bcdc99acd9ae9f87a"
+    },
+    {
+      "file": "42-key-first-arrival-30.json.gz",
+      "bytes": 284280,
+      "sha256": "4dc149634b563c2c2c83ee0e86190f0896b50bcaf57ff9cb646c1de4364537d6"
+    },
+    {
+      "file": "42-key-first-arrival-39.json.gz",
+      "bytes": 386284,
+      "sha256": "a9cb7102f43173aa7785fdd0ab092eb0c42da48e0c26231e8116790d6b7ea430"
+    },
+    {
+      "file": "42-key-first-arrival-40.json.gz",
+      "bytes": 400827,
+      "sha256": "4d3bc4792a4d6e5c9c1d286b4a910b2b600566631ee1e6ce61a8d337e303d4cb"
+    },
+    {
+      "file": "42-key-first-before-depth40.json.gz",
+      "bytes": 396769,
+      "sha256": "d630db6a21ccdc7c2293cc77df2985e7d47cf5625793fc770409ebbf9ca6ae97"
+    },
+    {
+      "file": "42-key-first-final.json.gz",
+      "bytes": 404600,
+      "sha256": "34348a10919592de30641ecfb0604634800ca3f7d4de7207d7232e8ba1468cfd"
+    },
+    {
+      "file": "42-key-first-medusa-defeated.json.gz",
+      "bytes": 404600,
+      "sha256": "34348a10919592de30641ecfb0604634800ca3f7d4de7207d7232e8ba1468cfd"
+    },
+    {
+      "file": "42-key-first-medusa-first-sight.json.gz",
+      "bytes": 404448,
+      "sha256": "a4221a0fa22e68f895548281aeec1f4f3598dc864d54a3c8a30052d7cc2a134e"
+    },
+    {
+      "file": "42-medusa-first-sight.json.gz",
+      "bytes": 546644,
+      "sha256": "1ac401e6bf7b98c90470d4ca6e98c75dceb835b6c868882580c3f63fa060e25e"
+    },
+    {
+      "file": "42-scroll-returned.json.gz",
+      "bytes": 546587,
+      "sha256": "2ef9f9369cd24c0481bb391cd4d7a3a12db4b3b5dea3cfff17ef77a4cb3a25ae"
+    },
+    {
+      "file": "713-arrival-1.json.gz",
+      "bytes": 5040,
+      "sha256": "446195f5a0f5e4a4e811a406a2922d93902d7bf50e9f24a9cb1187e17b1afc67"
+    },
+    {
+      "file": "713-arrival-10.json.gz",
+      "bytes": 125232,
+      "sha256": "718276e34adfcbf2210acde1ed0305698bc98b871f86daf111427aaace77707e"
+    },
+    {
+      "file": "713-arrival-20.json.gz",
+      "bytes": 260455,
+      "sha256": "e925fd448cf727eb8060e3ab4ea6bef1fbeda6384577322971ab1f2edd6ae1ff"
+    },
+    {
+      "file": "713-arrival-30.json.gz",
+      "bytes": 404043,
+      "sha256": "d8075cd8ce6fdf0082bbf1987b96c02e442ee62a139694b1c9e6aaea3384c299"
+    },
+    {
+      "file": "713-arrival-39.json.gz",
+      "bytes": 535192,
+      "sha256": "1bcf96c612bb3d39981c3a3cbb64abf1b1fa482f13df47c741b3c6c1918a12da"
+    },
+    {
+      "file": "713-arrival-40.json.gz",
+      "bytes": 549809,
+      "sha256": "3f0f8b6dd5c051ef1ad867aa1e9838c36757bcb90be87950dcc4fb0b08fa75a3"
+    },
+    {
+      "file": "713-before-depth40.json.gz",
+      "bytes": 545694,
+      "sha256": "b9eea78e2a1e79001c519a404d9b4e9cc66395fa9eb536e2da4c092b2c09fd8a"
+    },
+    {
+      "file": "713-cooldown-no-scroll-returned.json.gz",
+      "bytes": 551251,
+      "sha256": "caed9e30ad241fd52f6da2ece3aa7299339d889e4491b79a46e738802afbfd47"
+    },
+    {
+      "file": "713-key-first-arrival-1.json.gz",
+      "bytes": 5040,
+      "sha256": "446195f5a0f5e4a4e811a406a2922d93902d7bf50e9f24a9cb1187e17b1afc67"
+    },
+    {
+      "file": "713-key-first-arrival-10.json.gz",
+      "bytes": 94158,
+      "sha256": "f3c141d204917473bf43f29bd50668177a07eb1679158e1add1535d31387e4a8"
+    },
+    {
+      "file": "713-key-first-arrival-20.json.gz",
+      "bytes": 194729,
+      "sha256": "d56fa76b888810e74fd94dc007ebd92a67ea50712945a42af18486423ae431ec"
+    },
+    {
+      "file": "713-key-first-arrival-30.json.gz",
+      "bytes": 296169,
+      "sha256": "10be2d703c5b4e88f2da01a998f040bce18f2ab93bfd9e15285eef3475247202"
+    },
+    {
+      "file": "713-key-first-arrival-39.json.gz",
+      "bytes": 399932,
+      "sha256": "94aac21269804b9858c250c9ebd5d593dcac2178fa56979d875da7e42ad22782"
+    },
+    {
+      "file": "713-key-first-arrival-40.json.gz",
+      "bytes": 412265,
+      "sha256": "cdf917feb9567d9e178ce718e99f7b648d530c52d72e3eb42f421f96ba4e34a6"
+    },
+    {
+      "file": "713-key-first-before-depth40.json.gz",
+      "bytes": 408537,
+      "sha256": "01643319fdeca17acb82ad30832f194d19ebf0aecc6802ebfc4ace9c1cd905aa"
+    },
+    {
+      "file": "713-key-first-final.json.gz",
+      "bytes": 420059,
+      "sha256": "c2a225b086e294d49020461677a67edb7c2e6c51025230584ea2ae94af612145"
+    },
+    {
+      "file": "713-key-first-medusa-defeated.json.gz",
+      "bytes": 420059,
+      "sha256": "c2a225b086e294d49020461677a67edb7c2e6c51025230584ea2ae94af612145"
+    },
+    {
+      "file": "713-key-first-medusa-first-sight.json.gz",
+      "bytes": 414170,
+      "sha256": "6064256fad30e7be621107eb2301224e728fdd7e6b7e5d499852cf83cf0df14a"
+    },
+    {
+      "file": "713-medusa-first-sight.json.gz",
+      "bytes": 551813,
+      "sha256": "30ee4a81fdd42729501e146e63fa620499c9790f415391f817909c38089b3054"
+    },
+    {
+      "file": "713-scroll-returned.json.gz",
+      "bytes": 551922,
+      "sha256": "f9ef038a6a75a6954926669e535be40c65d2931b97dd664aa33a290c0588c3a6"
+    }
+  ],
+  "nativeGR09": "unverified",
+  "commitsOrPublishing": false
+}

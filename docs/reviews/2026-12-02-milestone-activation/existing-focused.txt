@@ -1,0 +1,42 @@
+✔ AB-05B1 freezes released rules and keeps legacy travel/debug while restart uses new default (609.142041ms)
+✔ AB-05B1 all archived v1 saves hydrate detached and re-export exact durable values as v2 (5429.98225ms)
+✔ AB-05B1 v2 schema stays strict and unknown campaigns never fall back to legacy (443.926125ms)
+✔ AB-05B1 raw v1 limits apply before normalization and oversized v2 export refuses losslessly (2811.047625ms)
+✔ AB-05B1 v1 and v2 loads retain atomic commit, rollback, cancel and resources (681.209208ms)
+✔ AB-05B1 cooperative and file UI paths preserve wire identity and reject unknown campaigns (201.629792ms)
+✔ AB-05B2 exact immutable milestone roster and gates retain frozen legacy definitions (192.551375ms)
+✔ AB-05B2 pins Golem stats without inherited powers and keeps moved species scaling exact (192.041667ms)
+✔ AB-05B2 candidate floors have correct arenas NPCs throne keys and reachability (1668.620208ms)
+✔ AB-05B2 optional alive plus real key permits descent while main and missing keys block (3133.245667ms)
+✔ AB-05B2 candidate deaths rewards companions and defeated revisits stay once-only (2677.616167ms)
+✔ AB-05B2 milestone run model and public saves validate both contexts without profile mixing (2642.929875ms)
+✔ AB-05B2 candidate finale still requires dragon plus princess and never creates depth101 (288.694125ms)
+✔ AB-06 source policy covers every source, candidate boss and legacy immunity compatibility (1559.281834ms)
+✔ AB-06 actual sword, arrow and companion routes remain physical; resistance is throttled (383.000625ms)
+✔ AB-06 mixed Fireball and nearest Frostbolt/Barrier preserve targeting costs and cooldowns (394.8595ms)
+✔ AB-06 contact uses four logical walkable sides, never diagonal walls ranged or inactive actors (2731.116542ms)
+✔ AB-06 fractional deadlines do not stack, thaw at two and protect until four active seconds (191.086459ms)
+✔ AB-06 frozen direct helpers/input block physical turns but allow magic potion and active enemies (198.425042ms)
+✔ AB-06 ordinary pauses freeze deadlines; low-mana escape and natural recovery remain available (191.84175ms)
+✔ AB-06 status resets only on true travel death finale and restart, not Help or canceled load (1000.472959ms)
+✔ AB-06 milestone status validator and public detached hydration preserve exact clocks (379.281417ms)
+✔ AB-06 timed AI chooses actual contact and hazards continue without extending stone (782.427958ms)
+✔ AB-06 candidate atomic load preserves status, resources and rollback; Cancel and stale token cannot refresh (291.561875ms)
+✔ AB-06 draw gives a read-only stone countdown and god mode ignores physical/status restrictions (541.2835ms)
+✔ AB-07 baked approved frames match every source RGBA and retain all released art (708.022334ms)
+✔ AB-07 candidate render identities geometry bars and followers preserve logical/wire IDs (1603.437792ms)
+✔ AB-07 authored walking excludes cast/defeat and action lifetime is visual only (274.042875ms)
+✔ AB-07 every authored boss intro and defeat preserves facing feet and named collapse (3217.3845ms)
+✔ AB-07 boss cinematic lifecycle freezes hidden/help, skips safely and rejects stale frames (883.9595ms)
+✔ AB-07 prepared stone hero and aura use known status facing and exact logical feet (279.597958ms)
+✔ AB-07 resisted spells dissipate once at target without reflection damage or fog leaks (394.214875ms)
+✔ AB-07 public milestone hydration and fresh debug/revisit retain art roles (399.79025ms)
+✔ AB-07 large candidate overhangs draw with matching bars while fog hides actors and effects (361.870583ms)
+ℹ tests 34
+ℹ suites 0
+ℹ pass 34
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 37855.478125

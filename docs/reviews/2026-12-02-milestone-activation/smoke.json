@@ -1,0 +1,18 @@
+{
+  "rows": [
+    {
+      "path": "/var/folders/lp/737kz569419gglsqmvs0x0200000gn/T/dungeon-activation-review-2tfihnrl/clean runtime package",
+      "newDefaultGolem": true,
+      "publicLegacyImportPreservesOld80": true,
+      "restartUsesMilestones": true
+    },
+    {
+      "path": "/var/folders/lp/737kz569419gglsqmvs0x0200000gn/T/dungeon-activation-review-2tfihnrl/relocated unzipped game",
+      "newDefaultGolem": true,
+      "publicLegacyImportPreservesOld80": true,
+      "restartUsesMilestones": true
+    }
+  ],
+  "nativeGR09": "unverified",
+  "scope": "Filesystem VM plain-script smoke, not native file URL/browser observation"
+}

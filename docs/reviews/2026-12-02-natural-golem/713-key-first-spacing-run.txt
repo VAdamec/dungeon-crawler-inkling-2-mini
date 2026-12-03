@@ -1,0 +1,31 @@
+{"event":"transition","step":0,"depth":70,"area":"dungeon","hp":245,"mp":108,"level":23,"kills":2013,"potions":277}
+PROGRESS {"step":0,"depth":70,"area":"dungeon","hp":245,"maxHp":300,"mp":108,"maxMp":108,"level":23,"xp":146804,"atk":92,"def":37,"gold":151610,"potions":277,"scrolls":10,"kills":2013,"turn":56047,"activeTime":11479.609999993323,"position":[7,5],"equipment":{"weapon":{"x":20,"y":23,"name":"Bow","sprite":"bow","gold":50,"kind":"weapon","atk":8,"str":1,"range":3,"id":2},"armor":{"x":82,"y":28,"name":"Armor","sprite":"armor","gold":45,"kind":"armor","def":4,"str":1,"id":1},"ring":{"x":42,"y":13,"name":"Ring","sprite":"ring","gold":80,"kind":"ring","maxHp":20,"atk":3,"def":2,"str":1,"dex":2,"id":0}},"spells":{"fireball":true,"heal":true,"magicBarrier":true,"greaterHeal":true,"frostbolt":true},"retreatRemaining":0,"boss":null,"bossDefeated":false,"messages":["You shoot Skeleton with your Bow.","Skeleton slain! +794 XP +124 gold","You shoot Skeleton with your Bow.","Potion stored! Press H to drink.","You descend to depth 70. +3 gold"],"goal":"explore known frontier","stopped":null}
+{"event":"transition","step":3443,"depth":71,"area":"dungeon","hp":269,"mp":17,"level":23,"kills":2049,"potions":204}
+{"event":"transition","step":5568,"depth":72,"area":"dungeon","hp":300,"mp":8,"level":23,"kills":2073,"potions":166}
+{"event":"transition","step":8884,"depth":73,"area":"dungeon","hp":256,"mp":19,"level":23,"kills":2105,"potions":124}
+{"event":"transition","step":9871,"depth":73,"area":"town","hp":136,"mp":9,"level":23,"kills":2110,"potions":0}
+{"event":"transition","step":9908,"depth":73,"area":"dungeon","hp":300,"mp":108,"level":23,"kills":2110,"potions":0}
+PROGRESS {"step":10000,"depth":73,"area":"dungeon","hp":300,"maxHp":300,"mp":66,"maxMp":108,"level":23,"xp":211348,"atk":92,"def":37,"gold":164680,"potions":0,"scrolls":10,"kills":2110,"turn":65630,"activeTime":13470.669999987396,"position":[12,13],"equipment":{"weapon":{"x":20,"y":23,"name":"Bow","sprite":"bow","gold":50,"kind":"weapon","atk":8,"str":1,"range":3,"id":2},"armor":{"x":82,"y":28,"name":"Armor","sprite":"armor","gold":45,"kind":"armor","def":4,"str":1,"id":1},"ring":{"x":42,"y":13,"name":"Ring","sprite":"ring","gold":80,"kind":"ring","maxHp":20,"atk":3,"def":2,"str":1,"dex":2,"id":0}},"spells":{"fireball":true,"heal":true,"magicBarrier":true,"greaterHeal":true,"frostbolt":true},"retreatRemaining":0,"boss":null,"bossDefeated":false,"messages":["You shoot Goblin with your Bow.","Healer casts a healing spell on Skeleton for 65 HP!","You shoot Healer with your Bow.","Healer casts a healing spell on themselves for 69 HP!","Magic Barrier slams Goblin into the wall for 110 damage!"],"goal":"explore known frontier","stopped":null}
+{"event":"transition","step":10076,"depth":73,"area":"town","hp":136,"mp":2,"level":23,"kills":2110,"potions":0}
+{"event":"transition","step":10113,"depth":73,"area":"dungeon","hp":300,"mp":108,"level":23,"kills":2110,"potions":0}
+{"event":"transition","step":10192,"depth":73,"area":"town","hp":144,"mp":36,"level":23,"kills":2111,"potions":0}
+{"event":"transition","step":10229,"depth":73,"area":"dungeon","hp":300,"mp":108,"level":23,"kills":2111,"potions":0}
+{"event":"transition","step":10267,"depth":73,"area":"town","hp":144,"mp":78,"level":23,"kills":2111,"potions":0}
+{"event":"transition","step":10304,"depth":73,"area":"dungeon","hp":300,"mp":108,"level":23,"kills":2111,"potions":0}
+{"event":"transition","step":10422,"depth":73,"area":"town","hp":136,"mp":6,"level":23,"kills":2112,"potions":0}
+{"event":"transition","step":10459,"depth":73,"area":"dungeon","hp":300,"mp":108,"level":23,"kills":2112,"potions":0}
+{"event":"transition","step":10570,"depth":73,"area":"town","hp":78,"mp":4,"level":23,"kills":2115,"potions":0}
+{"event":"transition","step":10607,"depth":73,"area":"dungeon","hp":300,"mp":108,"level":23,"kills":2115,"potions":0}
+{"event":"transition","step":10954,"depth":73,"area":"town","hp":86,"mp":2,"level":23,"kills":2116,"potions":0}
+{"event":"transition","step":10991,"depth":73,"area":"dungeon","hp":300,"mp":108,"level":23,"kills":2116,"potions":0}
+{"event":"transition","step":11047,"depth":73,"area":"town","hp":114,"mp":50,"level":23,"kills":2118,"potions":0}
+{"event":"transition","step":11084,"depth":73,"area":"dungeon","hp":300,"mp":108,"level":23,"kills":2118,"potions":0}
+{"event":"transition","step":11208,"depth":73,"area":"town","hp":90,"mp":2,"level":23,"kills":2120,"potions":0}
+{"event":"transition","step":11245,"depth":73,"area":"dungeon","hp":300,"mp":108,"level":23,"kills":2120,"potions":0}
+{"event":"transition","step":11407,"depth":73,"area":"town","hp":144,"mp":8,"level":23,"kills":2122,"potions":0}
+{"event":"transition","step":11444,"depth":73,"area":"dungeon","hp":300,"mp":108,"level":23,"kills":2122,"potions":0}
+{"event":"transition","step":11570,"depth":73,"area":"town","hp":42,"mp":20,"level":23,"kills":2123,"potions":0}
+{"event":"transition","step":11607,"depth":73,"area":"dungeon","hp":300,"mp":108,"level":23,"kills":2123,"potions":0}
+{"event":"transition","step":11733,"depth":73,"area":"town","hp":300,"mp":18,"level":23,"kills":2124,"potions":0}
+{"event":"transition","step":11770,"depth":73,"area":"dungeon","hp":300,"mp":108,"level":23,"kills":2124,"potions":0}
+NATURAL_DONE {"outcome":"death","actions":11816,"depth":73,"area":"dungeon","hp":0,"maxHp":300,"mp":78,"maxMp":108,"level":23,"xp":219391,"atk":92,"def":37,"gold":166514,"potions":0,"scrolls":0,"kills":2124,"turn":67207,"activeTime":13752.629999986557,"position":[58,5],"equipment":{"weapon":{"x":20,"y":23,"name":"Bow","sprite":"bow","gold":50,"kind":"weapon","atk":8,"str":1,"range":3,"id":2},"armor":{"x":82,"y":28,"name":"Armor","sprite":"armor","gold":45,"kind":"armor","def":4,"str":1,"id":1},"ring":{"x":42,"y":13,"name":"Ring","sprite":"ring","gold":80,"kind":"ring","maxHp":20,"atk":3,"def":2,"str":1,"dex":2,"id":0}},"spells":{"fireball":true,"heal":true,"magicBarrier":true,"greaterHeal":true,"frostbolt":true},"retreatRemaining":50.7600000000275,"boss":null,"bossDefeated":false,"messages":["You dodge Mage's spell!","You dodge Mage's spell!","Mage casts a spell and hits you for 82!","Mage casts a spell and hits you for 82!","Mage casts a spell and hits you for 82!"],"goal":"combat approach","stopped":null}

@@ -1,0 +1,1263 @@
+{
+  "rows": [
+    {
+      "tag": "42",
+      "seed": 42,
+      "tactic": "baseline",
+      "policy": "explore-all",
+      "source": {
+        "file": "docs/reviews/2026-12-02-natural-medusa/42-browser-after.json.gz",
+        "sha256": "77644091e67e05639b64ea55ee6b4994ba2ac302a3d047b7d1f385f1393d70d6",
+        "startDepth": 40,
+        "startBossDefeated": true
+      },
+      "outcome": "wizard-defeated",
+      "actions": 32801,
+      "firstSight": {
+        "label": "wizard-first-sight",
+        "file": "42-wizard-first-sight.json.gz",
+        "step": 32783,
+        "depth": 60,
+        "area": "dungeon",
+        "hp": 257,
+        "maxHp": 300,
+        "mp": 108,
+        "maxMp": 108,
+        "level": 23,
+        "xp": 106926,
+        "atk": 92,
+        "def": 37,
+        "gold": 152970,
+        "potions": 477,
+        "scrolls": 17,
+        "kills": 2179,
+        "turn": 86637,
+        "activeTime": 17633.049999985345,
+        "position": [
+          72,
+          53
+        ],
+        "equipment": {
+          "weapon": {
+            "x": 76,
+            "y": 55,
+            "name": "Bow",
+            "sprite": "bow",
+            "gold": 50,
+            "kind": "weapon",
+            "atk": 8,
+            "str": 1,
+            "range": 3,
+            "id": 0
+          },
+          "armor": {
+            "x": 86,
+            "y": 3,
+            "name": "Armor",
+            "sprite": "armor",
+            "gold": 45,
+            "kind": "armor",
+            "def": 4,
+            "str": 1,
+            "id": 2
+          },
+          "ring": {
+            "x": 44,
+            "y": 50,
+            "name": "Ring",
+            "sprite": "ring",
+            "gold": 80,
+            "kind": "ring",
+            "maxHp": 20,
+            "atk": 3,
+            "def": 2,
+            "str": 1,
+            "dex": 2,
+            "id": 2
+          }
+        },
+        "spells": {
+          "fireball": true,
+          "heal": true,
+          "greaterHeal": true,
+          "frostbolt": true,
+          "magicBarrier": true
+        },
+        "retreatRemaining": 0,
+        "boss": {
+          "name": "Dark Wizard",
+          "hp": 970,
+          "maxHp": 970
+        },
+        "bossDefeated": false,
+        "messages": [
+          "You shoot Skeleton with your Bow.",
+          "Skeleton slain! +693 XP +108 gold",
+          "You shoot Skeleton with your Bow.",
+          "Potion stored! Press H to drink.",
+          "You dodge Dark Wizard's spell!"
+        ],
+        "goal": "explore known frontier",
+        "stopped": null
+      },
+      "after": {
+        "depth": 60,
+        "area": "dungeon",
+        "hp": 300,
+        "maxHp": 300,
+        "mp": 108,
+        "maxMp": 108,
+        "level": 23,
+        "xp": 109840,
+        "atk": 92,
+        "def": 37,
+        "gold": 155018,
+        "potions": 474,
+        "scrolls": 17,
+        "kills": 2180,
+        "turn": 86650,
+        "activeTime": 17635.589999985357,
+        "position": [
+          72,
+          53
+        ],
+        "equipment": {
+          "weapon": {
+            "x": 76,
+            "y": 55,
+            "name": "Bow",
+            "sprite": "bow",
+            "gold": 50,
+            "kind": "weapon",
+            "atk": 8,
+            "str": 1,
+            "range": 3,
+            "id": 0
+          },
+          "armor": {
+            "x": 86,
+            "y": 3,
+            "name": "Armor",
+            "sprite": "armor",
+            "gold": 45,
+            "kind": "armor",
+            "def": 4,
+            "str": 1,
+            "id": 2
+          },
+          "ring": {
+            "x": 44,
+            "y": 50,
+            "name": "Ring",
+            "sprite": "ring",
+            "gold": 80,
+            "kind": "ring",
+            "maxHp": 20,
+            "atk": 3,
+            "def": 2,
+            "str": 1,
+            "dex": 2,
+            "id": 2
+          }
+        },
+        "spells": {
+          "fireball": true,
+          "heal": true,
+          "greaterHeal": true,
+          "frostbolt": true,
+          "magicBarrier": true
+        },
+        "retreatRemaining": 0,
+        "boss": {
+          "name": "Dark Wizard",
+          "hp": -31,
+          "maxHp": 970
+        },
+        "bossDefeated": true,
+        "messages": [
+          "Dark Wizard is now available at the companion board.",
+          "Dark Wizard agrees to join you as a tiny, reluctant companion.",
+          "Dark Wizard: \u201cI was much taller before our little arrangement.\u201d",
+          "Dark Wizard slain! +2914 XP +2048 gold. Dark Wizard is defeated! The stairs are unlocked!",
+          "You shoot Dark Wizard with your Bow."
+        ],
+        "goal": "explore known frontier",
+        "stopped": null
+      },
+      "wizardInputCounts": {
+        "e": 13,
+        "h": 3,
+        "c": 1,
+        "Escape": 1
+      },
+      "wizardActiveSeconds": 2.540000000011787
+    },
+    {
+      "tag": "713",
+      "seed": 713,
+      "tactic": "baseline",
+      "policy": "explore-all",
+      "source": {
+        "file": "docs/reviews/2026-12-02-natural-medusa/713-medusa-first-sight.json.gz",
+        "sha256": "30ee4a81fdd42729501e146e63fa620499c9790f415391f817909c38089b3054",
+        "startDepth": 40,
+        "startBossDefeated": false
+      },
+      "outcome": "death",
+      "actions": 16159,
+      "firstSight": null,
+      "after": {
+        "depth": 50,
+        "area": "dungeon",
+        "hp": 0,
+        "maxHp": 290,
+        "mp": 104,
+        "maxMp": 104,
+        "level": 22,
+        "xp": 96798,
+        "atk": 89,
+        "def": 36,
+        "gold": 101342,
+        "potions": 426,
+        "scrolls": 6,
+        "kills": 1745,
+        "turn": 73082,
+        "activeTime": 14810.359999983402,
+        "position": [
+          81,
+          42
+        ],
+        "equipment": {
+          "weapon": {
+            "x": 16,
+            "y": 6,
+            "name": "Bow",
+            "sprite": "bow",
+            "gold": 50,
+            "kind": "weapon",
+            "atk": 8,
+            "str": 1,
+            "range": 3,
+            "id": 3
+          },
+          "armor": {
+            "x": 86,
+            "y": 35,
+            "name": "Armor",
+            "sprite": "armor",
+            "gold": 45,
+            "kind": "armor",
+            "def": 4,
+            "str": 1,
+            "id": 0
+          },
+          "ring": {
+            "x": 66,
+            "y": 14,
+            "name": "Ring",
+            "sprite": "ring",
+            "gold": 80,
+            "kind": "ring",
+            "maxHp": 20,
+            "atk": 3,
+            "def": 2,
+            "str": 1,
+            "dex": 2,
+            "id": 1
+          }
+        },
+        "spells": {
+          "fireball": true,
+          "heal": true,
+          "frostbolt": true,
+          "greaterHeal": true,
+          "magicBarrier": true
+        },
+        "retreatRemaining": 0,
+        "boss": {
+          "name": "Skeleton King",
+          "hp": 1032,
+          "maxHp": 1032
+        },
+        "bossDefeated": false,
+        "messages": [
+          "Bat slain! +254 XP +91 gold",
+          "Medusa: \u201cThat one owes me nine mice and an apology.\u201d",
+          "You shoot Bat with your Bow.",
+          "You dodge Skeleton King's bone!",
+          "Skeleton King shoots you with a bone for 212!"
+        ],
+        "goal": "combat approach",
+        "stopped": null
+      },
+      "wizardInputCounts": {},
+      "wizardActiveSeconds": null
+    },
+    {
+      "tag": "20261202",
+      "seed": 20261202,
+      "tactic": "baseline",
+      "policy": "explore-all",
+      "source": {
+        "file": "docs/reviews/2026-12-02-natural-medusa/20261202-browser-after.json.gz",
+        "sha256": "6b2ed471987f4f7e603364ac335c70900e89103261125d558cd20bbcd4ac83ee",
+        "startDepth": 40,
+        "startBossDefeated": true
+      },
+      "outcome": "death",
+      "actions": 16125,
+      "firstSight": null,
+      "after": {
+        "depth": 50,
+        "area": "dungeon",
+        "hp": 0,
+        "maxHp": 290,
+        "mp": 104,
+        "maxMp": 104,
+        "level": 22,
+        "xp": 108710,
+        "atk": 89,
+        "def": 36,
+        "gold": 104548,
+        "potions": 396,
+        "scrolls": 7,
+        "kills": 1771,
+        "turn": 71260,
+        "activeTime": 14445.565999984497,
+        "position": [
+          70,
+          49
+        ],
+        "equipment": {
+          "weapon": {
+            "x": 36,
+            "y": 38,
+            "name": "Bow",
+            "sprite": "bow",
+            "gold": 50,
+            "kind": "weapon",
+            "atk": 8,
+            "str": 1,
+            "range": 3,
+            "id": 3
+          },
+          "armor": {
+            "x": 6,
+            "y": 35,
+            "name": "Armor",
+            "sprite": "armor",
+            "gold": 45,
+            "kind": "armor",
+            "def": 4,
+            "str": 1,
+            "id": 1
+          },
+          "ring": {
+            "x": 18,
+            "y": 4,
+            "name": "Ring",
+            "sprite": "ring",
+            "gold": 80,
+            "kind": "ring",
+            "maxHp": 20,
+            "atk": 3,
+            "def": 2,
+            "str": 1,
+            "dex": 2,
+            "id": 0
+          }
+        },
+        "spells": {
+          "fireball": true,
+          "heal": true,
+          "frostbolt": true,
+          "greaterHeal": true,
+          "magicBarrier": true
+        },
+        "retreatRemaining": 0,
+        "boss": {
+          "name": "Skeleton King",
+          "hp": 1032,
+          "maxHp": 1032
+        },
+        "bossDefeated": false,
+        "messages": [
+          "You dodge Skeleton King's bone!",
+          "You shoot Skeleton with your Bow.",
+          "Skeleton slain! +581 XP +91 gold",
+          "You shoot Skeleton with your Bow.",
+          "Skeleton King shoots you with a bone for 212!"
+        ],
+        "goal": "explore known frontier",
+        "stopped": null
+      },
+      "wizardInputCounts": {},
+      "wizardActiveSeconds": null
+    },
+    {
+      "tag": "42-key-first",
+      "seed": 42,
+      "tactic": "baseline",
+      "policy": "key-first",
+      "source": {
+        "file": "docs/reviews/2026-12-02-natural-medusa/42-key-first-final.json.gz",
+        "sha256": "34348a10919592de30641ecfb0604634800ca3f7d4de7207d7232e8ba1468cfd",
+        "startDepth": 40,
+        "startBossDefeated": true
+      },
+      "outcome": "death",
+      "actions": 9220,
+      "firstSight": null,
+      "after": {
+        "depth": 50,
+        "area": "dungeon",
+        "hp": 0,
+        "maxHp": 280,
+        "mp": 100,
+        "maxMp": 100,
+        "level": 21,
+        "xp": 114936,
+        "atk": 86,
+        "def": 35,
+        "gold": 76835,
+        "potions": 217,
+        "scrolls": 10,
+        "kills": 1339,
+        "turn": 38407,
+        "activeTime": 7844.0800000026975,
+        "position": [
+          63,
+          36
+        ],
+        "equipment": {
+          "weapon": {
+            "name": "Bow",
+            "sprite": "bow",
+            "gold": 50,
+            "kind": "weapon",
+            "atk": 8,
+            "str": 1,
+            "range": 3,
+            "id": 103
+          },
+          "armor": {
+            "x": 86,
+            "y": 3,
+            "name": "Armor",
+            "sprite": "armor",
+            "gold": 45,
+            "kind": "armor",
+            "def": 4,
+            "str": 1,
+            "id": 2
+          },
+          "ring": {
+            "x": 44,
+            "y": 50,
+            "name": "Ring",
+            "sprite": "ring",
+            "gold": 80,
+            "kind": "ring",
+            "maxHp": 20,
+            "atk": 3,
+            "def": 2,
+            "str": 1,
+            "dex": 2,
+            "id": 2
+          }
+        },
+        "spells": {
+          "fireball": true,
+          "heal": true,
+          "magicBarrier": true,
+          "frostbolt": true,
+          "greaterHeal": true
+        },
+        "retreatRemaining": 0,
+        "boss": {
+          "name": "Skeleton King",
+          "hp": 1032,
+          "maxHp": 1032
+        },
+        "bossDefeated": false,
+        "messages": [
+          "You shoot Wasp with your Bow.",
+          "Wasp slain! +363 XP +91 gold",
+          "You shoot Wasp with your Bow.",
+          "You shoot Slime with your Bow.",
+          "Skeleton King shoots you with a bone for 212!"
+        ],
+        "goal": "explore known frontier",
+        "stopped": null
+      },
+      "wizardInputCounts": {},
+      "wizardActiveSeconds": null
+    },
+    {
+      "tag": "713-key-first",
+      "seed": 713,
+      "tactic": "baseline",
+      "policy": "key-first",
+      "source": {
+        "file": "docs/reviews/2026-12-02-natural-medusa/713-key-first-final.json.gz",
+        "sha256": "c2a225b086e294d49020461677a67edb7c2e6c51025230584ea2ae94af612145",
+        "startDepth": 40,
+        "startBossDefeated": true
+      },
+      "outcome": "wizard-defeated",
+      "actions": 16340,
+      "firstSight": {
+        "label": "wizard-first-sight",
+        "file": "713-key-first-wizard-first-sight.json.gz",
+        "step": 16320,
+        "depth": 60,
+        "area": "dungeon",
+        "hp": 188,
+        "maxHp": 290,
+        "mp": 104,
+        "maxMp": 104,
+        "level": 22,
+        "xp": 154628,
+        "atk": 89,
+        "def": 36,
+        "gold": 113003,
+        "potions": 256,
+        "scrolls": 7,
+        "kills": 1707,
+        "turn": 45635,
+        "activeTime": 9324.579999999733,
+        "position": [
+          84,
+          33
+        ],
+        "equipment": {
+          "weapon": {
+            "x": 20,
+            "y": 23,
+            "name": "Bow",
+            "sprite": "bow",
+            "gold": 50,
+            "kind": "weapon",
+            "atk": 8,
+            "str": 1,
+            "range": 3,
+            "id": 2
+          },
+          "armor": {
+            "x": 82,
+            "y": 28,
+            "name": "Armor",
+            "sprite": "armor",
+            "gold": 45,
+            "kind": "armor",
+            "def": 4,
+            "str": 1,
+            "id": 1
+          },
+          "ring": {
+            "x": 42,
+            "y": 13,
+            "name": "Ring",
+            "sprite": "ring",
+            "gold": 80,
+            "kind": "ring",
+            "maxHp": 20,
+            "atk": 3,
+            "def": 2,
+            "str": 1,
+            "dex": 2,
+            "id": 0
+          }
+        },
+        "spells": {
+          "fireball": true,
+          "heal": true,
+          "magicBarrier": true,
+          "greaterHeal": true,
+          "frostbolt": true
+        },
+        "retreatRemaining": 0,
+        "boss": {
+          "name": "Dark Wizard",
+          "hp": 970,
+          "maxHp": 970
+        },
+        "bossDefeated": false,
+        "messages": [
+          "You shoot Healer with your Bow.",
+          "Hidden spikes pierce your boots!",
+          "Skeleton King: \u201cI died to one of those once. You are doing fine.\u201d",
+          "Dark Wizard: \u201cRun away!\u201d",
+          "Dark Wizard's spell fizzles!"
+        ],
+        "goal": "explore known frontier",
+        "stopped": null
+      },
+      "after": {
+        "depth": 60,
+        "area": "dungeon",
+        "hp": 290,
+        "maxHp": 290,
+        "mp": 104,
+        "maxMp": 104,
+        "level": 22,
+        "xp": 157542,
+        "atk": 89,
+        "def": 36,
+        "gold": 115051,
+        "potions": 252,
+        "scrolls": 7,
+        "kills": 1708,
+        "turn": 45649,
+        "activeTime": 9327.459999999724,
+        "position": [
+          84,
+          33
+        ],
+        "equipment": {
+          "weapon": {
+            "x": 20,
+            "y": 23,
+            "name": "Bow",
+            "sprite": "bow",
+            "gold": 50,
+            "kind": "weapon",
+            "atk": 8,
+            "str": 1,
+            "range": 3,
+            "id": 2
+          },
+          "armor": {
+            "x": 82,
+            "y": 28,
+            "name": "Armor",
+            "sprite": "armor",
+            "gold": 45,
+            "kind": "armor",
+            "def": 4,
+            "str": 1,
+            "id": 1
+          },
+          "ring": {
+            "x": 42,
+            "y": 13,
+            "name": "Ring",
+            "sprite": "ring",
+            "gold": 80,
+            "kind": "ring",
+            "maxHp": 20,
+            "atk": 3,
+            "def": 2,
+            "str": 1,
+            "dex": 2,
+            "id": 0
+          }
+        },
+        "spells": {
+          "fireball": true,
+          "heal": true,
+          "magicBarrier": true,
+          "greaterHeal": true,
+          "frostbolt": true
+        },
+        "retreatRemaining": 0,
+        "boss": {
+          "name": "Dark Wizard",
+          "hp": -66,
+          "maxHp": 970
+        },
+        "bossDefeated": true,
+        "messages": [
+          "Dark Wizard is now available at the companion board.",
+          "Dark Wizard agrees to join you as a tiny, reluctant companion.",
+          "Dark Wizard: \u201cI was much taller before our little arrangement.\u201d",
+          "Dark Wizard slain! +2914 XP +2048 gold. Dark Wizard is defeated! The stairs are unlocked!",
+          "You shoot Dark Wizard with your Bow."
+        ],
+        "goal": "explore known frontier",
+        "stopped": null
+      },
+      "wizardInputCounts": {
+        "h": 4,
+        "e": 14,
+        "c": 1,
+        "Escape": 1
+      },
+      "wizardActiveSeconds": 2.8799999999919237
+    },
+    {
+      "tag": "713-risk-aware",
+      "seed": 713,
+      "tactic": "risk-aware",
+      "policy": "explore-all",
+      "source": {
+        "file": "docs/reviews/2026-12-02-natural-wizard/713-arrival-50.json.gz",
+        "sha256": "aa7ad4e7edcf70fecffebd16e350eb8bc533be6fb15ced0f51bd1bfacf5ec9af",
+        "startDepth": 50,
+        "startBossDefeated": false
+      },
+      "outcome": "wizard-defeated",
+      "actions": 16243,
+      "firstSight": {
+        "label": "wizard-first-sight",
+        "file": "713-risk-aware-wizard-first-sight.json.gz",
+        "step": 16224,
+        "depth": 60,
+        "area": "dungeon",
+        "hp": 258,
+        "maxHp": 300,
+        "mp": 108,
+        "maxMp": 108,
+        "level": 23,
+        "xp": 120578,
+        "atk": 92,
+        "def": 37,
+        "gold": 149192,
+        "potions": 480,
+        "scrolls": 9,
+        "kills": 2164,
+        "turn": 88650,
+        "activeTime": 18013.679999987347,
+        "position": [
+          85,
+          20
+        ],
+        "equipment": {
+          "weapon": {
+            "x": 16,
+            "y": 6,
+            "name": "Bow",
+            "sprite": "bow",
+            "gold": 50,
+            "kind": "weapon",
+            "atk": 8,
+            "str": 1,
+            "range": 3,
+            "id": 3
+          },
+          "armor": {
+            "x": 86,
+            "y": 35,
+            "name": "Armor",
+            "sprite": "armor",
+            "gold": 45,
+            "kind": "armor",
+            "def": 4,
+            "str": 1,
+            "id": 0
+          },
+          "ring": {
+            "x": 66,
+            "y": 14,
+            "name": "Ring",
+            "sprite": "ring",
+            "gold": 80,
+            "kind": "ring",
+            "maxHp": 20,
+            "atk": 3,
+            "def": 2,
+            "str": 1,
+            "dex": 2,
+            "id": 1
+          }
+        },
+        "spells": {
+          "fireball": true,
+          "heal": true,
+          "frostbolt": true,
+          "greaterHeal": true,
+          "magicBarrier": true
+        },
+        "retreatRemaining": 0,
+        "boss": {
+          "name": "Dark Wizard",
+          "hp": 970,
+          "maxHp": 970
+        },
+        "bossDefeated": false,
+        "messages": [
+          "Hidden spikes pierce your boots!",
+          "Skeleton King: \u201cI died to one of those once. You are doing fine.\u201d",
+          "Potion stored! Press H to drink.",
+          "Potion stored! Press H to drink.",
+          "Potion stored! Press H to drink."
+        ],
+        "goal": "explore known frontier",
+        "stopped": null
+      },
+      "after": {
+        "depth": 60,
+        "area": "dungeon",
+        "hp": 300,
+        "maxHp": 300,
+        "mp": 108,
+        "maxMp": 108,
+        "level": 23,
+        "xp": 123492,
+        "atk": 92,
+        "def": 37,
+        "gold": 151240,
+        "potions": 477,
+        "scrolls": 9,
+        "kills": 2165,
+        "turn": 88663,
+        "activeTime": 18016.23999998736,
+        "position": [
+          85,
+          20
+        ],
+        "equipment": {
+          "weapon": {
+            "x": 16,
+            "y": 6,
+            "name": "Bow",
+            "sprite": "bow",
+            "gold": 50,
+            "kind": "weapon",
+            "atk": 8,
+            "str": 1,
+            "range": 3,
+            "id": 3
+          },
+          "armor": {
+            "x": 86,
+            "y": 35,
+            "name": "Armor",
+            "sprite": "armor",
+            "gold": 45,
+            "kind": "armor",
+            "def": 4,
+            "str": 1,
+            "id": 0
+          },
+          "ring": {
+            "x": 66,
+            "y": 14,
+            "name": "Ring",
+            "sprite": "ring",
+            "gold": 80,
+            "kind": "ring",
+            "maxHp": 20,
+            "atk": 3,
+            "def": 2,
+            "str": 1,
+            "dex": 2,
+            "id": 1
+          }
+        },
+        "spells": {
+          "fireball": true,
+          "heal": true,
+          "frostbolt": true,
+          "greaterHeal": true,
+          "magicBarrier": true
+        },
+        "retreatRemaining": 0,
+        "boss": {
+          "name": "Dark Wizard",
+          "hp": -32,
+          "maxHp": 970
+        },
+        "bossDefeated": true,
+        "messages": [
+          "Dark Wizard is now available at the companion board.",
+          "Dark Wizard agrees to join you as a tiny, reluctant companion.",
+          "Dark Wizard: \u201cI was much taller before our little arrangement.\u201d",
+          "Dark Wizard slain! +2914 XP +2048 gold. Dark Wizard is defeated! The stairs are unlocked!",
+          "You shoot Dark Wizard with your Bow."
+        ],
+        "goal": "explore known frontier",
+        "stopped": null
+      },
+      "wizardInputCounts": {
+        "e": 13,
+        "Escape": 2,
+        "h": 3,
+        "c": 1
+      },
+      "wizardActiveSeconds": 2.5600000000122236
+    },
+    {
+      "tag": "20261202-risk-aware",
+      "seed": 20261202,
+      "tactic": "risk-aware",
+      "policy": "explore-all",
+      "source": {
+        "file": "docs/reviews/2026-12-02-natural-wizard/20261202-arrival-50.json.gz",
+        "sha256": "22767b0142ecd993f26314d2a99b430b86597c9d6bd5c5bd37e14806163c7ed1",
+        "startDepth": 50,
+        "startBossDefeated": false
+      },
+      "outcome": "wizard-defeated",
+      "actions": 16974,
+      "firstSight": {
+        "label": "wizard-first-sight",
+        "file": "20261202-risk-aware-wizard-first-sight.json.gz",
+        "step": 16953,
+        "depth": 60,
+        "area": "dungeon",
+        "hp": 227,
+        "maxHp": 300,
+        "mp": 108,
+        "maxMp": 108,
+        "level": 23,
+        "xp": 121830,
+        "atk": 92,
+        "def": 37,
+        "gold": 150121,
+        "potions": 490,
+        "scrolls": 10,
+        "kills": 2163,
+        "turn": 87473,
+        "activeTime": 17769.305999986056,
+        "position": [
+          61,
+          43
+        ],
+        "equipment": {
+          "weapon": {
+            "x": 36,
+            "y": 38,
+            "name": "Bow",
+            "sprite": "bow",
+            "gold": 50,
+            "kind": "weapon",
+            "atk": 8,
+            "str": 1,
+            "range": 3,
+            "id": 3
+          },
+          "armor": {
+            "x": 6,
+            "y": 35,
+            "name": "Armor",
+            "sprite": "armor",
+            "gold": 45,
+            "kind": "armor",
+            "def": 4,
+            "str": 1,
+            "id": 1
+          },
+          "ring": {
+            "x": 18,
+            "y": 4,
+            "name": "Ring",
+            "sprite": "ring",
+            "gold": 80,
+            "kind": "ring",
+            "maxHp": 20,
+            "atk": 3,
+            "def": 2,
+            "str": 1,
+            "dex": 2,
+            "id": 0
+          }
+        },
+        "spells": {
+          "fireball": true,
+          "heal": true,
+          "frostbolt": true,
+          "greaterHeal": true,
+          "magicBarrier": true
+        },
+        "retreatRemaining": 0,
+        "boss": {
+          "name": "Dark Wizard",
+          "hp": 970,
+          "maxHp": 970
+        },
+        "bossDefeated": false,
+        "messages": [
+          "Potion stored! Press H to drink.",
+          "Potion stored! Press H to drink.",
+          "Potion stored! Press H to drink.",
+          "Dark Wizard: \u201cNi!\u201d",
+          "Dark Wizard's spell fizzles!"
+        ],
+        "goal": "known loot/key/rescue",
+        "stopped": null
+      },
+      "after": {
+        "depth": 60,
+        "area": "dungeon",
+        "hp": 300,
+        "maxHp": 300,
+        "mp": 108,
+        "maxMp": 108,
+        "level": 23,
+        "xp": 124744,
+        "atk": 92,
+        "def": 37,
+        "gold": 152169,
+        "potions": 484,
+        "scrolls": 10,
+        "kills": 2164,
+        "turn": 87486,
+        "activeTime": 17772.525999986072,
+        "position": [
+          61,
+          43
+        ],
+        "equipment": {
+          "weapon": {
+            "x": 36,
+            "y": 38,
+            "name": "Bow",
+            "sprite": "bow",
+            "gold": 50,
+            "kind": "weapon",
+            "atk": 8,
+            "str": 1,
+            "range": 3,
+            "id": 3
+          },
+          "armor": {
+            "x": 6,
+            "y": 35,
+            "name": "Armor",
+            "sprite": "armor",
+            "gold": 45,
+            "kind": "armor",
+            "def": 4,
+            "str": 1,
+            "id": 1
+          },
+          "ring": {
+            "x": 18,
+            "y": 4,
+            "name": "Ring",
+            "sprite": "ring",
+            "gold": 80,
+            "kind": "ring",
+            "maxHp": 20,
+            "atk": 3,
+            "def": 2,
+            "str": 1,
+            "dex": 2,
+            "id": 0
+          }
+        },
+        "spells": {
+          "fireball": true,
+          "heal": true,
+          "frostbolt": true,
+          "greaterHeal": true,
+          "magicBarrier": true
+        },
+        "retreatRemaining": 0,
+        "boss": {
+          "name": "Dark Wizard",
+          "hp": -31,
+          "maxHp": 970
+        },
+        "bossDefeated": true,
+        "messages": [
+          "Dark Wizard is now available at the companion board.",
+          "Dark Wizard agrees to join you as a tiny, reluctant companion.",
+          "Dark Wizard: \u201cTechnically, I still haunt this floor. Rent free.\u201d",
+          "Dark Wizard slain! +2914 XP +2048 gold. Dark Wizard is defeated! The stairs are unlocked!",
+          "You shoot Dark Wizard with your Bow."
+        ],
+        "goal": "known loot/key/rescue",
+        "stopped": null
+      },
+      "wizardInputCounts": {
+        "h": 6,
+        "e": 13,
+        "c": 1,
+        "Escape": 1
+      },
+      "wizardActiveSeconds": 3.220000000015716
+    },
+    {
+      "tag": "42-key-first-risk-aware",
+      "seed": 42,
+      "tactic": "risk-aware",
+      "policy": "key-first",
+      "source": {
+        "file": "docs/reviews/2026-12-02-natural-wizard/42-key-first-arrival-50.json.gz",
+        "sha256": "fca891d98fa356d4bb1deafa5849fcb8c837c6f2ff8dc9fa91c81ed3ac83a953",
+        "startDepth": 50,
+        "startBossDefeated": false
+      },
+      "outcome": "wizard-defeated",
+      "actions": 12052,
+      "firstSight": {
+        "label": "wizard-first-sight",
+        "file": "42-key-first-risk-aware-wizard-first-sight.json.gz",
+        "step": 12026,
+        "depth": 60,
+        "area": "dungeon",
+        "hp": 206,
+        "maxHp": 290,
+        "mp": 104,
+        "maxMp": 104,
+        "level": 22,
+        "xp": 169323,
+        "atk": 89,
+        "def": 36,
+        "gold": 115619,
+        "potions": 254,
+        "scrolls": 11,
+        "kills": 1680,
+        "turn": 49640,
+        "activeTime": 10159.199999997247,
+        "position": [
+          85,
+          35
+        ],
+        "equipment": {
+          "weapon": {
+            "name": "Bow",
+            "sprite": "bow",
+            "gold": 50,
+            "kind": "weapon",
+            "atk": 8,
+            "str": 1,
+            "range": 3,
+            "id": 103
+          },
+          "armor": {
+            "x": 86,
+            "y": 3,
+            "name": "Armor",
+            "sprite": "armor",
+            "gold": 45,
+            "kind": "armor",
+            "def": 4,
+            "str": 1,
+            "id": 2
+          },
+          "ring": {
+            "x": 44,
+            "y": 50,
+            "name": "Ring",
+            "sprite": "ring",
+            "gold": 80,
+            "kind": "ring",
+            "maxHp": 20,
+            "atk": 3,
+            "def": 2,
+            "str": 1,
+            "dex": 2,
+            "id": 2
+          }
+        },
+        "spells": {
+          "fireball": true,
+          "heal": true,
+          "magicBarrier": true,
+          "frostbolt": true,
+          "greaterHeal": true
+        },
+        "retreatRemaining": 0,
+        "boss": {
+          "name": "Dark Wizard",
+          "hp": 970,
+          "maxHp": 970
+        },
+        "bossDefeated": false,
+        "messages": [
+          "Potion stored! Press H to drink.",
+          "Potion stored! Press H to drink.",
+          "Hidden spikes pierce your boots!",
+          "Skeleton King: \u201cYou walked into that with such confidence.\u201d",
+          "You dodge Dark Wizard's spell!"
+        ],
+        "goal": "explore known frontier",
+        "stopped": null
+      },
+      "after": {
+        "depth": 60,
+        "area": "dungeon",
+        "hp": 290,
+        "maxHp": 290,
+        "mp": 104,
+        "maxMp": 104,
+        "level": 22,
+        "xp": 172237,
+        "atk": 89,
+        "def": 36,
+        "gold": 117667,
+        "potions": 246,
+        "scrolls": 11,
+        "kills": 1681,
+        "turn": 49654,
+        "activeTime": 10162.299999997238,
+        "position": [
+          85,
+          35
+        ],
+        "equipment": {
+          "weapon": {
+            "name": "Bow",
+            "sprite": "bow",
+            "gold": 50,
+            "kind": "weapon",
+            "atk": 8,
+            "str": 1,
+            "range": 3,
+            "id": 103
+          },
+          "armor": {
+            "x": 86,
+            "y": 3,
+            "name": "Armor",
+            "sprite": "armor",
+            "gold": 45,
+            "kind": "armor",
+            "def": 4,
+            "str": 1,
+            "id": 2
+          },
+          "ring": {
+            "x": 44,
+            "y": 50,
+            "name": "Ring",
+            "sprite": "ring",
+            "gold": 80,
+            "kind": "ring",
+            "maxHp": 20,
+            "atk": 3,
+            "def": 2,
+            "str": 1,
+            "dex": 2,
+            "id": 2
+          }
+        },
+        "spells": {
+          "fireball": true,
+          "heal": true,
+          "magicBarrier": true,
+          "frostbolt": true,
+          "greaterHeal": true
+        },
+        "retreatRemaining": 0,
+        "boss": {
+          "name": "Dark Wizard",
+          "hp": -66,
+          "maxHp": 970
+        },
+        "bossDefeated": true,
+        "messages": [
+          "Dark Wizard is now available at the companion board.",
+          "Dark Wizard agrees to join you as a tiny, reluctant companion.",
+          "Dark Wizard: \u201cCongratulations. I now yearn for a smaller office.\u201d",
+          "Dark Wizard slain! +2914 XP +2048 gold. Dark Wizard is defeated! The stairs are unlocked!",
+          "You shoot Dark Wizard with your Bow."
+        ],
+        "goal": "explore known frontier",
+        "stopped": null
+      },
+      "wizardInputCounts": {
+        "h": 8,
+        "e": 14,
+        "c": 3,
+        "Escape": 1
+      },
+      "wizardActiveSeconds": 3.099999999991269
+    }
+  ],
+  "nativeGR09": "unverified",
+  "scope": "Original five baseline continuations and three separate public-load tactical replays retained. Replays use fresh receiver RNG; no same-RNG causality or human completion rate claim."
+}

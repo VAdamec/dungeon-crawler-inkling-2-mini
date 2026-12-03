@@ -1,0 +1,18 @@
+{
+  "rows": [
+    {
+      "path": "/var/folders/lp/737kz569419gglsqmvs0x0200000gn/T/dungeon-balance-review-h6cj8_j4/clean runtime package",
+      "newDefaultGolem": true,
+      "publicLegacyImportPreservesOld80": true,
+      "restartUsesMilestones": true
+    },
+    {
+      "path": "/var/folders/lp/737kz569419gglsqmvs0x0200000gn/T/dungeon-balance-review-h6cj8_j4/relocated unzipped game",
+      "newDefaultGolem": true,
+      "publicLegacyImportPreservesOld80": true,
+      "restartUsesMilestones": true
+    }
+  ],
+  "nativeGR09": "unverified",
+  "scope": "Filesystem VM plain-script smoke, not native file URL/browser observation"
+}

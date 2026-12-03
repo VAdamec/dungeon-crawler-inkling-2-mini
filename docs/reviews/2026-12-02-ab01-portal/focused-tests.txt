@@ -1,0 +1,30 @@
+✔ Town Scroll can be bought, found, and counted without mixing with potions (451.516667ms)
+✔ J opens a one-shot Town Scroll portal and returns to the exact dungeon tile (345.172041ms)
+✔ Town Scroll return reuses the saved floor instead of regenerating it (362.118042ms)
+✔ Town Scroll return resolves blocked exit tiles safely (319.092792ms)
+✔ Town Scroll portal survives dungeon travel but clears on retreat, death, ending, and restart (465.645458ms)
+✔ help and HUD describe Town Scroll availability and portal state (297.2865ms)
+✔ T1 debug portal rejects extra arguments atomically and accepts case-insensitive zero-argument commands (302.073917ms)
+✔ T1 debug portal rejects hidden, dead, paused, cinematic and player-menu contexts without changing gameplay (2793.442166ms)
+✔ T1 debug travel saves the current floor without healing, RNG, rewards or resource changes (312.582708ms)
+✔ T1 debug portal cannot replace a return point after loadLevel or repeated town commands (358.695292ms)
+✔ T1 J and Space return through the saved debug portal once without regenerating its floor (622.717708ms)
+✔ T1 debug portal uses the existing safe fallback when its return tile becomes blocked (305.619792ms)
+✔ T2 addScrolls rejects non-decimal text and wrong arity without changing gameplay (208.742916ms)
+✔ T2 addScrolls rejects unsafe totals without losing the exact safe-integer boundary (286.736959ms)
+✔ T2 addScrolls rejects inactive, hidden, dead, paused, cinematic and player-menu contexts (2444.638042ms)
+✔ T2 addScrolls changes only the count in town or dungeon, including with an existing portal and god mode (528.698875ms)
+✔ S2 atomic load restores exact progression/world/deadlines and retains receiver audio/art (851.502ms)
+✔ AB-01 scroll and debug portals advertise their destination and usable arrival shortcut (796.439292ms)
+✔ AB-01 retreat exposes a destination and Space gate return without promising a scroll portal (358.040375ms)
+✔ AB-01 town chart marks the gate and portal state without exposing dungeon secrets (252.456666ms)
+✔ AB-01 portal art remains drawn when its gate tile is outside but its artwork overlaps the viewport (329.932834ms)
+✔ AB-01 saved return cues survive load, Help and cancelled shopping without changing the saved journey (1360.09575ms)
+ℹ tests 22
+ℹ suites 0
+ℹ pass 22
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 14477.226459

@@ -1,0 +1,52 @@
+✖ Schedule fresh games and restart have no boss or boss arena before Hydra10 (440.258833ms)
+✖ Schedule relocated Cook15 and Bartender25 preserve optional keys arenas rewards companions and reloads (261.104042ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 0
+ℹ fail 2
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 873.311375
+
+✖ failing tests:
+
+test at tests/game.test.cjs:6322:1
+✖ Schedule fresh games and restart have no boss or boss arena before Hydra10 (440.258833ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  + actual - expected
+  
+  + 'milestones-20-v1'
+  - 'milestones-20-v2'
+                    ^
+  
+      at TestContext.<anonymous> (/Users/vadamec/workspace/ai_tmp/opencode_testing/tests/game.test.cjs:6325:41)
+      at Test.runInAsyncScope (node:async_hooks:226:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.start (node:internal/test_runner/test:1262:17)
+      at startSubtestAfterBootstrap (node:internal/test_runner/harness:387:17) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 'milestones-20-v1',
+    expected: 'milestones-20-v2',
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at tests/game.test.cjs:6343:1
+✖ Schedule relocated Cook15 and Bartender25 preserve optional keys arenas rewards companions and reloads (261.104042ms)
+  evalmachine.<anonymous>:1
+  JSON.stringify([state.boss.name,state.boss.maxHp,state.boss.atk,state.boss.def,state.boss.xp,state.boss.gold])
+                             ^
+  
+  TypeError: Cannot read properties of null (reading 'name')
+      at evalmachine.<anonymous>:1:28
+      at Script.runInContext (node:vm:150:12)
+      at Object.runInContext (node:vm:302:6)
+      at Object.json (/Users/vadamec/workspace/ai_tmp/opencode_testing/tests/game.test.cjs:150:33)
+      at TestContext.<anonymous> (/Users/vadamec/workspace/ai_tmp/opencode_testing/tests/game.test.cjs:6346:24)
+      at Test.runInAsyncScope (node:async_hooks:226:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)

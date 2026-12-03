@@ -118,33 +118,96 @@ const BOSS_ANIMATIONS = {
   skeletonKing: { accent: '#e4d9b8', intro: 1.6, defeat: 2, phases: [[0.45, 'summon'], [1, 'crown'], [1.5, 'fall']], motif: 'crown' },
   cook: { accent: '#f0b46b', intro: 1.5, defeat: 1.8, phases: [[0.4, 'sizzle'], [0.9, 'scraps'], [1.4, 'collapse']], motif: 'pans' },
   bartender: { accent: '#f2d08a', intro: 1.5, defeat: 1.8, phases: [[0.4, 'pour'], [0.9, 'mugs'], [1.4, 'collapse']], motif: 'mugs' },
+  golem: { accent:'#c6b181', intro:1.8, defeat:2.2, phases:[[0.45,'crack'],[1,'crumble'],[1.6,'settle']], motif:'stone' },
   dragon: { accent: '#ff8a54', intro: 1.8, defeat: DRAGON_DEFEAT_DURATION, phases: [[0.9, 'roar'], [1.8, 'fall']], motif: 'wings' },
 };
 const GOLD_PER_LEVEL = 3;
-function spawnPool(depth, biome) {
-  const pool = MONSTER_TYPES.filter(t => depth >= (t.minDepth || 1));
-  const favored = BIOMES[biome] && BIOMES[biome].monsters;
+// Released 2.1 catalogue: add future campaigns separately; never edit these
+// definitions/formulas in place. Golden release fixtures pin this profile.
+function freezeCampaign(value) {
+  if (value && typeof value === 'object' && !Object.isFrozen(value)) {
+    for (const child of Object.values(value)) freezeCampaign(child);
+    Object.freeze(value);
+  }
+  return value;
+}
+const LEGACY_CAMPAIGN_ID = 'legacy-2.1';
+const LEGACY_CAMPAIGN = freezeCampaign({
+  id:LEGACY_CAMPAIGN_ID, label:'Legacy campaign', finalDepth:100,
+  bosses:BOSSES, themed:THEMED_FLOORS, monsters:MONSTER_TYPES, items:ITEM_TABLE,
+  biomes:BIOMES, spells:SPELLS, companions:COMPANIONS, companionIds:Object.keys(COMPANIONS),
+  gateDepths:Object.keys(BOSSES).map(Number), biomeCycle:['crypt','cavern','kitchen','tavern'],
+  bossScaling:{hp:.12,atk:.16,reward:.25,tier:10,def:2},
+  ordinaryScaling:{hp:.2,melee:.15,ranged:.1,def:2,reward:.35,gold:5},
+  arenas:{boss:[18,14],throne:[24,18],final:[22,18]},
+});
+// Frozen original milestone schedule: existing saves keep early themed encounters.
+const MILESTONE_CAMPAIGN_ID = 'milestones-20-v1';
+const MILESTONE_CAMPAIGN = freezeCampaign({
+  ...LEGACY_CAMPAIGN, id:MILESTONE_CAMPAIGN_ID, label:'100-depth milestones (original schedule)',
+  bosses:{
+    10:LEGACY_CAMPAIGN.bosses[10], 20:LEGACY_CAMPAIGN.bosses[5],
+    30:LEGACY_CAMPAIGN.bosses[20], 40:LEGACY_CAMPAIGN.bosses[30],
+    50:LEGACY_CAMPAIGN.bosses[50], 60:LEGACY_CAMPAIGN.bosses[40],
+    80:{name:'Golem',sprite:'golem',hp:180,atk:25,def:10,xp:230,gold:175},
+    100:LEGACY_CAMPAIGN.bosses[100],
+  },
+  gateDepths:[20,40,60,80,100], arenaOverrides:{80:[22,18]},
+  companions:{...LEGACY_CAMPAIGN.companions,
+    golem:{id:'golem',name:'Golem',sprite:'golem',scale:.55,kind:'boss',behavior:'boss',linePool:'boss',damage:1,unlock:'defeat',desc:'Defeat Golem to unlock.'}},
+  companionIds:LEGACY_CAMPAIGN.companionIds.concat('golem'),
+});
+// A new profile changes future generation without rewriting imported adventures.
+const REVISED_MILESTONE_CAMPAIGN_ID = 'milestones-20-v2', DEFAULT_CAMPAIGN_ID = REVISED_MILESTONE_CAMPAIGN_ID;
+const REVISED_MILESTONE_CAMPAIGN = freezeCampaign({
+  ...MILESTONE_CAMPAIGN, id:REVISED_MILESTONE_CAMPAIGN_ID, label:'100-depth milestones (first boss at 10)',
+  themed:{15:MILESTONE_CAMPAIGN.themed[3],25:MILESTONE_CAMPAIGN.themed[7]},
+});
+function campaignRules(id = state ? state.campaignId : DEFAULT_CAMPAIGN_ID) {
+  if (id === LEGACY_CAMPAIGN_ID) return LEGACY_CAMPAIGN;
+  if (id === MILESTONE_CAMPAIGN_ID) return MILESTONE_CAMPAIGN;
+  if (id === REVISED_MILESTONE_CAMPAIGN_ID) return REVISED_MILESTONE_CAMPAIGN;
+  throw new Error('Invalid save: unknown campaign');
+}
+function campaignEncounter(depth, rules = campaignRules()) {
+  const boss=bossForDepth(depth,rules), themed=rules.themed[depth];
+  if (!boss && !themed) return null;
+  const throne=!!(boss && boss.throne), final=!!(boss && boss.dragon);
+  const size=(rules.arenaOverrides && rules.arenaOverrides[depth]) || rules.arenas[final?'final':throne?'throne':'boss'];
+  return {boss,themed,throne,final,mainGate:rules.gateDepths.includes(depth),width:size[0],height:size[1]};
+}
+function ordinaryMonsterStats(def, depth, rules) {
+  const k=rules.ordinaryScaling, reward=1+(depth-1)*k.reward;
+  return {maxHp:Math.round(def.hp*(1+(depth-1)*k.hp)),
+    atk:Math.round(def.atk*(1+(depth-1)*(def.ranged||def.magic?k.ranged:k.melee))),
+    def:def.def+Math.floor((depth-1)/k.def),xp:Math.round(def.xp*reward),
+    gold:Math.max(2,Math.round(k.gold*reward))};
+}
+
+function spawnPool(depth, biome, rules = campaignRules()) {
+  const pool = rules.monsters.filter(t => depth >= (t.minDepth || 1));
+  const favored = rules.biomes[biome] && rules.biomes[biome].monsters;
   return favored ? pool.flatMap(t => favored.includes(t.name) ? [t, t] : [t]) : pool;
 }
 
-function biomeForDepth(depth) {
-  if (depth === FINAL_DEPTH) return 'throne';
-  const themed = THEMED_FLOORS[depth];
+function biomeForDepth(depth, rules = campaignRules()) {
+  if (depth === rules.finalDepth) return 'throne';
+  const themed = rules.themed[depth];
   if (themed) return themed.kind === 'pub' ? 'tavern' : 'kitchen';
-  return ['crypt', 'cavern', 'kitchen', 'tavern'][(depth - 1) % 4];
+  return rules.biomeCycle[(depth - 1) % rules.biomeCycle.length];
 }
 
-function bossForDepth(depth) {
-  const base = BOSSES[depth];
+function bossForDepth(depth, rules = campaignRules()) {
+  const base = rules.bosses[depth];
   if (!base) return null;
-  const tier = Math.ceil(depth / 10);
-  const hpScale = 1 + (depth - 1) * 0.12;
-  const atkScale = 1 + (depth - 1) * 0.16;
-  const rewardScale = 1 + (depth - 1) * 0.25;
+  const k=rules.bossScaling, tier = Math.ceil(depth / k.tier);
+  const hpScale = 1 + (depth - 1) * k.hp;
+  const atkScale = 1 + (depth - 1) * k.atk;
+  const rewardScale = 1 + (depth - 1) * k.reward;
   return {
     name: base.name, sprite: base.sprite, minDepth: depth,
     hp: Math.round(base.hp * hpScale), atk: Math.round(base.atk * atkScale),
-    def: base.def + (tier - 1) * 2,
+    def: base.def + (tier - 1) * k.def,
     xp: Math.round(base.xp * rewardScale * (base.reward && base.reward.xp || 1)),
     gold: Math.round(base.gold * rewardScale * (base.reward && base.reward.gold || 1)),
     magic: !!base.magic, magicType: base.magicType, magicRange: base.magicRange,
@@ -153,12 +216,12 @@ function bossForDepth(depth) {
   };
 }
 
-function bossGateAt(depth) {
-  return depth === 5 || !!BOSSES[depth];
+function bossGateAt(depth, rules = campaignRules()) {
+  return rules.gateDepths.includes(depth);
 }
 
-function bossDepthList() {
-  return Object.keys(BOSSES).map(Number).sort((a, b) => a - b);
+function bossDepthList(rules = campaignRules()) {
+  return Object.keys(rules.bosses).map(Number).sort((a, b) => a - b);
 }
 
 function bossKind(m) {
@@ -174,6 +237,7 @@ function bossKind(m) {
   if (name.includes('medusa')) return 'medusa';
   if (name.includes('wizard')) return 'wizard';
   if (name.includes('skeleton king')) return 'skeletonKing';
+  if (name === 'golem') return 'golem';
   return 'mimic';
 }
 
@@ -181,8 +245,8 @@ function bossAnimation(m) {
   return BOSS_ANIMATIONS[bossKind(m)] || BOSS_ANIMATIONS.mimic;
 }
 
-function lootPool(depth) {
-  return ITEM_TABLE.filter(it => depth >= (it.minDepth || 1))
+function lootPool(depth, rules = campaignRules()) {
+  return rules.items.filter(it => depth >= (it.minDepth || 1))
     .flatMap(it => Array(it.lootWeight || 4).fill(it));
 }
 
@@ -213,8 +277,8 @@ function entranceCatActor() {
   return state.town && (state.town.animals || []).find(actor => actor.isEntranceCat) || null;
 }
 
-function companionDef(id) {
-  return COMPANIONS[id] || null;
+function companionDef(id, rules = campaignRules()) {
+  return rules.companionIds.includes(id) ? rules.companions[id] : null;
 }
 
 function isCompanionUnlocked(id) {
@@ -222,16 +286,17 @@ function isCompanionUnlocked(id) {
 }
 
 function unlockCompanion(id) {
-  if (!id || !COMPANIONS[id]) return false;
+  const def=companionDef(id);
+  if (!id || !def) return false;
   if (!state.unlockedCompanions) state.unlockedCompanions = ['marmalade', 'pip'];
   if (state.unlockedCompanions.includes(id)) return false;
   state.unlockedCompanions.push(id);
-  log(`${COMPANIONS[id].name} is now available at the companion board.`);
+  log(`${def.name} is now available at the companion board.`);
   return true;
 }
 
-function makeCompanion(id, x, y) {
-  const def = companionDef(id);
+function makeCompanion(id, x, y, rules = campaignRules()) {
+  const def = companionDef(id,rules);
   if (!def) return null;
   return { id: def.id, name: def.name, sprite: def.sprite, kind: def.kind, behavior: def.behavior, linePool: def.linePool,
     damage: def.damage || 1, batBonus: def.batBonus || 0, scale: def.scale, x, y };
@@ -393,23 +458,37 @@ function companionTick() {
   if (behavior === 'cat' && target.sprite === 'bat') companionTalk('bat');
   spawnProjectile('bolt', companion, target, 0.25);
   const damage = behavior === 'cat' && target.sprite === 'bat' ? (companion.damage || 1) + (companion.batBonus || 0) : (companion.damage || 1);
-  damageMonster(target, damage);
+  damageMonster(target, damage, 'companion');
+}
+
+// Display-only sizing: saved legacy scale fields remain compatible with v1 saves.
+// A role's union includes every direction/pose, so walking never changes scale.
+function companionVisual(companion) {
+  const sprite = bossArtRole( companion.kind==='boss' && companion.name==='Cook' ? 'cook' : companion.kind==='boss' && companion.name==='Bartender' ? 'bartender' : companion.sprite);
+  const size = spriteDimensions(sprite);
+  const height = spriteDimensions('knight').height; // hero scale 2 × target fraction 0.5
+  return { sprite, scale: height / Math.max(1, size.height), size };
+}
+
+function townActorScale(actor) {
+  if (actor.isEntranceCat || (actor.name==='Pip' && actor.sprite==='dog')) return companionVisual(actor).scale;
+  return actor.scale || (actor.sprite === 'villager' ? 1.5 : 0.75);
 }
 
 function drawCompanion() {
   const companion = state.companion;
   if (!companion || state.gameOver || !Number.isInteger(companion.x) || !Number.isInteger(companion.y)) return;
-  const scale = companion.scale || 0.55;
-  const sprite = companion.kind==='boss' && companion.name==='Cook' ? 'cook' : companion.kind==='boss' && companion.name==='Bartender' ? 'bartender' : companion.sprite;
-  if (!inArtCamera(sprite,companion.x,companion.y,scale) || fogLevel(companion.x,companion.y)>=3) return;
+  const { sprite, scale, size } = companionVisual(companion);
   const position = actorRenderPosition(companion);
+  if (!inArtCamera(sprite,position.x,position.y,scale) || fogLevel(companion.x,companion.y)>=3) return;
   const cx = position.x * TILE + TILE / 2, cy = worldSpriteCenterY(sprite,position.y,scale);
   drawActorSprite(sprite, cx, cy, scale, companion);
   if (!state.companionSpeech || bossCinematicActive()) return;
   const text = state.companionSpeech.text;
   ctx.font = '10px monospace';
   const width = ctx.measureText(text).width + 10;
-  const x = cx - width / 2, y = cy - Math.round(18 + 16 * scale);
+  const top = size.art ? (position.y+1)*TILE + (size.unionY-size.anchorY)*scale : cy-size.height*scale/2;
+  const x = cx - width / 2, y = top - 19;
   ctx.fillStyle = '#f4e7c8';
   ctx.beginPath(); ctx.roundRect(x, y, width, 15, 4); ctx.fill();
   ctx.fillStyle = '#2b241d';
@@ -423,14 +502,16 @@ const GOD_STAT_FIELDS = ['hp', 'maxHp', 'mp', 'maxMp', 'str', 'dex', 'def', 'lvl
 const FLOOR_FIELDS = ['map', 'rooms', 'potions', 'stairs', 'upstairs', 'treasures', 'merchant', 'prisoner',
   'princess', 'visited', 'monsterSpawns', 'bossDefeated', 'floorKey', 'obstacles', 'hazards', 'hazardTime', 'biome', 'props'];
 
-// Portable save format v1: explicit DTO and strict validation; live commit/transport are separate below.
-const SAVE_FORMAT = 'dungeon-crawler-save', SAVE_FORMAT_VERSION = 1;
+// Wire-v1 reader / wire-v2 writer: explicit DTO and strict validation; live commit/transport are separate below.
+const SAVE_FORMAT = 'dungeon-crawler-save', SAVE_FORMAT_VERSION = 2;
 const SAVE_MAX_BYTES = 32 * 1024 * 1024, SAVE_MAX_NODES = 4000000, SAVE_MAX_DEPTH = 16;
-const SAVE_RUN_FIELDS = ['depth','area','kills','turn','player','spellReadyAt','inventory','townScrolls','gold','equipment',
+const SAVE_V1_RUN_FIELDS = ['depth','area','kills','turn','player','spellReadyAt','inventory','townScrolls','gold','equipment',
   'warnedLow','warnedCritical','combatElapsed','healElapsed','activeTime','manaRegenAt','retreatReadyAt',
   'selectedCompanion','unlockedCompanions','companionChoice','companionEntryDone','companion',
   'companionSpeechReadyAt','companionQuoteIndex','companionAttackAt','entranceCat','townExit','townPortalOpen',
   'monsterSpeechReadyAt','monsterQuoteIndex','messages'];
+const SAVE_RUN_FIELDS = SAVE_V1_RUN_FIELDS.concat(['campaignId','petrification']);
+
 const SAVE_MONSTER_FIELDS = ['name','sprite','x','y','hp','maxHp','atk','def','xp','gold','id','minDepth','range',
   'ranged','projectile','magic','magicType','magicRange','isBoss','isThemed','themedType','throne','summons',
   'dragon','isDragon','isThroneBoss','nextAttackAt','isGuard'];
@@ -571,9 +652,9 @@ function saveUniqueIds(rows) {
   }
 }
 
-function saveItem(item, map = null) {
+function saveItem(item, map = null, rules = LEGACY_CAMPAIGN) {
   saveFields(item,['name'],['sprite','gold','kind','heal','atk','str','range','def','dex','maxHp','spell','minDepth','scroll','lootWeight','x','y','id']);
-  const def = ITEM_TABLE.find(d => d.name === item.name);
+  const def = rules.items.find(d => d.name === item.name);
   saveRequire(!!def,'unknown item');
   saveFields(item,Object.keys(def),['x','y','id']);
   for (const key of Object.keys(def)) saveRequire(item[key] === def[key],'item identity/modifier mismatch');
@@ -582,17 +663,17 @@ function saveItem(item, map = null) {
   if ('x' in item) savePoint(item,map);
 }
 
-function saveMerchant(merchant, map, town = false) {
+function saveMerchant(merchant, map, town = false, rules = LEGACY_CAMPAIGN) {
   saveFields(merchant,['x','y','isMerchant','stock'].concat(town?['sprite']:[]));
   savePoint(merchant,map); saveRequire(merchant.isMerchant === true,'merchant role');
   if (town) saveRequire(merchant.sprite === 'store','town store role');
   saveList(merchant.stock,6); saveUniqueIds(merchant.stock);
-  for (const item of merchant.stock) { saveItem(item); saveRequire('id' in item && !('x' in item),'stock placement'); }
+  for (const item of merchant.stock) { saveItem(item,null,rules); saveRequire('id' in item && !('x' in item),'stock placement'); }
 }
 
-function saveMonsterDefinition(monster, depth) {
+function saveMonsterDefinition(monster, depth, rules = LEGACY_CAMPAIGN) {
   if (monster.isBoss) {
-    const boss = bossForDepth(depth), themed = THEMED_FLOORS[depth];
+    const boss = bossForDepth(depth,rules), themed = rules.themed[depth];
     if (boss) return { ...boss, maxHp:boss.hp, id:999, isBoss:true, isDragon:boss.dragon, isThroneBoss:!!boss.throne };
     saveRequire(!!themed,'boss at wrong depth');
     const scale = 1 + (depth-1)*0.35;
@@ -601,54 +682,52 @@ function saveMonsterDefinition(monster, depth) {
       gold:Math.round(100*scale),id:999,isBoss:true,isThemed:true,themedType:themed.kind,
       ranged:themed.kind==='pub',range:themed.kind==='pub'?4:0,projectile:'beer'};
   }
-  const def = MONSTER_TYPES.find(d => d.name === monster.name);
+  const def = rules.monsters.find(d => d.name === monster.name);
   saveRequire(!!def && depth >= (def.minDepth || 1),'ordinary monster identity/depth');
-  if (monster.isGuard) saveRequire(depth === 50 && def.name === 'Skeleton' && monster.id >= 1000,'guard identity/depth');
+  if (monster.isGuard) saveRequire(!!(rules.bosses[depth] && rules.bosses[depth].summons) && def.name === 'Skeleton' && monster.id >= 1000,'guard identity/depth');
   else saveCount(monster.id,0,39);
-  return {...def,maxHp:Math.round(def.hp*(1+(depth-1)*0.2)),
-    atk:Math.round(def.atk*(1+(depth-1)*(def.ranged||def.magic?0.1:0.15))),
-    def:def.def+Math.floor((depth-1)/2),xp:Math.round(def.xp*(1+(depth-1)*0.35)),
-    gold:Math.max(2,Math.round(5*(1+(depth-1)*0.35))),id:monster.id,...(monster.isGuard?{isGuard:true}:{})};
+  return {...def,...ordinaryMonsterStats(def,depth,rules),id:monster.id,...(monster.isGuard?{isGuard:true}:{})};
 }
 
-function saveMonster(monster, depth, map, current) {
+function saveMonster(monster, depth, map, current, rules = LEGACY_CAMPAIGN) {
   saveFields(monster,['name','sprite','x','y','hp','maxHp','atk','def','xp','gold','id'].concat(current?['nextAttackAt']:[]),SAVE_MONSTER_FIELDS);
   savePoint(monster,map); saveCount(monster.id); saveNumber(monster.hp,-Number.MAX_SAFE_INTEGER,monster.maxHp,true);
   if (current) saveNumber(monster.nextAttackAt);
   else saveRequire(monster.hp === monster.maxHp && !('nextAttackAt' in monster) && !('isGuard' in monster),'template mutable state');
-  const expected = saveMonsterDefinition(monster,depth);
+  const expected = saveMonsterDefinition(monster,depth,rules);
   for (const key of SAVE_MONSTER_FIELDS) {
     if (['x','y','hp','nextAttackAt'].includes(key)) continue;
     saveRequire(monster[key] === expected[key],`monster definition: ${key}`);
   }
 }
 
-function saveFloorData(floor, depth) {
+function saveFloorData(floor, depth, rules = LEGACY_CAMPAIGN) {
   saveFields(floor,FLOOR_FIELDS.concat('descentRewarded'));
+  const encounter=campaignEncounter(depth,rules);
   saveMap(floor.map); saveVisited(floor.visited); saveBoolean(floor.descentRewarded); saveBoolean(floor.bossDefeated);
-  saveRequire(floor.biome === biomeForDepth(depth),'floor biome/depth'); saveNumber(floor.hazardTime);
+  saveRequire(floor.biome === biomeForDepth(depth,rules),'floor biome/depth'); saveNumber(floor.hazardTime);
   saveList(floor.rooms,32,1);
   for (const room of floor.rooms) {
     saveFields(room,['x','y','w','h','cx','cy'],['isArena','isThroneRoom']); savePoint(room);
     saveCount(room.w,1,W-room.x); saveCount(room.h,1,H-room.y);
     saveRequire(room.cx === room.x+(room.w>>1) && room.cy === room.y+(room.h>>1),'room center');
     for (const key of ['isArena','isThroneRoom']) if (key in room) saveBoolean(room[key]);
-    if (room.isThroneRoom) saveRequire(depth === 50 && room.isArena,'throne room role');
+    if (room.isThroneRoom) saveRequire(!!(encounter && encounter.throne) && room.isArena,'throne room role');
   }
-  const bossFloor = !!(BOSSES[depth] || THEMED_FLOORS[depth]);
+  const bossFloor = !!encounter;
   saveRequire(floor.rooms.filter(r=>r.isArena).length === (bossFloor?1:0),'arena/depth');
   saveList(floor.monsterSpawns,41); saveUniqueIds(floor.monsterSpawns);
-  for (const monster of floor.monsterSpawns) saveMonster(monster,depth,floor.map,false);
+  for (const monster of floor.monsterSpawns) saveMonster(monster,depth,floor.map,false,rules);
   saveRequire(floor.monsterSpawns.filter(m=>m.isBoss).length === (bossFloor?1:0),'boss template/depth');
   if (!bossFloor) saveRequire(!floor.bossDefeated,'defeat on non-boss floor');
   saveTile(floor.stairs,floor.map); saveTile(floor.upstairs,floor.map);
   saveList(floor.potions,4+Math.floor(depth/3));
   for (const potion of floor.potions) { saveFields(potion,['x','y','heal']); savePoint(potion,floor.map); saveNumber(potion.heal,0.25,0.6); saveRequire(potion.heal<0.6,'potion fraction'); }
   saveList(floor.treasures,4+Math.floor(depth/4)); saveUniqueIds(floor.treasures);
-  for (const item of floor.treasures) { saveItem(item,floor.map); saveRequire('x' in item && 'id' in item,'world item placement'); }
+  for (const item of floor.treasures) { saveItem(item,floor.map,rules); saveRequire('x' in item && 'id' in item,'world item placement'); }
   const merchantFloor = !bossFloor && depth%2 === 0;
   saveRequire((floor.merchant !== null) === merchantFloor && (floor.prisoner !== null) === merchantFloor,'NPC/depth');
-  if (floor.merchant) saveMerchant(floor.merchant,floor.map);
+  if (floor.merchant) saveMerchant(floor.merchant,floor.map,false,rules);
   if (floor.prisoner) { saveFields(floor.prisoner,['x','y','rescued','isPrisoner']); savePoint(floor.prisoner,floor.map); saveBoolean(floor.prisoner.rescued); saveRequire(floor.prisoner.isPrisoner === true,'prisoner role'); }
   saveRequire((floor.princess !== null) === (depth === FINAL_DEPTH),'princess/depth');
   if (floor.princess) { saveFields(floor.princess,['x','y','rescued','isPrincess']); savePoint(floor.princess,floor.map); saveRequire(floor.princess.isPrincess === true && floor.princess.rescued === false,'living princess state'); }
@@ -669,7 +748,7 @@ function saveFloorData(floor, depth) {
   }
   saveRequire(floor.map.reduce((n,row)=>n+row.filter(v=>v===2).length,0) === blocked.size,'unrecorded obstacle');
   saveList(floor.props,76);
-  for (const prop of floor.props) { saveFields(prop,['x','y','sprite']); savePoint(prop,floor.map); saveEnum(prop.sprite,[BIOMES[floor.biome].prop,...(depth===50?['throne','torch','banner','tombstone']:[])]); }
+  for (const prop of floor.props) { saveFields(prop,['x','y','sprite']); savePoint(prop,floor.map); saveEnum(prop.sprite,[rules.biomes[floor.biome].prop,...(encounter && encounter.throne?['throne','torch','banner','tombstone']:[])]); }
   saveList(floor.hazards,24+depth);
   const hazardTiles = new Set();
   for (const hazard of floor.hazards) {
@@ -689,10 +768,10 @@ function saveFloorData(floor, depth) {
   }
 }
 
-function saveTownData(town) {
+function saveTownData(town, rules = LEGACY_CAMPAIGN) {
   saveFields(town,['map','visited','props','npcs','animals','spawn','store','landmarks','tick','quoteIndex','nextTalkAt']);
   saveMap(town.map); saveVisited(town.visited); saveTile(town.spawn,town.map);
-  saveCount(town.tick); saveCount(town.quoteIndex); saveNumber(town.nextTalkAt); saveMerchant(town.store,town.map,true);
+  saveCount(town.tick); saveCount(town.quoteIndex); saveNumber(town.nextTalkAt); saveMerchant(town.store,town.map,true,rules);
   saveList(town.props,104,104);
   let boards = 0;
   for (const prop of town.props) {
@@ -726,17 +805,41 @@ function saveTownData(town) {
   }
 }
 
-function* saveRunDataSteps(run) {
-  saveFields(run,SAVE_RUN_FIELDS.concat(['floors','town','encounter']));
-  saveCount(run.depth,1,FINAL_DEPTH); saveEnum(run.area,['town','dungeon']);
+function* saveRunDataSteps(run, version = SAVE_FORMAT_VERSION) {
+  saveFields(run,(version===1?SAVE_V1_RUN_FIELDS:SAVE_RUN_FIELDS).concat(['floors','town','encounter']));
+  // Public save validation must admit the campaign before model validation.
+  const rules=campaignRules(version===1?LEGACY_CAMPAIGN_ID:run.campaignId);
+  yield* saveCampaignRunSteps(run,rules,version);
+}
+
+// Model-only validator: an explicit immutable rules context is not admission.
+// Public parse/validate/hydrate/capture always use saveRunDataSteps above.
+function* saveCampaignRunSteps(run, rules, version = SAVE_FORMAT_VERSION) {
+  saveFields(run,(version===1?SAVE_V1_RUN_FIELDS:SAVE_RUN_FIELDS).concat(['floors','town','encounter']));
+  saveRequire(version===1 || version===2,'unsupported format version');
+  saveRequire(version===1 ? rules.id===LEGACY_CAMPAIGN_ID : run.campaignId===rules.id,'campaign rules mismatch');
+  if (version===2) {
+    saveFields(run.petrification,['frozenUntil','protectedUntil']);
+    for (const value of Object.values(run.petrification)) saveNumber(value);
+    const { frozenUntil, protectedUntil } = run.petrification;
+    if (rules.id===LEGACY_CAMPAIGN_ID || run.area==='town') {
+      saveRequire(frozenUntil===0 && protectedUntil===0,'inactive petrification');
+    } else {
+      saveNumber(run.activeTime);
+      saveRequire((frozenUntil===0 && protectedUntil===0) ||
+        (frozenUntil>0 && protectedUntil>=frozenUntil &&
+         frozenUntil<=run.activeTime+2 && protectedUntil<=(run.activeTime+2)+2),'petrification deadlines');
+    }
+  }
+  saveCount(run.depth,1,rules.finalDepth); saveEnum(run.area,['town','dungeon']);
   for (const key of ['kills','turn','townScrolls','gold','companionQuoteIndex','monsterQuoteIndex']) saveCount(run[key]);
   for (const key of ['combatElapsed','healElapsed','activeTime','manaRegenAt','retreatReadyAt','companionSpeechReadyAt','companionAttackAt','monsterSpeechReadyAt']) saveNumber(run[key]);
   for (const key of ['warnedLow','warnedCritical','companionEntryDone','townPortalOpen']) saveBoolean(run[key]);
   saveFields(run.floors,[],Array.from({length:FINAL_DEPTH},(_,i)=>String(i+1)));
   const depths = Object.keys(run.floors); saveRequire(depths.length>=1 && depths.length<=FINAL_DEPTH,'floor count');
-  for (const key of depths) { saveRequire(/^[1-9][0-9]*$/.test(key),'floor depth key'); saveCount(Number(key),1,FINAL_DEPTH); saveFloorData(run.floors[key],Number(key)); yield; }
+  for (const key of depths) { saveRequire(/^[1-9][0-9]*$/.test(key),'floor depth key'); saveCount(Number(key),1,FINAL_DEPTH); saveFloorData(run.floors[key],Number(key),rules); yield; }
   saveRequire(!!run.floors[run.depth] && !!run.floors[1],'missing current/initial floor');
-  saveTownData(run.town);
+  saveTownData(run.town,rules);
   const map = run.area === 'town' ? run.town.map : run.floors[run.depth].map, p = run.player;
   saveFields(p,['x','y','hp','maxHp','mp','maxMp','str','dex','def','lvl','xp','xpNext','spells']); savePoint(p,map);
   saveCount(p.maxHp,1); saveCount(p.hp,1,p.maxHp); saveCount(p.maxMp); saveCount(p.mp,0,p.maxMp);
@@ -751,14 +854,14 @@ function* saveRunDataSteps(run) {
   saveRequire(p.spells.fireball && p.spells.heal,'starter spells');
   saveFields(run.spellReadyAt,Object.keys(SPELLS)); for (const value of Object.values(run.spellReadyAt)) saveNumber(value);
   saveFields(run.equipment,['weapon','armor','ring']);
-  for (const slot of ['weapon','armor','ring']) if (run.equipment[slot] !== null) { saveItem(run.equipment[slot]); saveRequire(run.equipment[slot].kind===slot,'equipment slot'); }
+  for (const slot of ['weapon','armor','ring']) if (run.equipment[slot] !== null) { saveItem(run.equipment[slot],null,rules); saveRequire(run.equipment[slot].kind===slot,'equipment slot'); }
   saveList(run.inventory,65536);
   let inventoryIndex=0;
   for (const item of run.inventory) { saveFields(item,['name','kind','heal']); saveRequire(item.name==='Potion' && item.kind==='heal','inventory role'); saveNumber(item.heal,0.25,0.6); saveRequire(item.heal<0.6,'inventory heal'); if(++inventoryIndex%256===0)yield; }
   saveList(run.messages,80); for (const line of run.messages) saveText(line,512);
-  saveEnum(run.selectedCompanion,Object.keys(COMPANIONS)); saveEnum(run.companionChoice,['marmalade','pip']);
-  saveList(run.unlockedCompanions,11,2); saveRequire(new Set(run.unlockedCompanions).size===run.unlockedCompanions.length,'duplicate companion unlock');
-  for (const id of run.unlockedCompanions) saveEnum(id,Object.keys(COMPANIONS));
+  saveEnum(run.selectedCompanion,rules.companionIds); saveEnum(run.companionChoice,['marmalade','pip']);
+  saveList(run.unlockedCompanions,rules.companionIds.length,2); saveRequire(new Set(run.unlockedCompanions).size===run.unlockedCompanions.length,'duplicate companion unlock');
+  for (const id of run.unlockedCompanions) saveEnum(id,rules.companionIds);
   saveRequire(['marmalade','pip',run.selectedCompanion].every(id=>run.unlockedCompanions.includes(id)),'selected/starter unlock');
   saveFields(run.entranceCat,['recruited','entered','retired']); for (const value of Object.values(run.entranceCat)) saveBoolean(value);
   saveRequire(run.entranceCat.entered===run.companionEntryDone && (!run.entranceCat.retired || run.entranceCat.recruited),'cat entry/retirement');
@@ -784,14 +887,14 @@ function* saveRunDataSteps(run) {
     saveList(encounter.monsters,65536); saveUniqueIds(encounter.monsters);
     let encounterIndex=0;
     for (const monster of encounter.monsters) {
-      saveMonster(monster,run.depth,map,true);
+      saveMonster(monster,run.depth,map,true,rules);
       if (!monster.isGuard) saveRequire(floor.monsterSpawns.some(m=>m.id===monster.id && m.name===monster.name),'encounter/template link');
       if (floor.bossDefeated && (monster.isBoss || monster.isGuard)) saveRequire(monster.hp<=0,'defeated boss/guard alive');
       if(++encounterIndex%128===0)yield;
     }
     const bosses=encounter.monsters.filter(m=>m.isBoss); saveRequire(bosses.length<=1,'multiple current bosses');
     saveRequire(encounter.bossId === (bosses.length ? bosses[0].id : null),'boss link');
-    if ((BOSSES[run.depth] || THEMED_FLOORS[run.depth]) && !floor.bossDefeated) saveRequire(bosses.length===1 && bosses[0].hp>0,'missing living boss');
+    if (campaignEncounter(run.depth,rules) && !floor.bossDefeated) saveRequire(bosses.length===1 && bosses[0].hp>0,'missing living boss');
   }
 }
 
@@ -801,11 +904,11 @@ function* validateSaveDataSteps(value) {
   yield* saveTextBudgetSteps(text);
   const data=JSON.parse(text); yield; // Detached JSON data, never a hydrated runtime or untrusted merge.
   saveFields(data,['format','formatVersion','gameVersion','createdAt','run']);
-  saveRequire(data.format===SAVE_FORMAT,'format'); saveRequire(data.formatVersion===SAVE_FORMAT_VERSION,'unsupported format version');
+  saveRequire(data.format===SAVE_FORMAT,'format'); saveRequire(data.formatVersion===1 || data.formatVersion===SAVE_FORMAT_VERSION,'unsupported format version');
   saveText(data.gameVersion,128); saveRequire(/^[0-9]+\.[0-9]+\.[0-9]+(?:[-+][a-zA-Z0-9.-]+)?$/.test(data.gameVersion),'game version metadata');
   saveText(data.createdAt,64); saveRequire(/^\d{4}-\d\d-\d\dT\d\d:\d\d:\d\d\.\d{3}Z$/.test(data.createdAt)
     && Number.isFinite(Date.parse(data.createdAt)) && new Date(data.createdAt).toISOString()===data.createdAt,'createdAt metadata');
-  yield* saveRunDataSteps(data.run);
+  yield* saveRunDataSteps(data.run,data.formatVersion);
   return data;
 }
 
@@ -1119,7 +1222,7 @@ function renderSaveLoadUI(session) {
   preview.hidden=!ui.data;
   if (ui.data) {
     const d=ui.data, run=d.run, p=run.player;
-    preview.textContent=`${run.area==='town'?'Town':`Dungeon depth ${run.depth}`} · Hero level ${p.lvl}\nHP ${p.hp}/${p.maxHp} · MP ${p.mp}/${p.maxMp} · Gold ${run.gold}\nSaved ${new Date(d.createdAt).toLocaleString()} · Game v${d.gameVersion}`;
+    preview.textContent=`${run.area==='town'?'Town':`Dungeon depth ${run.depth}`} · Hero level ${p.lvl}\nHP ${p.hp}/${p.maxHp} · MP ${p.mp}/${p.maxMp} · Gold ${run.gold}\nSaved ${new Date(d.createdAt).toLocaleString()} · Game v${d.gameVersion}\n${campaignRules(d.formatVersion===1?LEGACY_CAMPAIGN_ID:run.campaignId).label} · Save format ${d.formatVersion}`;
   } else preview.textContent='';
   document.getElementById('confirmSaveLoad').disabled=ui.phase!=='ready' || !ui.data || !saveLoadSessionCurrent(session);
   const confirm=document.getElementById('confirmSaveLoad');
@@ -1132,6 +1235,12 @@ function saveFileReadError(session, read, message) {
   if (!saveFileReadCurrent(session,read)) return;
   session.ui.data=null; session.ui.phase='error'; session.ui.message=message;
   renderSaveLoadUI(session);
+}
+
+function saveFileValidationMessage(error) {
+  if (error.message.includes('unsupported format version')) return 'This save version is not supported by this game.';
+  if (error.message.includes('unavailable campaign')) return 'This campaign is not available in this game yet. Choose another save or Cancel.';
+  return 'This file is not a supported saved adventure. Choose another file or Cancel.';
 }
 
 function readSaveGameFile(session, input, file) {
@@ -1158,12 +1267,10 @@ function readSaveGameFile(session, input, file) {
           if (typeof text==='string' && text.length>65536) {
             startSaveWork(session,parseSaveDataSteps(text),()=>saveFileReadCurrent(session,read),
               data=>finishSaveFileValidation(session,read,data),
-              error=>saveFileReadError(session,read,error.message.includes('unsupported format version')
-                ? 'This save version is not supported by this game.' : 'This file is not a supported saved adventure. Choose another file or Cancel.'));
+              error=>saveFileReadError(session,read,saveFileValidationMessage(error)));
           } else finishSaveFileValidation(session,read,parseSaveData(text));
         } catch (error) {
-          saveFileReadError(session,read,error.message.includes('unsupported format version')
-            ? 'This save version is not supported by this game.' : 'This file is not a supported saved adventure. Choose another file or Cancel.');
+          saveFileReadError(session,read,saveFileValidationMessage(error));
         }
       },0);
     };
@@ -1194,15 +1301,17 @@ function confirmSaveGameLoad(session) {
 
 // S2 model hydration: validated detached data only; resources are attached at the commit boundary.
 function* hydrateSaveDataSteps(value) {
-  const run = (yield* validateSaveDataSteps(value)).run;
-  const town = run.town;
+  const data = yield* validateSaveDataSteps(value), run=data.run;
+  // Normalize only the validated detached run, never reparse it as a larger v2 wire file.
+  if (data.formatVersion===1) { run.campaignId=LEGACY_CAMPAIGN_ID;run.petrification={frozenUntil:0,protectedUntil:0}; }
+  const rules=campaignRules(run.campaignId), town = run.town;
   for (const floor of Object.values(run.floors)) { floor.visited = new Set(floor.visited);yield; }
   town.visited = new Set(town.visited); town.speech = null;
   town.landmarks = { inn:town.landmarks.inn, store:town.store, gate:town.landmarks.gate,
     companionBoard:town.props[town.landmarks.companionBoardIndex] };
   const candidate = {
     ...savePick(run,SAVE_RUN_FIELDS), floors:run.floors, town,
-    companion:run.companion ? makeCompanion(run.companion.id,run.companion.x,run.companion.y) : null,
+    companion:run.companion ? makeCompanion(run.companion.id,run.companion.x,run.companion.y,rules) : null,
     inn:town.landmarks.inn, townGate:town.landmarks.gate,
     started:true, gameOver:false, won:false, helpOpen:false, helpFocus:null,
     consoleOpen:false, consoleLines:[], consoleHistory:[], consoleHistoryIndex:0,
@@ -1395,6 +1504,7 @@ function newGame() {
   const audio = state ? state.audio : { context: null, master: null, musicBus: null, effectsBus: null, musicVolume: 0.45, effectsVolume: 0.8, enabled: true, step: 0, nextNote: 0 };
   document.getElementById('overlay').style.display = 'none';
   state = {
+    campaignId:DEFAULT_CAMPAIGN_ID, petrification:{frozenUntil:0,protectedUntil:0},
     depth: 1, area: 'dungeon', town: null, townExit: null, townPortalOpen: false, inn: null, townGate: null, kills: 0, turn: 0, started, messages: [], helpOpen: false, helpFocus: null,
     consoleOpen: false, consoleLines: [], consoleHistory: [], consoleHistoryIndex: 0, godMode: false, godModeStats: null,
     selectedCompanion: 'marmalade',
@@ -1459,18 +1569,18 @@ function startGame() {
 }
 
 function genLevel() {
-  state.biome = biomeForDepth(state.depth);
+  const rules=campaignRules(), encounter=campaignEncounter(state.depth,rules);
+  state.biome = biomeForDepth(state.depth,rules);
   const map = [];
   for (let y = 0; y < H; y++) map.push(new Array(W).fill(1)); // 1 = wall
   const rooms = [{ x: 2, y: 2, w: 8, h: 6, cx: 6, cy: 5 }];
   for (let y = 2; y < 8; y++) for (let x = 2; x < 10; x++) map[y][x] = 0;
-  const bossData = bossForDepth(state.depth);
-  const isBossLevel = !!bossData || !!THEMED_FLOORS[state.depth];
+  const bossData = encounter && encounter.boss;
+  const isBossLevel = !!encounter;
   if (isBossLevel) {
-    const w = state.depth === FINAL_DEPTH ? 22 : state.depth === 50 ? 24 : 18;
-    const h = state.depth === FINAL_DEPTH ? 18 : state.depth === 50 ? 18 : 14;
+    const w = encounter.width, h = encounter.height;
     const x = W - w - 3, y = H - h - 3;
-    rooms.push({ x, y, w, h, cx: x + (w >> 1), cy: y + (h >> 1), isArena: true, isThroneRoom: state.depth === 50 });
+    rooms.push({ x, y, w, h, cx: x + (w >> 1), cy: y + (h >> 1), isArena: true, isThroneRoom: encounter.throne });
     for (let yy = y; yy < y + h; yy++) for (let xx = x; xx < x + w; xx++) map[yy][xx] = 0;
   }
   for (let i = 0; i < 900 && rooms.length < 32; i++) {
@@ -1519,17 +1629,8 @@ function genLevel() {
     usedSpawns.add(`${tx},${ty}`);
     const pool = spawnPool(state.depth, state.biome);
     const t = pool[Math.floor(Math.random() * pool.length)];
-    const scale = 1 + (state.depth - 1) * 0.35;
-    const attackScale = t.ranged || t.magic ? 0.1 : 0.15;
-    state.monsters.push({
-      ...t,
-      x: tx, y: ty,
-      maxHp: Math.round(t.hp * (1 + (state.depth - 1) * 0.2)), hp: Math.round(t.hp * (1 + (state.depth - 1) * 0.2)),
-      atk: Math.round(t.atk * (1 + (state.depth - 1) * attackScale)), def: t.def + Math.floor((state.depth - 1) / 2),
-      xp: Math.round(t.xp * scale),
-      gold: Math.max(2, Math.round(5 * scale)),
-      id: i,
-    });
+    const stats=ordinaryMonsterStats(t,state.depth,rules);
+    state.monsters.push({...t,x:tx,y:ty,...stats,hp:stats.maxHp,id:i});
   }
 
   state.potions = [];
@@ -1554,7 +1655,7 @@ function genLevel() {
     state.treasures.push({ x: px, y: py, ...it, id: i });
   }
 
-  const themed = THEMED_FLOORS[state.depth];
+  const themed = campaignRules().themed[state.depth];
   state.merchant = null;
   state.boss = null;
   state.prisoner = null;
@@ -1623,7 +1724,8 @@ function genLevel() {
 }
 
 function townStoreStock() {
-  return [ITEM_TABLE[0], ITEM_TABLE[1], ITEM_TABLE[3], ITEM_TABLE[5], ITEM_TABLE[8], ITEM_TABLE[11]]
+  const items=campaignRules().items;
+  return [items[0], items[1], items[3], items[5], items[8], items[11]]
     .map((item, index) => ({ ...item, id: 200 + index }));
 }
 
@@ -1759,6 +1861,7 @@ function enterTown() {
   cancelSaveLoad(state && state.loadSession, false);
   closeCompanionBoard(state && state.companionPicker, false);
   if (state.area === 'town' || !state.town) return;
+  clearPetrification();
   saveFloor();
   clearBossIntro();
   clearBossDefeat();
@@ -1999,9 +2102,8 @@ function drawTownNpcs() {
   if (!state.town) return;
   const actors = [...state.town.npcs, ...(state.town.animals || [])].sort((a, b) => a.y - b.y);
   for (const actor of actors) {
-    if (actor.hidden || !inArtCamera(actor.sprite,actor.x,actor.y,actor.scale||1.5)) continue;
-    const scale = actor.scale || (actor.sprite === 'villager' ? 1.5 : 0.75);
-    const position=actorRenderPosition(actor);
+    const scale = townActorScale(actor), position=actorRenderPosition(actor);
+    if (actor.hidden || !inArtCamera(actor.sprite,position.x,position.y,scale)) continue;
     drawActorSprite(actor.sprite, position.x * TILE + TILE / 2, worldSpriteCenterY(actor.sprite,position.y,scale), scale, actor);
   }
 }
@@ -2015,8 +2117,9 @@ function drawTownSpeech() {
   if (board && nearbyTile(state.player.x,state.player.y,board) && inRenderCamera(board.x,board.y)) {
     drawBubble('Space: companions', (board.x+.5)*TILE, board.y*TILE-10);
   }
-  if (state.townPortalOpen && state.townGate && inRenderCamera(state.townGate.x, state.townGate.y)) {
-    drawBubble('Portal ready (J)', state.townGate.x * TILE + TILE / 2, state.townGate.y * TILE - 12);
+  if (state.townExit && state.townGate && inRenderCamera(state.townGate.x, state.townGate.y)) {
+    const text = state.townPortalOpen ? `Portal to depth ${state.townExit.depth} (J)` : `Return to depth ${state.townExit.depth} (Space)`;
+    drawBubble(text, state.townGate.x * TILE + TILE / 2, state.townGate.y * TILE - 12);
   }
   const speech = state.town && state.town.speech;
   if (!speech) return;
@@ -2069,7 +2172,7 @@ function protectedFloorTiles() {
 
 function generateProps() {
   const reserved = new Set(protectedFloorTiles().map(o => `${o.x},${o.y}`));
-  const sprite = BIOMES[state.biome].prop;
+  const sprite = campaignRules().biomes[state.biome].prop;
   for (let i = 0; i < state.rooms.length; i++) {
     const room = state.rooms[i];
     if (room.isArena) continue;
@@ -2086,7 +2189,7 @@ function generateProps() {
 }
 
 function generateThroneRoom() {
-  if (state.depth !== 50) return;
+  if (!campaignEncounter(state.depth)?.throne) return;
   const room = state.rooms.find(r => r.isThroneRoom);
   if (!room) return;
   const reserved = new Set(protectedFloorTiles().map(o => `${o.x},${o.y}`));
@@ -2139,7 +2242,7 @@ function generateHazards() {
   const count = 24 + state.depth;
   for (let i = 0; i < count && candidates.length; i++) {
     const tile = candidates.splice(Math.floor(Math.random() * candidates.length), 1)[0];
-    const type = BIOMES[state.biome].hazards[i % 3];
+    const type = campaignRules().biomes[state.biome].hazards[i % 3];
     state.hazards.push({ ...tile, type, revealed: type !== 'spikes', triggered: false,
       stage: 'idle', offset: Math.random() * 6, nextDamageAt: 0, impactAt: null });
   }
@@ -2240,11 +2343,16 @@ function projectileVisible(projectile) {
 function motionNeeded() {
   if (state.area === 'town' && state.townPortalOpen && state.townGate && inArtCamera('townPortal',state.townGate.x,state.townGate.y)) return true;
   if (state.motion.projectiles.some(projectileVisible)) return true;
-  if (actorIsMoving(state.player)) return true;
-  if(state.area==='town' && state.town && [...state.town.npcs,...state.town.animals].some(a=>!a.hidden&&actorIsMoving(a)&&inArtCamera(a.sprite,a.x,a.y,a.scale||1.5)))return true;
+  if (actorIsMoving(state.player) || isPetrified()) return true;
+  if (state.monsters.some(m=>m.hp>0 && state.motion.actions?.[actorMotionKey(m)]?.until>state.motion.time &&
+      fogLevel(m.x,m.y)<3 && inArtCamera(monsterVisual(m).sprite,m.x,m.y,monsterVisual(m).scale))) return true;
+  if(state.area==='town' && state.town && [...state.town.npcs,...state.town.animals].some(a=>!a.hidden&&actorIsMoving(a)&&inArtCamera(a.sprite,a.x,a.y,townActorScale(a))))return true;
   const companion = state.companion;
-  if (companion && Number.isInteger(companion.x) && Number.isInteger(companion.y) && inRenderCamera(companion.x, companion.y) && fogLevel(companion.x, companion.y) < 3 &&
-    (actorIsMoving(companion) || ['bat', 'wasp', 'dragonBoss'].includes(companion.sprite))) return true;
+  if (companion && Number.isInteger(companion.x) && Number.isInteger(companion.y) && fogLevel(companion.x, companion.y) < 3) {
+    const visual=companionVisual(companion), position=actorRenderPosition(companion);
+    if (inArtCamera(visual.sprite,position.x,position.y,visual.scale) &&
+      (actorIsMoving(companion) || ['bat', 'wasp', 'dragonBoss'].includes(companion.sprite))) return true;
+  }
   if (state.monsters.some(m => m.hp > 0 &&
     inRenderCamera(m.x, m.y) && fogLevel(m.x, m.y) < 3 &&
     (actorIsMoving(m) || ['bat', 'wasp', 'mage', 'healer', 'hydra', 'medusa', 'darkWizard', 'skeletonKing'].includes(m.sprite) || m.isDragon))) return true;
@@ -2268,6 +2376,7 @@ function advanceMotion(elapsed) {
   for (const [key, move] of Object.entries(state.motion.moves)) {
     if (motionProgress(move) >= 1) delete state.motion.moves[key];
   }
+  for (const [key,action] of Object.entries(state.motion.actions || {})) if (state.motion.time>=action.until) delete state.motion.actions[key];
   for (const projectile of state.motion.projectiles) projectile.elapsed += Math.max(0, elapsed);
   state.motion.projectiles = state.motion.projectiles.filter(projectile => projectile.elapsed < projectile.duration);
   if (!state.motion.moves.player) state.motion.camera = null;
@@ -2390,8 +2499,85 @@ function heroDamage(m, dmg) {
   return state.godMode ? Math.max(1, m.hp) : dmg;
 }
 
-function damageMonster(m, dmg) {
-  if (state.gameOver || m.hp <= 0) return;
+function bossDefeatHint(monster, rules = campaignRules()) {
+  const themed=monster.isThemed && rules.themed[state.depth];
+  if (rules.id===LEGACY_CAMPAIGN_ID) {
+    return themed ? `${monster.name} is defeated! The ${themed.kind} is safe now.`
+      : monster.isThroneBoss ? 'The throne falls silent. Its guards crumble, and the stairs are unlocked.'
+        : monster.isDragon ? `Rescue the princess at depth ${FINAL_DEPTH} to win!`
+          : bossGateAt(state.depth,rules) ? `${monster.name} is defeated! The stairs are unlocked.`
+            : state.floorKey && state.floorKey.collected ? 'The stairs are unlocked!' : 'Find this floor’s key to open the stairs.';
+  }
+  if (monster.isDragon) return `Rescue the princess at depth ${FINAL_DEPTH} to win!`;
+  const context=monster.isThroneBoss ? 'The throne falls silent. Its guards crumble.'
+    : themed ? `${monster.name} is defeated! The ${themed.kind} is safe now.` : `${monster.name} is defeated!`;
+  const stairs=state.floorKey && !state.floorKey.collected ? 'Find this floor’s key to open the stairs.' : 'The stairs are unlocked!';
+  return `${context} ${stairs}`;
+}
+
+// Profile-specific combat preserves released legacy behavior.
+function candidateCombat() { return state.campaignId === MILESTONE_CAMPAIGN_ID || state.campaignId === REVISED_MILESTONE_CAMPAIGN_ID; }
+
+function bossDamageAllowed(monster, source = 'physical') {
+  if (!candidateCombat()) return true;
+  const physical = ['physical','melee','arrow','companion'].includes(source);
+  const magic = ['fireball','frostbolt','barrier'].includes(source);
+  if (source === 'scripted') return true; // Explicit developer/test intervention only.
+  if (!physical && !magic) return false;
+  if (state.godMode && ['melee','arrow','fireball','frostbolt','barrier'].includes(source)) return true;
+  if (!monster.isBoss) return true;
+  const kind = bossKind(monster);
+  return !(kind === 'medusa' && physical || kind === 'wizard' && magic);
+}
+
+function dissipateSpell(monster) {
+  const projectile=state.motion.projectiles[state.motion.projectiles.length-1];
+  if (projectile && projectile.toX===(monster.x+.5)*TILE && projectile.toY===(monster.y+.5)*TILE &&
+      ['fireball','frost','bolt'].includes(projectile.kind)) projectile.dissipates=true;
+}
+
+function resistedBossAttack(monster) {
+  if (simulationBlocked() || state.activeTime < (state.motion.resistanceReadyAt || 0)) return;
+  state.motion.resistanceReadyAt = state.activeTime + 1;
+  log(`${monster.name} resists that attack!`);
+}
+
+function isPetrified() {
+  return candidateCombat() && state.area === 'dungeon' && !state.godMode &&
+    state.activeTime < state.petrification.frozenUntil;
+}
+
+function clearPetrification() {
+  state.petrification = { frozenUntil: 0, protectedUntil: 0 };
+}
+
+function medusaContact(monster) {
+  const p = state.player;
+  return candidateCombat() && state.area === 'dungeon' && monster.isBoss && bossKind(monster) === 'medusa' &&
+    monster.hp > 0 && state.monsters.includes(monster) &&
+    [p.x,p.y,monster.x,monster.y].every(Number.isInteger) &&
+    Math.abs(monster.x-p.x)+Math.abs(monster.y-p.y) === 1 &&
+    state.map[p.y]?.[p.x] === 0 && state.map[monster.y]?.[monster.x] === 0;
+}
+
+function applyMedusaContact(monster) {
+  if (!medusaContact(monster) || simulationBlocked() || state.godMode ||
+      state.activeTime < state.petrification.protectedUntil) return false;
+  const frozenUntil = state.activeTime + 2, protectedUntil = frozenUntil + 2;
+  if (protectedUntil > Number.MAX_SAFE_INTEGER || frozenUntil <= state.activeTime || protectedUntil <= frozenUntil) return false;
+  state.petrification = { frozenUntil, protectedUntil };
+  delete state.motion.moves.player;
+  state.motion.camera = null;
+  log('Medusa turns you to stone for 2 seconds! You can still cast spells.');
+  return true;
+}
+
+function damageMonster(m, dmg, source = 'physical') {
+  if (state.gameOver || m.hp <= 0) return false;
+  if (!bossDamageAllowed(m, source)) {
+    if (['fireball','frostbolt','barrier'].includes(source)) dissipateSpell(m);
+    resistedBossAttack(m); return false;
+  }
   m.hp -= dmg;
   if (m.hp <= 0) {
     state.kills++;
@@ -2435,27 +2621,24 @@ function damageMonster(m, dmg) {
     }
     if (p.lvl >= MAX_LEVEL) { p.xp = 0; p.xpNext = 1; }
     if (m.isBoss) {
-      const themed = m.isThemed && THEMED_FLOORS[state.depth];
-      const hint = themed ? `${m.name} is defeated! The ${themed.kind} is safe now.`
-        : m.isThroneBoss ? 'The throne falls silent. Its guards crumble, and the stairs are unlocked.'
-          : m.isDragon ? `Rescue the princess at depth ${FINAL_DEPTH} to win!`
-          : bossGateAt(state.depth) ? `${m.name} is defeated! The stairs are unlocked.`
-            : state.floorKey && state.floorKey.collected ? 'The stairs are unlocked!' : 'Find this floor’s key to open the stairs.';
-      log(`${msg}. ${hint}`);
+      log(`${msg}. ${bossDefeatHint(m)}`);
     }
     if (keyDropped) log('A golden floor key drops! Stand on it and press Space.');
   }
   freezePlayerStats();
+  return true;
 }
 
 function attackMonster(m) {
+  if (isPetrified() || (candidateCombat() && simulationBlocked())) return;
   if (state.trade) return;
   if (state.loadSession) return;
   if (state.gameOver || state.helpOpen || state.pause) return;
   markCombat();
   playSound('slash');
+  applyMedusaContact(m);
   const dmg = Math.max(1, effectiveAtk() - m.def);
-  damageMonster(m, heroDamage(m, dmg));
+  damageMonster(m, heroDamage(m, dmg), 'melee');
   if (m.hp > 0) { monsterTalk(m); enemyAttack(m); }
 }
 
@@ -2502,6 +2685,7 @@ function spawnProjectile(kind, source, target, duration = 0.35) {
 }
 
 function shootBow() {
+  if (isPetrified() || (candidateCombat() && simulationBlocked())) return;
   if (state.trade) return;
   if (state.loadSession) return;
   if (state.companionPicker) return;
@@ -2518,13 +2702,14 @@ function shootBow() {
   playSound('shoot');
   state.turn++;
   spawnProjectile('arrow', state.player, target);
-  damageMonster(target, heroDamage(target, Math.max(1, effectiveAtk() - target.def)));
+  damageMonster(target, heroDamage(target, Math.max(1, effectiveAtk() - target.def)), 'arrow');
   if (target.hp > 0) { monsterTalk(target); enemyAttack(target); }
   log(`You shoot ${target.name} with your ${weapon.name}.`);
   render();
 }
 
 function castSpell(spellName) {
+  if (candidateCombat() && simulationBlocked()) return;
   if (state.trade) return;
   if (state.loadSession) return;
   if (state.companionPicker) return;
@@ -2550,7 +2735,7 @@ function castSpell(spellName) {
     const targets = visibleTargets(3);
     for (const m of targets) {
       spawnProjectile('fireball', p, m, 0.45);
-      damageMonster(m, heroDamage(m, Math.max(1, Math.round(effectiveAtk() * 0.8) - Math.floor(m.def / 2))));
+      damageMonster(m, heroDamage(m, Math.max(1, Math.round(effectiveAtk() * 0.8) - Math.floor(m.def / 2))), 'fireball');
       if (m.hp > 0) enemyAttack(m);
     }
     log(targets.length ? `You cast Fireball at ${targets.length} monster${targets.length === 1 ? '' : 's'}.`
@@ -2559,7 +2744,7 @@ function castSpell(spellName) {
     const target = nearestVisibleTarget(4);
     if (target) {
       spawnProjectile('frost', p, target, 0.35);
-      damageMonster(target, heroDamage(target, Math.max(1, Math.round(effectiveAtk() * 1.6) - Math.floor(target.def / 2))));
+      damageMonster(target, heroDamage(target, Math.max(1, Math.round(effectiveAtk() * 1.6) - Math.floor(target.def / 2))), 'frostbolt');
       if (target.hp > 0) enemyAttack(target);
       log(`You cast Frostbolt at ${target.name}.`);
     } else log('Frostbolt dissolves into empty air.');
@@ -2569,23 +2754,29 @@ function castSpell(spellName) {
     else {
       spawnProjectile('bolt', p, target, 0.3);
       const barrier = state.motion.projectiles[state.motion.projectiles.length - 1];
-      const horizontal = Math.abs(target.x - p.x) >= Math.abs(target.y - p.y);
-      const sx = horizontal ? Math.sign(target.x - p.x) : 0;
-      const sy = horizontal ? 0 : Math.sign(target.y - p.y);
-      let x = target.x, y = target.y, pushed = 0, impact = false;
-      for (let i = 0; i < 3; i++) {
-        const nx = x + sx, ny = y + sy;
-        if (!state.map[ny] || state.map[ny][nx] !== 0 || monsterAt(nx, ny) || (nx === p.x && ny === p.y)) { impact = true; break; }
-        x = nx; y = ny; pushed++;
+      if (!bossDamageAllowed(target, 'barrier')) {
+        dissipateSpell(target);
+        resistedBossAttack(target);
+        enemyAttack(target);
+      } else {
+        const horizontal = Math.abs(target.x - p.x) >= Math.abs(target.y - p.y);
+        const sx = horizontal ? Math.sign(target.x - p.x) : 0;
+        const sy = horizontal ? 0 : Math.sign(target.y - p.y);
+        let x = target.x, y = target.y, pushed = 0, impact = false;
+        for (let i = 0; i < 3; i++) {
+          const nx = x + sx, ny = y + sy;
+          if (!state.map[ny] || state.map[ny][nx] !== 0 || monsterAt(nx, ny) || (nx === p.x && ny === p.y)) { impact = true; break; }
+          x = nx; y = ny; pushed++;
+        }
+        barrier.impact = impact || !pushed;
+        if (pushed) moveActorTo(target, x, y);
+        const damage = Math.max(2, Math.round(effectiveAtk() * 1.4) - Math.floor(target.def / 2));
+        if (impact || !pushed) {
+          damageMonster(target, heroDamage(target, damage), 'barrier');
+          log(`Magic Barrier slams ${target.name} into the wall for ${damage} damage!`);
+        } else log(`Magic Barrier shoves ${target.name} ${pushed} tiles away.`);
+        if (target.hp > 0) enemyAttack(target);
       }
-      barrier.impact = impact || !pushed;
-      if (pushed) moveActorTo(target, x, y);
-      const damage = Math.max(2, Math.round(effectiveAtk() * 1.4) - Math.floor(target.def / 2));
-      if (impact || !pushed) {
-        damageMonster(target, heroDamage(target, damage));
-        log(`Magic Barrier slams ${target.name} into the wall for ${damage} damage!`);
-      } else log(`Magic Barrier shoves ${target.name} ${pushed} tiles away.`);
-      if (target.hp > 0) enemyAttack(target);
     }
   } else {
     spawnProjectile(spellName === 'greaterHeal' ? 'greaterHeal' : 'heal', p, p, 0.6);
@@ -2608,15 +2799,23 @@ function regenMana() {
   if (p.mp < p.maxMp) p.mp = Math.min(p.maxMp, p.mp + 1);
 }
 
-function enemyAttack(m) {
+function enemyAttack(m, contact = false) {
+  if (candidateCombat() && simulationBlocked()) return;
   if (state.trade) return;
   if (state.gameOver || state.helpOpen || state.pause || m.hp <= 0 || state.activeTime < (m.nextAttackAt || 0)) return;
+  const distance = Math.max(Math.abs(m.x - state.player.x), Math.abs(m.y - state.player.y));
+  const inLine = hasLineOfSight(m.x, m.y, state.player.x, state.player.y);
+  // Retaliation uses the same reach as active AI. A bow/spell hit or Barrier
+  // push must not turn an out-of-range caster or melee foe into a remote strike.
+  // Retain the released legacy branch for imported campaign compatibility.
+  if (candidateCombat() && (!inLine || !(distance <= 1 ||
+      m.ranged && distance <= m.range || m.magic && distance <= m.magicRange))) return;
   m.nextAttackAt = state.activeTime + ENEMY_ATTACK_INTERVAL;
   monsterTalk(m);
   markCombat();
-  const distance = Math.max(Math.abs(m.x - state.player.x), Math.abs(m.y - state.player.y));
-  const inLine = hasLineOfSight(m.x, m.y, state.player.x, state.player.y);
-  if (m.ranged && distance <= m.range && inLine) {
+  const contactStrike = contact && medusaContact(m);
+  showBossAction(m);
+  if (!contactStrike && m.ranged && distance <= m.range && inLine) {
     const projectile = m.projectile === 'bone' ? 'bone' : m.projectile === 'beer' ? 'beer' : 'stinger';
     spawnProjectile(projectile, m, state.player);
     if (Math.random() < dodgeChance()) { log(`You dodge ${m.name}'s ${m.projectile}!`); return; }
@@ -2627,7 +2826,7 @@ function enemyAttack(m) {
     } else log(`${m.name}'s ${m.projectile} misses!`);
     return;
   }
-  if (m.magic && distance <= m.magicRange && inLine) {
+  if (!contactStrike && m.magic && distance <= m.magicRange && inLine) {
     if (m.magicType === 'attack') {
       spawnProjectile('bolt', m, state.player);
       if (Math.random() < dodgeChance()) { log(`You dodge ${m.name}'s spell!`); return; }
@@ -2655,6 +2854,7 @@ function enemyAttack(m) {
     log(`You dodge the ${m.name}'s strike!`);
     return;
   }
+  if (contactStrike) applyMedusaContact(m);
   const damage = Math.max(1, m.atk - effectiveDef());
   hurtPlayer(damage, `${m.name} hits you for ${damage}!`);
 }
@@ -2698,13 +2898,25 @@ function monsterSpeechLayout() {
     tipY: Math.max(viewportTop + 3, Math.min(viewportTop + VIEW_H * TILE - 3, below ? visual.bottom + 3 : visual.top - 3)) };
 }
 
+// Render-only mapping: wire identities and legacy campaign art remain unchanged.
+function bossArtRole(sprite) {
+  if (!candidateCombat()) return sprite;
+  return {medusa:'bossMedusa',darkWizard:'bossDarkWizard'}[sprite] || sprite;
+}
+
+function showBossAction(monster) {
+  if (authoredBossFrame(bossArtRole(monster.sprite),'cast') === null) return;
+  const actions = state.motion.actions || (state.motion.actions={});
+  actions[actorMotionKey(monster)]={until:state.motion.time+.35};
+}
+
 function actorDrawScale(name, fallback=2) {
   const rt = typeof artRuntime === 'function' ? artRuntime() : null;
   if (rt && rt.characters && rt.characters[name] && rt.characters[name].worldScale) return rt.characters[name].worldScale;
   return fallback;
 }
 function monsterVisual(monster) {
-  const sprite = monster.isDragon ? 'dragonBoss' : monster.isThemed ? (monster.themedType === 'kitchen' ? 'cook' : 'bartender') : monster.sprite;
+  const sprite = bossArtRole(monster.isDragon ? 'dragonBoss' : monster.isThemed ? (monster.themedType === 'kitchen' ? 'cook' : 'bartender') : monster.sprite);
   const scale = monster.isBoss ? (actorDrawScale(sprite, 3)) : 2;
   const size = spriteDimensions(sprite);
   const position = actorRenderPosition(monster);
@@ -2737,6 +2949,7 @@ function gameOver(won) {
   dismissTrade(state && state.trade, false);
   cancelSaveLoad(state.loadSession, false);
   if (won) { startEnding(); return; }
+  clearPetrification();
   clearBossIntro();
   clearBossDefeat();
   clearMonsterSpeech();
@@ -2856,6 +3069,7 @@ function checkBossIntro() {
 function startBossIntro(m) {
   if (!m || !m.isBoss || m.hp <= 0 || !state.started || state.gameOver || state.helpOpen || state.pause || bossCinematicActive()) return;
   const kind = bossKind(m), meta = BOSS_ANIMATIONS[kind], visual = monsterVisual(m);
+  const direction = state.motion.directions[actorMotionKey(m)] || 'front';
   state.bossIntroSeen = true;
   clearMovementAnimation();
   clearMonsterSpeech();
@@ -2863,7 +3077,8 @@ function startBossIntro(m) {
     kind, label: m.name, accent: meta.accent, elapsed: 0, phase: 'reveal', completed: false,
     duration: meta.intro, hpRatio: Math.max(0, m.hp / m.maxHp), frameId: null,
     lastTimestamp: null, events: new Set(),
-    visual: { sprite: visual.sprite, scale: visual.scale, width: visual.width, height: visual.height },
+    visual: { sprite: visual.sprite, scale: visual.scale, width: visual.width, height: visual.height,
+      direction },
   };
   playBossIntroSound(kind);
   draw();
@@ -2923,7 +3138,8 @@ function bossIntroScene() {
   return {
     kind: anim.kind, label: anim.label, phase: anim.phase, accent: anim.accent,
     sprite: anim.visual.sprite, scale: anim.visual.scale,
-    t, progress, hpRatio: anim.hpRatio,
+    t, progress, hpRatio: anim.hpRatio, direction:anim.visual.direction,
+    frame:authoredBossFrame(anim.visual.sprite,'cast')===null ? Math.floor(t*8)%4 : t<.45?0:authoredBossFrame(anim.visual.sprite,'cast'),
     alpha: reveal * (1 - fade), bannerAlpha: reveal * (1 - fade),
     shake: Math.sin(t * 70) * 4 * (1 - roar) + Math.sin(t * 22) * 2 * roar,
     zoom: 1 + roar * 0.16,
@@ -3067,8 +3283,10 @@ function bossDefeatScene() {
       return { x: Math.cos(angle) * (8 + travel * 46), y: -72 + Math.sin(angle) * 18 - travel * 16 + travel * travel * 22,
         alpha: 1 - defeatClamp(travel / 1.2), size: 4 + i % 3, spin: travel * (i % 2 ? 5 : -5) };
     }) : [];
+    const authored = authoredBossFrame(anim.visual.sprite,'defeat') !== null;
     return { kind: anim.kind, phase: anim.phase, t, progress, accent: meta.accent, motif: meta.motif,
-      shake: Math.sin(t * 78) * 4 * (1 - drop), squash: drop * 0.45, rise: drop * 12,
+      authored, frame:authored ? authoredBossFrame(anim.visual.sprite,t<.5?'cast':'defeat') : anim.visual.frame,
+      shake: Math.sin(t * 78) * 4 * (1 - drop), squash: authored ? 0 : drop * 0.45, rise: authored ? 0 : drop * 12,
       alpha: 1 - fade, particles, crownShards, guards: anim.guards || [],
       bannerAlpha: reveal * (1 - defeatClamp((t - anim.duration + 0.3) / 0.3)), bannerRise: reveal * 10 };
   }
@@ -3087,6 +3305,7 @@ function bossDefeatScene() {
 }
 
 function movePlayer(dx, dy) {
+  if (isPetrified() || (candidateCombat() && simulationBlocked())) return;
   if (state.trade) return;
   if (state.loadSession) return;
   if (state.companionPicker) return;
@@ -3176,6 +3395,7 @@ function recreateMonsters() {
 
 function enterFloor(depth, fromBelow, fresh = false, arrivalTile = null) {
   if (depth < 1 || depth > FINAL_DEPTH) return;
+  clearPetrification();
   dismissTrade(state.trade, false);
   cancelSaveLoad(state.loadSession, false);
   closeCompanionBoard(state.companionPicker, false);
@@ -3469,8 +3689,8 @@ function openCompanionBoard() {
     gameInert:!!document.getElementById('gameLayout').inert, launchInert:!!document.getElementById('launchScreen').inert };
   state.companionPicker = session;
   list.innerHTML = '';
-  for (const id of Object.keys(COMPANIONS)) {
-    const def = COMPANIONS[id], unlocked = isCompanionUnlocked(id), active = state.companion && state.companion.id === id;
+  for (const id of campaignRules().companionIds) {
+    const def = companionDef(id), unlocked = isCompanionUnlocked(id), active = state.companion && state.companion.id === id;
     const row = document.createElement('div'); row.className = 'companion-card';
     const details = document.createElement('div'), name = document.createElement('strong'), hint = document.createElement('p');
     name.textContent = `${def.name}${active ? ' · Active' : ''}`;
@@ -4051,7 +4271,7 @@ function summonThroneGuards() {
   const alive = state.monsters.filter(m => m.isGuard && m.hp > 0).length;
   const needed = Math.min(3 - alive, 2);
   if (needed <= 0) return;
-  const template = MONSTER_TYPES.find(t => t.name === 'Skeleton') || MONSTER_TYPES[3];
+  const rules=campaignRules(), template = rules.monsters.find(t => t.name === 'Skeleton');
   const candidates = [];
   for (const dx of [-6, 6]) for (const dy of [-4, -2, 2, 4]) {
     const x = room.cx + dx, y = room.cy + dy;
@@ -4062,12 +4282,9 @@ function summonThroneGuards() {
   for (const tile of candidates) {
     if (summoned >= needed) break;
     if (tile.x === state.player.x && tile.y === state.player.y || state.monsters.some(m => m.hp > 0 && m.x === tile.x && m.y === tile.y)) continue;
-    const scale = 1 + (state.depth - 1) * 0.2, attackScale = 1 + (state.depth - 1) * 0.15;
-    state.monsters.push({ ...template, ...tile,
-      maxHp: Math.round(template.hp * scale), hp: Math.round(template.hp * scale),
-      atk: Math.round(template.atk * attackScale), def: template.def + Math.floor((state.depth - 1) / 2),
-      xp: Math.round(template.xp * (1 + (state.depth - 1) * 0.35)), gold: Math.round(5 * (1 + (state.depth - 1) * 0.35)),
-      id: id++, isGuard: true, nextAttackAt: state.activeTime });
+    const stats=ordinaryMonsterStats(template,state.depth,rules);
+    state.monsters.push({...template,...tile,...stats,hp:stats.maxHp,
+      id:id++,isGuard:true,nextAttackAt:state.activeTime});
     summoned++;
   }
   if (summoned) {
@@ -4107,7 +4324,7 @@ function enemyTick() {
     if (attackRange) {
       const distance = Math.max(Math.abs(p.x - m.x), Math.abs(p.y - m.y));
       if (distance <= attackRange && hasLineOfSight(m.x, m.y, p.x, p.y)) {
-        enemyAttack(m);
+        enemyAttack(m, medusaContact(m));
         if (state.gameOver || state.helpOpen || state.pause) { render(); return; }
         continue;
       }
@@ -4124,7 +4341,7 @@ function enemyTick() {
       if (nx < 0 || ny < 0 || nx >= W || ny >= H) continue;
       if (state.map[ny][nx] !== 0) continue;
       if (nx === p.x && ny === p.y) {
-        enemyAttack(m);
+        enemyAttack(m, medusaContact(m));
         if (state.gameOver || state.helpOpen || state.pause) { render(); return; }
         continue;
       }
@@ -4273,7 +4490,7 @@ function drawTownBuilding(prop) {
 }
 
 function drawFloorDetails() {
-  const themed = THEMED_FLOORS[state.depth];
+  const themed = campaignRules().themed[state.depth];
   if (themed) {
     const arena = state.rooms.find(r => r.isArena);
     if (arena) for (const [ox, oy] of [[-4, -3], [4, 3]]) {
@@ -4306,7 +4523,7 @@ function drawFloorDetails() {
       drawWorldSprite(sprite,prop.x,prop.y,scale);
     }
   }
-  if (state.area === 'town' && state.townPortalOpen && state.townGate && inRenderCamera(state.townGate.x, state.townGate.y)) {
+  if (state.area === 'town' && state.townPortalOpen && state.townGate && inArtCamera('townPortal', state.townGate.x, state.townGate.y, 2)) {
     drawWorldSprite('townPortal', state.townGate.x, state.townGate.y, 2, 1 + (environmentAnimationFrame(state.townGate.x, state.townGate.y) % 4));
   }
   for (const obstacle of state.obstacles) {
@@ -4437,13 +4654,16 @@ function drawBossDefeat(scene) {
   ctx.globalAlpha = scene.alpha;
   ctx.translate(visual.footX + scene.shake, visual.footY + scene.rise);
   ctx.scale(1 + scene.squash * 0.22, 1 - scene.squash);
-  drawSpriteAnchored(visual.sprite, 0, 0, visual.scale, visual.frame, visual.direction);
+  drawSpriteAnchored(visual.sprite, 0, 0, visual.scale, scene.frame, visual.direction);
   ctx.restore();
   ctx.save();
   ctx.globalAlpha = scene.alpha;
   ctx.translate(visual.x, visual.y);
   ctx.strokeStyle = scene.accent; ctx.fillStyle = scene.accent; ctx.lineWidth = 3;
-  if (scene.motif === 'heads') {
+  if (scene.motif === 'stone') {
+    // Existing deterministic particles are dust, not a blocking rubble hazard.
+    ctx.fillStyle = '#b4a58c';
+  } else if (scene.motif === 'heads') {
     for (let i = 0; i < 3; i++) {
       const swing = Math.sin(scene.t * 6 + i * 2) * 10;
       ctx.beginPath(); ctx.arc((i - 1) * 26 + swing, -54 - i * 8, 9, 0, Math.PI * 2); ctx.fill();
@@ -4535,7 +4755,7 @@ function drawBossIntro(scene) {
   ctx.scale(scene.zoom, scene.zoom);
   const portrait = spriteDimensions(scene.sprite);
   const portraitScale = 260 / Math.max(portrait.width, portrait.height);
-  drawCinematicActor(scene.sprite, 0, 0, portraitScale, Math.floor(scene.t * 8 || 0) % 4);
+  drawCinematicActor(scene.sprite, 0, 0, portraitScale, scene.frame, scene.direction || 'front');
   ctx.restore();
   ctx.globalAlpha = scene.bannerAlpha;
   ctx.fillStyle = '#0a0c13'; ctx.fillRect(176, 600, 800, 112);
@@ -4556,18 +4776,20 @@ function projectilePoint(projectile) {
 function drawProjectiles() {
   for (const projectile of state.motion.projectiles) {
     if (!projectileVisible(projectile)) continue;
-    const point = projectilePoint(projectile);
+    const point = projectile.dissipates && projectile.elapsed/projectile.duration>=.5
+      ? {x:projectile.toX,y:projectile.toY,t:Math.min(1,(projectile.elapsed/projectile.duration-.5)*2)} : projectilePoint(projectile);
     if (fogLevel(Math.floor(point.x / TILE), Math.floor(point.y / TILE)) >= 3) continue;
     const angle = Math.atan2(projectile.toY - projectile.fromY, projectile.toX - projectile.fromX);
     ctx.save();
     ctx.translate(point.x, point.y);
-    const effect={arrow:'arrowFX',stinger:'stingerFX',bone:'boneFX',beer:'beerFX',fireball:'fireballFX',frost:'frostboltFX',heal:'healFX',greaterHeal:'greaterHealFX',bolt:'magicBarrierFX'}[projectile.kind]||'magicBarrierFX';
+    const dissipation = projectile.dissipates && projectile.elapsed/projectile.duration>=.5;
+    const effect=dissipation ? 'magicDissipation' : {arrow:'arrowFX',stinger:'stingerFX',bone:'boneFX',beer:'beerFX',fireball:'fireballFX',frost:'frostboltFX',heal:'healFX',greaterHeal:'greaterHealFX',bolt:'magicBarrierFX'}[projectile.kind]||'magicBarrierFX';
     const phase = Math.min(3, Math.floor(point.t * 4));
     let frame = ['fireball','frost','heal','greaterHeal','bolt'].includes(projectile.kind) ? phase : 0;
     if (projectile.kind === 'bolt' && !projectile.impact && frame === 2) frame = 1;
-    if (['arrow','stinger','bone','beer','fireball','frost','bolt'].includes(projectile.kind)) ctx.rotate(angle);
+    if (!dissipation && ['arrow','stinger','bone','beer','fireball','frost','bolt'].includes(projectile.kind)) ctx.rotate(angle);
     if (projectile.kind === 'heal' || projectile.kind === 'greaterHeal') ctx.translate(0,-point.t*18);
-    drawSprite(effect,0,-4,1,frame);
+    drawSprite(effect,0,-4,dissipation?2:1,dissipation?phase:frame);
     ctx.restore();
   }
 }
@@ -4664,10 +4886,18 @@ function draw() {
     ctx.fillText(text, px, py - 13);
   }
   const position = actorRenderPosition(p);
-  const px = position.x * TILE + TILE / 2, py = worldSpriteCenterY('knight',position.y,2);
+  const heroSprite = isPetrified() ? 'petrifiedHero' : 'knight';
+  const px = position.x * TILE + TILE / 2, py = worldSpriteCenterY(heroSprite,position.y,2);
+  if (isPetrified()) drawSpriteAnchored('freezeAura',px,(position.y+1)*TILE-7,1.25,Math.floor(state.motion.time*6)%4);
   ctx.save(); ctx.translate(px, py);
-  drawActorSprite('knight', 0, 0, 2, p);
+  drawActorSprite(heroSprite, 0, 0, 2, p);
   ctx.restore();
+  if (isPetrified()) {
+    ctx.save();
+    ctx.fillStyle = '#d4efff'; ctx.font = 'bold 9px monospace'; ctx.textAlign = 'center';
+    ctx.fillText(`STONE ${(state.petrification.frozenUntil-state.activeTime).toFixed(1)}s`, px, py-30);
+    ctx.restore();
+  }
   drawCompanion();
   drawProjectiles();
   drawMonsterSpeech();
@@ -4702,6 +4932,7 @@ function startEnding() {
   dismissTrade(state && state.trade, false);
   cancelSaveLoad(state && state.loadSession, false);
   if (state.ending || state.depth !== FINAL_DEPTH || !state.bossDefeated || !state.princess || !state.princess.rescued) return;
+  clearPetrification();
   const dragon = state.boss || state.monsterSpawns.find(m => m.isDragon);
   state.ending = { elapsed: 0, phase: 'reveal', completed: false, frameId: null,
     lastTimestamp: null, events: new Set(), dragon: { ...dragon, hp: 0 } };
@@ -4992,9 +5223,11 @@ function setAudioVolume(channel, percent) {
 function objectiveText() {
   if (state.ending) return endingCaption();
   if (state.area === 'town') {
-    if (state.townPortalOpen) return 'A Town Scroll portal waits at the gate. Press J there for a one-way return.';
+    if (state.townExit) return state.townPortalOpen
+      ? `Portal to depth ${state.townExit.depth} ready. Press J to return now, or Space at the \u25c7 gate.`
+      : `Return to depth ${state.townExit.depth}: press Space beside the \u25c7 gate.`;
     const selected = state.selectedCompanion || 'marmalade';
-    if (selected === 'marmalade' && state.entranceCat && !state.entranceCat.recruited && !state.entranceCat.retired && !state.companion) return 'A huge cat waits by the gate. Press Space beside it to recruit it.';
+    if (selected === 'marmalade' && state.entranceCat && !state.entranceCat.recruited && !state.entranceCat.retired && !state.companion) return 'Marmalade waits by the gate. Press Space beside it to recruit it.';
     if (selected === 'pip' && state.entranceCat && !state.entranceCat.recruited && !state.companion) return 'Pip waits in town. Enter the dungeon to bring your dog companion.';
     return state.townExit
       ? 'Rest at the Inn, trade at the Store, use the companion board, or return to the dungeon at the gate.'
@@ -5068,6 +5301,15 @@ function renderMinimap() {
     if (!stairs || !state.visited.has(`${stairs.x},${stairs.y}`)) continue;
     mapCtx.fillStyle = color;
     mapCtx.fillRect(stairs.x * scale, stairs.y * scale, scale, scale);
+  }
+  // Town is fully known. Keep its gate discoverable even outside the main view;
+  // violet means a one-use scroll/debug portal is open, gold means the gate.
+  if (inTown && state.townGate) {
+    const x = (state.townGate.x + .5) * scale, y = (state.townGate.y + .5) * scale;
+    mapCtx.beginPath(); mapCtx.moveTo(x, y - 5); mapCtx.lineTo(x + 5, y);
+    mapCtx.lineTo(x, y + 5); mapCtx.lineTo(x - 5, y); mapCtx.closePath();
+    mapCtx.fillStyle = state.townPortalOpen && state.townExit ? '#b799ff' : '#f4cf78'; mapCtx.fill();
+    mapCtx.strokeStyle = '#070b10'; mapCtx.lineWidth = 1; mapCtx.stroke();
   }
   const position = actorRenderPosition(state.player);
   const px = position.x * scale, py = position.y * scale;

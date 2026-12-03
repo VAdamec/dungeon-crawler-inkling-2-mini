@@ -1,0 +1,17 @@
+✔ AB-07 baked approved frames match every source RGBA and retain all released art (1051.882375ms)
+✔ AB-07 candidate render identities geometry bars and followers preserve logical/wire IDs (1857.015833ms)
+✔ AB-07 authored walking excludes cast/defeat and action lifetime is visual only (337.694916ms)
+✔ AB-07 every authored boss intro and defeat preserves facing feet and named collapse (3621.970583ms)
+✔ AB-07 boss cinematic lifecycle freezes hidden/help, skips safely and rejects stale frames (963.544459ms)
+✔ AB-07 prepared stone hero and aura use known status facing and exact logical feet (296.695375ms)
+✔ AB-07 resisted spells dissipate once at target without reflection damage or fog leaks (413.591375ms)
+✔ AB-07 candidate hydration and fresh debug/revisit retain art roles without enabling imports (427.137875ms)
+✔ AB-07 large candidate overhangs draw with matching bars while fog hides actors and effects (373.474292ms)
+ℹ tests 9
+ℹ suites 0
+ℹ pass 9
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 9498.075834

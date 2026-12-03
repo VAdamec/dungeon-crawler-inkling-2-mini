@@ -1,0 +1,184 @@
+✖ AB-07 baked approved frames match every source RGBA and retain all released art (636.813917ms)
+✖ AB-07 candidate render identities geometry bars and followers preserve logical/wire IDs (271.29275ms)
+✖ AB-07 authored walking excludes cast/defeat and action lifetime is visual only (287.703834ms)
+✖ AB-07 every authored boss intro and defeat preserves facing feet and named collapse (262.317625ms)
+✔ AB-07 boss cinematic lifecycle freezes hidden/help, skips safely and rejects stale frames (924.688875ms)
+✖ AB-07 prepared stone hero and aura use known status facing and exact logical feet (250.355417ms)
+✖ AB-07 resisted spells dissipate once at target without reflection damage or fog leaks (200.919792ms)
+✖ AB-07 candidate hydration and fresh debug/revisit retain art roles without enabling imports (331.064917ms)
+✖ AB-07 large candidate overhangs draw with matching bars while fog hides actors and effects (370.936333ms)
+ℹ tests 9
+ℹ suites 0
+ℹ pass 1
+ℹ fail 8
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 3661.99525
+
+✖ failing tests:
+
+test at ../../../../../private/tmp/dungeon-ab07-before/tests/ab07-regressions.cjs:6002:1
+✖ AB-07 baked approved frames match every source RGBA and retain all released art (636.813917ms)
+  evalmachine.<anonymous>:1
+  JSON.stringify((()=>{const d=artDecoded('bossMedusa',0,'front');return {rgba:Array.from(d.rgba),anchor:d.anchor,bounds:d.bounds};})())
+                                                                                            ^
+  
+  TypeError: Cannot read properties of null (reading 'rgba')
+      at evalmachine.<anonymous>:1:91
+      at evalmachine.<anonymous>:1:132
+      at Script.runInContext (node:vm:150:12)
+      at Object.runInContext (node:vm:302:6)
+      at Object.json (/private/tmp/dungeon-ab07-before/tests/ab07-regressions.cjs:146:33)
+      at TestContext.<anonymous> (/private/tmp/dungeon-ab07-before/tests/ab07-regressions.cjs:6008:21)
+      at Test.runInAsyncScope (node:async_hooks:226:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.start (node:internal/test_runner/test:1262:17)
+      at startSubtestAfterBootstrap (node:internal/test_runner/harness:387:17)
+
+test at ../../../../../private/tmp/dungeon-ab07-before/tests/ab07-regressions.cjs:6016:1
+✖ AB-07 candidate render identities geometry bars and followers preserve logical/wire IDs (271.29275ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  + actual - expected
+  
+  + 'medusa'
+  - 'bossMedusa'
+  
+      at TestContext.<anonymous> (/private/tmp/dungeon-ab07-before/tests/ab07-regressions.cjs:6018:181)
+      at Test.runInAsyncScope (node:async_hooks:226:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async startSubtestAfterBootstrap (node:internal/test_runner/harness:387:3) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 'medusa',
+    expected: 'bossMedusa',
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at ../../../../../private/tmp/dungeon-ab07-before/tests/ab07-regressions.cjs:6026:1
+✖ AB-07 authored walking excludes cast/defeat and action lifetime is visual only (287.703834ms)
+  evalmachine.<anonymous>:1
+  showBossAction(state.boss)
+  ^
+  
+  ReferenceError: showBossAction is not defined
+      at evalmachine.<anonymous>:1:1
+      at Script.runInContext (node:vm:150:12)
+      at Object.runInContext (node:vm:302:6)
+      at Object.run (/private/tmp/dungeon-ab07-before/tests/ab07-regressions.cjs:145:21)
+      at TestContext.<anonymous> (/private/tmp/dungeon-ab07-before/tests/ab07-regressions.cjs:6029:113)
+      at Test.runInAsyncScope (node:async_hooks:226:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+
+test at ../../../../../private/tmp/dungeon-ab07-before/tests/ab07-regressions.cjs:6034:1
+✖ AB-07 every authored boss intro and defeat preserves facing feet and named collapse (262.317625ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  + actual - expected
+  
+  + undefined
+  - 'front'
+  
+      at TestContext.<anonymous> (/private/tmp/dungeon-ab07-before/tests/ab07-regressions.cjs:6036:142)
+      at Test.runInAsyncScope (node:async_hooks:226:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: undefined,
+    expected: 'front',
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at ../../../../../private/tmp/dungeon-ab07-before/tests/ab07-regressions.cjs:6051:1
+✖ AB-07 prepared stone hero and aura use known status facing and exact logical feet (250.355417ms)
+  AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+  
+    assert.ok(g.json('window.b7Actors').some(a=>a[0]==='petrifiedHero'&&a[3]===2))
+  
+      at TestContext.<anonymous> (/private/tmp/dungeon-ab07-before/tests/ab07-regressions.cjs:6055:127)
+      at Test.runInAsyncScope (node:async_hooks:226:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at ../../../../../private/tmp/dungeon-ab07-before/tests/ab07-regressions.cjs:6059:1
+✖ AB-07 resisted spells dissipate once at target without reflection damage or fog leaks (200.919792ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  + actual - expected
+  
+  + undefined
+  - true
+  
+      at TestContext.<anonymous> (/private/tmp/dungeon-ab07-before/tests/ab07-regressions.cjs:6060:324)
+      at Test.runInAsyncScope (node:async_hooks:226:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: undefined,
+    expected: true,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at ../../../../../private/tmp/dungeon-ab07-before/tests/ab07-regressions.cjs:6066:1
+✖ AB-07 candidate hydration and fresh debug/revisit retain art roles without enabling imports (331.064917ms)
+  evalmachine.<anonymous>:1
+  artRequire(monsterVisual(state.boss).sprite).w
+                                              ^
+  
+  TypeError: Cannot read properties of null (reading 'w')
+      at evalmachine.<anonymous>:1:45
+      at Script.runInContext (node:vm:150:12)
+      at Object.runInContext (node:vm:302:6)
+      at Object.run (/private/tmp/dungeon-ab07-before/tests/ab07-regressions.cjs:145:21)
+      at TestContext.<anonymous> (/private/tmp/dungeon-ab07-before/tests/ab07-regressions.cjs:6068:364)
+      at Test.runInAsyncScope (node:async_hooks:226:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+
+test at ../../../../../private/tmp/dungeon-ab07-before/tests/ab07-regressions.cjs:6072:1
+✖ AB-07 large candidate overhangs draw with matching bars while fog hides actors and effects (370.936333ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  true !== false
+  
+      at TestContext.<anonymous> (/private/tmp/dungeon-ab07-before/tests/ab07-regressions.cjs:6078:98)
+      at Test.runInAsyncScope (node:async_hooks:226:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: true,
+    expected: false,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }

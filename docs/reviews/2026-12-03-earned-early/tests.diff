@@ -1,0 +1,55 @@
+--- before/tests/game.test.cjs
++++ after/tests/game.test.cjs
+@@ -6379,3 +6379,52 @@
+     g.run('openLoadGame()');s3Ready(g,dto);g.run('s4Drain();confirmSaveGameLoad(state.loadSession);s4Drain()');assert.deepEqual(saveFixture(g),{...dto,createdAt:SAVE_TEST_CONTEXT.createdAt});assert.equal(g.run('state.campaignId'),dto.run.campaignId);
+   }
+ });
++
++function revisedEarnedSave(label,tag='42') {
++  return JSON.parse(require('node:zlib').gunzipSync(fs.readFileSync(path.join(__dirname,`../docs/reviews/2026-12-03-earned-early/${tag}-${label}.json.gz`))));
++}
++function revisedEarnedReceiver(dto,seed=713){
++  const g=activationGame(seed,true,'town',true);g.run('render=(preserve=false)=>{if(!preserve&&!state.loadSession){freezePlayerStats();checkHealth();}renderPause();};draw=()=>{};playSound=()=>{};tone=()=>{}');assert.equal(s2Load(g,dto),true);return g;
++}
++
++test('Earned revised25 files preserve twenty-four keys no early bosses and all four real victories',()=>{
++  const g=activationGame(42,true,'town',true);
++  for(const tag of ['42','713','20261203','713-key-first','42-key-first-cart-aware']){
++    const dto=revisedEarnedSave('bartender-defeated',tag),original=structuredClone(dto);assert.equal(s2Load(g,dto),true);assert.deepEqual(saveFixture(g).run,dto.run);assert.deepEqual(dto,original);
++    assert.equal(g.run('state.campaignId'),'milestones-20-v2');assert.equal(g.run('state.depth'),25);assert.equal(g.run('state.godMode'),false);assert.equal(g.run('state.bossDefeated'),true);
++    for(let depth=1;depth<25;depth++){assert.equal(g.run(`state.floors[${depth}].floorKey.collected`),true);assert.equal(g.run(`state.floors[${depth}].descentRewarded`),true);}
++    for(let depth=1;depth<10;depth++)assert.equal(g.run(`state.floors[${depth}].monsterSpawns.some(m=>m.isBoss)||state.floors[${depth}].rooms.some(r=>r.isArena)`),false);
++    for(const depth of [10,15,20,25])assert.equal(g.run(`state.floors[${depth}].bossDefeated`),true);
++    for(const id of ['hydra','cook','mimic','bartender'])assert.equal(g.run(`state.unlockedCompanions.filter(id=>id==='${id}').length`),1);
++    g.run('openHelp();closeHelp()');assert.deepEqual(saveFixture(g).run,dto.run,'Help preserves exact earned durable progression');
++  }
++});
++
++test('Earned revised encounters remain playable through real keys and full ticking AI without resource grants',()=>{
++  const controller=fs.readFileSync(path.join(__dirname,'../docs/reviews/2026-12-03-earned-early/controller.js'),'utf8');
++  for(const [label,depth,id]of [['hydra',10,'hydra'],['cook',15,'cook'],['mimic',20,'mimic'],['bartender',25,'bartender']]){
++    const dto=revisedEarnedSave(label+'-first-sight'),g=revisedEarnedReceiver(dto,42);g.run(controller);g.run('natural.focusBoss=true;var earlyDate=Date;var earlyClock=0;Date=class extends earlyDate{static now(){return earlyClock}};state.lastTick=0');
++    const before=g.json('[state.player.mp,state.gold,state.kills]');let nextTick=220;
++    for(let step=0;step<600&&!g.run('state.bossDefeated||state.gameOver');step++){
++      const clock=step*200;while(nextTick<=clock){g.run('earlyClock='+nextTick+';enemyTick()');nextTick+=220;}g.run('earlyClock='+clock);
++      if(g.run('state.bossDefeated||state.gameOver'))break;
++      const action=g.json('natural.decide()');assert.ok(action,label+' observed controller input');
++      if(action.kind==='key'){if(!g.run('state.pause||state.trade||state.helpOpen'))g.run('canvas.focus()');g.key(action.key);}
++      else assert.equal(action.kind,'wait','encounter replay uses keys/wait only');
++    }
++    assert.equal(g.run('state.gameOver'),false,label);assert.equal(g.run('state.bossDefeated'),true,label);assert.equal(g.run('state.depth'),depth);
++    if(g.run('!!state.bossDefeat'))g.key('Escape');assert.equal(g.run('state.unlockedCompanions.includes("'+id+'")'),true);assert.ok(g.run('state.kills')>before[2]);assert.ok(g.run('state.gold')>before[1]);
++    assert.equal(g.run('state.campaignId'),'milestones-20-v2');assert.equal(g.run('state.godMode'),false);const won=saveFixture(g);assert.equal(s2Load(g,won),true);assert.deepEqual(saveFixture(g),won);
++  }
++});
++
++test('Earned revised paid spell cooldown Scroll recovery and permanent defeats survive public reloading',()=>{
++  for(const [label,depth]of [['hydra',10],['cook',15],['mimic',20],['bartender',25]]){
++    const dto=revisedEarnedSave(label+'-first-sight'),g=revisedEarnedReceiver(dto);g.run('canvas.focus()');
++    const mp=g.run('state.player.mp'),scrolls=g.run('state.townScrolls');g.key('v');assert.equal(g.run('state.player.mp'),mp-10,label+' paid Frostbolt');const hit=g.json('state.monsters.map(m=>[m.id,m.hp])');g.key('v');assert.equal(g.run('state.player.mp'),mp-10);assert.deepEqual(g.json('state.monsters.map(m=>[m.id,m.hp])'),hit,'same-cooldown cast causes no repeated damage');
++    const before=g.json('[state.gold,state.kills,state.inventory,state.equipment,state.activeTime]');g.key('j');assert.equal(g.run('state.area'),'town');assert.equal(g.run('state.townScrolls'),scrolls-1);assert.equal(g.run('state.player.mp'),mp-10);g.key('j');g.key('Escape');
++    assert.equal(g.run('state.depth'),depth);assert.equal(g.run('state.boss.hp===state.boss.maxHp'),true);assert.equal(g.run('state.bossDefeated'),false);assert.deepEqual(g.json('[state.gold,state.kills,state.inventory,state.equipment,state.activeTime]'),before);assert.equal(g.run('state.player.mp'),mp-10);
++    const returned=saveFixture(g);assert.equal(s2Load(g,returned),true);assert.deepEqual(saveFixture(g),returned);assert.equal(g.run('state.townPortalOpen'),false);
++    assert.equal(s2Load(g,revisedEarnedSave(label+'-defeated')),true);const earned=g.json('[state.gold,state.kills,state.player.xp,state.player.lvl,state.unlockedCompanions]');g.run(`enterFloor(1,false);enterFloor(${depth},false);clearBossIntro()`);assert.equal(g.run('state.boss'),null);assert.deepEqual(g.json('[state.gold,state.kills,state.player.xp,state.player.lvl,state.unlockedCompanions]'),earned);assert.equal(g.run('state.monsters.some(m=>m.isBoss)'),false);
++  }
++});

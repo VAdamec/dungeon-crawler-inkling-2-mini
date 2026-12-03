@@ -1,0 +1,1722 @@
+{
+  "runs": [
+    {
+      "tag": "20261203",
+      "seed": 20261203,
+      "policy": "explore-all",
+      "outcome": "bartender-defeated",
+      "actions": 33108,
+      "won": [
+        10,
+        15,
+        20,
+        25
+      ],
+      "finalHp": 183,
+      "finalPotions": 172,
+      "activeMinutes": 110.19,
+      "controller": "controller-initial.js",
+      "controllerSha256": "815b4c15d7ab38006dacaf93aec1458c6aa7758a54cd5bd918eba4cf935a7d3d",
+      "result": "20261203-result.json",
+      "resultSha256": "09626c0a289251eefe372e6680edb652d5133606a7ead0ac7af784af1514a389",
+      "actionsGzipSha256": "3bda8f15492bbe1d5ca0bd9e2bae4d34a460a6d788e83d997d837c3facad1f1a"
+    },
+    {
+      "tag": "42-key-first-cart-aware",
+      "seed": 42,
+      "policy": "key-first",
+      "outcome": "bartender-defeated",
+      "actions": 18393,
+      "won": [
+        10,
+        15,
+        20,
+        25
+      ],
+      "finalHp": 177,
+      "finalPotions": 106,
+      "activeMinutes": 61.15,
+      "controller": "controller.js",
+      "controllerSha256": "6ef4101545566b495f30f428bf4e16e9a0fdb146f21030918147b4fd6eff5dee",
+      "result": "42-key-first-cart-aware-result.json",
+      "resultSha256": "573f3fb31a29e6b229a4ca8eaf0e53b7198e270f6863609c05462fce40e557ad",
+      "actionsGzipSha256": "2e0c72fcdf3266fa22d3f9aaea85094502bf3fecc0ad37de64470beb8b452abf"
+    },
+    {
+      "tag": "42-key-first",
+      "seed": 42,
+      "policy": "key-first",
+      "outcome": "controller-stuck",
+      "actions": 5382,
+      "won": [],
+      "finalHp": 150,
+      "finalPotions": 13,
+      "activeMinutes": 11.19,
+      "controller": "controller-initial.js",
+      "controllerSha256": "815b4c15d7ab38006dacaf93aec1458c6aa7758a54cd5bd918eba4cf935a7d3d",
+      "result": "42-key-first-result.json",
+      "resultSha256": "0dc8c81ed7f616c80600084d11ef08a7463f7f0f07c598291ed1c5b9cf204677",
+      "actionsGzipSha256": "401a78af33de2d8c4a280c23c02985c312a60e0da9fdbdf79599dc27a94fc074"
+    },
+    {
+      "tag": "42",
+      "seed": 42,
+      "policy": "explore-all",
+      "outcome": "bartender-defeated",
+      "actions": 33199,
+      "won": [
+        10,
+        15,
+        20,
+        25
+      ],
+      "finalHp": 190,
+      "finalPotions": 164,
+      "activeMinutes": 110.51,
+      "controller": "controller-initial.js",
+      "controllerSha256": "815b4c15d7ab38006dacaf93aec1458c6aa7758a54cd5bd918eba4cf935a7d3d",
+      "result": "42-result.json",
+      "resultSha256": "021a73b76da411a07b4ecae4e555e7b1082ab4aed73a81a2b8ed7a338f0ddc7e",
+      "actionsGzipSha256": "91b425d86dc59dc7e772afe4809bb658da390842205f4dca41e1a09b810b4624"
+    },
+    {
+      "tag": "713-key-first",
+      "seed": 713,
+      "policy": "key-first",
+      "outcome": "bartender-defeated",
+      "actions": 17281,
+      "won": [
+        10,
+        15,
+        20,
+        25
+      ],
+      "finalHp": 192,
+      "finalPotions": 99,
+      "activeMinutes": 57.44,
+      "controller": "controller-initial.js",
+      "controllerSha256": "815b4c15d7ab38006dacaf93aec1458c6aa7758a54cd5bd918eba4cf935a7d3d",
+      "result": "713-key-first-result.json",
+      "resultSha256": "87d9955a927e9c981c352da43e692aa154d62274755a2e0b60e7857d60127b79",
+      "actionsGzipSha256": "bcf51c80a1294fb476c762e9f5ddde69ee58418bcf6093229ab87381fff37662"
+    },
+    {
+      "tag": "713",
+      "seed": 713,
+      "policy": "explore-all",
+      "outcome": "bartender-defeated",
+      "actions": 31788,
+      "won": [
+        10,
+        15,
+        20,
+        25
+      ],
+      "finalHp": 145,
+      "finalPotions": 168,
+      "activeMinutes": 105.8,
+      "controller": "controller-initial.js",
+      "controllerSha256": "815b4c15d7ab38006dacaf93aec1458c6aa7758a54cd5bd918eba4cf935a7d3d",
+      "result": "713-result.json",
+      "resultSha256": "9f8ae0cfbbe2d0bbff77dc3ffed00762c9a5664fa4fa93b1dd30fde8c611e8f3",
+      "actionsGzipSha256": "681e71f5d8738c1fdfce2a54505fa10f81cacc35034ab05cd47185c303df846b"
+    }
+  ],
+  "encounters": [
+    {
+      "tag": "20261203",
+      "boss": "hydra",
+      "depth": 10,
+      "level": 13,
+      "hp": 174,
+      "maxHp": 200,
+      "mp": 68,
+      "maxMp": 68,
+      "potions": 48,
+      "scrolls": 3,
+      "atk": 62,
+      "def": 25,
+      "equipment": {
+        "weapon": "Bow",
+        "armor": "Armor",
+        "ring": "Ring"
+      },
+      "spells": {
+        "fireball": true,
+        "heal": true,
+        "frostbolt": true,
+        "greaterHeal": true,
+        "magicBarrier": true
+      },
+      "outcome": "defeated",
+      "keysAfterSight": {
+        "e": 5,
+        "escape": 1
+      },
+      "segmentInputs": 6,
+      "segmentActiveSeconds": 0.66,
+      "endHp": 150,
+      "endMp": 68,
+      "endPotions": 48,
+      "firstSight": "20261203-hydra-first-sight.json.gz",
+      "defeated": "20261203-hydra-defeated.json.gz"
+    },
+    {
+      "tag": "20261203",
+      "boss": "cook",
+      "depth": 15,
+      "level": 16,
+      "hp": 143,
+      "maxHp": 230,
+      "mp": 80,
+      "maxMp": 80,
+      "potions": 85,
+      "scrolls": 4,
+      "atk": 71,
+      "def": 29,
+      "equipment": {
+        "weapon": "Bow",
+        "armor": "Armor",
+        "ring": "Ring"
+      },
+      "spells": {
+        "fireball": true,
+        "heal": true,
+        "frostbolt": true,
+        "greaterHeal": true,
+        "magicBarrier": true
+      },
+      "outcome": "defeated",
+      "keysAfterSight": {
+        "e": 7,
+        "h": 1,
+        "escape": 1
+      },
+      "segmentInputs": 9,
+      "segmentActiveSeconds": 1.54,
+      "endHp": 158,
+      "endMp": 80,
+      "endPotions": 84,
+      "firstSight": "20261203-cook-first-sight.json.gz",
+      "defeated": "20261203-cook-defeated.json.gz"
+    },
+    {
+      "tag": "20261203",
+      "boss": "mimic",
+      "depth": 20,
+      "level": 17,
+      "hp": 199,
+      "maxHp": 240,
+      "mp": 84,
+      "maxMp": 84,
+      "potions": 128,
+      "scrolls": 7,
+      "atk": 74,
+      "def": 30,
+      "equipment": {
+        "weapon": "Bow",
+        "armor": "Armor",
+        "ring": "Ring"
+      },
+      "spells": {
+        "fireball": true,
+        "heal": true,
+        "frostbolt": true,
+        "greaterHeal": true,
+        "magicBarrier": true
+      },
+      "outcome": "defeated",
+      "keysAfterSight": {
+        "e": 6,
+        "escape": 1
+      },
+      "segmentInputs": 7,
+      "segmentActiveSeconds": 1.1,
+      "endHp": 199,
+      "endMp": 84,
+      "endPotions": 128,
+      "firstSight": "20261203-mimic-first-sight.json.gz",
+      "defeated": "20261203-mimic-defeated.json.gz"
+    },
+    {
+      "tag": "20261203",
+      "boss": "bartender",
+      "depth": 25,
+      "level": 19,
+      "hp": 147,
+      "maxHp": 260,
+      "mp": 92,
+      "maxMp": 92,
+      "potions": 173,
+      "scrolls": 8,
+      "atk": 80,
+      "def": 33,
+      "equipment": {
+        "weapon": "Bow",
+        "armor": "Armor",
+        "ring": "Ring"
+      },
+      "spells": {
+        "fireball": true,
+        "heal": true,
+        "frostbolt": true,
+        "greaterHeal": true,
+        "magicBarrier": true
+      },
+      "outcome": "defeated",
+      "keysAfterSight": {
+        "e": 18,
+        "escape": 2,
+        "h": 1
+      },
+      "segmentInputs": 21,
+      "segmentActiveSeconds": 3.74,
+      "endHp": 183,
+      "endMp": 92,
+      "endPotions": 172,
+      "firstSight": "20261203-bartender-first-sight.json.gz",
+      "defeated": "20261203-bartender-defeated.json.gz"
+    },
+    {
+      "tag": "42-key-first-cart-aware",
+      "boss": "hydra",
+      "depth": 10,
+      "level": 14,
+      "hp": 210,
+      "maxHp": 210,
+      "mp": 72,
+      "maxMp": 72,
+      "potions": 41,
+      "scrolls": 1,
+      "atk": 65,
+      "def": 27,
+      "equipment": {
+        "weapon": "Bow",
+        "armor": "Armor",
+        "ring": "Ring"
+      },
+      "spells": {
+        "fireball": true,
+        "heal": true,
+        "frostbolt": true,
+        "greaterHeal": true,
+        "magicBarrier": true
+      },
+      "outcome": "defeated",
+      "keysAfterSight": {
+        "e": 4,
+        "escape": 1
+      },
+      "segmentInputs": 5,
+      "segmentActiveSeconds": 0.44,
+      "endHp": 210,
+      "endMp": 72,
+      "endPotions": 41,
+      "firstSight": "42-key-first-cart-aware-hydra-first-sight.json.gz",
+      "defeated": "42-key-first-cart-aware-hydra-defeated.json.gz"
+    },
+    {
+      "tag": "42-key-first-cart-aware",
+      "boss": "cook",
+      "depth": 15,
+      "level": 16,
+      "hp": 144,
+      "maxHp": 230,
+      "mp": 80,
+      "maxMp": 80,
+      "potions": 62,
+      "scrolls": 1,
+      "atk": 71,
+      "def": 29,
+      "equipment": {
+        "weapon": "Bow",
+        "armor": "Armor",
+        "ring": "Ring"
+      },
+      "spells": {
+        "fireball": true,
+        "heal": true,
+        "frostbolt": true,
+        "greaterHeal": true,
+        "magicBarrier": true
+      },
+      "outcome": "defeated",
+      "keysAfterSight": {
+        "e": 10,
+        "h": 1,
+        "escape": 1
+      },
+      "segmentInputs": 12,
+      "segmentActiveSeconds": 1.98,
+      "endHp": 147,
+      "endMp": 80,
+      "endPotions": 61,
+      "firstSight": "42-key-first-cart-aware-cook-first-sight.json.gz",
+      "defeated": "42-key-first-cart-aware-cook-defeated.json.gz"
+    },
+    {
+      "tag": "42-key-first-cart-aware",
+      "boss": "mimic",
+      "depth": 20,
+      "level": 17,
+      "hp": 195,
+      "maxHp": 240,
+      "mp": 84,
+      "maxMp": 84,
+      "potions": 78,
+      "scrolls": 1,
+      "atk": 74,
+      "def": 30,
+      "equipment": {
+        "weapon": "Bow",
+        "armor": "Armor",
+        "ring": "Ring"
+      },
+      "spells": {
+        "fireball": true,
+        "heal": true,
+        "frostbolt": true,
+        "greaterHeal": true,
+        "magicBarrier": true
+      },
+      "outcome": "defeated",
+      "keysAfterSight": {
+        "e": 4,
+        "escape": 1
+      },
+      "segmentInputs": 5,
+      "segmentActiveSeconds": 0.66,
+      "endHp": 195,
+      "endMp": 84,
+      "endPotions": 78,
+      "firstSight": "42-key-first-cart-aware-mimic-first-sight.json.gz",
+      "defeated": "42-key-first-cart-aware-mimic-defeated.json.gz"
+    },
+    {
+      "tag": "42-key-first-cart-aware",
+      "boss": "bartender",
+      "depth": 25,
+      "level": 18,
+      "hp": 177,
+      "maxHp": 250,
+      "mp": 88,
+      "maxMp": 88,
+      "potions": 106,
+      "scrolls": 4,
+      "atk": 77,
+      "def": 31,
+      "equipment": {
+        "weapon": "Bow",
+        "armor": "Armor",
+        "ring": "Ring"
+      },
+      "spells": {
+        "fireball": true,
+        "heal": true,
+        "frostbolt": true,
+        "greaterHeal": true,
+        "magicBarrier": true
+      },
+      "outcome": "defeated",
+      "keysAfterSight": {
+        "e": 9,
+        "escape": 1
+      },
+      "segmentInputs": 10,
+      "segmentActiveSeconds": 1.54,
+      "endHp": 177,
+      "endMp": 88,
+      "endPotions": 106,
+      "firstSight": "42-key-first-cart-aware-bartender-first-sight.json.gz",
+      "defeated": "42-key-first-cart-aware-bartender-defeated.json.gz"
+    },
+    {
+      "tag": "42",
+      "boss": "hydra",
+      "depth": 10,
+      "level": 13,
+      "hp": 165,
+      "maxHp": 200,
+      "mp": 68,
+      "maxMp": 68,
+      "potions": 48,
+      "scrolls": 2,
+      "atk": 62,
+      "def": 25,
+      "equipment": {
+        "weapon": "Bow",
+        "armor": "Armor",
+        "ring": "Ring"
+      },
+      "spells": {
+        "fireball": true,
+        "heal": true,
+        "greaterHeal": true,
+        "frostbolt": true,
+        "magicBarrier": true
+      },
+      "outcome": "defeated",
+      "keysAfterSight": {
+        "e": 5,
+        "escape": 1
+      },
+      "segmentInputs": 6,
+      "segmentActiveSeconds": 0.88,
+      "endHp": 185,
+      "endMp": 72,
+      "endPotions": 48,
+      "firstSight": "42-hydra-first-sight.json.gz",
+      "defeated": "42-hydra-defeated.json.gz"
+    },
+    {
+      "tag": "42",
+      "boss": "cook",
+      "depth": 15,
+      "level": 16,
+      "hp": 193,
+      "maxHp": 230,
+      "mp": 80,
+      "maxMp": 80,
+      "potions": 85,
+      "scrolls": 2,
+      "atk": 71,
+      "def": 29,
+      "equipment": {
+        "weapon": "Bow",
+        "armor": "Armor",
+        "ring": "Ring"
+      },
+      "spells": {
+        "fireball": true,
+        "heal": true,
+        "greaterHeal": true,
+        "frostbolt": true,
+        "magicBarrier": true
+      },
+      "outcome": "defeated",
+      "keysAfterSight": {
+        "arrowdown": 1,
+        "escape": 2,
+        "e": 7
+      },
+      "segmentInputs": 10,
+      "segmentActiveSeconds": 1.32,
+      "endHp": 193,
+      "endMp": 80,
+      "endPotions": 85,
+      "firstSight": "42-cook-first-sight.json.gz",
+      "defeated": "42-cook-defeated.json.gz"
+    },
+    {
+      "tag": "42",
+      "boss": "mimic",
+      "depth": 20,
+      "level": 17,
+      "hp": 216,
+      "maxHp": 240,
+      "mp": 84,
+      "maxMp": 84,
+      "potions": 119,
+      "scrolls": 3,
+      "atk": 74,
+      "def": 30,
+      "equipment": {
+        "weapon": "Bow",
+        "armor": "Armor",
+        "ring": "Ring"
+      },
+      "spells": {
+        "fireball": true,
+        "heal": true,
+        "greaterHeal": true,
+        "frostbolt": true,
+        "magicBarrier": true
+      },
+      "outcome": "defeated",
+      "keysAfterSight": {
+        "e": 4,
+        "escape": 1
+      },
+      "segmentInputs": 5,
+      "segmentActiveSeconds": 0.44,
+      "endHp": 216,
+      "endMp": 84,
+      "endPotions": 119,
+      "firstSight": "42-mimic-first-sight.json.gz",
+      "defeated": "42-mimic-defeated.json.gz"
+    },
+    {
+      "tag": "42",
+      "boss": "bartender",
+      "depth": 25,
+      "level": 19,
+      "hp": 236,
+      "maxHp": 260,
+      "mp": 92,
+      "maxMp": 92,
+      "potions": 165,
+      "scrolls": 3,
+      "atk": 80,
+      "def": 33,
+      "equipment": {
+        "weapon": "Bow",
+        "armor": "Armor",
+        "ring": "Ring"
+      },
+      "spells": {
+        "fireball": true,
+        "heal": true,
+        "greaterHeal": true,
+        "frostbolt": true,
+        "magicBarrier": true
+      },
+      "outcome": "defeated",
+      "keysAfterSight": {
+        "arrowleft": 1,
+        "e": 9,
+        "h": 1,
+        "escape": 1
+      },
+      "segmentInputs": 12,
+      "segmentActiveSeconds": 1.98,
+      "endHp": 190,
+      "endMp": 92,
+      "endPotions": 164,
+      "firstSight": "42-bartender-first-sight.json.gz",
+      "defeated": "42-bartender-defeated.json.gz"
+    },
+    {
+      "tag": "713-key-first",
+      "boss": "hydra",
+      "depth": 10,
+      "level": 13,
+      "hp": 165,
+      "maxHp": 200,
+      "mp": 68,
+      "maxMp": 68,
+      "potions": 31,
+      "scrolls": 0,
+      "atk": 62,
+      "def": 25,
+      "equipment": {
+        "weapon": "Bow",
+        "armor": "Armor",
+        "ring": "Ring"
+      },
+      "spells": {
+        "fireball": true,
+        "heal": true,
+        "frostbolt": true,
+        "greaterHeal": true,
+        "magicBarrier": true
+      },
+      "outcome": "defeated",
+      "keysAfterSight": {
+        "e": 5,
+        "escape": 1
+      },
+      "segmentInputs": 6,
+      "segmentActiveSeconds": 0.88,
+      "endHp": 141,
+      "endMp": 68,
+      "endPotions": 31,
+      "firstSight": "713-key-first-hydra-first-sight.json.gz",
+      "defeated": "713-key-first-hydra-defeated.json.gz"
+    },
+    {
+      "tag": "713-key-first",
+      "boss": "cook",
+      "depth": 15,
+      "level": 15,
+      "hp": 212,
+      "maxHp": 220,
+      "mp": 76,
+      "maxMp": 76,
+      "potions": 54,
+      "scrolls": 0,
+      "atk": 68,
+      "def": 28,
+      "equipment": {
+        "weapon": "Bow",
+        "armor": "Armor",
+        "ring": "Ring"
+      },
+      "spells": {
+        "fireball": true,
+        "heal": true,
+        "frostbolt": true,
+        "greaterHeal": true,
+        "magicBarrier": true
+      },
+      "outcome": "defeated",
+      "keysAfterSight": {
+        "e": 7,
+        "arrowleft": 1,
+        "escape": 1
+      },
+      "segmentInputs": 9,
+      "segmentActiveSeconds": 1.32,
+      "endHp": 212,
+      "endMp": 76,
+      "endPotions": 54,
+      "firstSight": "713-key-first-cook-first-sight.json.gz",
+      "defeated": "713-key-first-cook-defeated.json.gz"
+    },
+    {
+      "tag": "713-key-first",
+      "boss": "mimic",
+      "depth": 20,
+      "level": 17,
+      "hp": 240,
+      "maxHp": 240,
+      "mp": 84,
+      "maxMp": 84,
+      "potions": 77,
+      "scrolls": 1,
+      "atk": 74,
+      "def": 30,
+      "equipment": {
+        "weapon": "Bow",
+        "armor": "Armor",
+        "ring": "Ring"
+      },
+      "spells": {
+        "fireball": true,
+        "heal": true,
+        "frostbolt": true,
+        "greaterHeal": true,
+        "magicBarrier": true
+      },
+      "outcome": "defeated",
+      "keysAfterSight": {
+        "e": 4,
+        "arrowdown": 1,
+        "escape": 1
+      },
+      "segmentInputs": 6,
+      "segmentActiveSeconds": 0.66,
+      "endHp": 240,
+      "endMp": 84,
+      "endPotions": 77,
+      "firstSight": "713-key-first-mimic-first-sight.json.gz",
+      "defeated": "713-key-first-mimic-defeated.json.gz"
+    },
+    {
+      "tag": "713-key-first",
+      "boss": "bartender",
+      "depth": 25,
+      "level": 18,
+      "hp": 194,
+      "maxHp": 250,
+      "mp": 88,
+      "maxMp": 88,
+      "potions": 100,
+      "scrolls": 1,
+      "atk": 77,
+      "def": 31,
+      "equipment": {
+        "weapon": "Bow",
+        "armor": "Armor",
+        "ring": "Ring"
+      },
+      "spells": {
+        "fireball": true,
+        "heal": true,
+        "frostbolt": true,
+        "greaterHeal": true,
+        "magicBarrier": true
+      },
+      "outcome": "defeated",
+      "keysAfterSight": {
+        "e": 17,
+        "arrowleft": 1,
+        "h": 1,
+        "escape": 1
+      },
+      "segmentInputs": 20,
+      "segmentActiveSeconds": 3.52,
+      "endHp": 192,
+      "endMp": 88,
+      "endPotions": 99,
+      "firstSight": "713-key-first-bartender-first-sight.json.gz",
+      "defeated": "713-key-first-bartender-defeated.json.gz"
+    },
+    {
+      "tag": "713",
+      "boss": "hydra",
+      "depth": 10,
+      "level": 13,
+      "hp": 200,
+      "maxHp": 200,
+      "mp": 68,
+      "maxMp": 68,
+      "potions": 47,
+      "scrolls": 1,
+      "atk": 62,
+      "def": 25,
+      "equipment": {
+        "weapon": "Bow",
+        "armor": "Armor",
+        "ring": "Ring"
+      },
+      "spells": {
+        "fireball": true,
+        "heal": true,
+        "frostbolt": true,
+        "greaterHeal": true,
+        "magicBarrier": true
+      },
+      "outcome": "defeated",
+      "keysAfterSight": {
+        "e": 5,
+        "escape": 1
+      },
+      "segmentInputs": 6,
+      "segmentActiveSeconds": 0.66,
+      "endHp": 200,
+      "endMp": 68,
+      "endPotions": 47,
+      "firstSight": "713-hydra-first-sight.json.gz",
+      "defeated": "713-hydra-defeated.json.gz"
+    },
+    {
+      "tag": "713",
+      "boss": "cook",
+      "depth": 15,
+      "level": 16,
+      "hp": 202,
+      "maxHp": 230,
+      "mp": 80,
+      "maxMp": 80,
+      "potions": 83,
+      "scrolls": 1,
+      "atk": 71,
+      "def": 29,
+      "equipment": {
+        "weapon": "Bow",
+        "armor": "Armor",
+        "ring": "Ring"
+      },
+      "spells": {
+        "fireball": true,
+        "heal": true,
+        "frostbolt": true,
+        "greaterHeal": true,
+        "magicBarrier": true
+      },
+      "outcome": "defeated",
+      "keysAfterSight": {
+        "arrowleft": 2,
+        "escape": 2,
+        "e": 7,
+        "arrowdown": 1
+      },
+      "segmentInputs": 12,
+      "segmentActiveSeconds": 1.76,
+      "endHp": 169,
+      "endMp": 80,
+      "endPotions": 83,
+      "firstSight": "713-cook-first-sight.json.gz",
+      "defeated": "713-cook-defeated.json.gz"
+    },
+    {
+      "tag": "713",
+      "boss": "mimic",
+      "depth": 20,
+      "level": 18,
+      "hp": 229,
+      "maxHp": 250,
+      "mp": 88,
+      "maxMp": 88,
+      "potions": 128,
+      "scrolls": 2,
+      "atk": 77,
+      "def": 31,
+      "equipment": {
+        "weapon": "Bow",
+        "armor": "Armor",
+        "ring": "Ring"
+      },
+      "spells": {
+        "fireball": true,
+        "heal": true,
+        "frostbolt": true,
+        "greaterHeal": true,
+        "magicBarrier": true
+      },
+      "outcome": "defeated",
+      "keysAfterSight": {
+        "e": 4,
+        "escape": 1
+      },
+      "segmentInputs": 5,
+      "segmentActiveSeconds": 0.44,
+      "endHp": 229,
+      "endMp": 88,
+      "endPotions": 128,
+      "firstSight": "713-mimic-first-sight.json.gz",
+      "defeated": "713-mimic-defeated.json.gz"
+    },
+    {
+      "tag": "713",
+      "boss": "bartender",
+      "depth": 25,
+      "level": 19,
+      "hp": 237,
+      "maxHp": 260,
+      "mp": 92,
+      "maxMp": 92,
+      "potions": 168,
+      "scrolls": 5,
+      "atk": 80,
+      "def": 33,
+      "equipment": {
+        "weapon": "Bow",
+        "armor": "Armor",
+        "ring": "Ring"
+      },
+      "spells": {
+        "fireball": true,
+        "heal": true,
+        "frostbolt": true,
+        "greaterHeal": true,
+        "magicBarrier": true
+      },
+      "outcome": "defeated",
+      "keysAfterSight": {
+        "e": 9,
+        "escape": 1
+      },
+      "segmentInputs": 10,
+      "segmentActiveSeconds": 1.54,
+      "endHp": 145,
+      "endMp": 92,
+      "endPotions": 168,
+      "firstSight": "713-bartender-first-sight.json.gz",
+      "defeated": "713-bartender-defeated.json.gz"
+    }
+  ],
+  "checkpoints": [
+    {
+      "tag": "20261203",
+      "label": "start",
+      "file": "20261203-start.json.gz",
+      "sha256": "f584d2b3a21a586ccab946af0583c610d38ea79bcac4eac5709c8c704f07d036",
+      "depth": 1
+    },
+    {
+      "tag": "20261203",
+      "label": "arrival-1",
+      "file": "20261203-arrival-1.json.gz",
+      "sha256": "e39332c36d6c85e00ee87164d7149300251a0ebcae31b99ad51b6e10e05fc9b7",
+      "depth": 1
+    },
+    {
+      "tag": "20261203",
+      "label": "arrival-9",
+      "file": "20261203-arrival-9.json.gz",
+      "sha256": "df7a0c3ba5b9ca51d5972e840c8da31ecdd8b44a936e1504d5f433d7ab291095",
+      "depth": 9
+    },
+    {
+      "tag": "20261203",
+      "label": "before-depth10",
+      "file": "20261203-before-depth10.json.gz",
+      "sha256": "b39759c538db538074e1c3a88f4d34fdfbfc3025f7b300a85f8a260ef8486a1d",
+      "depth": 9
+    },
+    {
+      "tag": "20261203",
+      "label": "arrival-10",
+      "file": "20261203-arrival-10.json.gz",
+      "sha256": "31e2935658e761d18b2de5333a9c3203135b3d4f890df202ac4512afe32079a7",
+      "depth": 10
+    },
+    {
+      "tag": "20261203",
+      "label": "hydra-first-sight",
+      "file": "20261203-hydra-first-sight.json.gz",
+      "sha256": "d62c04c5426c4d45b9229a75f98c1d6b26bc5b9a8849f722a0b4755b12ea3c70",
+      "depth": 10
+    },
+    {
+      "tag": "20261203",
+      "label": "hydra-defeated",
+      "file": "20261203-hydra-defeated.json.gz",
+      "sha256": "dab682490e16d522238a6ef33ebeef2068cb98fcb0db6a1fddab601962c785a7",
+      "depth": 10
+    },
+    {
+      "tag": "20261203",
+      "label": "arrival-14",
+      "file": "20261203-arrival-14.json.gz",
+      "sha256": "ed86516ddf2a725ed55833c09b6ca02973949302c78e7580298098069652cf14",
+      "depth": 14
+    },
+    {
+      "tag": "20261203",
+      "label": "before-depth15",
+      "file": "20261203-before-depth15.json.gz",
+      "sha256": "d872aa1b48d4867f61c7fc1b1e3be5ba82d8b7c7662899afaa90cb30173ce272",
+      "depth": 14
+    },
+    {
+      "tag": "20261203",
+      "label": "arrival-15",
+      "file": "20261203-arrival-15.json.gz",
+      "sha256": "033122a7b478fff24de30752b5c2cbc6285270b8a5dbff5f26139def6c6c7aee",
+      "depth": 15
+    },
+    {
+      "tag": "20261203",
+      "label": "cook-first-sight",
+      "file": "20261203-cook-first-sight.json.gz",
+      "sha256": "672c3413aa9a849db91c13a57432d6c5efb82d877c401b9de11b820b995de1a1",
+      "depth": 15
+    },
+    {
+      "tag": "20261203",
+      "label": "cook-defeated",
+      "file": "20261203-cook-defeated.json.gz",
+      "sha256": "4ae520785cce4b20d32fc56fa7bda69287de7a939faa5b08173a3ecc4c51081b",
+      "depth": 15
+    },
+    {
+      "tag": "20261203",
+      "label": "arrival-19",
+      "file": "20261203-arrival-19.json.gz",
+      "sha256": "94eb491cd8f7ac8bbb2dce4e76f75001b42603a40eb36ff2c46bd50977d74526",
+      "depth": 19
+    },
+    {
+      "tag": "20261203",
+      "label": "before-depth20",
+      "file": "20261203-before-depth20.json.gz",
+      "sha256": "bfabbf86c362190ce450ea4de6739a6158fcae410a3a8df8bbe2f79908339461",
+      "depth": 19
+    },
+    {
+      "tag": "20261203",
+      "label": "arrival-20",
+      "file": "20261203-arrival-20.json.gz",
+      "sha256": "9d37e244e286f6dbc9964e17a893aec54e5903f9e05643a7d82dd5dcf246e879",
+      "depth": 20
+    },
+    {
+      "tag": "20261203",
+      "label": "mimic-first-sight",
+      "file": "20261203-mimic-first-sight.json.gz",
+      "sha256": "ed5540beb79438fadd4fa26a3a586cffb41d4c76e18c827d1b125e96b7688461",
+      "depth": 20
+    },
+    {
+      "tag": "20261203",
+      "label": "mimic-defeated",
+      "file": "20261203-mimic-defeated.json.gz",
+      "sha256": "0e8f411b10dc01fc2b669784084247f5b53ac5e09c5277d729f8c3075a4db8e3",
+      "depth": 20
+    },
+    {
+      "tag": "20261203",
+      "label": "arrival-24",
+      "file": "20261203-arrival-24.json.gz",
+      "sha256": "7ab13b4aa6e488168c1ea600e02e7f3c75180ca0038d0cfbedc7d3759890f0f6",
+      "depth": 24
+    },
+    {
+      "tag": "20261203",
+      "label": "before-depth25",
+      "file": "20261203-before-depth25.json.gz",
+      "sha256": "8e3226710ecc76c0e04fdbc236eec5e2a36ab04e2acc70b4a44df239a6e8bdd9",
+      "depth": 24
+    },
+    {
+      "tag": "20261203",
+      "label": "arrival-25",
+      "file": "20261203-arrival-25.json.gz",
+      "sha256": "ed13180a168eddc860f9b126e60cee49e09a4d23e5507c137f7dcfb0b1346456",
+      "depth": 25
+    },
+    {
+      "tag": "20261203",
+      "label": "bartender-first-sight",
+      "file": "20261203-bartender-first-sight.json.gz",
+      "sha256": "77f862d8b4cdd3e0482a75f09fde58344bdc7ad4d00d729d2a89fd24159cc8af",
+      "depth": 25
+    },
+    {
+      "tag": "20261203",
+      "label": "bartender-defeated",
+      "file": "20261203-bartender-defeated.json.gz",
+      "sha256": "882af539c59415cc0c2e0b1fba1b6f7240f12ad4356ef7ffcf03f9c9b4736c65",
+      "depth": 25
+    },
+    {
+      "tag": "20261203",
+      "label": "final",
+      "file": "20261203-final.json.gz",
+      "sha256": "882af539c59415cc0c2e0b1fba1b6f7240f12ad4356ef7ffcf03f9c9b4736c65",
+      "depth": 25
+    },
+    {
+      "tag": "42-key-first-cart-aware",
+      "label": "start",
+      "file": "42-key-first-cart-aware-start.json.gz",
+      "sha256": "aaa82a0a08ee8d0f68db2bfba474952667e386bf15df5f0947ad75cddd2baaf5",
+      "depth": 1
+    },
+    {
+      "tag": "42-key-first-cart-aware",
+      "label": "arrival-1",
+      "file": "42-key-first-cart-aware-arrival-1.json.gz",
+      "sha256": "d5932c3abe5aa570f476dd3be2ac5bc09e7fa3b6f977546365db12960e267334",
+      "depth": 1
+    },
+    {
+      "tag": "42-key-first-cart-aware",
+      "label": "arrival-9",
+      "file": "42-key-first-cart-aware-arrival-9.json.gz",
+      "sha256": "ce05b4910a1bc06eec604e3350f2156270eb17a2f0bb06e79cff3c9a547f0026",
+      "depth": 9
+    },
+    {
+      "tag": "42-key-first-cart-aware",
+      "label": "before-depth10",
+      "file": "42-key-first-cart-aware-before-depth10.json.gz",
+      "sha256": "a50b79dead4aaf405e892d86ea38c2e31f53974ffc090d6d493e8581c015d2a4",
+      "depth": 9
+    },
+    {
+      "tag": "42-key-first-cart-aware",
+      "label": "arrival-10",
+      "file": "42-key-first-cart-aware-arrival-10.json.gz",
+      "sha256": "1ed2b8afca365b214006328c8dce7ed2065eaa351242aee8aa981879c0026a24",
+      "depth": 10
+    },
+    {
+      "tag": "42-key-first-cart-aware",
+      "label": "hydra-first-sight",
+      "file": "42-key-first-cart-aware-hydra-first-sight.json.gz",
+      "sha256": "d3058d0d7b719a50736624e70c97dcd5ad5a6812d5ff2af5d219f913ab78277a",
+      "depth": 10
+    },
+    {
+      "tag": "42-key-first-cart-aware",
+      "label": "hydra-defeated",
+      "file": "42-key-first-cart-aware-hydra-defeated.json.gz",
+      "sha256": "10ebf4a3164e31ffabb6030eb0c80fce17cf40ede4bf6b4e012c699ec3bc31a1",
+      "depth": 10
+    },
+    {
+      "tag": "42-key-first-cart-aware",
+      "label": "arrival-14",
+      "file": "42-key-first-cart-aware-arrival-14.json.gz",
+      "sha256": "d26641549becf4f7258cbbaa997cd3b056a0a9d049eddb28619940d7fb826b06",
+      "depth": 14
+    },
+    {
+      "tag": "42-key-first-cart-aware",
+      "label": "before-depth15",
+      "file": "42-key-first-cart-aware-before-depth15.json.gz",
+      "sha256": "d8c402a46fb90b96ac0522e631e4b01764999a3255f0e406783eea1e65ccabc1",
+      "depth": 14
+    },
+    {
+      "tag": "42-key-first-cart-aware",
+      "label": "arrival-15",
+      "file": "42-key-first-cart-aware-arrival-15.json.gz",
+      "sha256": "abaf7752556ecce7fbf72f0634f2e16c8b19340f196ad1f42db84aa2104be126",
+      "depth": 15
+    },
+    {
+      "tag": "42-key-first-cart-aware",
+      "label": "cook-first-sight",
+      "file": "42-key-first-cart-aware-cook-first-sight.json.gz",
+      "sha256": "a61c845fecb581e64db2909fc8f77a6457bdc39c5b0bcd0bd1862a32f6edf077",
+      "depth": 15
+    },
+    {
+      "tag": "42-key-first-cart-aware",
+      "label": "cook-defeated",
+      "file": "42-key-first-cart-aware-cook-defeated.json.gz",
+      "sha256": "26b7cc63ce4b09659de47df8bfbbb4a3b797930254b9102016a123c25913ace5",
+      "depth": 15
+    },
+    {
+      "tag": "42-key-first-cart-aware",
+      "label": "arrival-19",
+      "file": "42-key-first-cart-aware-arrival-19.json.gz",
+      "sha256": "b882230b7f3194b07f673a27e29ad1b49261cebfc2f42c19c55394d91e813666",
+      "depth": 19
+    },
+    {
+      "tag": "42-key-first-cart-aware",
+      "label": "before-depth20",
+      "file": "42-key-first-cart-aware-before-depth20.json.gz",
+      "sha256": "d8bc49dcc313807d78ef1a70024a543e7abd43742329e6f1bb3b8b9782cbedf1",
+      "depth": 19
+    },
+    {
+      "tag": "42-key-first-cart-aware",
+      "label": "arrival-20",
+      "file": "42-key-first-cart-aware-arrival-20.json.gz",
+      "sha256": "3aeff84b7bfb348acfbb1b6a2392fc17704a30bd8c814b2776faa6812658eb19",
+      "depth": 20
+    },
+    {
+      "tag": "42-key-first-cart-aware",
+      "label": "mimic-first-sight",
+      "file": "42-key-first-cart-aware-mimic-first-sight.json.gz",
+      "sha256": "0726fb0b1d4ee544e27271c57cc83f6a6cdc9c7c97a2285dd7d5aed9a0a54109",
+      "depth": 20
+    },
+    {
+      "tag": "42-key-first-cart-aware",
+      "label": "mimic-defeated",
+      "file": "42-key-first-cart-aware-mimic-defeated.json.gz",
+      "sha256": "5f3f925f0c54cd6a5809301becd384d1a98427aff0ed74a5e23cedec19dcef94",
+      "depth": 20
+    },
+    {
+      "tag": "42-key-first-cart-aware",
+      "label": "arrival-24",
+      "file": "42-key-first-cart-aware-arrival-24.json.gz",
+      "sha256": "4d03e2a342a500efab6093e386eabb368f6020c2b99e4b924a3f6e9493aa60b3",
+      "depth": 24
+    },
+    {
+      "tag": "42-key-first-cart-aware",
+      "label": "before-depth25",
+      "file": "42-key-first-cart-aware-before-depth25.json.gz",
+      "sha256": "d5857c01cc6891d79aa27fa5fc5d2919ff3559399cdaf8e56e23f13998b2e7aa",
+      "depth": 24
+    },
+    {
+      "tag": "42-key-first-cart-aware",
+      "label": "arrival-25",
+      "file": "42-key-first-cart-aware-arrival-25.json.gz",
+      "sha256": "490a48d861dae314dc2a523f561965f00eef1318ff6f74d4a0e275408f6fa797",
+      "depth": 25
+    },
+    {
+      "tag": "42-key-first-cart-aware",
+      "label": "bartender-first-sight",
+      "file": "42-key-first-cart-aware-bartender-first-sight.json.gz",
+      "sha256": "a22b4212f72042b662f455dfb4ad091ff6b94f504634dfefa6dc709931464b38",
+      "depth": 25
+    },
+    {
+      "tag": "42-key-first-cart-aware",
+      "label": "bartender-defeated",
+      "file": "42-key-first-cart-aware-bartender-defeated.json.gz",
+      "sha256": "10db50ece9384817f5b08d15cdb5a8b4b3dcba9ab922030140851382725da731",
+      "depth": 25
+    },
+    {
+      "tag": "42-key-first-cart-aware",
+      "label": "final",
+      "file": "42-key-first-cart-aware-final.json.gz",
+      "sha256": "10db50ece9384817f5b08d15cdb5a8b4b3dcba9ab922030140851382725da731",
+      "depth": 25
+    },
+    {
+      "tag": "42-key-first",
+      "label": "start",
+      "file": "42-key-first-start.json.gz",
+      "sha256": "aaa82a0a08ee8d0f68db2bfba474952667e386bf15df5f0947ad75cddd2baaf5",
+      "depth": 1
+    },
+    {
+      "tag": "42-key-first",
+      "label": "arrival-1",
+      "file": "42-key-first-arrival-1.json.gz",
+      "sha256": "d5932c3abe5aa570f476dd3be2ac5bc09e7fa3b6f977546365db12960e267334",
+      "depth": 1
+    },
+    {
+      "tag": "42",
+      "label": "start",
+      "file": "42-start.json.gz",
+      "sha256": "aaa82a0a08ee8d0f68db2bfba474952667e386bf15df5f0947ad75cddd2baaf5",
+      "depth": 1
+    },
+    {
+      "tag": "42",
+      "label": "arrival-1",
+      "file": "42-arrival-1.json.gz",
+      "sha256": "d5932c3abe5aa570f476dd3be2ac5bc09e7fa3b6f977546365db12960e267334",
+      "depth": 1
+    },
+    {
+      "tag": "42",
+      "label": "arrival-9",
+      "file": "42-arrival-9.json.gz",
+      "sha256": "2a1610c19d95642b4717f1409a0259f6e0861da8c66ff3dc9bba79656d45ed67",
+      "depth": 9
+    },
+    {
+      "tag": "42",
+      "label": "before-depth10",
+      "file": "42-before-depth10.json.gz",
+      "sha256": "e84a640e0be34c1145b83d1a44c06852a50014fe83db71cf0cab322026c89e95",
+      "depth": 9
+    },
+    {
+      "tag": "42",
+      "label": "arrival-10",
+      "file": "42-arrival-10.json.gz",
+      "sha256": "03fcc3e866e438a11a148b93af72daa3d13a8fc463832623a53ca66ebb83aaf4",
+      "depth": 10
+    },
+    {
+      "tag": "42",
+      "label": "hydra-first-sight",
+      "file": "42-hydra-first-sight.json.gz",
+      "sha256": "dc5113a3f91a56c708d18a2ebf88669c12d5503657d33f62c1e9e9be2a8b15f1",
+      "depth": 10
+    },
+    {
+      "tag": "42",
+      "label": "hydra-defeated",
+      "file": "42-hydra-defeated.json.gz",
+      "sha256": "b818ef8f760965dbe9b8ebaab1d1a791b2f0086851058ffb9832b3df121bf6b6",
+      "depth": 10
+    },
+    {
+      "tag": "42",
+      "label": "arrival-14",
+      "file": "42-arrival-14.json.gz",
+      "sha256": "b4d959f840b05fc3fda0641d8b39833c58f8c6cd825012611da3f69e176def04",
+      "depth": 14
+    },
+    {
+      "tag": "42",
+      "label": "before-depth15",
+      "file": "42-before-depth15.json.gz",
+      "sha256": "00ad6a55cdaeb90cdcfae3cacb93f7786f1eebe94a800a0f0aecbe1e54144e28",
+      "depth": 14
+    },
+    {
+      "tag": "42",
+      "label": "arrival-15",
+      "file": "42-arrival-15.json.gz",
+      "sha256": "63a556c2600573a0214df562dd8e72bdafd49da55793b29d90f71d923eb2b862",
+      "depth": 15
+    },
+    {
+      "tag": "42",
+      "label": "cook-first-sight",
+      "file": "42-cook-first-sight.json.gz",
+      "sha256": "4acaf99c15e74d0349d1aafccbbc1fe84ec6c286028b51bedccbc79cbdbab10d",
+      "depth": 15
+    },
+    {
+      "tag": "42",
+      "label": "cook-defeated",
+      "file": "42-cook-defeated.json.gz",
+      "sha256": "f660adc3067112dc86a229f1213b724ca37a66d701b5fcfd74c347433ea6eb01",
+      "depth": 15
+    },
+    {
+      "tag": "42",
+      "label": "arrival-19",
+      "file": "42-arrival-19.json.gz",
+      "sha256": "64f335f615542e69e442a0f2b72133516e0cecfef147caa976a5f40b678894f1",
+      "depth": 19
+    },
+    {
+      "tag": "42",
+      "label": "before-depth20",
+      "file": "42-before-depth20.json.gz",
+      "sha256": "c9eb0f5247f685db17bb760fcfc3056e6abfab7000ba02ecc98837e9b1211faa",
+      "depth": 19
+    },
+    {
+      "tag": "42",
+      "label": "arrival-20",
+      "file": "42-arrival-20.json.gz",
+      "sha256": "4b28fd44cdb464a5212af739ee21a063d69cd0d60ba95b1d1bd9be3db2cd680b",
+      "depth": 20
+    },
+    {
+      "tag": "42",
+      "label": "mimic-first-sight",
+      "file": "42-mimic-first-sight.json.gz",
+      "sha256": "c1325d5d5893e38e3ebc544184d3222c750853dd7c8b50a0c2255a2534cebda7",
+      "depth": 20
+    },
+    {
+      "tag": "42",
+      "label": "mimic-defeated",
+      "file": "42-mimic-defeated.json.gz",
+      "sha256": "c1ddcec04bf22a108e475aa392c7aa197d7a38b8fde9d38ab209b5ab0c61cd1b",
+      "depth": 20
+    },
+    {
+      "tag": "42",
+      "label": "arrival-24",
+      "file": "42-arrival-24.json.gz",
+      "sha256": "af18527aa26315e84f9bb64aaf58850c9caeba59dbc61004a38d42ecbf9ba797",
+      "depth": 24
+    },
+    {
+      "tag": "42",
+      "label": "before-depth25",
+      "file": "42-before-depth25.json.gz",
+      "sha256": "69b775dc6ff23fac27aaabb78a5da2c00b614951e27eba5863b44f7f9dd7d6c6",
+      "depth": 24
+    },
+    {
+      "tag": "42",
+      "label": "arrival-25",
+      "file": "42-arrival-25.json.gz",
+      "sha256": "7be7fee639cf1e62521a9251923b77091ec56d05d26264068c661841b79dce9f",
+      "depth": 25
+    },
+    {
+      "tag": "42",
+      "label": "bartender-first-sight",
+      "file": "42-bartender-first-sight.json.gz",
+      "sha256": "24256c9f8aaf1dae46325601dd428dcbdd0639b8f73534925e29dd4e276927ee",
+      "depth": 25
+    },
+    {
+      "tag": "42",
+      "label": "bartender-defeated",
+      "file": "42-bartender-defeated.json.gz",
+      "sha256": "b30e5aaa21267fecb3c109ad34292dbc82afffa93363164ac4d091f3e57a0d43",
+      "depth": 25
+    },
+    {
+      "tag": "42",
+      "label": "final",
+      "file": "42-final.json.gz",
+      "sha256": "b30e5aaa21267fecb3c109ad34292dbc82afffa93363164ac4d091f3e57a0d43",
+      "depth": 25
+    },
+    {
+      "tag": "713-key-first",
+      "label": "start",
+      "file": "713-key-first-start.json.gz",
+      "sha256": "18fc438801fbf7ee73e68ea29e12c78458923f3a9c68af86e7fa8adf077c55cf",
+      "depth": 1
+    },
+    {
+      "tag": "713-key-first",
+      "label": "arrival-1",
+      "file": "713-key-first-arrival-1.json.gz",
+      "sha256": "0ed754f19b19b3d79b1a7c51893c48d099419ca5271723f69a499a649f827a0d",
+      "depth": 1
+    },
+    {
+      "tag": "713-key-first",
+      "label": "arrival-9",
+      "file": "713-key-first-arrival-9.json.gz",
+      "sha256": "4c48a944fdf39d2f2f209d2d994cede5b591fca85ef78a447b05109c5d09fd41",
+      "depth": 9
+    },
+    {
+      "tag": "713-key-first",
+      "label": "before-depth10",
+      "file": "713-key-first-before-depth10.json.gz",
+      "sha256": "17d34b1050ed16cb2e13207f9a1dd6469f83a99730020e9098018c8e963055c0",
+      "depth": 9
+    },
+    {
+      "tag": "713-key-first",
+      "label": "arrival-10",
+      "file": "713-key-first-arrival-10.json.gz",
+      "sha256": "3967a9d2b1ff226ff38595975cdcce539318973c218a370c52518a65d1170211",
+      "depth": 10
+    },
+    {
+      "tag": "713-key-first",
+      "label": "hydra-first-sight",
+      "file": "713-key-first-hydra-first-sight.json.gz",
+      "sha256": "518d4166019d629733ceb6f2e98ab9722bb4bb325516253bf1c28b8ab36d68a3",
+      "depth": 10
+    },
+    {
+      "tag": "713-key-first",
+      "label": "hydra-defeated",
+      "file": "713-key-first-hydra-defeated.json.gz",
+      "sha256": "6faf9550ce36e1b25ed4e5419bd345a4dfb50a6940e0e651bb4bb187b3f85d03",
+      "depth": 10
+    },
+    {
+      "tag": "713-key-first",
+      "label": "arrival-14",
+      "file": "713-key-first-arrival-14.json.gz",
+      "sha256": "95c733adc452f90d7ab3b17f65e89e5d7f21b01647d4051a964727d7ffd7e09c",
+      "depth": 14
+    },
+    {
+      "tag": "713-key-first",
+      "label": "before-depth15",
+      "file": "713-key-first-before-depth15.json.gz",
+      "sha256": "eefe440284b993f24d3690a390a841868010bb3c24cc7dfba57c527470cff789",
+      "depth": 14
+    },
+    {
+      "tag": "713-key-first",
+      "label": "arrival-15",
+      "file": "713-key-first-arrival-15.json.gz",
+      "sha256": "b57fc11beceab66200b7d48c0d745bbbf8dda380cb46aeab837b5c1d0ffe9ffe",
+      "depth": 15
+    },
+    {
+      "tag": "713-key-first",
+      "label": "cook-first-sight",
+      "file": "713-key-first-cook-first-sight.json.gz",
+      "sha256": "2e8951a83d4538f4355f59312d3ca1e226de18a20627f2ba91b714a07357749a",
+      "depth": 15
+    },
+    {
+      "tag": "713-key-first",
+      "label": "cook-defeated",
+      "file": "713-key-first-cook-defeated.json.gz",
+      "sha256": "ff344c542150ec5b71e0d75d6568eb96e9d0279b1dec6a37dcb74860aa3b789b",
+      "depth": 15
+    },
+    {
+      "tag": "713-key-first",
+      "label": "arrival-19",
+      "file": "713-key-first-arrival-19.json.gz",
+      "sha256": "97cc7a925cbee49cb5c8cc6b9684b587c3ff2028f2a75c4c62d935b618a667ce",
+      "depth": 19
+    },
+    {
+      "tag": "713-key-first",
+      "label": "before-depth20",
+      "file": "713-key-first-before-depth20.json.gz",
+      "sha256": "b1dc1cf9250aad1af5c928747aa3f99c0f72812c4b1f3eb3799b684d3a82cebc",
+      "depth": 19
+    },
+    {
+      "tag": "713-key-first",
+      "label": "arrival-20",
+      "file": "713-key-first-arrival-20.json.gz",
+      "sha256": "73d19ac0d0f2650f457d1f84fd4d0369fb1c5db7cd56af4d424da69073a5f686",
+      "depth": 20
+    },
+    {
+      "tag": "713-key-first",
+      "label": "mimic-first-sight",
+      "file": "713-key-first-mimic-first-sight.json.gz",
+      "sha256": "40c1ad5a9504509b2c2a33400d951cf35e802958d5b637296bdf9b1377a41c9d",
+      "depth": 20
+    },
+    {
+      "tag": "713-key-first",
+      "label": "mimic-defeated",
+      "file": "713-key-first-mimic-defeated.json.gz",
+      "sha256": "6c5ee617730bde89a970a59386752e0de8ded83f355b60fb3fd27d608f78486a",
+      "depth": 20
+    },
+    {
+      "tag": "713-key-first",
+      "label": "arrival-24",
+      "file": "713-key-first-arrival-24.json.gz",
+      "sha256": "d50f4dc688bbdaf3f7575187b7cb0b5796f0223c2ebfb6b68ebf73a0128bf949",
+      "depth": 24
+    },
+    {
+      "tag": "713-key-first",
+      "label": "before-depth25",
+      "file": "713-key-first-before-depth25.json.gz",
+      "sha256": "83855ae31b29ac36cdb73f850130239e6917d4c2aef201f12e310c07cb71dee9",
+      "depth": 24
+    },
+    {
+      "tag": "713-key-first",
+      "label": "arrival-25",
+      "file": "713-key-first-arrival-25.json.gz",
+      "sha256": "f59b8b3cb59eb83d799129bb8ed14bbbd1b9da776b226d05d64ada3025df2217",
+      "depth": 25
+    },
+    {
+      "tag": "713-key-first",
+      "label": "bartender-first-sight",
+      "file": "713-key-first-bartender-first-sight.json.gz",
+      "sha256": "5300316af3b8f02662d9088aa062885db3164674691e2b826dfacae13148f346",
+      "depth": 25
+    },
+    {
+      "tag": "713-key-first",
+      "label": "bartender-defeated",
+      "file": "713-key-first-bartender-defeated.json.gz",
+      "sha256": "bfc5566fcaa80c0e7ca3e50daf0d102a07947a900417e36053d0a59622640c2f",
+      "depth": 25
+    },
+    {
+      "tag": "713-key-first",
+      "label": "final",
+      "file": "713-key-first-final.json.gz",
+      "sha256": "bfc5566fcaa80c0e7ca3e50daf0d102a07947a900417e36053d0a59622640c2f",
+      "depth": 25
+    },
+    {
+      "tag": "713",
+      "label": "start",
+      "file": "713-start.json.gz",
+      "sha256": "18fc438801fbf7ee73e68ea29e12c78458923f3a9c68af86e7fa8adf077c55cf",
+      "depth": 1
+    },
+    {
+      "tag": "713",
+      "label": "arrival-1",
+      "file": "713-arrival-1.json.gz",
+      "sha256": "0ed754f19b19b3d79b1a7c51893c48d099419ca5271723f69a499a649f827a0d",
+      "depth": 1
+    },
+    {
+      "tag": "713",
+      "label": "arrival-9",
+      "file": "713-arrival-9.json.gz",
+      "sha256": "9840f09c8b2b498e5211bd932bde90437ebdaedd438a5f4b7a4a85235a9ca665",
+      "depth": 9
+    },
+    {
+      "tag": "713",
+      "label": "before-depth10",
+      "file": "713-before-depth10.json.gz",
+      "sha256": "2c48cf64037a8c1281e34e2216a2e98f896c8b2c1fb501f81af4568827f870a7",
+      "depth": 9
+    },
+    {
+      "tag": "713",
+      "label": "arrival-10",
+      "file": "713-arrival-10.json.gz",
+      "sha256": "202d8ba9cb1b3d7b1ad9a0ab0563dc9dca94773fbe47905a237ba543fafc93b9",
+      "depth": 10
+    },
+    {
+      "tag": "713",
+      "label": "hydra-first-sight",
+      "file": "713-hydra-first-sight.json.gz",
+      "sha256": "a99bbc816dad6ac0c087a4ec4591bd5dc0b7978715a63225b3c16d9a4ac26495",
+      "depth": 10
+    },
+    {
+      "tag": "713",
+      "label": "hydra-defeated",
+      "file": "713-hydra-defeated.json.gz",
+      "sha256": "a318e97f9b0d2866e67cffbc14dde3846534846403a51c00e8ae6e005e861830",
+      "depth": 10
+    },
+    {
+      "tag": "713",
+      "label": "arrival-14",
+      "file": "713-arrival-14.json.gz",
+      "sha256": "fc713fca28e5ff96ab8edd9979f489d1031dcfb92e726962f2a5bea2a603d461",
+      "depth": 14
+    },
+    {
+      "tag": "713",
+      "label": "before-depth15",
+      "file": "713-before-depth15.json.gz",
+      "sha256": "77f3456be5ba31aeed1a13924b9062c96cf6a7af42a3697508940ee2cda120bd",
+      "depth": 14
+    },
+    {
+      "tag": "713",
+      "label": "arrival-15",
+      "file": "713-arrival-15.json.gz",
+      "sha256": "35373519eaf3694dafee955646e49b83f143f97186c8be9b0f919d398ca2e707",
+      "depth": 15
+    },
+    {
+      "tag": "713",
+      "label": "cook-first-sight",
+      "file": "713-cook-first-sight.json.gz",
+      "sha256": "0f3e07a0c524d472d9a0fad1c7a185318fee03cf092b56833bd5244f6aa5c14a",
+      "depth": 15
+    },
+    {
+      "tag": "713",
+      "label": "cook-defeated",
+      "file": "713-cook-defeated.json.gz",
+      "sha256": "bbc51c89b2cd9630c593ba6e9eea3b151ed2b612dd40316c1a38711a113ffa57",
+      "depth": 15
+    },
+    {
+      "tag": "713",
+      "label": "arrival-19",
+      "file": "713-arrival-19.json.gz",
+      "sha256": "0356cb84cec4a59e38cd697b24f22fa69f996b8d993026907dafef9f95cc7ad6",
+      "depth": 19
+    },
+    {
+      "tag": "713",
+      "label": "before-depth20",
+      "file": "713-before-depth20.json.gz",
+      "sha256": "82347aedba3de41018ab61d3f9268ac493a849d4b19e0146a479dac7b86c34de",
+      "depth": 19
+    },
+    {
+      "tag": "713",
+      "label": "arrival-20",
+      "file": "713-arrival-20.json.gz",
+      "sha256": "85dee51e2e70838c734ba82bc94e2e2793941d2c1db09d8623e56424577e87c1",
+      "depth": 20
+    },
+    {
+      "tag": "713",
+      "label": "mimic-first-sight",
+      "file": "713-mimic-first-sight.json.gz",
+      "sha256": "061b8c468d58769b7be6a7f53598b9c2cc58e0fc0b1285f1ac598881a2ff940b",
+      "depth": 20
+    },
+    {
+      "tag": "713",
+      "label": "mimic-defeated",
+      "file": "713-mimic-defeated.json.gz",
+      "sha256": "db8e00997eb98d17ad7a381cdf8b3bdac54e85b4b7f68e8bedbaa097d6374a64",
+      "depth": 20
+    },
+    {
+      "tag": "713",
+      "label": "arrival-24",
+      "file": "713-arrival-24.json.gz",
+      "sha256": "57e5b902e388517ed4f62eb031caead0f5f02bb7fcb1d195fd073daa1de46153",
+      "depth": 24
+    },
+    {
+      "tag": "713",
+      "label": "before-depth25",
+      "file": "713-before-depth25.json.gz",
+      "sha256": "2b825b65c0ba50326215a050f874a59f3b6fa444fbf00535e8bb5f3d76523d62",
+      "depth": 24
+    },
+    {
+      "tag": "713",
+      "label": "arrival-25",
+      "file": "713-arrival-25.json.gz",
+      "sha256": "da16797c0b2680850dc73c923a58adfe46a0650777c47549e29d0d156ecea10f",
+      "depth": 25
+    },
+    {
+      "tag": "713",
+      "label": "bartender-first-sight",
+      "file": "713-bartender-first-sight.json.gz",
+      "sha256": "452888b8d47d730077c5ddc83b8e7ef4dad6b58dbee832fa752f2c0d3cc4b797",
+      "depth": 25
+    },
+    {
+      "tag": "713",
+      "label": "bartender-defeated",
+      "file": "713-bartender-defeated.json.gz",
+      "sha256": "76b9a863617cdc59cd4d6bcc25d0e431cb794bec1ba60959e3017399f26d15df",
+      "depth": 25
+    },
+    {
+      "tag": "713",
+      "label": "final",
+      "file": "713-final.json.gz",
+      "sha256": "76b9a863617cdc59cd4d6bcc25d0e431cb794bec1ba60959e3017399f26d15df",
+      "depth": 25
+    }
+  ],
+  "scope": "Sight-to-defeat segments may include exploration/ordinary fights, not isolated boss TTK; H counts differ from net inventory changes. Initial shop stop retained, corrected controller is a separate fresh run. No human win-rate claim.",
+  "nativeGR09": "unverified"
+}

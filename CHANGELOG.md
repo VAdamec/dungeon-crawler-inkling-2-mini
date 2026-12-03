@@ -2,6 +2,33 @@
 
 Versions below distinguish the current working build from committed releases. Entries summarize local source, plans and git history; dates are local commit/review dates. Intermediate working-version numbers are not reconstructed as releases.
 
+## Unreleased — 2026-12-03
+
+- New adventures have no boss encounters before Hydra at depth10. Moved optional Cook to15 and Bartender to25; main milestones remain20/40/60/80/100. A new campaign profile preserves all existing saves and their future encounters without conversion. Added schedule/save/UI regressions and corrected player/developer guidance. Game version/save format unchanged; native GR-09 remains unverified. No commits or publishing.
+
+## Unreleased — 2026-12-02
+
+- Fixed milestone enemies retaliating with melee from beyond their reach after bow/spell hits or Barrier pushes. Out-of-range/blocked-sight attacks no longer consume combat or recovery clocks. Added range/recovery regressions and recorded prepared/sparse milestone trials; legacy saves keep their original combat. Native GR-09 and natural alpha balance remain unverified/open.
+
+- Activated milestone adventures for new games and valid saved games: main bosses every20 floors, optional encounters retained, Medusa petrification/magic vulnerability, Dark Wizard magic resistance and Golem artwork/cinematics. Legacy saves keep their original encounters and combat through travel/re-export; restarting starts the new campaign. Added activation/cross-profile/status/rollback regressions and updated player/developer guidance. No version/release change; native GR-09 remains unverified.
+
+- Completed available AB-08 acceptance:353 game/33 artwork tests, exact legacy compatibility, staged campaigns, portable/large saves, clean-package recovery, secrecy and paired-browser performance checks. Corrected companion/portal guide and status drift. No runtime changes needed; native/platform/human gaps stay explicit, milestones remain unavailable and GR-09 remains unverified.
+
+- Integrated approved candidate boss/status artwork and authored action/defeat poses, with stone-hero/aura feedback and resisted-spell dissipation. Golem uses its large arena and half-height follower. Released artwork/gameplay remain unchanged; milestones stay unavailable pending acceptance.
+
+- Added dormant candidate boss damage rules and Medusa contact petrification: magic-only Medusa, physical-only Dark Wizard, two-second freeze with spell use and repeat protection, preserved save deadlines and recovery paths. Legacy combat remains unchanged and milestone games/imports remain unavailable. Added regression coverage; prepared boss/effect art remains a later integration.
+
+- Prepared inactive milestone rules: main bosses every20 depths, optional encounters retained, explicit Golem stats/large-arena metadata, strict candidate model validation and key-aware optional/main gate behavior. Legacy gameplay/saves remain unchanged; milestone new games and imports are still unavailable pending later combat/art work.
+
+- Added the legacy campaign/save compatibility foundation: immutable released rules, strict old-save import and version2 save writing with explicit campaign/status fields. Legacy progress, encounters, return points and high-level XP remain exact; load preview identifies campaign/save format. New saves require the updated loader, so keep original files. New runs remain legacy; milestone bosses/status/art are not activated.
+
+- Normalized following companions and waiting starters to about half the hero’s visible height, with stable animation sizing, matching shadows/culling and speech placement. Existing saves and combat behavior are preserved.
+
+- Integrated the approved wall design: connected subdued caps, deeper stone faces and stepped inner corners, confined to blocked tiles. Added wall geometry, approved-preview pixel parity and cache regression coverage; gameplay and saves are unchanged.
+
+- Fixed town return discoverability: the objective names the saved dungeon depth and explains that J works anywhere in town for an open portal; retreat instead points to the Space-operated gate. Added a town-gate chart marker and destination bubble without moving the gate/spawn or changing travel costs/state.
+- Fixed portal artwork disappearing at the viewport edge while its visible bounds still overlap the map. Added portal/retreat/chart/load/UI regression coverage. **Native GR-09 remains unverified.**
+
 ## 2.1.0 — 2026-11-26 (alpha)
 
 Released for alpha testing by explicit user decision. Remaining native/platform/manual acceptance checks are deferred to alpha testing, not marked passed. **Native GR-09 background-tab/minimize remains UNVERIFIED.** [Release verification and alpha follow-up](docs/reviews/2026-11-26-release-2.1.0/README.md).

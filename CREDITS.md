@@ -1,6 +1,6 @@
 # Credits and artwork provenance
 
-Updated 2026-11-26 for release 2.1.0 (alpha); artwork/provenance boundaries are unchanged. This document records attribution and source boundaries, without changing the game's license or assigning a blanket license to reference images.
+Updated 2026-12-02 for the unreleased approved candidate art integration; published release remains 2.1.0 (alpha). This document records attribution and source boundaries, without changing the game's license or assigning a blanket license to reference images.
 
 ## Current custom artwork
 
@@ -15,6 +15,12 @@ The knight, remaining characters, items/effects, town scenery and dungeon materi
 | Runtime selection | [76-role source mapping](docs/previews/2026-11-25-0x72/environment-v1/final-coverage.json) | Baked into `js/art-runtime.js`; PNGs are not fetched during play |
 
 Per-role `prompt.md`, `generated-source.png`, correction/revision files and manifests retain the selected generations and export hashes. Source screenshots remain in the preparation directories as references, with their original provenance unspecified here. Their rights are not established by the generated export and are not relabeled CC0. The earlier procedural JRPG grids remain as project legacy/fallback art, separate from the new prepared collection.
+
+## Approved AB-04 boss artwork / AB-07 integration (2026-12-02)
+
+[Medusa, Dark Wizard, Golem and status-art candidates](docs/previews/2026-12-02-bosses/ab04-v1/README.md) were prepared with built-in image_gen from the user-supplied [boss reference](docs/previews/2026-12-02-bosses/user-boss-reference.jpeg) and the existing knight style reference. Six families / 84 transparent frames; source generations, exact per-family prompts, selected aura revision and deterministic crop/resample/anchor manifests are retained. The source reference has its original provenance; this preparation does not relabel it CC0. The petrified hero is an authored candidate variant rather than a pixel-exact recolor.
+
+The selected AB-04 artwork was **visually approved by the user on 2026-12-02**; [approval hashes](docs/previews/2026-12-02-bosses/ab04-v1/approval.json) identify the exact exports. It is **baked for milestone adventures** through [AB-07](docs/reviews/2026-12-02-ab07-art/README.md), under separate render roles that retain legacy artwork and save identities. [Milestone activation](docs/reviews/2026-12-02-milestone-activation/README.md) now enables it for new games and valid milestone saves. Runtime intros/defeats reuse authored action/defeat poses plus existing procedural particles/fades; the original preview compositions remain historical. The stone hero, aura and spell dissipation use the approved exports, with no reflected attack. No extra gameplay rule is inferred from reference labels. See the [future role/pose/anchor audit](docs/previews/2026-12-02-bosses/ab04-v1/integration-audit.md).
 
 ## 0x72 source/reference pack
 

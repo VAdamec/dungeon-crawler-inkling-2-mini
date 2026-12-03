@@ -1,0 +1,203 @@
+{
+  "workspace": "/tmp/dungeon-ab08-portability-a49NTi",
+  "originalPath": "/Users/vadamec/workspace/ai_tmp/opencode_testing",
+  "copiedPath": "/tmp/dungeon-ab08-portability-a49NTi/portable game copy",
+  "profiles": "two fresh persistent Chrome profiles; target uses390×844 touch emulation; storage APIs throw if accessed",
+  "results": [
+    {
+      "name": "large",
+      "fixtureBytes": 8960624,
+      "sourceDownloadBytes": 8960624,
+      "targetDownloadBytes": 8960624,
+      "sourceCommitMs": 543,
+      "targetCommitMs": 557,
+      "semanticEquality": true,
+      "aliasesAndReceivingResources": true,
+      "bidirectionalProfilesAndPaths": true,
+      "behavior": {
+        "ring": true,
+        "mp": true
+      }
+    },
+    {
+      "name": "max-bytes",
+      "fixtureBytes": 33554432,
+      "sourceDownloadBytes": 8960624,
+      "targetDownloadBytes": 8960624,
+      "sourceCommitMs": 522,
+      "targetCommitMs": 538,
+      "semanticEquality": true,
+      "aliasesAndReceivingResources": true,
+      "bidirectionalProfilesAndPaths": true,
+      "behavior": {
+        "ring": true,
+        "mp": true
+      }
+    },
+    {
+      "name": "town",
+      "fixtureBytes": 42159,
+      "sourceDownloadBytes": 42159,
+      "targetDownloadBytes": 42159,
+      "sourceCommitMs": 67,
+      "targetCommitMs": 67,
+      "semanticEquality": true,
+      "aliasesAndReceivingResources": true,
+      "bidirectionalProfilesAndPaths": true,
+      "behavior": {
+        "ring": true,
+        "mp": true
+      }
+    },
+    {
+      "name": "dungeon",
+      "fixtureBytes": 66377,
+      "sourceDownloadBytes": 66377,
+      "targetDownloadBytes": 66377,
+      "sourceCommitMs": 67,
+      "targetCommitMs": 66,
+      "semanticEquality": true,
+      "aliasesAndReceivingResources": true,
+      "bidirectionalProfilesAndPaths": true,
+      "behavior": {
+        "noReward": true,
+        "loot": true,
+        "stock": true,
+        "key": true,
+        "rescue": true,
+        "respawn": true,
+        "ring": true
+      }
+    },
+    {
+      "name": "scroll",
+      "fixtureBytes": 65113,
+      "sourceDownloadBytes": 65113,
+      "targetDownloadBytes": 65113,
+      "sourceCommitMs": 66,
+      "targetCommitMs": 67,
+      "semanticEquality": true,
+      "aliasesAndReceivingResources": true,
+      "bidirectionalProfilesAndPaths": true,
+      "behavior": {
+        "returned": true,
+        "once": true,
+        "hp": true
+      }
+    },
+    {
+      "name": "retreat",
+      "fixtureBytes": 65173,
+      "sourceDownloadBytes": 65173,
+      "targetDownloadBytes": 65173,
+      "sourceCommitMs": 68,
+      "targetCommitMs": 66,
+      "semanticEquality": true,
+      "aliasesAndReceivingResources": true,
+      "bidirectionalProfilesAndPaths": true,
+      "behavior": {
+        "safeFallback": true,
+        "cooldown": true,
+        "mp": true
+      }
+    },
+    {
+      "name": "cross-floor-portal",
+      "fixtureBytes": 90772,
+      "sourceDownloadBytes": 90772,
+      "targetDownloadBytes": 90772,
+      "sourceCommitMs": 66,
+      "targetCommitMs": 66,
+      "semanticEquality": true,
+      "aliasesAndReceivingResources": true,
+      "bidirectionalProfilesAndPaths": true,
+      "behavior": {
+        "oldFloor": true,
+        "safeFallback": true,
+        "once": true
+      }
+    },
+    {
+      "name": "guards",
+      "fixtureBytes": 120131,
+      "sourceDownloadBytes": 120131,
+      "targetDownloadBytes": 120131,
+      "sourceCommitMs": 67,
+      "targetCommitMs": 66,
+      "semanticEquality": true,
+      "aliasesAndReceivingResources": true,
+      "bidirectionalProfilesAndPaths": true,
+      "behavior": {
+        "history": true,
+        "newId": true
+      }
+    },
+    {
+      "name": "final",
+      "fixtureBytes": 95791,
+      "sourceDownloadBytes": 95791,
+      "targetDownloadBytes": 95791,
+      "sourceCommitMs": 66,
+      "targetCommitMs": 66,
+      "semanticEquality": true,
+      "aliasesAndReceivingResources": true,
+      "bidirectionalProfilesAndPaths": true,
+      "behavior": {
+        "pending": true,
+        "noBoss": true,
+        "rewards": true
+      }
+    },
+    {
+      "name": "level-83",
+      "fixtureBytes": 42352,
+      "sourceDownloadBytes": 42352,
+      "targetDownloadBytes": 42352,
+      "sourceCommitMs": 67,
+      "targetCommitMs": 66,
+      "semanticEquality": true,
+      "aliasesAndReceivingResources": true,
+      "bidirectionalProfilesAndPaths": true,
+      "behavior": {
+        "ring": true,
+        "mp": true
+      }
+    },
+    {
+      "name": "level-99",
+      "fixtureBytes": 42357,
+      "sourceDownloadBytes": 42357,
+      "targetDownloadBytes": 42357,
+      "sourceCommitMs": 66,
+      "targetCommitMs": 67,
+      "semanticEquality": true,
+      "aliasesAndReceivingResources": true,
+      "bidirectionalProfilesAndPaths": true,
+      "behavior": {
+        "ring": true,
+        "mp": true
+      }
+    },
+    {
+      "name": "level-100",
+      "fixtureBytes": 42322,
+      "sourceDownloadBytes": 42322,
+      "targetDownloadBytes": 42322,
+      "sourceCommitMs": 67,
+      "targetCommitMs": 67,
+      "semanticEquality": true,
+      "aliasesAndReceivingResources": true,
+      "bidirectionalProfilesAndPaths": true,
+      "behavior": {
+        "ring": true,
+        "mp": true
+      }
+    }
+  ],
+  "relocatedReloadAndDeath": true,
+  "largeLateSchemaAndDangerousFieldRejection": true,
+  "issues": [],
+  "remote": [],
+  "nativeGR09": "unverified",
+  "transport": "restricted loopback five-file whitelist; offline after bootstrap; actual automated input/FileReader/Blob in two persistent profiles, not native file URL/OS chooser"
+}

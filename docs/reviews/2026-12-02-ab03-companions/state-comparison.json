@@ -1,0 +1,60 @@
+{
+  "rows": [
+    {
+      "seed": 42,
+      "kind": "scroll",
+      "fullDurableArrivalAndReturn": true,
+      "next8RngMatch": true
+    },
+    {
+      "seed": 42,
+      "kind": "cheat",
+      "fullDurableArrivalAndReturn": true,
+      "next8RngMatch": true
+    },
+    {
+      "seed": 42,
+      "kind": "retreat",
+      "fullDurableArrivalAndReturn": true,
+      "next8RngMatch": true
+    },
+    {
+      "seed": 713,
+      "kind": "scroll",
+      "fullDurableArrivalAndReturn": true,
+      "next8RngMatch": true
+    },
+    {
+      "seed": 713,
+      "kind": "cheat",
+      "fullDurableArrivalAndReturn": true,
+      "next8RngMatch": true
+    },
+    {
+      "seed": 713,
+      "kind": "retreat",
+      "fullDurableArrivalAndReturn": true,
+      "next8RngMatch": true
+    },
+    {
+      "seed": 20261202,
+      "kind": "scroll",
+      "fullDurableArrivalAndReturn": true,
+      "next8RngMatch": true
+    },
+    {
+      "seed": 20261202,
+      "kind": "cheat",
+      "fullDurableArrivalAndReturn": true,
+      "next8RngMatch": true
+    },
+    {
+      "seed": 20261202,
+      "kind": "retreat",
+      "fullDurableArrivalAndReturn": true,
+      "next8RngMatch": true
+    }
+  ],
+  "nativeGR09": "unverified",
+  "scope": "Three seeds × scroll/debug/retreat before/after; exact DTO and next RNG equality. Normal rendering enabled; complete DTO and next RNG are compared, and visual inspection is separate."
+}

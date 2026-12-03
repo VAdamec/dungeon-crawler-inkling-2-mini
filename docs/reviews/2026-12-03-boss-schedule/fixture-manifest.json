@@ -1,0 +1,51 @@
+{
+  "context": {
+    "createdAt": "2026-12-03T12:00:00.000Z",
+    "hidden": false,
+    "tradeOpen": false,
+    "companionOpen": false
+  },
+  "source": "pre-fix working runtime; generated compatibility fixtures, not earned play",
+  "rows": [
+    {
+      "id": "town",
+      "file": "fixtures/town.json.gz",
+      "sha256": "13daf2a53410753a1cf4f413d7c0da3c3abbf7b783980b5cd25a4f31e7f664d0",
+      "campaignId": "milestones-20-v1",
+      "depth": 1,
+      "area": "town"
+    },
+    {
+      "id": "cook-alive",
+      "file": "fixtures/cook-alive.json.gz",
+      "sha256": "386502915592ce2eb422877076c326a898e8cbd0a7c8efd2bebdfd45900dc07a",
+      "campaignId": "milestones-20-v1",
+      "depth": 3,
+      "area": "dungeon"
+    },
+    {
+      "id": "bartender-alive",
+      "file": "fixtures/bartender-alive.json.gz",
+      "sha256": "147142d6b681750bcfb1398c0ebef220ff4082ecf7d8f227c151c4d5dc1bcc75",
+      "campaignId": "milestones-20-v1",
+      "depth": 7,
+      "area": "dungeon"
+    },
+    {
+      "id": "cook-defeated",
+      "file": "fixtures/cook-defeated.json.gz",
+      "sha256": "94587b83355b573e0cf0b94be06c14616bb3c1435cc64b9513786d5f9ac5649f",
+      "campaignId": "milestones-20-v1",
+      "depth": 3,
+      "area": "dungeon"
+    },
+    {
+      "id": "bartender-portal",
+      "file": "fixtures/bartender-portal.json.gz",
+      "sha256": "2a0914226b1c90f514770c457c927404039b40c773077cc2fb6e7f4b499ea30a",
+      "campaignId": "milestones-20-v1",
+      "depth": 7,
+      "area": "town"
+    }
+  ]
+}

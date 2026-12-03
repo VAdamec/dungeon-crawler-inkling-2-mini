@@ -1,0 +1,1 @@
+SYNTAX_OK 7 scripts
